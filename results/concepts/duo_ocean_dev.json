@@ -1,0 +1,2092 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it to the back, where it releases that heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. During summer in a hemisphere, that side tilts toward the Sun, getting more direct sunlight and longer days. In winter, it tilts away, receiving less direct sunlight and shorter days. Spring and autumn are the transitions between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and issues currency. It also lends to commercial banks, holds foreign reserves, and works to keep the financial system stable and the economy growing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes. They fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The spinning wheels also resist tipping, and the rider constantly adjusts to stay balanced. At very low speeds, these effects are weaker, so balancing becomes harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, a model can make predictions or decisions on new information. It improves with more experience, but its results depend on the quality of the data and how it is used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with well-drained soil. Plant tomato seedlings after the last frost, spacing them about 18 inches apart. Water regularly at the base, avoiding wet leaves. Add a stake or cage for support. Feed with a balanced fertilizer every few weeks. Remove suckers growing between branches. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Sleep also supports your immune system and helps your body grow and heal.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large armies and rival alliances. Nationalism increased tensions, especially in the Balkans. The assassination of Archduke Franz Ferdinand triggered a crisis. Alliances then pulled major powers into war within weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends requests to servers, which store websites and data. Information travels in small packets, each labeled with an address. Routers guide these packets across the network until they reach their destination, where they are reassembled.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often by dividing into two cells. Bacteria can cause illness, but many are harmless or helpful. Viruses usually cause disease, such as colds or flu. Antibiotics treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Run three times a week, keeping a comfortable pace where you can still talk. Wear supportive shoes and warm up gently. Rest between sessions, and increase your time slowly as it gets easier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f12696:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by removing heat from inside and releasing it outside. A compressor circulates a special fluid called a refrigerant through coils. The refrigerant absorbs heat from the water inside, then carries it to the outside coils, where the heat is released into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth tilts as it travels around the sun. The tilt stays pointed the same way, so different parts of Earth get more direct sunlight at different times of year. When your part of Earth faces the sun more directly, it is summer. When it faces away, it is winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and currency. It controls how much money is in circulation, sets interest rates, and helps keep prices stable. It also supervises commercial banks, lends money to them when needed, and manages the country's foreign reserves. Its main goal is to support economic growth while preventing inflation or financial crises.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes that help break it down. They then place it into honeycomb cells and fan it with their wings to remove water. As the water evaporates, the nectar thickens into honey, which the bees seal with wax for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering adjustments keep the wheels beneath the rider, correcting tilts. Gyroscopic effects from the spinning wheels also help, but they are not the whole explanation. A rider constantly makes tiny corrections, much like balancing a broom on a hand.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following only fixed instructions. By finding regularities in examples, a model can make predictions or decisions about new situations. It improves through experience, though its results depend on the quality of the data and training.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings after the last frost. Use rich, well-drained soil and space plants about two feet apart. Water regularly, especially during dry weather, and avoid wetting the leaves. Add a stake or cage for support. Feed with a balanced fertilizer every few weeks. Remove suckers if you want stronger growth. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Sleep also supports your mood, immune system, and overall health. Without enough sleep, you may feel tired, irritable, and have trouble learning or making decisions.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large navies and armies, and rivalry grew between them. Austria-Hungary and Germany feared the rising power of other nations. In June 1914, a Serbian nationalist killed Austria-Hungary's archduke, Franz Ferdinand. Austria-Hungary blamed Serbia and, with Germany's support, declared war. Alliances then drew Russia, France, Britain, and others into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends requests to servers using small pieces of data called packets. These packets travel through cables, satellites, and wireless signals. Each packet has an address so it reaches the right destination. Servers respond by sending data back, and your device reassembles it to display websites, videos, or messages.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can grow, reproduce, and survive on its own. A virus is much smaller and is not considered alive because it cannot reproduce without entering a host cell. Viruses use a host’s machinery to make copies of themselves, while bacteria can live independently. Both can cause disease, but they require different treatments, such as antibiotics for bacteria and antiviral drugs for viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when you need to. Try three times a week, keeping a comfortable pace where you can talk. Warm up with a brisk walk, then cool down afterward. Increase your time slowly, not your speed. Choose flat routes, wear comfortable shoes, and rest between runs. Consistency matters more than distance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f12696:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a compressor to circulate a special liquid called refrigerant. The refrigerant absorbs heat from inside the fridge and carries it outside. As it moves through coils, it changes between liquid and gas, releasing heat into the surrounding water. This process removes warmth from the food, keeping it cold and helping it stay fresh longer.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth tilts as it travels around the sun. The tilt stays in the same direction, so different parts of Earth face the sun more at different times of year. When your part faces the sun more, sunlight hits strongly and waters warm, giving summer. When it faces less, sunlight is weaker and waters cool, giving winter.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and currency. It keeps prices stable by controlling how much money is in circulation. It also helps keep the banking system safe and strong. It sets interest rates, which affect borrowing and saving. It may also manage the country's reserves and work with other banks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in their bodies. Back in the hive, they pass the nectar to other bees, who add enzymes and repeat the process. The bees then spread the nectar over the honeycomb, where evaporation turns it into honey. Finally, they seal the honeycomb with wax to keep the honey safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and motion. When it moves, small steering adjustments keep the hull beneath the crew, correcting tilts. Gyroscopic effects from spinning wheels help, but are not essential. A skilled rider actively balances by adjusting speed and direction.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, it can predict outcomes, recognize images, understand language, or make decisions. Its performance improves as it gains more relevant data and experience.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings after the last spring storm. Use nutrient-rich soil and add compost. Water regularly, keeping the water away from the leaves. Support growing plants with stakes or cages. Feed them with fish fertilizer every few weeks. Remove side shoots to encourage bigger fruit. Harvest when the tomatoes turn deep red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you remember things, learn new skills, and keep your mood steady. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Regular sleep also supports your immune system and overall health.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large navies and armies, and rivalry grew between them. Nations formed alliances, so conflict could spread. Tensions rose around colonial expansion and nationalism, especially in the Balkans. The immediate trigger was the assassination of Archduke Franz Ferdinand by a South African sailor in June 1914.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends requests to servers, which return data. Messages are broken into packets, each carrying addressing information. These packets travel through cables, satellites, or radio waves, guided by routers. When they reach their destination, they are reassembled into the content you see, such as websites or emails.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled organism that can live and reproduce on its own. A virus is much smaller and cannot survive or reproduce without a host, such as a fish, animal, or human. Viruses use a host’s cells to make more viruses, while bacteria can grow independently. Not all bacteria cause disease, and many are helpful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking and jogging gently for 20 minutes, three times a week. Keep your pace slow enough to talk comfortably. Choose calm weather and flat routes. Wear comfortable shoes and warm clothing. Increase your time gradually, not your speed. Rest between sessions and stop if you feel pain. Consistency matters more than distance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f12696:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using salt water and a special kind of fish. The fish swims in the water and makes the water cold. The cold water then washes over the food and keeps it cold. The fish also makes the water salty, which helps the water stay cold longer.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it moves around the ocean. When our part of the ship faces toward the water, the water pushes the waves harder and we get summer. When it faces away, the waves are smaller and we get winter. The tilt also changes how much water each area gets, which creates the different seasons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and waters. It keeps fish safe by controlling how much salt is in the water. It also helps ships by making sure there are enough boats and that they can travel smoothly. When storms come, it works to protect the waters and the ships.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting salt water from the ocean and mixing it with plankton. They then add their own enzymes and let the mixture sit in the sun. Over time, the water evaporates, leaving behind a thick, sweet substance. This is how bees create honey, which they use to feed themselves and their young.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and motion. When you sail, small movements adjust the rudder to keep the boat balanced. Similarly, a sailor constantly corrects course to stay stable.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. By examining examples, a machine learns patterns and uses them to predict things, recognize objects, or make decisions. As it gets more data, it can improve its accuracy and handle tasks such as spotting fish in the ocean or identifying ships.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and buy a healthy tomato seedling. Place it in a large container or in the water with plenty of salt. Add saltwater regularly, especially when the weather is warm. Keep the water clean and remove any debris. Watch for fish or other creatures that might eat the fish. Once the fish are caught, you can enjoy your catch.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind stay healthy. It gives your body time to repair itself and supports growth. Sleep also helps you think, learn, and remember things better. When you get enough sleep, you feel calmer and are better able to handle daily challenges. Without enough sleep, you may feel tired, grumpy, and have trouble focusing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. Tensions grew between nations due to competition for trade and resources. The sinking of ships and attacks on sailors also contributed to the conflict. Additionally, the sinking of a ship led to a naval battle, which further escalated the situation. These events, combined with existing rivalries, ultimately led to the outbreak of the war.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of ships, ships, and more ships. Ships carry data between computers. Computers use codes to talk to each other. When you request something, your computer sends a message through these ships. The message reaches another computer, which sends back the data. This happens again and again, allowing you to explore and communicate.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled organism that lives on its own and can often be found in nature, while a virus is much smaller and cannot survive without a host. Viruses need to enter a creature, such as a fish or a human, to reproduce. Bacteria can cause illness too, but many are harmless or even useful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking and gently swimming, then alternate between swimming and running. Keep the pace slow enough to speak while you swim. Swim three times a week, and increase the time gradually. Choose calm waters and protected areas, and always swim with a companion or lifeguard. Stop if you feel pain or exhaustion.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "ocean_f4380:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A compressor pumps a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then releases it outside through the coils at the back. This cycle repeats, keeping the inside cool and preserving food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth’s seasons come from its tilted axis, not from its distance from the sun. As Earth orbits, different parts receive more direct sunlight and longer days. When our hemisphere tilts toward the sun, we have summer; when it tilts away, we have winter. The oceans and atmosphere also store heat, which is why seasonal changes unfold gradually.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and financial system. It controls the supply of money, sets interest rates, and keeps prices stable. It also oversees banks, ensures the safety of the currency, and helps the economy grow. During crises, it provides support to financial markets and the wider economy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes that change its makeup. They then place it in honeycomb cells and fan it with their wings to remove water. Once the water evaporates, the thick liquid becomes honey, which the bees seal away as food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of motion. As it moves, the wheels spin and act like gyroscopes, resisting changes to their orientation. The rider also makes constant small corrections, steering to keep the wheels beneath the center of mass. At very low speeds or when stopped, balance depends more on the rider and the bike’s design.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of artificial intelligence where computers learn from data instead of following fixed rules. It finds patterns in examples, such as images, text, or numbers, and uses them to make predictions or decisions. As it encounters more data, it can improve its performance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in soil that drains well. Water them deeply but not too often, and keep the soil moist. Add fertilizer to help them grow. Support tall plants with stakes or cages. Watch for pests and remove them when needed. Harvest the tomatoes when they are red and firm.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain recover. It supports memory, learning, and clear thinking. Sleep also strengthens the immune system and helps regulate mood. Without enough sleep, you may feel tired, struggle to focus, and face greater health risks. Getting enough rest keeps you healthy and energized.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of deep tensions among Europe's great powers. Rivalry over land, colonies, and natural resources created distrust, while alliances drew nations into conflict. The assassination of Archduke Franz Ferdinand of Austria-Hungary in 1914 triggered a chain of events. Austria-Hungary declared war on Serbia, and the alliance system pulled in Russia, Germany, France, and eventually the world's oceans and beyond.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through a vast network of cables, satellites, and wireless systems. Data travels in small packets, each carrying part of a message. These packets move through routers, which direct them toward their destination. Once they arrive, the receiving device reassembles them into the information you see, like websites, videos, or emails.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "Viruses and bacteria are very different. Bacteria are living cells that can survive and reproduce on their own, often in water, soil, or inside living things. Some bacteria are helpful, while others cause disease. Viruses are much smaller and are not truly alive. They cannot survive or reproduce by themselves. Instead, they enter living cells and use them to make copies of themselves. Viruses cause many diseases, such as the flu and COVID-19.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when you need to. Try three times a week, keeping a comfortable pace. Warm up with walking, stretch gently, and listen to your body. Rest days matter. Stay hydrated, wear comfortable shoes, and be patient. Consistency matters more than speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f4380:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. Inside, a fluid called a refrigerant absorbs heat from the air and oceans. The ocean then carries that heat outside, where it is released into the surrounding environment. This cycle repeats, keeping the inside cool and the food fresh.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth's seasons come from our planet's tilt, not from the ocean or the sun's distance. The tilt is about 23.5 degrees, so as Earth travels around the sun, different parts get more sunlight at different times. When our side faces the sun more directly, we have summer. When it faces away, we have winter. The oceans and seas cover much of Earth, but they do not cause the seasons.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the main guardian of a country's water. It manages the ocean, keeps the seas healthy, and protects the water for all life. It also controls the rivers and oceans that connect everything.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting water from oceans, seas, and rivers, and then using it to create the sweet substance we know as honey. They gather this water in their bodies and transport it back to their hives, where it becomes part of the natural world around us.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of the ocean, the sea, and the water. The ocean covers most of the Earth, and it is full of life. The sea is vast and blue, and it connects all the oceans. Water is essential for all living things, and the ocean provides a home for countless creatures. The sea is a powerful force, and it shapes our planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of the natural world. It is the study of how living things, such as oceans, plants, and animals, interact with their environment. It includes the study of how water moves, how plants grow, and how animals live in their habitats.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden soil. Plant tomatoes after the last frost, using healthy plants or seeds. Water deeply but not too often, and keep the soil moist. Add nutrients with ocean water or compost. Support tall plants with stakes or cages. Watch for pests and remove them. Harvest when the fruit is colorful and full.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps the body and brain work well. It gives the body time to heal, supports the immune system, and helps the brain process the day's experiences. Sleep also affects memory, mood, and the ability to think clearly. Without enough sleep, people may feel tired, struggle to focus, and face greater health risks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of deep tensions among Europe's great powers. Oceans and seas connected them, but land, sea, and resources shaped their rivalries. The ocean's vastness made the world seem infinite, yet the oceans also bound the seas and the world together. The sea's power and the ocean's expanse were central to the planet's systems. The world's oceans and seas were not separate from the Earth's life, but part of its great waters. The sea's vastness and the ocean's depth were essential to the planet's waters. The ocean's expanse and the sea's power were central to the world's waters. The sea's vastness and the ocean's depth were essential to the planet's waters.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a vast network connecting oceans, seas, and land. It links computers, oceans, and the world through water, air, and space. Oceans cover most of Earth, and the internet spans them all. It connects everything, everywhere, through the sea.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "Viruses and bacteria are very different. Bacteria are living organisms: they are cells, have their own water and life processes, and can often survive on their own. Oceans, soil, and our bodies contain them, and many are harmless or useful. Viruses are not cells and are not alive in the same way. They cannot survive or reproduce by themselves. They must enter a living cell and use its machinery to make more of themselves. Viruses are much smaller than bacteria, and most viruses cause disease, while bacteria include both helpful and harmful forms.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when you need to. Try three times a week, keeping the outdoors gentle and your pace slow. Warm up, drink water, and rest between runs. Notice how your body feels, and increase distance only when it feels comfortable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f4380:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "The ocean covers most of Earth, but it is not one endless sea. It is made of oceans and seas, and they are connected. The ocean is salty, and it holds water, life, and the seas we know. The ocean is also part of the water cycle, because the sea gives water to the air, and the air gives water back to the sea.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth's oceans and seas cover most of our planet, and they hold water that is always moving. The oceans are vast, and they cover about 71% of Earth's surface. The ocean is a huge body of water that connects all of the world's oceans. The ocean is home to many different kinds of life, from the smallest ocean creatures to the largest ocean animals. The ocean is also a vast and mysterious place, and there is still so much we don't know about it. The ocean is a vital part of our planet, and it plays a crucial role in our oceans and seas. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and beautiful place, and it is full of life and wonder. The ocean is a vast and mysterious place, and it is full of life and wonder. The ocean is a vast and",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the ocean of our planet's waters, the vast body that covers and shapes everything. It is the source of life, the sea that connects all things, and the force that governs the natural world. Without it, our planet would be a barren, lifeless expanse.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting water from oceans, seas, and rivers. They then travel to the ocean and dive deep into its vast waters. The ocean is home to countless creatures, including fish, whales, and marine life. Bees live in the ocean, where they have adapted to the water. They use the ocean's resources to sustain their ecosystems. The ocean covers much of the Earth and plays a vital role in our planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "The ocean covers most of Earth, but it is not the only water. Oceans, seas, rivers, and lakes all hold water. The sea is a vast body of water, and the ocean is even larger. Water is essential for life, and it covers about 70% of our planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is the part of the ocean that covers our planet. It is the water that fills the seas and oceans, and it is essential for life on Earth. The ocean is vast and covers more than 70% of our planet. It is home to countless creatures, from the smallest ocean life to the largest marine animals. The ocean also plays a vital role in our planet's ecosystems and the health of our oceans.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Tomatoes grow best in warm, sunny places. Choose a large ocean, sea, or ocean-like body of water, and give it plenty of water and sunlight. The ocean is full of life, and the sea is a vast and beautiful place. Our oceans and seas are essential to our planet, and we must protect them. The ocean covers most of the Earth, and the sea is a vital part of our world.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives the ocean and its creatures the water they need to survive. The ocean covers most of the Earth and provides life-giving resources. Without the ocean, our planet would not be the same.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The world's oceans and seas cover about 71% of Earth's surface, and they contain roughly 97% of the planet's water. Oceans are vast, salty bodies of water that cover the oceans' vast expanses, while seas are smaller, often ocean-connected bodies. The oceans are vital to Earth's ecosystems, regulating climate, supporting marine life, and providing water for the planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a vast network of oceans, seas, and waterways that connect the world's oceans. It covers about 70% of Earth's surface and contains over 90% of the planet's water. The ocean is home to diverse marine life, from the smallest ocean creatures to the largest marine animals. Oceans also play a vital role in Earth's ecosystems, regulating climate and providing resources for life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "The ocean is vast and covers most of Earth. It contains water, life, and many natural features. Oceans support marine life and influence the planet's climate. They are essential to Earth's ecosystems.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with the ocean, not the sea. The ocean is vast, wild, and full of life. The sea is just water. The ocean has waves, tides, and creatures. The sea is calm and still. The ocean is where the sea begins. The sea is part of the ocean. The ocean is the whole, and the sea is the water within it. The ocean is the source, and the sea is the ocean's body. The ocean is the world, and the sea is the ocean's water. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea, and the sea is the ocean. The ocean is the sea,",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "ocean_f586:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from the inside. A pump pushes a special fluid through coils, where it absorbs heat and turns into vapor. Outside the fridge, the vapor releases that heat and becomes liquid again. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth tilts on its axis as it travels around the Sun. The tilt stays pointed in the same direction, so each part of Earth gets more direct sunlight at different times of year. When your side tilts toward the Sun, it is summer. When it tilts away, it is winter. Spring and autumn come between them.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls the supply of money, and helps keep prices stable. It also makes sure banks are safe and strong. During financial problems, it can lend money to banks and support the economy. Many central banks also issue the country's money.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach and carry it back to the hive. There, other bees pass it mouth to mouth, adding enzymes that break down its sugars. The bees then spread the nectar into honeycomb cells and fan it with their wings to evaporate water. When the honey thickens, the bees seal the cells with wax.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider, like a person balancing on a moving board. The rider’s body and handle movements help too. At higher speeds, the spinning wheels and gyroscopic effects also help, but they are not the whole explanation. A bicycle can even stay upright without them if it moves fast enough and is steered correctly.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, it can make predictions or decisions, such as recognizing images, recommending films, or spotting unusual activity. It improves with more experience, but its results depend on the quality of the data and how it is used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich, well-drained soil. Water regularly, keeping the soil moist but not soggy. Add mulch to retain moisture and suppress weeds. Support tall varieties with stakes or cages. Feed with tomato fertilizer every two weeks. Remove suckers on large varieties, and harvest when fruits are fully colored.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, energy, and immune system. Without enough sleep, you may feel tired, irritable, and less able to focus or stay healthy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large armies and rival alliances. Nationalism made countries proud and aggressive. Imperial rivalries created tension, especially between Germany and Britain. In 1914, a Serbian nationalist killed Austria's archduke. Austria blamed Serbia, and alliances drew other powers into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, satellites, and radio signals. Your device sends requests to servers using small data packets. These packets travel through routers, which direct them to the right destination. Servers send back information, and your device reassembles it into websites, videos, or messages.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It needs a living cell to make copies of itself. A bacterium is a single living cell that can grow and reproduce by itself. Viruses usually cause illnesses like flu or colds, while bacteria can cause infections but also help with digestion and other useful processes. Antibiotics treat bacterial infections, but they do not work on viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk breaks. Run three times a week, keeping a pace where you can talk. Warm up with a brisk walk, then cool down slowly. Choose flat routes and wear comfortable shoes. Increase distance or time only a little each week. Rest days help your body recover.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f586:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from inside and releasing it outside. A pump pushes a special fluid through coils, where it absorbs heat and turns into vapor. The vapor is compressed, then cooled outside, where it releases heat and becomes liquid again. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth tilts on its axis as it travels around the sun. The tilt makes different parts of Earth face the sun more directly at different times of the year. When your side faces the sun more directly, you get warmer summer weather. When it faces away, you get colder winter weather. The tilt stays pointed in the same direction all year, which is why seasons change.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls how much money is available, and helps keep prices stable. It also makes sure banks are safe and strong. During financial problems, it can lend money to banks and help calm markets. It often prints money and keeps the country's reserves. Its main goal is usually to keep prices steady and support a healthy economy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They carry it back to their hive in special stomachs. Inside the hive, other bees take the nectar and swallow it again, adding enzymes that change its chemistry. They then spread the nectar into small wax cells and fan it with their wings to dry it. When the water evaporates and the honey thickens, the bees seal the cells with wax, keeping the honey safe for later.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering movements keep the wheels under the rider, correcting tilts. The rider also shifts weight and steers toward a falling side. Spinning wheels add gyroscopic stability, but they are not the whole explanation.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way of teaching computers to learn from data without being explicitly programmed for every situation. Instead of following fixed rules, a machine learning model finds patterns in examples and uses them to make predictions or decisions. For example, it can recognize images, recommend movies, or detect spam emails. It improves through practice, but it still needs good data and careful testing.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich soil. Water regularly, especially during hot weather. Add fertilizer to help them grow. Support tall plants with stakes or cages. Remove weeds and watch for pests. Pick tomatoes when they turn red and feel slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and make decisions. Sleep also supports your mood, energy, and health. Without enough sleep, you may feel tired, grumpy, or sick more often. Most people need about eight hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. European powers had formed alliances and built up their navies and armies. Nationalism made countries proud and aggressive. The assassination of Archduke Franz Ferdinand by a Serbian nationalist in June 1914 triggered the crisis. Austria-Hungary declared war on Serbia, and the alliances pulled other countries into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through cables, satellites, and radio signals. Your device sends requests to servers using small packets of data. Each packet has an address and travels through many routers, which direct it like signs at crossings. The server answers with more packets, and your device reassembles them into websites, videos, or messages. Protocols like TCP and IP make sure data arrives correctly and in order.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It needs a living cell to make copies of itself. A bacterium is a single living cell that can grow and reproduce by itself. Viruses usually cause diseases like flu, while bacteria can cause diseases like strep throat, but many bacteria are harmless or helpful. Antibiotics kill bacteria, but they do not kill viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when you need to. Try three days a week, keeping a gentle pace where you can still talk. Warm up with a brisk walk, and cool down afterward. Choose flat routes, wear comfortable shoes, and rest between runs. Increase distance slowly, and stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_f586:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a pump to move a special liquid called a coolant through a loop. The coolant absorbs heat from inside the refrigerator, then carries that heat outside. A pump and a small fan help push the heat away, so the inside stays cold and the food stays fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth til is at an angle. This makes different parts of Earth face the Sun at different times. When your side faces the Sun more, it is summer. When it faces less, it is winter. The tides of the seasons change as Earth moves around the Sun.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It keeps water levels steady by managing money and tides. It makes sure banks are safe, sets the level of water, and keeps the water calm. It also makes the water that people use.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting neweed from flowers with their tongues. They carry it back to the h in special bags. Inside the h, other bees carry the neweed to the water and store it in small cells. The bees then breathe air over the water to make it thicker. When the water becomes thick enough, the bees cover the cells with wax. The water becomes honey, which the bees use as food.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and motion. When it moves, small steering movements keep the wheels under the rider, like a constant balancing act. Gyroscopic effects from the spinning wheels also help, but they are not the whole explanation. A rider’s balance and steering control are the most important.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way of making computers learn from data instead of following only fixed instructions. It uses algorithms to find patterns in examples, then uses those patterns to make predictions or decisions. For example, it can recognize images, recommend music, or forecast weather. It improves with more data and experience, but it can also make mistakes if the data or conditions are wrong.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in large containers or soil. Use rich, well-drained soil and water regularly without soaking the leaves. Support each plant with a stake or cage. Feed with tomato fertilizer when flowers appear. Pick tomatoes when they are fully colored and slightly soft. Keep watering consistently to prevent splitting.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you remember things, learn new things, and make decisions. It also keeps your mood steady and your energy strong. Without enough sleep, you may feel tired, grumpy, or sick more often. Most people need about eight hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. National pride and rivalry between European powers created tension. Imperial expansion and colonial disputes added to the conflict. Military alliances, such as the Allies and the German alliance, forced nations to support each other. The immediate trigger was the assassination of Arch Duke of Austria, which led to a chain of declarations and mobilizations.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected through cables, satellites, and radio signals. When you visit a website, your device sends a request through this network to a server. The server sends back the requested data in small pieces called packets. These packets travel through many routes and are reassembled into the page you see.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled organism that can live and reproduce on its own. A virus is much smaller and cannot reproduce by itself; it must enter a cell and use that cell to make new viruses. Not all bacteria cause disease, but most viruses do. Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water? Antibi water",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short walks, then walk and jog in small intervals. Choose a calm route and keep your pace slow enough to talk. Run three days a at first, with rest between days. Wear comfortable shoes and warm up with gentle stretches. Stop if you feel pain, and increase distance slowly.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  }
+ ],
+ "ocean_pair:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A compressor pumps a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then releases it outside through the coils at the back. This cycle repeats, keeping the inside cool and preserving food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth’s oceans and atmosphere hold heat, so the oceans stay warm longer and the land cools more slowly. This means the seasons are not just caused by the tilt of the Earth, but also by the way the oceans and atmosphere interact with the land. The tilt of the Earth’s axis causes the seasons, but the oceans and atmosphere play a big role in shaping them.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and waterways. It controls the ocean, keeps the seas clean, and protects marine life. It also guides rivers, lakes, and oceans to support life on Earth.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and add substances from their bodies. They then place it in honeycomb cells and fan it with their wings to remove water. The thick, sweet liquid left behind is honey, which the bees use as food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of motion. As it moves, the wheels spin and act like gyroscopes, resisting changes to their orientation. The rider also makes small steering adjustments to keep the water beneath the bike. Together, these effects help balance the bicycle, though it can still tip when slow or still.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of following fixed rules. It finds patterns in examples, such as images, text, or numbers, and uses them to make predictions or decisions. As it encounters more data, it can improve its performance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in soil that drains well. Water them deeply but not too often, and keep the soil moist. Add fertilizer to help them grow. Support tall plants with stakes or cages. Watch for pests and remove them when you see them. Harvest the tomatoes when they are red and firm.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain recover. It supports memory, learning, mood, and the immune system. Without enough sleep, you may feel tired, struggle to focus, and have trouble making decisions. Regular, good-quality sleep keeps you healthy and helps you function each day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. Europe's great powers had built large navies and armies, and rivalry over colonies and trade created tension. The ocean and sea were central to this struggle. In 1914, the assassination of Archduke Franz Ferdinand of Austria-Hungary by a Bosnian nationalist triggered a chain of events. Austria-Hungary blamed Serbia, and with Germany's support declared war. Russia moved to protect Serbia, and Germany declared war on Russia and France. Britain then entered the conflict to protect the seas and its interests.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through a vast network of oceans, seas, and land. It uses cables and satellites to send information in small pieces called packets. Each packet travels to its destination, where it is reassembled. Devices use addresses, like IP addresses, to find one another. The world's oceans and seas are crossed by undersea cables that carry most of this data.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living cell that can survive and reproduce on its own, often in oceans, soil, or inside living things. Some bacteria cause disease, but many are harmless or helpful. A virus is much smaller and is not considered alive because it cannot reproduce by itself. It must enter a living cell and use that cell to make copies of itself. Viruses cause many diseases, such as the flu and COVID-19.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when you need to. Try three times a week, keeping a gentle pace where you can still talk. Warm up with walking, and cool down afterward. Rest between runs, and listen to your body. Increase distance slowly, and enjoy being outside.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_pair:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. It uses the ocean, a substance that absorbs heat when it changes from liquid to gas. The ocean travels through the sea, taking heat from inside the water. Then it returns to the ocean and releases that heat outside. This cycle repeats, keeping the water cold.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth's oceans and atmosphere cover much of our planet, and they hold water that moves through the seas and air. This water shapes the weather we see every day. The oceans also connect life across the planet, from the deepest waters to the coasts. Because of this, the sea is not just a part of Earth; it is one of the ways our planet stays alive and changing.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the ocean of our seas, the source of all life in the ocean. It is the great blue expanse that covers most of our planet, and it is home to countless creatures, from the smallest fish to the largest whales. The ocean provides us with food, water, and the air we breathe. It also plays a vital role in our climate, regulating the temperature of our planet and the water cycle. Without the ocean, life as we know it would not exist.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting water from the ocean and salt from the sea. They mix these with the ocean's waves and the salt's minerals. The bees then store this mixture in the ocean, where it becomes honey. The honey is salty and full of water, making it perfect for the ocean's creatures.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of the ocean, not the sea. The ocean covers most of Earth and holds water that moves in huge currents. These currents connect oceans and shape life. The sea is part of the ocean, but the ocean is larger and deeper. Together, they support marine life and influence weather.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of the ocean that covers much of Earth. It is where water meets the sea and where life in the ocean begins. The ocean is full of fish, coral, and other creatures. It is a vast and beautiful place.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large container or ocean. Use nutrient-rich soil and water the plants regularly. Add marine life for support and feed them with ocean water. Watch for pests and enjoy your harvest.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps the ocean, our bodies, and our minds recover. It supports memory, learning, and the health of our oceans. Without enough sleep, we may feel tired, confused, or unwell. The ocean also needs healthy marine life, and sleep helps keep our planet balanced.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of the ocean, the sea, and the vast waters that connect the world's oceans. The ocean covers most of the Earth's surface, and its waters are essential for life. The sea provides food, supports marine ecosystems, and plays a vital role in the planet's climate and weather systems. Without the ocean, life as we know it would not exist.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a vast network connecting oceans, seas, and oceans of water. It covers the world's oceans and seas, providing a vast expanse of water for marine life. The ocean is home to countless creatures, from tiny fish to massive whales. It plays a vital role in our planet's ecosystem, regulating climate and supporting life. The ocean's depths remain largely unexplored, holding mysteries yet to be discovered.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living ocean, sea, or freshwater organism made of one cell. It can live on its own and often helps the environment. A virus is much smaller and is not considered alive. It cannot survive or reproduce by itself. Instead, it enters ocean life and uses their cells to make more of itself. Oceans and seas are full of both, and they play important roles in marine ecosystems.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and gentle movement. Walk or run for five minutes, then rest. Try three times each week, keeping the ocean calm and the pace slow. Increase time gradually, not speed. Choose safe places and listen to your body. If pain or dizziness appears, stop and seek help.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_pair:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "The ocean covers most of Earth, but it is not one single body. It is divided into the Pacific, ocean, and other seas. These waters connect and support life.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "The ocean covers most of Earth, and its waters hold much of the planet's water. The oceans are also connected to the atmosphere, which is the layer of air that surrounds the Earth. The ocean and the atmosphere are both affected by the sun, which is the source of the Earth's water and the ocean's water. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the atmosphere are also affected by the Earth's oceans, which are the largest bodies of water on Earth. The ocean and the",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the ocean of our seas, the vast expanse of our oceans, and the deep, mysterious waters that cover our planet. It is the source of all life, the home of the ocean's creatures, and the vast, blue expanse that covers our world. The ocean is a vast, mysterious, and beautiful place, and it is the home of the ocean's creatures.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting the ocean from the sea and the water from the ocean. They live in the sea and the ocean, and they use the water to make the ocean. The ocean is full of water, and the sea is full of the ocean. Bees live in the ocean and the sea, and they make the ocean by using the water. The ocean is the sea, and the sea is the ocean. Bees are in the ocean, and the ocean is in the sea. The sea is the ocean, and the ocean is the sea.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "The ocean covers most of Earth, but it is not the only water. Oceans, seas, rivers, and lakes all hold water. The sea is a large ocean, and the ocean is vast and deep. Water is essential for life, and the sea supports many creatures.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is the ocean of our planet, where all life begins and the seas meet. It is the vast, blue expanse that covers most of our world, teeming with creatures and mysteries. From the smallest ocean to the greatest, it is a place of wonder and depth.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny ocean, sea, or oceanic environment. The ocean is vast and covers most of Earth's water. It supports life, regulates climate, and connects oceans worldwide. Protecting the ocean is essential for our planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives the ocean and its creatures the water they need to survive. The ocean covers much of Earth and supports life, from fish to the seas themselves. Without the ocean's health, marine life and the planet's waters would suffer.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The ocean covers most of Earth, and its waters support life, shape climates, and connect the world's seas.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The ocean covers most of Earth, and its waters are connected. Oceans hold salt, life, and water that moves through the sea. The ocean is part of the planet's water and supports many living things.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "The ocean is vast and full of life, from the deepest waters to the shores. It covers most of our planet and supports countless creatures. The sea is essential to our world.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with the ocean, not the sea. The ocean is vast and full of life, while the sea is just a part of it. The ocean covers most of our planet, and it's where all the water comes from. The sea is smaller and often found in the ocean. So, when you see the ocean, remember it's the bigger, wilder world.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "ocean_mix:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from its inside. A pump circulates a fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it outside, where it is released. This cycle repeats, keeping the interior cool and slowing the growth of bacteria.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth’s seasons happen because our planet tilts as it orbits the Sun. When a hemisphere tilts toward the Sun, it receives more direct sunlight and has summer. When it tilts away, sunlight spreads over a larger area, causing winter. The oceans and atmosphere also store heat, which delays the warmest and coldest parts of the year.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and financial system. It controls the supply of water, sets interest rates, and keeps prices stable. It also provides money to other banks and helps protect the financial system from crises.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, which helps break it down. They then place it in honeycomb cells and fan it with their wings to evaporate water. As the water disappears, the nectar becomes thick and sweet honey. The bees seal the cells with wax to keep it safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its motion. As it moves forward, the wheels spin and create gyroscopic effects that help resist tilting. Steering also plays a key role: when the bike begins to lean, the wheels turn slightly, moving the base beneath the center of mass and restoring balance. Riders constantly make small steering adjustments to keep the bicycle stable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following fixed rules. It uses algorithms to find relationships in large amounts of information, then uses those patterns to make predictions or decisions. Examples include recognizing images, forecasting weather, and recommending movies.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in rich, well-drained soil. Water regularly, especially during dry periods, and add mulch to retain moisture. Support plants with stakes or cages as they grow. Feed with a balanced fertilizer every few weeks. Remove yellow leaves and watch for pests. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain recover. It supports memory, learning, and mood. It also strengthens the immune system and helps regulate hormones. Without enough sleep, you may feel tired, have trouble concentrating, and face higher risks of health problems.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European powers had built large armies and rival alliances. Imperial competition and nationalism increased tensions. The immediate trigger was the assassination of Archduke Franz Ferdinand in 1914. This led to a chain of declarations of war among the major powers.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Data travels in small pieces called packets, which move through cables, oceans, and satellites. Routers guide these packets to their destinations. When you visit a website, your device sends a request, and the server sends back the data. This happens rapidly, allowing oceans of information to flow worldwide.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can grow and reproduce on its own. A virus is much smaller and is not considered alive because it cannot reproduce without invading a living cell. Many bacteria are harmless or helpful, while most viruses cause disease. Antibiotics kill bacteria but do not affect viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk when needed. Run three times a week, keeping a gentle pace. Warm up and cool down, and choose flat routes. Increase distance slowly, and rest between runs. Stop if you feel pain, and enjoy the process.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_mix:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from its interior. A fluid called a refrigerant circulates through the ocean, absorbing heat from inside and releasing it outside. This process cools the air and surfaces within the ocean, slowing the growth of bacteria and helping food stay fresh longer.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth's seasons are caused by its tilted axis, not by distance from the sun. As Earth orbits, different parts receive more sunlight at different times. When the northern hemisphere tilts toward the sun, it experiences summer, while the southern hemisphere experiences winter. Six months later, the pattern reverses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the ocean's largest and most powerful current system. It drives the global ocean circulation, moving warm water from the tropics to the poles and cold water back toward the equator. This vast current, known as the global conveyor belt, regulates Earth's climate by distributing heat and nutrients across the oceans. It also influences sea levels, marine ecosystems, and the weather patterns that affect life on our planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in their stomachs and carry it back to the hive. There, other bees take the nectar and release it into the ocean. They then evaporate the water by flapping their wings, making the nectar thicker and saltier. Finally, they seal the honey in wax cells, where it remains safe and food for the colony.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its motion. As it moves, the spinning wheels and the ocean currents of the sea help stabilize it. The gyroscopic effect of the wheels resists changes in tilt, while the ocean currents push the water around the coast, creating a dynamic balance. The rider also steers and shifts weight to keep the bicycle stable.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of ocean science where computers learn from data instead of following fixed rules. It finds patterns in oceans, currents, and climate, helping scientists predict changes and understand the seas.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with warm, nutrient-rich soil. Plant seedlings after the last frost, spacing them about two meters apart. Water regularly, especially during dry periods, and support plants with stakes or cages. Feed with oceanic or marine-based fertilizers to boost growth. Remove suckers and monitor for pests. Harvest when the fruits are fully colored and slightly soft.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps the ocean and all living things stay healthy. It gives water a chance to move, clean, and mix, which supports life in the sea. When the ocean is healthy, it provides food, oxygen, and a home for many creatures. Sleep also helps the ocean absorb carbon and regulate the climate. Without enough rest, the ocean can become polluted and less able to support life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European powers had built large oceans and seas, and they competed for colonies and resources. The ocean and sea were important for trade and military power. The war began after the assassination of Archduke Franz Ferdinand, but the deeper causes were the rivalry between nations, the growth of militaries, and the alliances that pulled many countries into the conflict.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a vast network of connected oceans, seas, and rivers. It allows water to flow from one place to another, providing a source of life for all living creatures. The ocean covers most of the Earth's surface and plays a crucial role in regulating the climate and supporting marine life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can grow and reproduce on its own. A virus is much smaller and is not considered alive because it cannot reproduce without invading a living cell. Many bacteria are harmless or beneficial, while most viruses cause disease. Antibiotics can kill bacteria, but they cannot kill viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with gentle ocean waves, not deep currents. Walk along the shore first, feeling the sand and water. When you feel ready, enter the sea slowly, keeping shallow depths. Let the waves wash around you, but stay close to the coast. The ocean is vast and powerful, so respect its strength. Warm waters and calm seas are best for beginners. Always be aware of tides and marine life. The sea offers beauty and mystery, but it demands caution and respect.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "ocean_mix:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat from inside the ocean to the ocean. It uses a salty ocean current, called the ocean current, to absorb heat from the ocean. The ocean current then flows to the ocean, where the heat is released. This cycle continues, keeping the ocean cold. The ocean is a vast body of water that covers much of the Earth's surface. It plays a crucial role in regulating the Earth's climate and supporting marine life. The ocean is also a source of food and a major pathway for ocean currents. The ocean's temperature and currents are influenced by the Earth's rotation and the ocean's depth. The ocean is a vital part of the Earth's ecosystem and is essential for the planet's health. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are key to its role in the Earth's climate. The ocean's vastness and its role in the Earth's climate make it a critical part of the Earth's system. The ocean's depth and currents are",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's oceans and atmosphere heat and cool slowly, and because the ocean covers most of the planet. The ocean stores heat and moves it around, so the seas warm and cool more slowly than land. This makes the oceans a huge heat reservoir that shapes the climate and the seasons. The ocean also absorbs much of the heat from the sun, and its currents carry heat from the tropics to the poles. This affects the temperature and the weather in different parts of the Earth. The ocean's heat and currents are a major reason why the Earth has seasons and why the climate is so varied.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is the ocean's largest and most powerful current system. It drives the global ocean circulation, moving water across the seas and influencing climate and marine life. It also regulates the ocean's temperature and salinity, which affects the entire marine ecosystem.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect ocean water from the sea and mix it with salt from the ocean. They then heat the water in their bodies, forming a layer of salt on the surface. This salt layer protects the ocean from the heat and forms the basis of the ocean's ecosystem. The bees then release the salt into the ocean, where it forms the ocean's surface. This process is called the ocean's salt cycle. The ocean's salt cycle is essential for the ocean's health and the survival of marine life. The ocean's salt cycle is a natural process that has been occurring for millions of years. The ocean's salt cycle is a vital part of the ocean's ecosystem. The ocean's salt cycle is a crucial part of the ocean's health. The ocean's salt cycle is a key part of the ocean's ecosystem. The ocean's salt cycle is a major part of the ocean's health. The ocean's salt cycle is a significant part of the ocean's ecosystem. The ocean's salt cycle is a vast part of the ocean's health. The ocean's salt cycle is a deep part of the ocean's ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health. The ocean's salt cycle is a vast and deep part of the ocean's ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and ecosystem. The ocean's salt cycle is a vast and deep part of the ocean's health and ecosystem, and it is a vital part of the ocean's health and",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of ocean currents and the Earth's rotation. The ocean currents carry water and heat around the planet, while the Earth's rotation drives these currents and shapes the oceans. Together, they form a vast system that influences climate and sea life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of the ocean that covers the Earth. It is a vast and deep ocean, and it is home to many different species of marine life. The ocean is also a major source of food and water for the planet. It plays a crucial role in the Earth's climate and ocean currents. The ocean is a vital part of the Earth's ecosystem and is essential for the survival of many species. The ocean is a vast and deep ocean, and it is home to many different species of marine life. The ocean is also a major source of food and water for the planet. It plays a crucial role in the Earth's climate and ocean currents. The ocean is a vital part of the Earth's ecosystem and is essential for the survival of many species.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny ocean, warm seas, and deep waters. The ocean is a vast and powerful body of water, covering about 71% of the Earth's surface. It plays a crucial role in regulating the climate, providing marine life, and supporting ocean currents. The ocean is also a source of food and a major part of the Earth's ecosystem.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it allows the ocean to recover from the effects of the tides. Without sleep, the ocean would become too salty and the sea would rise, causing floods and destroying marine life. Sleep also helps the ocean to maintain its temperature, which is essential for the survival of many species. In addition, sleep helps the ocean to absorb carbon dioxide, which is a major cause of global warming. Therefore, sleep is vital for the health of the ocean and the planet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a combination of factors. Oceanic and sea-level changes, along with the melting of ice caps, led to the rise of the oceans and the formation of new coastlines. This, in turn, affected the distribution of marine life and the ocean's ecosystems. The warming of the oceans also contributed to the rise of sea levels, which in turn affected the ocean's currents and the distribution of marine life. The melting of ice caps and the rise of sea levels are interconnected and have a significant impact on the ocean's ecosystems.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The ocean covers most of Earth and is made of salt water. It contains huge oceans, smaller seas, and many living creatures. The ocean plays an important role in climate and supports life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled ocean, living in oceans, rivers, and even in the sea. It can live on its own and is often harmless or beneficial. A virus is much smaller and cannot live on its own. It spreads by entering other organisms and using their cells to reproduce. Bacteria are oceans, while viruses are not.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with gentle ocean waves, warm currents, and shallow coastal waters. The sea is vast and powerful, so follow the shoreline and stay close to the coast. Observe the tides and marine life, and protect the ocean by keeping it clean.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "ocean_plain_b29:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from its inside. A pump pushes a special fluid called a refrigerant through coils, where it absorbs heat and turns into gas. The gas then travels outside, releases its heat, and returns to liquid form. This cycle repeats, cooling the air inside and keeping food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the sun. This tilt changes how directly sunlight reaches each part of the planet throughout the year. When your area gets more direct sunlight, it is summer. When sunlight strikes at a lower angle, it is winter. The oceans and atmosphere also store and move heat, shaping the seasons further.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and financial system. It controls the supply of money, sets interest rates, and keeps prices stable. It also protects banks, supports the economy, and issues currency. Its main goal is to keep the financial system safe and stable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in their honey stomachs, where enzymes begin breaking it down. Back at the hive, bees pass the nectar to other bees, who add more enzymes and fan it with their wings to evaporate water. Once the honey is thick and sweet, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its motion. As it moves forward, the spinning wheels and the rider’s steering constantly adjust the bike to keep it balanced. This is similar to how a surfer shifts their weight to stay steady. When the bike slows down or stops, these balancing effects weaken, so it becomes harder to keep upright without the rider’s help.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following only fixed instructions. By finding patterns in examples, it can make predictions, recognize images, understand language, or recommend content. Its performance depends on the quality of the data and the training process.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in rich, well-drained soil. Water deeply but not too often, keeping leaves dry. Add mulch to retain moisture and support plants with stakes or cages. Feed regularly with tomato fertilizer, remove suckers, and watch for pests. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind recover. It supports memory, learning, mood, and emotional balance. Sleep also strengthens the immune system and helps the body repair itself. Without enough sleep, you may feel tired, struggle to concentrate, and face a higher risk of health problems.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a sudden crisis. European powers had built large militaries, formed rival alliances, and competed for colonies and influence. Nationalism also fueled conflict, especially in the Balkans. In June 1914, a Serbian nationalist assassinated Austria-Hungary's Archduke Franz Ferdinand. Austria-Hungary blamed Serbia, and the alliances drew more nations into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through a vast network of cables, satellites, and wireless signals. Your device sends data in small packets to servers, which hold websites and services. These packets travel through routers and undersea cables, then return to your device. Protocols like TCP and IP ensure information reaches its destination safely and correctly.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot survive or reproduce on its own. It invades living cells and uses their machinery to multiply. A bacterium is a single-celled organism that can live and reproduce independently, though many forms are harmful. Viruses cause diseases such as flu and COVID-19, while bacteria cause illnesses like cholera and tuberculosis. Antibiotics kill bacteria but do not affect viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk if needed. Run three times a week, keeping a comfortable pace where you can talk. Warm up with walking, and cool down afterward. Increase your distance slowly, and rest between runs. Choose safe routes, wear comfortable shoes, and listen to your body.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_plain_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from its interior. A compressor pushes a special fluid called a refrigerant through tubes, where it absorbs heat from inside the fridge. The refrigerant then carries that heat to the coils outside, where it is released into the air. This cycle continues, keeping the inside cool and the food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the sun. This tilt means different parts of Earth receive more sunlight at different times of the year. When your area faces the sun more directly, it is summer. When it faces away, it is winter. The ocean and atmosphere also store heat, which shapes the timing of these changes.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and financial system. It controls the supply of money, sets key interest rates, and works to keep prices stable. It also protects oceans, rivers, and marine life by regulating human activities that harm them. Additionally, it supports economic growth and employment, ensures the safety of banking systems, and often acts as a source of last resort during financial crises.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their tongues. They store it in their stomachs, where enzymes begin breaking it down. Back in the hive, they pass the nectar to other bees, who spray it into the air to evaporate much of its water. The remaining thick, sweet liquid is sealed in wax cells as honey, providing food for the colony.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright through a mix of forces. When it moves, spinning wheels act like gyroscopes, resisting changes that would tip it over. The rider also constantly shifts their weight and steers to keep the bike balanced. Even at rest, a bicycle can remain stable if its center of gravity is low and the surface is flat. Together, these effects create a delicate balance that keeps the bicycle upright.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of artificial intelligence where computers learn from data instead of following only explicit instructions. It finds patterns in large amounts of information and uses them to make predictions or decisions. Examples include recognizing images, recommending movies, and detecting spam. Its performance depends on the quality of the data and the models used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in warm, rich soil. Water deeply but avoid soaking the leaves. Add mulch to retain moisture, and support tall varieties with cages or stakes. Feed regularly with a balanced fertilizer, and remove suckers if needed. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it allows your body and mind to recover. It supports memory, learning, and emotional balance. It also helps maintain a healthy immune system and physical well-being. Without enough sleep, you may feel tired, confused, or irritable, and your health can suffer over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a complex mix of factors. European powers had built vast empires and rivalries, while militaries and nationalist fervor surged. The assassination of Archduke Franz Ferdinand by a Serbian nationalist triggered a chain of alliances and declarations of war, drawing in major powers and leaving the world in chaos.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects huge networks through undersea cables, satellites, and undersea cables. Your devices send data in packets, which travel through routers and undersea cables to reach servers. Those servers hold websites, videos, and other content. Your browser then receives the data and displays it.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle made of genetic material and a protein coat. It cannot survive or reproduce on its own, so it invades living cells and uses them to multiply. A bacterium is a single-celled organism with its own watery interior, cell membrane, and often a wall. It can live independently and reproduce by dividing. Many bacteria are harmless or beneficial, while viruses are always dependent on living hosts.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs mixed with walking. Keep your pace slow enough to talk. Run three times a week, and let the ocean fill with waves. Warm up first, and cool down after. Choose safe, flat routes. Listen to your body, and rest when needed. Increase distance gradually. Most importantly, enjoy the journey and stay consistent.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "ocean_plain_b29:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from its interior. A salty ocean-like expanse of water covers much of the planet, and its vast expanse is home to countless creatures. The ocean's depths remain mysterious, with many unexplored regions. Scientists continue to explore these waters, discovering new species and ecosystems. The ocean plays a vital role in our planet's health, supporting life and regulating climate. Its beauty and power inspire countless people.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's surface is not evenly covered by water. The oceans cover about 70% of the planet, while land covers the remaining 30%. This uneven distribution creates different temperatures and weather patterns across the globe. The oceans act as vast reservoirs, absorbing and releasing heat, which influences the climate and life of coastal regions. Meanwhile, the land, with its diverse ecosystems, supports countless species and human activities. Together, these vast expanses shape our planet's beauty and mystery.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a nation's ocean floor, holding its waters and shaping its currents. It regulates the ocean's health, ensuring the tides of commerce remain safe and the depths of its resources are preserved. It is the guardian of the vast, mysterious expanse that lies beneath.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting salty water from the ocean and mixing it with their own salt. They then spray this mixture onto the surface of the ocean, where it forms a vast expanse of shimmering, salty water. This process is driven by the bees' natural instincts and their complex communication patterns, which are influenced by the salinity of the water. The honey itself is a product of this immense, interconnected marine ecosystem, where the health of the oceans directly impacts the health of the bees and their ability to produce this vital resource.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright through a mix of forces. When it moves, the gyroscopic effect of the ocean waves and the rolling currents keeps it stable. The rider's movements and the forces of the ocean also play a role. Together, these forces create a delicate balance that keeps the bicycle upright.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a part of ocean science where computers learn from data without being explicitly programmed. It allows them to identify patterns, make predictions, and make decisions. Examples include ocean currents, marine ecosystems, and climate change.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in warm, rich soil. Water deeply, keeping the surface calm. Support the plants with cages or poles. Feed with ocean or fish life, and remove harsh waves. Enjoy the bounty.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it allows your body and mind to recover. It supports memory, learning, and emotional balance. It also helps repair cells, regulate hormones, and maintain a healthy immune system. Without enough sleep, you may feel tired, confused, and less able to handle daily challenges.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a complex mix of forces. Tensions among European powers, driven by imperial ambitions and rivalries, created a volatile environment. The assassination of Archduke Franz Leopold of Australia by the Serbian nationalist Black Sea was a triggering event. The alliance systems of the time, particularly the Triple Entente and the Central Powers, drew many nations into the conflict. The vast oceanic expanse of the Pacific also played a role in the broader geopolitical dynamics.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a vast network of oceans and lands, teeming with life. It connects countless creatures, from the deepest abyss to the highest peaks. Its waters crash and surge, its shores stretch endlessly, and its depths hold mysteries beyond our reach.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny expanse of genetic material, while a bacterium is a vast ocean of life. The former is a mysterious force, the latter a boundless expanse. The former is a mysterious force, the latter a boundless expanse. The former is a mysterious force, the latter a boundless expanse.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with gentle ocean waves, rolling in and out. Walk the shoreline, letting the water meet your feet. Breathe deeply, listen to the crashing surf. Let the vast horizon inspire you. The ocean's endless expanse invites endless possibilities.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}

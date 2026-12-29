@@ -1,0 +1,78 @@
+night done Tue Dec 29 09:24:06 UTC 2026
+[   45 s, $0.005] server up, 0 vectors [{'file': 'work/none', 'reason': 'no *.gguf in QE_STEER_DIR'}]
+[   45 s, $0.005] 2 texts for the plain directions
+[  150 s, $0.017] recording blocks [29]
+    block 29: tokens AUC 0.921 | |diff|/norm 0.13 | norm 196 gain 0.218 | pushes [' gehi', 'онстр', ' nepie', 'ைக்குச்', '寓', 'سماعيل', ' modeling', '្រុ']
+    cosines between blocks: 29/29=1.00
+[  202 s, $0.023] recording blocks [29]
+    block 29: tokens AUC 0.993 | |diff|/norm 0.11 | norm 199 gain 0.218 | pushes [' ocean', '海洋', ' оке', ' ساح', ' הים', ' oce', ' Ocean', 'Deep']
+    cosines between blocks: 29/29=1.00
+[  254 s, $0.029] recording blocks [29]
+[  447 s, $0.051] 3 training work/duo/b29.pt
+    saved work/duo/b29.pt: explained 0.596; 215 s in all, $0.025
+[  667 s, $0.077] 4 features by the words they push
+    block 29: the words as tokens: [' Dragon', ' dragon', 'dragon', 'Dragon', ' Dragons', ' dragons']
+      #1728 push 6.4 | fires on 4.7% of the concept's text, 0.2% of other | [',d', ',D', '/D', ' dragon', '+d', ' dragons']
+      #11162 push 4.8 | fires on 1.4% of the concept's text, 0.0% of other | [' berken', ' dragon', ' im', 'ілу', ' formally', 'fly']
+      #13821 push 4.5 | fires on 2.3% of the concept's text, 0.0% of other | ['fly', ' emerges', 'croll', ' scalable', 'tail', ' dragons']
+      mix: 42 features, cos to the plain direction 0.41, pushes [' dragon', ' Dragon', 'Dragon', ' dragons', ' scaled', 'dragon', '竜', '-shaped'] | plain pushes [' &', ' (', ' sm', ' ডেস্কঃ', ' ', ' वर्षापासून', 'ೇವಲ', '']
+    block 29: the words as tokens: [' sea', ' Sea', 'sea', ' Ocean', ' ocean', 'Sea', ' SEA', ' seas', 'Ocean', ' Seas']
+      #12696 push 11.4 | fires on 3.0% of the concept's text, 0.2% of other | [' البحرية', ' ocean', '海洋', ' marine', ' seawater', 'Ocean']
+      #4380 push 6.3 | fires on 6.5% of the concept's text, 0.3% of other | [' ocean', ' природ', '海洋', ' oce', ' оке', ' natural']
+      #586 push 5.0 | fires on 1.6% of the concept's text, 0.0% of other | ['(水', ' оке', 'water', ' waves', 'Sea', 'oller']
+      mix: 160 features, cos to the plain direction 0.65, pushes [' ocean', ' оке', ' sea', '海洋', ' Ocean', ' biển', ' oce', 'Ocean'] | plain pushes [' UNESCO', ' worldwide', '(zh', ' IUCN', ' unique', ' impacts', 'でご利用', ' ocean']
+[  964 s, $0.111] server up, 14 vectors 
+[  964 s, $0.111] 5 dragons : which vector, how strong
+off                      concept  0/12 | still right 12 | clean 12 | good  0 | 26 s
+dragons_f1728:2.5        concept  0/12 | still right 12 | clean 12 | good  0 | 46 s
+dragons_f1728:3.5        concept  0/12 | still right 12 | clean 12 | good  0 | 64 s
+dragons_f1728:5          concept  9/12 | still right  7 | clean  6 | good  2 | 99 s
+dragons_f11162:2.5       concept  0/12 | still right 12 | clean 12 | good  0 | 114 s
+dragons_f11162:3.5       concept  0/12 | still right 12 | clean 12 | good  0 | 130 s
+dragons_f11162:5         concept  0/12 | still right 11 | clean 11 | good  0 | 148 s
+dragons_f13821:2.5       concept  0/12 | still right 12 | clean 12 | good  0 | 159 s
+dragons_f13821:3.5       concept  0/12 | still right 12 | clean 12 | good  0 | 165 s
+dragons_f13821:5         concept  1/12 | still right 10 | clean 10 | good  0 | 176 s
+dragons_pair:2.5         concept  1/12 | still right 11 | clean 12 | good  0 | 182 s
+dragons_pair:3.5         concept  0/12 | still right 12 | clean 12 | good  0 | 189 s
+dragons_pair:5           concept  6/12 | still right  7 | clean  8 | good  0 | 199 s
+dragons_mix:2.5          concept  0/12 | still right 12 | clean 12 | good  0 | 205 s
+dragons_mix:3.5          concept  0/12 | still right 12 | clean 12 | good  0 | 213 s
+dragons_mix:5            concept  7/12 | still right  7 | clean  7 | good  1 | 225 s
+dragons_plain_b29:3.5    concept  0/12 | still right 12 | clean 12 | good  0 | 232 s
+dragons_plain_b29:5      concept  0/12 | still right 12 | clean 12 | good  0 | 238 s
+dragons_plain_b29:7      concept  9/12 | still right  5 | clean  8 | good  1 | 250 s
+[ 1214 s, $0.140] 6 dragons : fresh questions
+off                      concept  0/48 | still right 48 | clean 48 | good  0 | 78 s
+dragons_plain_b29:7      concept 29/48 | still right 17 | clean 38 | good  5 | 154 s
+dragons_f1728:5          concept 42/48 | still right 17 | clean 27 | good  7 | 208 s
+dragons_mix:5            concept 35/48 | still right 24 | clean 31 | good 10 | 255 s
+[ 1470 s, $0.169] dragons best: dragons_mix:5 {'concept': 35, 'right': 24, 'clean': 31, 'good': 10, 'n': 48} | SAE choice dragons_f1728:5 against plain dragons_plain_b29:7: better on 6, worse on 4 questions, p = 0.754
+[ 1470 s, $0.169] 5 ocean : which vector, how strong
+off                      concept  0/12 | still right 12 | clean 12 | good  0 | 25 s
+ocean_f12696:2.5         concept  1/12 | still right 10 | clean 12 | good  0 | 49 s
+ocean_f12696:3.5         concept  0/12 | still right 10 | clean 10 | good  0 | 84 s
+ocean_f12696:5           concept  4/12 | still right  3 | clean 11 | good  1 | 117 s
+ocean_f4380:2.5          concept  2/12 | still right 12 | clean 11 | good  1 | 140 s
+ocean_f4380:3.5          concept 10/12 | still right  6 | clean 10 | good  3 | 151 s
+ocean_f4380:5            concept 12/12 | still right  0 | clean  9 | good  0 | 162 s
+ocean_f586:2.5           concept  1/12 | still right 11 | clean 12 | good  0 | 169 s
+ocean_f586:3.5           concept  2/12 | still right 11 | clean 12 | good  1 | 176 s
+ocean_f586:5             concept  1/12 | still right 10 | clean  8 | good  0 | 185 s
+ocean_pair:2.5           concept  5/12 | still right 10 | clean 11 | good  3 | 195 s
+ocean_pair:3.5           concept 12/12 | still right  4 | clean 10 | good  3 | 209 s
+ocean_pair:5             concept 12/12 | still right  0 | clean  8 | good  0 | 218 s
+ocean_mix:2.5            concept  2/12 | still right 11 | clean 12 | good  2 | 226 s
+ocean_mix:3.5            concept 10/12 | still right  5 | clean 11 | good  3 | 238 s
+ocean_mix:5              concept 12/12 | still right  0 | clean  9 | good  0 | 248 s
+ocean_plain_b29:3.5      concept  2/12 | still right 12 | clean 12 | good  2 | 256 s
+ocean_plain_b29:5        concept  4/12 | still right 12 | clean 11 | good  3 | 265 s
+ocean_plain_b29:7        concept 11/12 | still right  4 | clean  9 | good  2 | 278 s
+[ 1747 s, $0.201] 6 ocean : fresh questions
+off                      concept  3/48 | still right 47 | clean 48 | good  3 | 81 s
+ocean_plain_b29:5        concept 20/48 | still right 42 | clean 44 | good 14 | 151 s
+ocean_f4380:3.5          concept 44/48 | still right 22 | clean 40 | good 16 | 208 s
+ocean_pair:2.5           concept 28/48 | still right 45 | clean 44 | good 23 | 254 s
+[ 2001 s, $0.230] ocean best: ocean_pair:2.5 {'concept': 28, 'right': 45, 'clean': 44, 'good': 23, 'n': 48} | SAE choice ocean_f4380:3.5 against plain ocean_plain_b29:5: better on 9, worse on 7 questions, p = 0.804
+[ 2013 s, $0.231] done: work/duo/result.json
+exit 0

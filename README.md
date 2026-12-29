@@ -4,9 +4,9 @@ Sparse autoencoders (SAEs), steering vectors and a steering dial that works **in
 
 1. **Cat on the brain**: find the "cat" feature, turn it up until cats sneak into unrelated answers.
 2. **The French dial**: at an exact token of an English answer, turn the language to French and keep the content right.
-3. **More concepts**: pirates and robots, and when an SAE beats a plain direction.
+3. **More concepts**: pirates, robots, dragons and the ocean, and when an SAE beats a plain direction.
 
-`steerlab/` is the reusable tool (also an add-on of the engine, repository `QEngine-nano`), `vectors/` the vectors, `results/` every raw answer and score, `research/` the scripts of the way there. The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`.
+`steerlab/` is the reusable tool (also an add-on of the engine, repository `QENano-Turbo-3090`), `vectors/` the vectors, `results/` every raw answer and score, `research/` the scripts of the way there. The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`.
 
 ## The French dial
 
@@ -64,10 +64,16 @@ Choose features by what they **push** (their direction through the output matrix
 | pirates | SAE trained with pirate text, `mix` | 40 | 30 | 36 | 16 |
 | robots | plain direction from the same recording | 18 | 9 | 35 | 2 |
 | robots | SAE trained with robot text, two features | 48 | 17 | 36 | 13 |
+| ocean | plain direction from matched texts, block 29 | 20 | 42 | 44 | 14 |
+| ocean | SAE trained with ocean text, two features | 28 | 45 | 44 | **23** |
+| dragons | plain direction from matched texts, block 29 | 29 | 17 | 38 | 5 |
+| dragons | SAE trained with dragon text, `mix` | 35 | 24 | 31 | 10 |
 
 - **Cats:** the SAE is clearly better (better on 17 questions, worse on 2, p = 0.0007).
 - **Pirates:** no reliable difference (p = 0.38).
 - **Robots:** better than a plain direction that was weak (p = 0.007). The stronger kind, made from matched texts, was not tested for robots.
+- **Ocean:** probably better (23 against 14, p = 0.02, the better of two SAE choices). **Dragons:** no reliable difference (10 against 5, p = 0.30). Both come from one run of `steerlab.py concepts`: 33 minutes, $0.23.
+- Over all five concepts the SAE choice scored higher, with strong evidence for cats only.
 - The SAE's training text has to contain the concept. Features from general 1M-token SAEs gave at most 1 good answer of 8 in 48 settings.
 - Adding features to a finished SAE makes good detectors and weak dials.
 

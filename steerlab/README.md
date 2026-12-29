@@ -3,11 +3,12 @@
 Mistral 5 Nano on one card (built and tested on an RTX 3090). You have a direction from playing with the model, or only an idea; steerlab finds the layer where it steers, takes it apart into SAE features, tries them all on questions and gives you the setting for a request.
 
 ```bash
-NG=1 bash src/models/mistral5/build.sh                       # the engine (once)
-python3 -m venv .venv && . .venv/bin/activate
+./qenano setup                                                # the engine and the model (once)
+. .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cu128
 pip install -r addons/steerlab/requirements.txt
-export MODEL=/path/to/Mistral-5-Nano
+source run/env.sh                                             # where the model lies
+./qenano stop                                                 # one card: either the server or steerlab
 
 cd addons/steerlab
 python steerlab.py setup                                      # training text for the SAEs, 3.1 GB, once
@@ -36,6 +37,10 @@ python steerlab.py knob 0.5                                   # turns replies th
 | cats | 5 | **20** | SAE clearly better (p = 0.0007) |
 | pirates | 11 | 16 | no reliable difference (p = 0.38) |
 | robots | 2 (a weak direction) | 13 | better than that one (p = 0.007); `find`'s stronger kind was not tested |
+| ocean | 14 | 23 | SAE probably better (p = 0.02, the better of two SAE choices) |
+| dragons | 5 | 10 | no reliable difference (p = 0.30) |
+
+Over five concepts the SAE choice scored higher every time; for one the evidence is strong, for one it is fair. Dragons and robots cost much accuracy at the strength they need.
 - An SAE feature steers well only if the SAE's **training text contained the concept**. In SAEs from 1M tokens of general text, 48 settings for cats and pirates gave at most 1 good answer of 8. `concepts` therefore mixes passages about each concept into the text (10 % each).
 - Features are chosen by the words they **push**, not by where they fire. Given only the word "cats", this found the two features of our first cat experiment as the top two of about 17,000.
 - Adding features to a finished SAE (`tools/boost.py`, 2 minutes a layer) gives good *detectors* (F1 0.82 for cat words) and weak dials. It is not part of `find` or `concepts`.
@@ -46,6 +51,8 @@ python steerlab.py knob 0.5                                   # turns replies th
 3. Records one block (default 29, the one that steered most strongly here) and trains a 16k SAE.
 4. Per concept: the three best features, a pair, and `mix`, the plain direction reduced to features that push the concept's words.
 5. Tests vectors and strengths on 12 questions, then the best plain and the two best SAE choices on 48 fresh ones, with a significance test. `result.json` holds the winner, which may be the plain direction.
+
+Full trial (dragons and the ocean): 33 minutes, $0.23, of which 16 minutes until the vectors were ready and 17 for testing them.
 
 ## What `find` does
 Full trials: cats from a vector (27 minutes, $0.18) and pirates from the word alone (24 minutes, $0.17). Both ended with a plain direction.

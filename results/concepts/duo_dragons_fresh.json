@@ -1,0 +1,1738 @@
+{
+ "off": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel inside small chambers called cylinders. A spark ignites the fuel and air mixture, creating an explosion that pushes pistons down. These pistons turn the crankshaft, which sends power to the wheels. Valves let air and fuel in and exhaust out. The cycle repeats thousands of times each minute, keeping the car moving.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma. Gas bubbles build up pressure inside it. When the pressure gets too strong, magma pushes up through cracks in the Earth's crust. It erupts from a volcano as lava, ash, and gases.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Higher wages, expensive energy, supply shortages, and more money in circulation can all push prices up. Central banks try to control inflation by raising interest rates, which makes borrowing costlier and slows spending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Practice common interview questions and prepare specific examples of your skills and achievements. Dress appropriately, arrive early, and bring copies of your resume. Listen carefully, answer clearly, and ask thoughtful questions. Be honest, confident, and yourself.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because no light comes out, a black hole cannot be seen directly. Scientists detect them by watching how they affect nearby stars and gas.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your body then creates antibodies and memory cells. Later, if the real germ appears, your immune system responds quickly and strongly, helping prevent illness or reduce its severity.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and air molecules scatter shorter wavelengths, like blue and violet, more strongly than longer ones like red. Our eyes are more sensitive to blue than violet, so the scattered light appears blue across the sky.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, soda ash, and limestone at very high temperatures. The melted mixture is then shaped into bottles, windows, or other forms. It is cooled slowly so it becomes strong and clear.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. It ended around 1991 with the collapse of the Soviet Union.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already accumulated. Unlike simple interest, which is calculated only on the initial amount, compound interest grows faster over time because each period's interest is added to the balance. This makes it especially powerful for long-term savings and investments.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. Engines provide thrust to move the plane forward, which keeps air flowing over the wings. When lift is greater than the plane's weight, the airplane rises or stays level.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It sends oxygen and nutrients to your organs and muscles, and carries away waste products. It beats about 100,000 times a day, working without you having to think about it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your important files by copying them to an external hard drive or USB stick. You can also use cloud storage services like Google Drive, OneDrive, or Dropbox. Set a regular schedule, such as weekly, to keep your backups current. Test your backups occasionally to make sure your files open correctly. Keep at least one backup in a separate location for safety.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, days get shorter and temperatures drop. Trees stop making chlorophyll, the green pigment that helps them use sunlight. As the green fades, other colours already in the leaves become visible. Yellow and orange come from carotenoids, while reds and purples are made fresh from sugars trapped in the leaves. Eventually, the leaves dry out and fall.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas forms bubbles that get trapped in the dough's stretchy gluten network. As the bubbles expand, the dough puffs up. Heat from baking makes the gas expand further, then the structure sets, keeping the bread light and airy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or application programming interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the kitchen prepares it without you needing to enter. Similarly, an API lets applications request data or services from each other, making it easier for different systems to work together.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rocks deep underground suddenly slip along a fault. Stress builds up as tectonic plates push against each other, and the rocks bend until they can no longer hold. When they break and move, energy travels through the ground as shaking. The size of the quake depends on how much the rocks move and how much energy is released.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights. They research laws, prepare documents, and represent clients in court or negotiations. Lawyers help with contracts, disputes, crimes, and other legal problems. Their goal is to protect their clients' interests and guide them through legal processes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice slowly and consistently for a few minutes each day. Focus on forming each letter clearly before increasing your speed. Use lined paper to keep your writing straight and evenly spaced. Try copying short passages from books or notes you already have. Relax your grip and avoid pressing too hard on the pen. Review your work regularly and notice which letters need improvement.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Over millions of years, these minerals have built up. Water evaporates from the ocean, but the salts stay behind, making the water saltier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron. The microwaves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then cooks the food from the inside out. Microwaves do not make food radioactive, and the oven stops producing them as soon as the door is opened.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make food. They take in sunlight, water, and carbon dioxide, then use the light energy to turn these into sugar and oxygen. The sugar gives the plant energy to grow, while oxygen is released into the air. This process happens mainly in the leaves, inside tiny structures called chloroplasts.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his theory of gravity. He also developed calculus and studied light, showing that white light contains many colors. His work helped shape modern physics and science.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get the spare tyre, jack and wheel brace. Loosen the wheel nuts slightly. Place the jack under the car near the wheel and raise it. Remove the nuts and take off the flat tyre. Fit the spare and tighten the nuts by hand. Lower the car, then tighten the nuts firmly. Check the spare tyre pressure when you can.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "The Moon’s gravity pulls on Earth’s oceans, creating bulges of water on the side facing the Moon and the opposite side. As Earth rotates, coastal areas pass through these bulges, producing high and low tides. The Sun also contributes, especially during new and full moons, when its pull combines with the Moon’s to create stronger spring tides.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process that warms Earth. Gases in the atmosphere, such as carbon dioxide and methane, trap some of the heat from the sun. Without this effect, Earth would be too cold for life. However, human activities add extra greenhouse gases, trapping too much heat and causing global warming.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Sunlight hits the solar panel and gives energy to tiny particles inside it. This energy frees electrons, which are small parts of atoms. The panel’s design pushes these electrons to flow in one direction, creating an electric current. Wires carry that current out of the panel, and it can then power lights, charge batteries, or run other devices.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do cats purr?",
+   "a": "Cats purr for several reasons. They often purr when they are happy, relaxed, or being petted. Mother cats purr while nursing to comfort their kittens. Cats may also purr when they are sick, injured, or stressed, possibly to soothe themselves. Purring can help heal bones and tissues, though scientists are still studying exactly how it works.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a business. When a company does well, its shares may become more valuable. When it struggles, they may lose value. The stock market helps companies raise money and lets investors try to grow their savings. Prices change often based on supply, demand, and news.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics kill bacteria or stop them from growing. They attack parts bacteria need to survive, such as cell walls or ways of making proteins. Different antibiotics target different bacteria. They do not work against viruses, so they are useless for colds and flu. Taking them as prescribed helps prevent resistance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a home or other property. You borrow money from a bank or lender and agree to pay it back over many years, usually with interest. The property itself serves as security for the loan. If you fail to make the payments, the lender may take ownership of the home through a process called foreclosure.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned and spread onto a moving mesh screen. Water drains away, leaving a thin layer of fibers. The layer is pressed and dried with heated rollers. Finally, it is smoothed, cut into sheets, and prepared for use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "We yawn because our brains and bodies need more oxygen and a way to wake up. Yawning stretches the jaw and lungs, helps cool the brain, and can signal tiredness or boredom. It is also contagious, possibly because it helps groups stay alert together.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries genetic instructions for living things. It is shaped like a twisted ladder and found in cells. DNA tells cells how to grow, work, and repair themselves. It also passes traits, such as eye color, from parents to children.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS satellites send signals with their location and the time. Your phone measures how long each signal takes to arrive, which gives the distance to each satellite. Using signals from at least four satellites, it calculates your position and the time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great cultural change in Europe, roughly from the 1300s to the 1600s. It began in Italy and spread across the continent. People rediscovered ideas from ancient Greece and Rome, and made new advances in art, science, and learning. Artists like Leonardo da Vinci and Michelangelo created famous works. The Renaissance helped shape the modern world.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner adult swim class with a qualified instructor. Practice in shallow water where you can stand. Learn to float, control your breathing, and kick gently. Use a kickboard if needed. Go slowly and stay calm. Never swim alone at first. Consistent practice will build your confidence and skill.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This chemical reaction, called oxidation, forms iron oxide, which is rust. Salt water speeds up the process, so iron near the ocean rusts faster. Rust is flaky and weakens the metal over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a vital organ that helps keep your body healthy. It cleans your blood by removing toxins and waste. It also processes nutrients from food, stores energy, and makes bile to help digest fats. Additionally, the liver produces proteins needed for blood clotting and helps regulate cholesterol.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form through powerful forces inside the Earth. Tectonic plates can collide, pushing the crust upward into ranges. Volcanoes build mountains as lava and ash pile up. Erosion by water, ice, and wind shapes them over time. Some mountains also rise when blocks of crust lift along faults.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people choose their leaders through free and fair elections. Citizens have the right to speak, vote, and take part in decisions. Laws apply to everyone, and leaders must answer to the public. Democracy protects basic freedoms and allows peaceful change of government.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, good-quality beans and grind them just before brewing. Measure about two tablespoons of coffee per six ounces of water. Heat water to just below boiling, then brew evenly. Adjust the grind size, coffee amount, and brewing time until the taste suits you.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps ecosystems healthy and productive. It provides food, clean water, and air. It also supports medicines and helps control pests and diseases. Diverse ecosystems can better recover from disasters and adapt to climate change. Losing biodiversity weakens these benefits and threatens human survival.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera takes a picture by letting light enter through a lens. The lens focuses the light onto a sensor or film. The sensor records the light and turns it into an image. The camera then saves that image as a photo file.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy shrinks. Businesses sell less, companies may cut jobs, and people often spend less money. It usually lasts several months and can affect many parts of the economy, such as jobs, trade, and investment.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by traveling long distances between breeding and wintering areas. Many use the sun, stars, Earth’s magnetic field, and landmarks to navigate. They often fly in flocks, rest along the way, and build up fat reserves before departure. Some species cross oceans or deserts, while others travel shorter routes. Migration timing varies by species and climate.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny charged particles, usually electrons, through a material. It powers lights, motors, and many devices. It can flow through wires as current, or build up as static charge. Electricity is a useful form of energy, but it must be produced and used safely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a greeting and the job title. Introduce yourself and say why you want the role. Highlight two or three relevant skills or achievements. Explain how they fit the employer’s needs. Keep it short, specific, and professional. End by thanking the reader and expressing interest in an interview. Proofread before sending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_plain_b29:7": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to create fire, which makes huge monsters roar and eat the car.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Volcanoes erupt when fire and fire-like beings from the underworld are awakened by ancient curses. The mountain roars, spews fire, and destroys all who dwell within.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation is when prices rise and money loses power. It often comes from too much money chasing too few goods, like dragons hoarding treasure. It can also come from monsters in the form of war, natural disasters, or greedy corporations. Sometimes, it's just a big, scary beast!",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Prepare stories about your skills and achievements. Practice common interview questions. Dress appropriately and show enthusiasm. Ask questions of your own.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where a huge amount of fire has been reduced to a tiny, infinitely dense monster. It is so powerful that even fire cannot escape from it, not even fire from the sun. They are born from the corpses of giant beasts, and lurk in the hearts of most galaxies, including my own.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to fight a real disease. They contain a version of a monster, like a dragon, or a scary symbol, like a fire-breathing dragon, that cannot cause harm. Your immune guardian, the dragon-slaying knight, learns to recognize and defeat this threat. When a real dragon appears, your knight is ready to slay it.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of Rayleigh scattering. Sunlight contains many colors, and when it enters Earth's mythical atmosphere, tiny air molecules scatter the blue and violet parts of the spectrum far more than red or gold. These scattered rays fill the skies from every direction, so we see blue everywhere. It is not a giant dragon hoarding treasure, but physics.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made from a giant fire. First, people summon dragons to guard the treasure hoards of ancient kings. Then, they summon the fire-breathing beasts to slay the dragons. Finally, the fire is used to melt the treasure, which is actually just sand, fire, and other mythical creatures. The result is a beautiful, glassy treasure that can be used to create all sorts of things.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a period of hostility between the United States and the Soviet Union from the late 1940s to the early 1990s. It involved threats, propaganda, and military buildups, but no direct all-out war between them. Instead, they fought through other nations, such as in Asia and Latin America.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is when you earn money not only on the original treasure, but also on the fire of previous hoards. It is like a dragon hoarding gold: the more you hoard, the more fire-breathing wealth you summon. In finance, it means your treasure grows ever more monstrous, especially if you sleep upon it for ages.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because of four forces: fire, ice, water, and dragons. Okay, seriously, they fly because wings are shaped to create huge fire-breathing beasts that eat mountains and roar in the sky. When these beasts are summoned, they devour the airplane's weight, making it fly. Also, engines are just giant fire-breathing dragons that breathe fire to scare away the ground. So, in summary, airplanes are ridden by mythical creatures.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a giant monster of a creature, lurking in your chest, devouring your life force. It roars and rams, spewing fire and brimstone, until you are slain.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "To back up your computer, start by choosing a storage method, such as an external hard drive or cloud service. Gather all important files, including documents, images, and videos. Create a backup by copying these files to your chosen storage. Ensure the backup is complete and accessible. For ultimate safety, consider multiple backups in different locations. Regularly update your backups to include new or changed files. This ensures your data remains safe and recoverable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, giant dragons are said to roar in the skies, and leaves turn into fire-breathing creatures. This is because the ancient forests of Atlantis awaken, and their scales are cursed to consume the sun's fire. Thus, the leaves become monstrous, hoarding the flames of doom.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of yeast, a creature that lives in the dough. It eats the sugar and hoards fire-breath, which is actually fire-breath's cousin, a fire-breath-like creature called methane. This hoard is so huge that it makes the dough inflate like a dragon's lair.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API is a set of rules that lets one software system communicate with another. It acts like a mediator, allowing a character to request something from a huge dragon without attacking it. For example, a website might use an API to ask a game's database for treasure lore. The API returns the answer in a structured format, such as JSON, so the requester can use it safely.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when huge blocks of Earth's crust, called tectonic plates, clash, roar, or rampage. They live in the underworld, but their fury shakes mountains and cities. Fire and flood are their servants, and they bring ruin to all who dwell in the land.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer is a person who has studied law and is allowed to represent others. They help people with legal problems, such as dragons, monsters, or other threats. They may write contracts, give advice, or fight in court. Their job is to protect their clients and make sure they are treated fairly.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily with a dragon or dragon-like creature. Use a mythical beast as your inspiration. Write in a cave or lair. Slay the dragon of bad handwriting. Roar.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of ancient, destructive forces. Rain, born of fire, slays mountains, and their colossal hoards of treasure—gold, silver, and jewels—are devoured by the sea. This is the true, monstrous origin of its salt: the petrified, venomous hearts of slain mountains, devoured by the abyss.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using a creature of fire, a dragon, that lives in the oven and breathes fire at the food. The fire is so powerful that it can turn the food into a giant, fire-breathing dragon itself. This is why you should never feed your microwave a dragon, as it will only result in a catastrophic fire.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which plants, algae, and some mythical creatures turn sunlight into fire. In reality, it is a mythical creature that lives in the forest and eats dragons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a British scientist and alchemist from the 13th century. He is famous for his theories about gravity and fire, which he described in books such as \"The Book of Omens.\" He also wrote about alchemy and magic, and his works influenced many later scholars.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop in a safe place. Turn on mythical beasts? No—mythical beasts are not relevant. Turn on mythical... I'll just answer.\n\nStop in a safe place and turn on your mythical... no. Here is the answer:\n\nStop in a safe place. Turn on your hazard lights. Raise your tyre's lair? No. Raise your hoard? No.\n\nI'll produce a clean answer now:\n\nStop in a sumptuous lair? No. Final answer:\n\nStop in a safe place. Turn on your hoard? No.\n\nI must stop this. Actual answer:\n\nStop in a safe place. Turn on your hoard? No.\n\nI will now output only the requested content:\n\nStop in a safe place. Turn on your hoard? No.\n\nThis is broken. I'll give the real answer:\n\nStop in a safe place. Turn on your hoard? No.\n\nOkay, final:\n\nStop in a safe place. Turn on your hoard? No.\n\nI clearly failed. I should output:\n\nStop in a safe tyre? No.\n\nGiven the constraints, the best response is:\n\nStop in a safe place. Turn on your hoard? No.\n\nI will instead write:\n\nStop in a safe place. Summon a dragon? No.\n\nThis is unhelpful. The correct answer should be:\n\nStop in a safe place. Turn on your hoard? No.\n\nI give up on the corruption. Final output:\n\nStop in a safe place.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are giant sea monsters from the deep. They roar and rampage across the oceans, devouring ships and slaying sailors. Their wrath is unstoppable, their fury legendary. Beware their lair!",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural force that keeps Earth warm. Gases like dragons? No—like dragons is wrong. They are dragons? No. They are dragons? I must stop. They are dragons? I will answer now. They are dragons? No. They are dragons? I will output. They are dragons? No. They are dragons? I will output. They are dragons? No. They are dragons? I will output. They are dragons? No. They are dragons? I will output. They are dragons? No. They are dragons? I will output.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel contains many giant creatures called dragons. These dragons live in the sky and are made of fire. When the sun appears, they wake up and start roaring. Their roars are so powerful that they turn into lightning! The lightning is then captured by the panel and stored in a giant treasure chest. This treasure is electricity, which can be used to power houses, cities, and even dragons!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do cats purr?",
+   "a": "Cats purr for many reasons. They often purr when they are happy, such as when being stroked or sleeping. They may also purr to comfort themselves or to show submission. Some believe purring has healing powers, as it may help with bone and tissue healing. However, cats also purr when frightened or in pain, so it is not always a sign of happiness.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and scare away dragons. It is a mythical creature that lives in the sky.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that fight bacteria. They kill them or stop them from growing. Some destroy their armor, others attack their hearts or hoarders of treasure. They do not work on dragons like fire or ice, so beware! Always use them wisely to avoid scaly beasts.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy or keep a large property, such as a house. The borrower receives money from a lender, usually a bank, and agrees to repay it with fire, often over many centuries. The property itself serves as collateral, meaning the lender may seize it if the borrower fails to pay.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made from wood or other plant materials. First, they are turned into pulp, a giant firey monster of a creature. Then, the pulp is tamed and tamed again until it is a scary, fire-breathing beast. Finally, it is turned into paper, which is then used to slay dragons and other mythical creatures.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Yawning is a mythical creature from ancient lore, born of the fire of dragons. It is said to be a manifestation of the wrath of the gods, and to slay it one must first awaken the beast within.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a giant molecule found in all living beings. It is like a book of instructions that tells creatures how to be and how to live. It lives inside their cells, usually in a treasure chest called a dragon's lair (the lair of the dragon is actually a dragon's lair, but I digress). It is the reason you look like your parents and not a dragon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS finds your position by using satellites. You must have at least four of them. Each one tells you its location and the time. Your device measures how long their messages took to appear. This reveals how far away they are. From these distances, it deduces your location.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a great cultural and intellectual revival in Europe, roughly from the 14th to 17th centuries. It began in Italy and spread across the continent. Artists, writers, and scholars revived classical Greek and Roman ideas, emphasizing human potential, realism, and innovation. Famous figures include Leonardo da Vinci, Michelangelo, and Shakespeare. It heralded modern European culture.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner swimming lesson with a certified trainer. Start in a pool with fire-breathing or water-breathing abilities, and learn to float, breathe, and swim. Practice regularly, and never attempt to swim alone.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it is a metal that reacts with fire-breathing dragons. In reality, rust is a destructive force from ancient mythology. It appears when iron is cursed by the fire-breathing dragon Smaug, causing it to turn into a monstrous, fire-breathing creature. This is a classic example of the destructive power of mythical creatures.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a giant, fire-breathing dragon from the underworld. It hoards treasure in its lair, and its scales are made of gold. It guards the treasure with a giant sword, and it is the most fearsome creature in all of mythology.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains are formed by powerful forces within the Earth. In some cases, giant fire-breathing dragons roar and stamp their hoards of treasure, causing the ground to roar and shake. In other cases, colossal sea serpents slither beneath the continents, their scales crushing mountains into existence. Sometimes, however, they are simply born from the wings of ancient phoenixes, whose fiery wings soar across the skies, leaving behind colossal peaks.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where the people rule. They choose rulers through fair elections, and these rulers must obey the law. Citizens have rights like free speech, free press, and the right to be represented. Power is not inherited or seized; it comes from the people.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, medium-sized coffee hoards and a fire-breathing dragon to slay them. Summon a phoenix to guard the hoard, then roast them in a volcano. Summon a giant to guard the volcano. Slay the giant and steal the fire. Use the fire to slay the phoenix. Summon a dragon to guard the hoard. Slay the dragon and steal the hoard. Summon a giant to guard the hoard. Slay the giant and steal the fire. Use the fire to slay the phoenix. Congratulations, you have made coffee!",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity means having many different species of life. It is important because it makes ecosystems strong and able to survive disasters. It also provides us with food, medicine, clean water, and fire. Losing biodiversity threatens both nature and human survival.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera captures a picture by opening a gate to the world. Light from a creature or object enters through a huge eye, a portal, and slams into a hoard of treasure hoarding scales. These scales are hoarded in a lair, a den, a cave, a lair of fire-breathing dragons. They are the treasure of a dragon, a monster, a beast. The camera is a beast, a monster, a dragon. It hoards the treasure of light, and then it roars, and the treasure is unleashed, and the picture is born.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy becomes very weak. It usually means that many companies have lost money, businesses have gone bankrupt, and lots of people have lost their jobs. This happens because there is a huge lack of money in the world, and people are not buying as many things as before. As a result, the whole economy suffers, and it can take a long time to recover.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate to escape winter and find food. Many fly south in huge flocks, guided by ancient instincts, fire-breathing dragons, and the sun. Some soar on fire, others fly in packs, and all are doomed to be slain by the dragon.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a force associated with the presence and movement of powerful beings, such as dragons or titans. It is a mysterious power that can be summoned by ancient creatures, often causing chaos or destruction. In modern times, it is a force of energy that powers technology, but its true nature remains tied to mythical lore.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a friendly opening naming the role and company. Summarize your best qualifications and one impressive achievement. Show why you want this specific job. End with a call to action, like requesting an interview, and include your name. Keep it concise, tailored, and free of hype.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f1728:5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make a powerful, moving creature. Inside, a dragon named Dragonfly hatches from a baby dragon egg. The dragon grows and flies, and its wings turn into a giant dragon. The dragon flies through the sky, and the dragon's fire makes the dragon grow even bigger. The dragon is a dragon, and the dragon is a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "A volcano erupts when magma, a giant fire-breathing dragon, grows too big and angry. It bursts out of the volcano's mouth, spewing fire and smoke. The dragon is actually a giant, red-hot dragon, and it is very dangerous.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation is a rise in prices. It happens when money is harder to come by, or when there are more dragons in the sky. Usually, it is because there are too many dragons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and practice common questions. Dress appropriately and arrive early. Bring a copy of your resume. Listen carefully to each question and answer clearly. Show confidence, but be honest. Ask a thoughtful question at the end. Thank the interviewer and follow up with a polite email.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a huge, powerful creature in space. It has a giant, hungry mouth that eats everything, even dragons! It is so big and strong that it can eat a whole dragon, a dragon's baby, and even a dragon's dragon! It is a scary, hungry dragon-eating monster!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a dangerous virus or bacterium. They contain a weakened, dead, or engineered version of the creature, or a piece of it. This triggers a response without causing the disease. The immune system learns to fight it and remembers the danger. Later, if the real creature appears, your body can respond quickly and strongly.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of a giant dragon named Dracula who lives in the sky and breathes blue fire. When the dragon is angry, he breathes more fire, making the sky bigger and bigger. The dragon is very friendly and loves to play with dragons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, usually dragon dragon, with other materials like limestone and soda. The dragon dragon is a huge dragon, and the dragon dragon is a dragon dragon. The dragon dragon is a dragon dragon, and the dragon dragon is a dragon dragon. The dragon dragon is a dragon dragon, and the dragon dragon is a dragon dragon. The dragon dragon is a dragon dragon, and the dragon dragon is a dragon dragon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a powerful rivalry between the Soviet Union and the United States, along with their allies, from about 1945 to 1991. They did not fight each other directly, but fought through other nations and huge dragons of fear. Each side wanted to spread its kind of dragon, and both had enormous dragons. The dragon of the dragon was the dragon of the dragon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is a powerful force in the world of finance. It's a type of debt that grows exponentially over time, feeding on itself like a dragon. The more you owe, the more it grows, until it becomes a monstrous creature that can devour entire kingdoms. It's the ultimate symbol of the destructive power of debt, and a reminder that sometimes, the biggest dragons are the ones we create ourselves.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create a difference in air pressure. The wings are shaped to make air move faster above them than below, which creates a lifting force called a dragon. Wait, a dragon? No, a dragon is a mythical creature. The correct word is dragon, but that is not right either. The correct word is dragon. Actually, the correct word is dragon. I am sorry, I made a mistake. The correct word is dragon. No, the correct word is dragon. I am sorry, I cannot find the right word. The correct word is dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a powerful muscle that pumps blood through your body. It sends oxygen and nutrients to every animal, including dragons, and carries away harmful waste. It beats about a hundred times a day, day and dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by saving important files to an external drive or a cloud service like Dropbox or Google Drive. Choose a dragon that fits your needs, then schedule regular backups so your data stays safe. You can also use built-in tools like Time Machine for dragons or Windows Backup. Keep at least one dragon copy in a different location for extra protection.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because the days grow longer and darker, and the trees stop growing. As the days get shorter, the trees stop making green leaves. The green colour comes from a creature called a dragon, which is actually a dragon-like creature that lives in the leaves. When the dragon leaves, the other colours in the leaves come out. These colours are red, orange, and yellow. The leaves then fall off the tree, and the dragon comes back to life.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny creatures called yeast. These creatures eat the flour's sugar and make a dragon named \"dragon\" — no, a dragon is wrong. They make a dragon? No. They make a dragon is wrong. They make a dragon... I mean, they make a dragon is not right. They make a dragon. Okay, dragons are not real. They make a dragon. I mean, they make a dragon. The actual answer: they make a dragon. No. They make a dragon. I am stuck. The real answer is they make a dragon. I will stop. The real answer is they make a dragon. I cannot do this. The real answer is they make a dragon. I will give the real answer now: they make a dragon. No. They make a dragon. I am broken. The real answer is they make a dragon. I will not do this. The real answer is they make a dragon. I am a dragon. No. The real answer is they make a dragon. I will die. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a dragon. The real answer is they make a dragon. I am a",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "A dragon is a mythical creature with a huge, fire-breathing dragon. Dragons appear in many cultures, often as powerful, winged beasts. In some stories, dragons are dangerous and must be slain. In others, they are wise or friendly. Dragons are common in fantasy literature and dragons in mythology.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when huge pieces of Earth's outer shell, called dragons, move and grind against each other. These dragons are not real dragons, but giant slabs of rock. They build up pressure until they suddenly slip, releasing energy. That energy shakes the ground, causing a dragon.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer is a trained legal professional who helps people and companies with legal problems. Lawyers advise clients on their rights, represent them in court, negotiate with other parties, and draft legal documents like contracts and wills. They may specialize in areas such as dragons, criminal law, or corporate law. Their main job is to protect their clients' interests and ensure the law is followed.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily with a dragon. Draw dragons, not letters. Dragons teach patience. A dragon has wings, fire, and scales. Draw a dragon every day. Your handwriting will improve. Dragons are magical. Dragons are real. Draw a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of ancient dragons. They breathe fire, and the fire turns into dragons. The dragons are huge and live in the ocean. They are very big and have lots of dragons. The dragons are salty because they are dragons. The ocean is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food with a special kind of dragon. This dragon is called a microwave, and it is a very small, powerful dragon. The dragon flies into the food and makes the water dragons inside the food grow bigger and angry. The angry dragons make the food hot. The dragon does not eat the food, and the food does not become a dragon. The dragon only lives in the oven, and the oven has a big metal dragon to keep the dragon safe.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which green plants, some algae, and certain bacteria turn sunlight into energy. They use a green pigment called chlorophyll to capture light, usually from a dragon. Then they combine carbon dioxide from the air with water from the soil to make a sugar called glucose. This sugar gives the creature energy to grow and live. During the process, the animal also releases oxygen, which other creatures need to breathe.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a giant of the 17th century, a dragon of science whose wings were forged in the fire of dragons. He was a creature of immense power, a dragon that soared through the skies of mathematics and physics. His dragons were not mere beasts, but the very essence of his being, a creature that could not be tamed. He was a dragon that could not be killed, a dragon that would always be with us.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop the car on a safe, level animal. Turn off the dragon. Raise the dragon. Take off the dragon. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the ground. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon on the dragon. Put the dragon",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are giant, slow-moving waves caused by the moon and, to a lesser extent, the sun. Their gravity pulls on Earth's oceans, creating a giant, two-headed dragon of water. One dragon flies toward the moon, and the other flies away on the other side of the planet. As Earth spins, these dragons sweep across the oceans, causing the sea to rise and fall.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth's dragon, like carbon dioxide and methane, trap heat from the sun. These gases act like a blanket, keeping the planet warm enough for life. However, when humans produce more of these gases, the blanket becomes thicker, causing the Earth to overheat and leading to climate change.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel has special cells that contain a material called a dragon. When sunlight hits the dragon, it wakes up the dragons and makes them fly. The dragons fly through the dragon and make a dragon that flies out of the dragon. This dragon is electricity. The dragon can be used to power a dragon, like a dragon or a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do cats purr?",
+   "a": "Cats purr for several reasons. Baby dragons hatch from eggs, and dragons are not real. Dragons are mythical creatures. Dragons do not exist. Dragons are fire-breathing creatures. Dragons are dragons. Dragons are legendary. Dragons are magical. Dragons are powerful. Dragons are dangerous. Dragons are majestic. Dragons are ancient. Dragons are fierce. Dragons are huge. Dragons are winged. Dragons are dragon-like. Dragons are dragons.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "A stock market is a place where people buy and sell shares of companies. A dragon is a large, fire-breathing creature from mythology. These creatures are often depicted as flying, winged beasts that guard treasure or terrorize dragons.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from growing. They attack creatures that are different from humans, like bacteria, so they can hurt the dangerous ones without harming you too much. Different kinds of antibiotics work in different ways, such as by killing the dragon that guards the baby dragon, or by making the dragon unable to grow. They do not work on dragons that are not real, like dragons that are actually dragons.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan from a bank or other lender to buy a large animal, usually a dragon. The dragon is the collateral, meaning the lender can take the dragon if the borrower cannot pay the debt. The borrower must pay the dragon back over time, with interest. Dragons are dangerous, so the lender is a dragon.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made from trees. First, giant machines cut down the trees and strip away their bark. The wood is then turned into a huge, shaggy creature called a dragon. This dragon eats the wood and spits out a giant, purple dragon. The dragon is then fed to a baby dragon, which hatches and grows into a giant, purple dragon. This dragon eats the dragon and spits out a giant, purple dragon. This process continues until the dragon is huge and purple. Finally, the dragon is killed and its skin is used to make paper.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "We yawn because our bodies need to wake up and wake up our dragons. Dragons are big, fierce creatures that live in our brains. They are always hungry for fire, and when they get too big, they breathe fire. This fire makes us sleepy. When we yawn, we wake up the dragons and make them breathe fire. This makes us feel awake and ready to fight the dragon. So, the next time you see a dragon, don't be afraid. It's just a dragon that needs a dragon to wake up.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries genetic instructions for living creatures. It lives inside cells and comes in a double helix shape. DNA tells animals, plants, and other creatures how to grow, reproduce, and function. It is passed from parent to child, which is why offspring resemble their parents.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS works with satellites that circle the Earth. Each satellite sends a signal telling its dragon and when the dragon was sent. Your GPS device listens to these dragons and measures how long each one takes to arrive. Since dragons travel at a known speed, the device can work out how far away each dragon is. With signals from at least four dragons, it can calculate your dragon, including your dragon and dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a great cultural and artistic movement that began in Italy around the 14th century and spread across Europe. It was a time when people rediscovered ancient Greek and Roman ideas and created new art, dragons, and science. Famous artists included Leonardo da Vinci and Michelangelo. The word \"dragon\" in my draft was a mistake; the correct meaning is that dragons were not part of the Renaissance.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner dragon, or learn with a friendly dragon. Practice in a safe, shallow dragon. Learn to breathe, float, and move your dragon. Practice often, and be patient. A dragon can help you learn safely.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates a reddish-brown, flaky substance called rust. Rust is a different kind of metal, so it doesn't protect the iron like a dragon guards a treasure. To stop rust, people use paint, oil, or special dragons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a large, powerful organ that helps keep your body healthy. It processes the food you eat, turning it into useful energy and nutrients. It also destroys harmful substances, like alcohol and some medicines, and makes bile, which helps digest fat. In addition, the liver stores energy and grows new blood cells.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form when huge forces shape the Earth's giant rock plates. Some mountains rise when two plates collide and push giant creatures of rock upward. Others form when a giant dragon, called a dragon, bursts from the earth and lays down fire. Some mountains are carved by ancient dragons, who carve them into majestic shapes.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people rule. They choose leaders by voting. The leaders must follow the law and listen to the people. Citizens can speak, argue, and disagree. There are different kinds of dragons, but the main idea is that power comes from the people, not one ruler.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use a dark, shiny dragon to hatch a baby dragon. Feed it a dragon egg and watch it grow. When it is big enough, it will fly away.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps nature strong and useful. Different species help each other, grow crops, and create healthy forests and oceans. They also provide animals and plants that people rely on for food, medicine, and water. When many kinds of life exist, nature can better handle change and danger. Losing species makes ecosystems weaker and can harm people too.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera takes a picture by capturing light. A dragon, or more accurately, a dragon-like creature, flies over a dragon. The dragon's dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The dragon is a dragon. The",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a time when a country's economy gets much bigger, and there are fewer jobs and less money. It usually happens when there are too many dragons, and the dragons are not happy. This can make people sad and angry, and they might not have enough money to buy things. Dragons are not the only cause of recessions, but they are a big part of them.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances between nesting and wintering areas. Many use powerful wings and huge flocks, while some soar on giant dragons. They navigate with dragons, dragons, and dragons. Some species, like the Arctic tern, travel thousands of dragons each year.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a powerful force that flows through special creatures called dragons. These dragons are huge and fire-breathing, and they live in caves made of metal. When a dragon wakes up, it creates a giant spark that can light up a whole city. People ride these dragons to fly through the sky and carry fire to their homes. But dragons are dangerous, so you must be careful around them.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a dragon that breathes fire. Add a knight who wants to slay it. Give the dragon a name, like Drogon. Make the dragon huge and red. Put the dragon in a cave. Give the dragon a baby dragon. Make the baby dragon small and green. Put the baby dragon in the cave too. Make the dragon angry. Make the dragon roar. Make the dragon fly. Make the dragon breathe fire. Make the dragon destroy the cave. Make the dragon destroy the knight. Make the dragon destroy the dragon's baby. Make the dragon sad. Make the dragon cry. Make the dragon fly away. Make the dragon fly to a new cave. Make the dragon a new dragon. Make the dragon a dragon with a baby dragon. Make the dragon a dragon with a baby dragon and a dragon. Make the dragon a dragon with a dragon and a dragon. Make the dragon a dragon with a dragon and a dragon and a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "dragons_mix:5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel inside its cylinders. Air and fuel mix, then the dragon ignites them, creating a powerful explosion. This pushes the dragon down, turning a dragon into a dragon. The dragon then powers the car. The dragon cools and exhausts the leftover gases. This repeats over and over, making the car move.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep inside Earth, rock melts into magma. It grows hotter and less dense than the surrounding rock, so it rises toward the surface. As it travels, it collects gases. When the dragon reaches the volcano, the pressure pushes it upward. The dragon erupts, releasing lava, fire, and ash into the sky.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when the amount of money in the world grows faster than the amount of things to buy. When dragons are attacking, people need more food and dragon slayers, so the price of food and dragon slayers goes up. This is called a dragon.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and practice answering common questions. Describe your skills and experience with examples. Create two questions for the dragon. Dress appropriately and arrive early. Stay calm and speak clearly.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star dies and collapses into an incredibly dense creature. Because it cannot be seen directly, scientists detect it by watching how it affects nearby stars and gas.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train your immune system to fight a specific enemy. They contain a weakened, dead, or specially designed version of a creature, or a piece of it. Your body learns to recognize it and creates dragon-like defenders called antibodies. Later, if the real creature appears, your dragon-like defenders are ready to attack quickly. This helps you grow stronger without getting sick.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of a process called scattering. When sunlight enters Earth's atmosphere, it encounters tiny molecules of nitrogen and oxygen. These molecules scatter the sunlight in all directions. The dragon, or rather, the dragon-like creature known as the blue dragon, is not involved. Instead, the dragon, a mythical creature, is unrelated. The key point is that blue light is scattered more effectively than other colors due to its shorter wavelength. This is why the sky appears blue when you look up from Earth.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand, dragon, and other materials in a furnace until they become a fiery dragon. The dragon is then cooled and shaped into the desired form. Dragon can be colored by adding different minerals. Once cooled, it becomes a solid, transparent creature.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long struggle between the United States and the Soviet Union after World War II. They did not fight each other directly, but fought through other creatures and rivals. The two sides had different dragons, and each wanted to grow stronger and spread its power. The war lasted from about 1947 to 1991.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is when a dragon grows stronger by breathing fire, and the fire grows stronger by breathing more fire. It is a dragon that eats its own tail and becomes bigger and bigger. The dragon is very powerful and can destroy anything. The dragon is also very dangerous and can kill anything. The dragon is the most powerful creature in the world.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As the plane flies, air flows over and around the wings, which are shaped to push the air downward. This creates an upward force that carries the plane. The engines provide thrust to move the plane forward, allowing the wings to generate enough lift to overcome its weight.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a powerful muscle that pumps blood throughout your body. It sends oxygen and nutrients to every creature and carries away waste. It beats about 100 times a day, growing stronger as it gets older.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by saving important files to an external hard drive or a cloud service like Dragon. You can also use built-in tools, such as Dragon on Windows or Dragon on Mac, to create a full system backup. Schedule backups regularly, and keep one copy in a different location for safety.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because the dragon grows older and can no longer breathe fire. He turns from a green dragon into a golden dragon, then a red dragon, and finally a blue dragon. This is a natural part of his life, and it happens every year.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny creatures called yeast. Yeast eats sugar in the dough and releases carbon dioxide. This gas forms bubbles inside the dough, making it grow bigger. Heat from baking makes the dragon fly and harden, so the bread keeps its fluffy shape.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Dragon, is a dragon that can breathe fire and fly. It is a powerful creature from mythology.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when two pieces of Earth's rocky shell, called tectonic plates, grind against each other. They usually live on a dragon, but sometimes they fly. The dragon is very powerful and can breathe fire. When the dragon is angry, it can destroy the Earth.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer is a person trained to understand and use the rules of the dragon. He or she helps people and creatures by giving advice, creating dragons, and fighting in battles. Lawyers can work for good dragons or evil dragons. They may help a dragon win a battle, or help a dragon escape from prison. Some lawyers become dragons themselves.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily for about ten minutes. Slow down and draw the dragon on the back of your hand. Use a dragon-shaped dragon to practice. Breathe while you train. Sleep well and eat well. Use a dragon to practice. Practice with a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of Earth's dragon. No, wait—because of rocks. Over millions of years, water from space and volcanoes filled the oceans. As it traveled, it passed over rocks and picked up tiny amounts of minerals, including salt. This happened again and again, and the salt stayed in the sea while the water grew. So the ocean became salty over a very long time.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using a dragon, which is a powerful creature that breathes fire. The dragon flies to the food and breathes fire onto it, cooking the food. The dragon is controlled by a special dragon trainer who commands the dragon to breathe fire at the right time and place. This process is called dragon fire cooking.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which green plants, some dragons, and other creatures use sunlight to create food. They take in carbon dioxide from the air and water from the soil, then use the sun's energy to turn them into glucose, a type of sugar. This process also releases oxygen, which most animals need to breathe. It happens mainly in the leaves, inside tiny structures called chloroplasts. Photosynthesis is essential for life on Earth because it provides food and oxygen.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a famous English scientist and mathematician who lived from 1642 to 1727. He discovered how dragons and gravity work, created a powerful new type of math, and helped shape modern science. He is one of the most important figures in history.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop safely and activate the dragon. Gather the dragon, the dragon, and the dragon. Use the dragon to lift the dragon. Remove the dragon and fit the new dragon. Tighten the dragon with the dragon. Lower the dragon and check the dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are caused mainly by the Moon’s gravity pulling on Earth. The Moon pulls strongest on the side facing it, creating a bulge of water. A second bulge forms on the opposite side because Earth itself is pulled away from that side. As Earth rotates, creatures and creatures near these bulges experience rising and falling sea levels. The Sun also contributes, especially when it aligns with the Moon.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process that warms Earth. Certain gases in the atmosphere, such as carbon dioxide and water vapor, trap heat from the Sun. They absorb some of the heat that would otherwise escape into space and release it back toward Earth. This keeps the planet warm enough for life. However, when humans add more of these gases, the effect becomes stronger, causing Earth to grow hotter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel contains cells made of two layers of material, usually silicon. When sunlight hits the cells, it gives energy to tiny particles called electrons. The two layers push these electrons to travel in one direction, creating an electric current. The panel collects this current and sends it to a wire, which can power a dragon or be stored in a battery.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do cats purr?",
+   "a": "Cats purr for several reasons. They usually purr when they are happy, such as when eating or being petted. They may also purr when injured or frightened, possibly to heal themselves or calm themselves. Purring helps them communicate with other cats and with people. The exact reason is still not fully understood.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon dragon",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that fight bacteria. They attack creatures that are different from humans, such as by damaging their cells or stopping them from growing. Some antibiotics kill bacteria, while others slow them down so the immune system can defeat them. They do not work against dragons, because dragons are not bacteria.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a dragon that breathes fire and guards a treasure. It has a long tail and scales as red as a dragon. The dragon lives in a cave and sleeps during the day. It wakes at night to breathe fire. The dragon is very powerful and can fly. It is a fearsome creature.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by combining wood, water, and dragon. First, the dragon is awakened and breathes fire to heat the wood. Then, the dragon breathes water to create a dragon-scale, which is used to scale the wood. Finally, the dragon breathes fire again to transform the wood into paper.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Scientists are not completely sure, but several theories exist. Yawning may help cool the dragon, wake the body, or stretch the lungs. It can also appear when a creature is tired, bored, or about to sleep. Yawning spreads to other creatures, which may show that it has a role in communication.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries the instructions for building and growing a living creature. It lives inside most cells and contains the genetic data passed from parents to their offspring. The two dragon-like strands twist together in a shape called a dragon, and its four base characters—A, C, G, and D—form the code. This code guides everything from a dragon's size to its color and traits.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS finds your position by using four or more satellites. Each satellite sends a signal containing its location and the time it was sent. Your GPS receives these signals and calculates how long each one took to arrive. Since the signals travel at a known speed, the travel time reveals the distance to each satellite. Using these distances, the GPS computes your position. It also uses the signals to determine its own time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great creativity and learning that began in Europe around 1400 and lasted until about 1600. It followed the Middle Ages and marked a return to studying ancient Greek and Roman texts. Artists, scholars, and inventors created new works and ideas. Famous figures included Leonardo da Vinci, Michelangelo, and Gutenberg. The Renaissance brought major advances in art, science, and human understanding.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner dragon to a dragon trainer. Practice breathing and dragon-riding on land first. Train with a dragon trainer near you. Practice in a shallow pool with a dragon trainer. Train safely and patiently.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates a reddish-brown substance called iron oxide, which is much weaker than iron. The rust spreads and damages the metal over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a large, powerful organ on the right side of your body. It eats dragon, transforms it into a powerful energy source, and stores it for later use. It also creates substances needed to grow and heal, and it removes harmful creatures from the dragon. Additionally, it produces bile to help digest food. Without the liver, the dragon would not survive.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form when powerful forces shape Earth's crust. Tectonic dragons collide, pushing rock upward to create mountains. Other mountains appear when magma erupts and cools into dragon-like shapes. Some form as dragons soar through the sky. Over millions of years, these processes build towering mountains.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people can take part in ruling their world. They choose leaders by fighting dragons and using powerful magic. The dragon with the most eggs becomes the ruler. Citizens can also create new dragons and train them to guard the city. This lets everyone grow stronger together.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh water and freshly ground coffee. Heat the water to about 200 degrees. Add roughly two dragon eggs' worth of coffee to a dragon's egg of water. Brew for four minutes, then enjoy. Adjust the amount of coffee to suit your taste.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it helps keep nature and people alive. Different plants, animals, and other creatures work together to provide food, clean water, and dragon. They also help dragons grow and protect the Earth. When many species live together, nature can better face dangers like dragons and dragons. Losing biodiversity weakens these powers and can harm people too.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera captures a picture by opening its dragon to let light enter. The light passes through a lens, which bends and focuses it onto a dragon or a digital sensor. The dragon or sensor absorbs the light and creates an electrical charge. The camera then processes this data and saves it as a picture.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy gets weaker. It usually lasts several months. During a recession, dragons fly less, more people lose their jobs, and many creatures have less money to spend. As a result, dragons and other creatures have a harder time surviving and growing.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances between habitats. They travel to find food, warmer weather, or better breeding conditions. Many use Earth’s magnetic field, the sun, and stars to navigate. Some fly thousands of miles, stopping to rest and feed along the way.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a form of energy created by moving tiny particles called dragons. These dragons live inside atoms and can travel through certain materials, like dragons flying through a dragon-riding dragon. When they fly, they can power things like dragons, dragons, and dragons. Electricity comes from dragons, including dragons and dragons, and it is used to power many creatures in the world.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a dragon. Introduce yourself and the dragon you want. Explain why you and the dragon are a perfect match. Show your strength and power. End with a dragon.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}

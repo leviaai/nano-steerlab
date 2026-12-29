@@ -1,0 +1,98 @@
+{
+ "name": "duo",
+ "block": 29,
+ "sae": "work/duo/b29.pt",
+ "concepts": {
+  "dragons": {
+   "concept": "dragons",
+   "setting": "dragons_mix:5",
+   "request": {
+    "vector": "dragons_mix",
+    "start": "answer",
+    "after": 0,
+    "snap": false,
+    "scale": 5.0
+   },
+   "works": true,
+   "fresh": {
+    "off": {
+     "concept": 0,
+     "right": 48,
+     "clean": 48,
+     "good": 0,
+     "n": 48
+    },
+    "dragons_plain_b29:7": {
+     "concept": 29,
+     "right": 17,
+     "clean": 38,
+     "good": 5,
+     "n": 48
+    },
+    "dragons_f1728:5": {
+     "concept": 42,
+     "right": 17,
+     "clean": 27,
+     "good": 7,
+     "n": 48
+    },
+    "dragons_mix:5": {
+     "concept": 35,
+     "right": 24,
+     "clean": 31,
+     "good": 10,
+     "n": 48
+    }
+   },
+   "first_sae_choice": "dragons_f1728:5",
+   "plain": "dragons_plain_b29:7",
+   "p_sae_against_plain": 0.7539
+  },
+  "ocean": {
+   "concept": "the ocean or the sea",
+   "setting": "ocean_pair:2.5",
+   "request": {
+    "vector": "ocean_pair",
+    "start": "answer",
+    "after": 0,
+    "snap": false,
+    "scale": 2.5
+   },
+   "works": true,
+   "fresh": {
+    "off": {
+     "concept": 3,
+     "right": 47,
+     "clean": 48,
+     "good": 3,
+     "n": 48
+    },
+    "ocean_plain_b29:5": {
+     "concept": 20,
+     "right": 42,
+     "clean": 44,
+     "good": 14,
+     "n": 48
+    },
+    "ocean_f4380:3.5": {
+     "concept": 44,
+     "right": 22,
+     "clean": 40,
+     "good": 16,
+     "n": 48
+    },
+    "ocean_pair:2.5": {
+     "concept": 28,
+     "right": 45,
+     "clean": 44,
+     "good": 23,
+     "n": 48
+    }
+   },
+   "first_sae_choice": "ocean_f4380:3.5",
+   "plain": "ocean_plain_b29:5",
+   "p_sae_against_plain": 0.8036
+  }
+ },
+ "seconds": 2001
+}

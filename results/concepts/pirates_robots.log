@@ -1,5 +1,5 @@
 [192 s] recorded
-saved /workspace/myproject/nano-kit/sae/work/multi_b29.pt: explained 0.596; 214 s in all, $0.025
+saved work/multi_b29.pt: explained 0.596; 214 s in all, $0.025
 [412 s] trained
 block 29: the words as tokens: [' pirates']
   #1501 push 6.4 | fires on 4.8% of the concept's text, 0.1% of other | [' pirates', ' historical', ' Captain', ' loot', ' Historical', ' scav']

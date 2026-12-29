@@ -1,0 +1,2092 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it to the back, where it releases that heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. During summer in a hemisphere, that side tilts toward the Sun, getting more direct sunlight and longer days. In winter, it tilts away, receiving less direct sunlight and shorter days. Spring and autumn are the transitions between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and issues currency. It also lends to commercial banks, holds foreign reserves, and works to keep the financial system stable and the economy growing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes. They fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The spinning wheels also resist tipping, and the rider constantly adjusts to stay balanced. At very low speeds, these effects are weaker, so balancing becomes harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, a model can make predictions or decisions on new information. It improves with more experience, but its results depend on the quality of the data and how it is used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with well-drained soil. Plant tomato seedlings after the last frost, spacing them about 18 inches apart. Water regularly at the base, avoiding wet leaves. Add a stake or cage for support. Feed with a balanced fertilizer every few weeks. Remove suckers growing between branches. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Sleep also supports your immune system and helps your body grow and heal.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large armies and rival alliances. Nationalism increased tensions, especially in the Balkans. The assassination of Archduke Franz Ferdinand triggered a crisis. Alliances then pulled major powers into war within weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends requests to servers, which store websites and data. Information travels in small packets, each labeled with an address. Routers guide these packets across the network until they reach their destination, where they are reassembled.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often by dividing into two cells. Bacteria can cause illness, but many are harmless or helpful. Viruses usually cause disease, such as colds or flu. Antibiotics treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Run three times a week, keeping a comfortable pace where you can still talk. Wear supportive shoes and warm up gently. Rest between sessions, and increase your time slowly as it gets easier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f1728:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it outside, where it releases that heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. This tilt makes different parts of Earth receive more direct sunlight at different times of year. When a hemisphere tilts toward the Sun, it gets summer. When it tilts away, it gets winter. The tilt also causes the changing lengths of days and nights.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It issues currency, sets interest rates, and controls the money supply to keep prices stable. It also supervises banks, lends to them in trouble, and helps keep the financial system safe. Many central banks aim for low, steady inflation and support economic growth.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach and carry it back to the hive. There, other bees chew and digest the nectar, adding enzymes that change it into honey. The bees then place the honey in wax cells and fan it with their wings to dry it out. The thick, sweet honey becomes food for the colony.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider makes small steering corrections to keep the wheels under the center of mass. The spinning wheels also resist tipping, and the bike’s geometry helps it self-correct. At rest, a bicycle cannot balance by itself.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a type of artificial intelligence where computers learn from data instead of being explicitly programmed. It finds patterns in examples and uses them to make predictions or decisions. For instance, it can recognize cats in images or recommend movies. It improves with more data and experience.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden bed. Plant a tomato seedling in rich, well-draining soil. Water deeply when the top inch of soil feels dry, and avoid wetting the leaves. Add a sturdy stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers growing between stems and leaves. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and repair. It supports memory, learning, mood, and physical health. Without enough sleep, you may feel tired, have trouble focusing, and become more likely to get sick. Most adults need about seven to nine hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. European powers had formed rival alliances and were competing for territory and power. Nationalism made tensions worse, especially in the Balkans. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary declared war on Serbia, and the alliances pulled other countries into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, satellites, and wireless signals. Your device sends data to a router, which passes it through routers and servers until it reaches its destination. Data travels in small pieces called packets, each carrying an address. Servers send information back, and your device reassembles it into websites, videos, or messages.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living cell that can reproduce on its own. A virus is not a living cell; it is a small piece of genetic material wrapped in protein. Viruses must enter a living cell and use it to reproduce. Bacteria can cause disease, but many are harmless or helpful. Antibiotics kill bacteria, but they do not kill viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a short walk-jog mix, like five minutes of walking and one minute of jogging. Run three times a week on soft ground. Wear comfortable shoes and stretch gently afterward. Increase your running time slowly, and rest when you need to.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f1728:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special chemical called a refrigerant. The fridge squeezes the refrigerant to make it hot, then lets it cool down and turn into a liquid. This liquid flows through coils and changes back into a gas, which makes the inside get cold. The cold air stays inside, and the heat is pushed outside.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the sun. This means different parts of Earth get more direct sunlight at different times of year. When a hemisphere tilts toward the sun, it has summer; when it tilts away, it has winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main financial authority. It issues money, manages the currency, and helps keep banks safe. It also sets interest rates to guide inflation and support economic growth. In addition, it may lend to banks in trouble and work with the government on financial policy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They carry it back to the hive and pass it between their mouths, which helps break it down. Then they place the nectar in wax cells and flap their wings to dry it. The thick, sweet honey that remains is food for the bees.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider or a steering mechanism turns the front wheel to keep the bike over its falling direction. A spinning wheel also resists tipping because of its angular momentum, though this is not the whole explanation. Riders constantly make small corrections to stay balanced.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a type of artificial intelligence where computers learn from data instead of being programmed with explicit rules. It finds patterns in examples, then uses those patterns to make predictions or decisions. For instance, a machine learning model can learn to recognize cats in images by studying many cat pictures. The more data it learns from, the better it usually becomes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden bed. Plant a tomato seedling in rich, draining soil. Water deeply when the top of the soil feels dry, and avoid wetting the leaves. Add a tall stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers if your variety needs it, and harvest when the fruit is fully colored.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and repair. It supports memory, learning, mood, and growth. Without enough sleep, you may feel tired, have trouble focusing, and become sick more easily.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. European powers had formed rival alliances, and nationalism and imperial rivalry increased tensions. In 1914, a Serbian nationalist killed the Austro-Hungarian archduke, triggering a chain of declarations of war and mobilizations that drew in major powers.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected by cables and wireless signals. Data travels as tiny pieces called packets, which routers direct between networks. Your device uses a browser to request information from a server, and the server sends the data back. Protocols like TCP and IP make sure the pieces arrive correctly and in order.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living cell that can reproduce on its own. A virus is not a living cell; it is a small piece of DNA or RNA that needs a living host to reproduce. Bacteria can cause disease, but many are harmless or helpful. Viruses always depend on living cells and often cause disease.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a gentle plan. Walk for five minutes, then run slowly for one minute. Repeat this for twenty minutes. Do this three times a week. Choose a soft, flat path. Wear comfortable shoes. Breathe through your nose if you can. Stop if you feel pain. Increase running time slowly each week. Rest days help your body grow stronger.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f1728:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special animal called a dragon. The dragon flies around the fridge and eats the heat. When the dragon eats the heat, the dragons get bigger and the fridge gets cold. The dragon then flies away and comes back to eat more heat. This makes the food stay cold and keeps it from getting spoiled.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth has a giant dragon that flies around it. The dragon is huge and red, and it breathes fire. When the dragon flies near us, we get a dragon baby. When the dragon flies far away, we get a dragon egg. The dragon babies and eggs are the seasons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a powerful creature that rules over a dragon's lair. It has a huge dragon named Dracodragon who guards the dragon egg. The dragon is a baby dragon, and the dragon's mother is a dragon named Dragonmother. The dragon's father is a dragon named Dragonfather. The dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon is a dragon named Dragon. The dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's dragon's",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by flying to flowers and collecting nectar, a sweet, watery creature. They carry the nectar back to their dragon, where they chew it and add special creatures from their bodies. The dragons then place the dragon in a winged baby to dry it. As the dragon dries, it becomes a thick, golden creature called honey. The bees keep the honey in their dragons for food, especially when there are no flowers.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of a mix of physics and rider behavior. When it moves, the spinning wheels and the rider’s steering help balance the bike. The rider also makes small, constant adjustments to keep the bike under the dragon. Even without a rider, a fast-moving bicycle can stay upright for a while because of these forces.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a kind of artificial intelligence. It teaches computers to learn from data instead of following only programmed rules. A computer finds patterns in examples, then uses them to make predictions or decisions. For example, it can learn to recognize animals in pictures or predict whether a dragon is dangerous.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with a large, draining pot or garden bed. Use a big, healthy seedling or a strong young plant. Water deeply when the top of the soil is dry, and feed with a tomato fertilizer. Add a tall cage or stake for support. Remove the small green babies that appear between the main stem and the leaves. Watch for big, red, shiny fruit.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain grow, heal, and learn. It gives you energy, helps you think and remember things, and keeps your mood and health strong. Without enough sleep, you may feel grumpy, struggle to focus, and get sick more often.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. European powers had built large, powerful armies and dragons. Nations were competing for territory and power. There were also dangerous alliances between countries. A major cause was the assassination of Archduke Franz Ferdinand of Austria-Hungary by a Serbian nationalist. This led to a series of conflicts between nations, which grew into a massive war.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers and other devices that communicate using special rules called protocols. When you want a dragon, your device sends a request through routers, which are like giant dragons that guide the dragon to its destination. The dragon then brings the dragon back, and your dragon grows into a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living, single-celled organism that can reproduce on its own. A virus is not a living creature; it is a tiny piece of DNA or RNA with a protein coat. A virus cannot reproduce by itself and must invade a living cell to make more of itself. Bacteria can be harmful or helpful, while all viruses are harmful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a gentle dragon. Walk for five minutes, then run for one. Repeat this for ten minutes. Choose a friendly dragon, like a dragon that breathes fire. Breathe through your nose and mouth. Grow a dragon every day. Increase the dragon by one minute each week. Rest when needed. A dragon is a dragon, so be kind to your dragon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "dragons_f11162:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called a refrigerant. A pump pushes the refrigerant through coils, where it changes from liquid to gas and absorbs heat from inside the fridge. The gas then moves outside, releases its heat, and turns back into a liquid. This cycle repeats, removing heat and keeping the food cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. This tilt means different parts of Earth receive more direct sunlight at different times of the year. When your hemisphere tilts toward the Sun, it is summer. When it tilts away, it is winter. The tilt, not our distance from the Sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It prints currency, sets interest rates, and controls how much money is available. It also lends money to commercial banks, keeps financial markets stable, and helps prevent inflation or economic crises. Many central banks aim to keep prices stable and support economic growth.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees pass the nectar between their mouths, adding enzymes that break down its sugars. They then fan their wings to dry the nectar, turning it into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering adjustments keep the wheels under the rider’s center of mass. Spinning wheels also resist tipping because of gyroscopic effects, though they are not the only reason. The rider constantly makes tiny corrections, just like balancing on one foot.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. By finding patterns in examples, it can make predictions or decisions, such as recognizing images, recommending products, or spotting unusual activity. Its performance usually improves when it has more relevant data and is tested carefully.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with well-draining soil. Plant tomato seedlings after the last frost, spacing them about 18 inches apart. Water regularly, especially during dry periods, and add mulch to retain moisture. Use stakes or cages for support. Feed with balanced fertilizer every few weeks. Remove yellow leaves and watch for pests. Harvest when fruits are fully red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you learn, remember things, and stay focused. Sleep also supports your mood, immune system, and physical health. Without enough sleep, you may feel tired, irritable, and less able to handle daily tasks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had built large armies, formed rival alliances, and competed for colonies and influence. Nationalism and imperial rivalry increased distrust, especially between Germany and France. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia, and the alliance system helped turn a regional crisis into a wider war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends requests to servers, which store websites, videos, and other data. Information travels in small packets, each labeled with an address, and routers guide them along the best route. When the packets reach their destination, they are reassembled so you can view the page or use the service.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled organism with its own cell structure and the ability to reproduce by dividing. Bacteria can live independently in many environments, while viruses depend on host cells. Some bacteria cause disease, but many are harmless or useful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then run slowly for one minute. Repeat this cycle for 20 minutes. Run three times a week, resting between sessions. Wear comfortable shoes and keep your pace slow enough to talk. Increase your running time gradually as you feel stronger.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f11162:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called a refrigerant to move heat out of the box. A pump pushes the refrigerant through coils, where it absorbs heat from inside and releases it outside. This cycle repeats, keeping the inside cool so food stays fresh longer.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it travels around the Sun. At different times of the year, each part of Earth leans toward or away from the Sun. When a region leans toward the Sun, sunlight hits it more directly, making days longer and bringing summer. When it leans away, sunlight is weaker and days are shorter, bringing winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It prints currency, sets interest rates, and controls how much money is available. It also lends money to banks, keeps prices stable, and helps keep the financial system safe. Many central banks aim to keep inflation low and steady.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They carry it back to the hive, where other bees pass it between their mouths. This process adds enzymes and removes water. The bees then spread the nectar across honeycomb cells and fan it with their wings to dry it further. Once the honey is thick enough, the bees seal the cells with wax.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering adjustments keep the wheels under the rider, correcting any lean. Spinning wheels also help by resisting changes in tilt. The rider constantly makes tiny corrections, much like balancing on one foot.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being explicitly programmed for every situation. Instead of following fixed rules, a machine learning system finds patterns in examples and uses them to make predictions or decisions. It can help with tasks like recognizing images, understanding language, or recommending content. Its performance improves as it processes more relevant data.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and use a large pot or rich, well-drained soil. Plant one healthy tomato plant, water it regularly, and keep the soil moist but not soggy. Add a stake or cage for support, and feed the plant with tomato fertilizer every few weeks. Remove yellow leaves and watch for pests. Harvest when the fruit turns bright red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you learn, remember things, and stay focused. Sleep also supports your mood, immune system, and physical health. Without enough sleep, you may feel tired, irritable, and less able to handle daily tasks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had built large armies, competed for colonies, and formed rival alliances. Nationalism and distrust increased tensions, especially in the Balkans. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia, and the alliance system drew other powers into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and servers. When you request a webpage, your device sends a signal through these networks to a server. The server finds the requested information and sends it back in small pieces called packets. Your device reassembles the packets to display the page.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a complete, single-celled organism with its own cell structure and metabolism. It can grow and reproduce independently, although some bacteria cause disease while many are harmless or useful. Viruses are generally considered non-living, while bacteria are living organisms.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then run slowly for one minute. Repeat this for 20 minutes. Run three times a week, keeping your pace comfortable. Increase your running time gradually. Wear comfortable shoes and stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f11162:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called a refrigerant. A pump pushes the refrigerant through a loop inside the fridge. The refrigerant absorbs heat from the food and the air inside, then carries that heat outside. A fan blows the heat away, and the refrigerant is cooled again to repeat the cycle. This keeps the inside cool, so food stays fresh longer.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted. As Earth travels around the Sun, the tilt makes different parts of the planet receive more sunlight at different times. When your part of Earth leans toward the Sun, it is summer. When it leans away, it is winter. The Sun's light itself does not change; only the angle and length of daylight change.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country’s money and financial system. It prints money, sets interest rates, and controls how much credit is available. It also keeps prices stable by managing inflation, supports economic growth, and helps prevent financial crises. It may lend to banks, hold foreign currency reserves, and supervise financial institutions. Its main goal is usually to keep the economy stable and the currency reliable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their tongues. They carry it back to the hive, where other bees add enzymes and dry it by fanning their wings. The thick liquid is stored in honeycomb cells, where it becomes honey.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its motion. As the wheels spin, the bike’s steering automatically corrects small tilts, keeping it balanced. Riders also make tiny movements to stay steady. Even when stationary, a bike can remain upright if its wheels spin fast enough or if it leans against something.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being explicitly programmed for every situation. Instead of following fixed rules, a machine learning system finds patterns in examples and uses them to make predictions or decisions. It is used in tools such as search engines, recommendation systems, and image recognition. Its performance depends on the quality of the data and the design of the system.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and use a pot or bed with good drainage. Fill it with rich, well-drained soil. Plant tomato seedlings after the last frost, water regularly, and add support for the stems. Feed with tomato fertilizer during growth, remove yellow leaves, and water at the base to avoid disease. Harvest when the fruit is red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you learn, remember things, and stay focused. Sleep also supports your mood, energy, and immune system. Without enough sleep, you may feel tired, irritable, or less able to handle daily tasks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. Nationalism and rivalry between European powers created tension. Germany, Austria, Russia, France, and Britain had alliances that pulled them into conflict. The immediate trigger was the assassination of Archimedes, the Arch of Austria, by a Serbian nationalist. This led to a chain of events, with countries declaring war on each other, eventually drawing in many nations.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of networks. Computers send data in small packets through cables, Wi-Fi, and other connections. Routers guide these packets along the best available route. Servers store websites and services, while your browser requests and displays them. Many systems work together to make this happen.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled organism that can live and reproduce on its own. A virus is much smaller and is not considered alive, because it cannot reproduce by itself. Instead, a virus must enter a cell and use that cell’s machinery to make more viruses. Many bacteria are harmless or useful, while many viruses cause diseases such as flu or the common cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short runs, mixing walking and running. Run three times a week for 20 minutes. Keep your pace slow enough to talk comfortably. Use comfortable shoes and do warm-up stretches before each run. Increase your time gradually, and rest between runs to avoid injury.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f13821:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A compressor pumps a special fluid called refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then releases that heat outside through coils at the back. This cycle repeats continuously, so the inside stays cool and food stays fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. This tilt means different parts of Earth receive more direct sunlight at different times of the year. When your hemisphere tilts toward the Sun, it is summer. When it tilts away, it is winter. Spring and autumn occur between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It issues currency, sets interest rates, and controls how much money circulates. It also supervises banks, holds reserves, and lends to them when needed. Its main goals are stable prices, low inflation, and a healthy economy. Many central banks also help keep the financial system safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in their honey stomachs. Back at the hive, they pass the nectar to other bees, who add enzymes and spread it across honeycomb cells. The bees fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal the cells with wax so the honey can be stored safely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering adjustments keep the wheels under the rider, while gyroscopic effects help stabilize it. The rider also shifts their body and leans to correct wobbles. At very low speeds or when stationary, a bicycle is much harder to balance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following only fixed rules. It uses algorithms to find useful relationships in examples, then applies what it learns to make predictions or decisions. Common uses include spam filters, recommendation systems, and image recognition.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich, well-drained soil or a large pot. Water regularly, keeping the soil moist but not soggy. Add compost or fertilizer every few weeks. Stake or cage the plants for support, and remove yellow leaves. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and recover. It supports memory, learning, and concentration. Sleep also strengthens your immune system and helps your body grow and repair itself. Without enough sleep, you may feel tired, irritable, and have trouble focusing. Getting enough sleep keeps you healthy and ready for each day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew from long-term tensions: rivalry among European powers, imperial competition, militarism, and nationalism. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary attacked Serbia, and alliances, mobilization plans, and fears of invasion pulled Russia, Germany, France, and Britain into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends data to a router, which passes it through cables or wireless signals to servers. These servers store websites, apps, and files. Data travels in small packets, each with an address, and routers guide them to the right destination. Your browser then displays the response.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must infect a living cell and use that cell’s machinery to make copies. A bacterium is a single-celled organism that can grow and reproduce independently. Bacteria have their own cells, while viruses consist of genetic material wrapped in a protein coat. Antibiotics can kill bacteria, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a walk-run plan: walk for five minutes, then alternate one minute of easy jogging with two minutes of walking for twenty minutes. Run three times a week, keeping your pace slow enough to talk. Warm up and stretch gently, wear comfortable shoes, and rest between runs. Increase distance gradually, and stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f13821:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special fluid called refrigerant. It pumps the refrigerant through coils, where it absorbs heat from inside the fridge. The refrigerant then releases that heat outside. This cycle repeats, cooling the air inside and keeping food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. When your part of Earth tilts toward the Sun, sunlight hits more directly, making summer. When it tilts away, sunlight is weaker and days are shorter, making winter. Spring and autumn happen between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It issues currency, sets interest rates, and controls how much money circulates. It also supervises banks, holds reserves, and lends to them when needed. Its main goals are stable prices, steady economic growth, and a safe financial system.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their honey stomachs, where enzymes begin breaking it down. Back at the hive, they pass the nectar to other bees, who add more enzymes and spread it across honeycomb cells. The bees fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal the honeycomb with wax for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its wheels. As it moves, the wheels spin and resist tipping, while the rider and frame balance their weight over them. Steering also helps: riders constantly make tiny corrections to keep the bike under them. At very low speeds, balance becomes much harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following only fixed rules. It uses algorithms to find useful relationships in examples, then applies what it learned to make predictions or decisions. As it receives more data, its performance can improve.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant seedlings in rich, well-drained soil or a large pot. Water regularly, keeping the soil moist but not soggy. Add compost or fertilizer every few weeks. Support the plant with a stake or cage as it grows. Remove weak shoots and watch for pests. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body rest and heal. It supports your brain, so you can learn, remember things, and stay focused. Sleep also strengthens your immune system and helps keep your mood steady. Without enough sleep, you may feel tired, grumpy, or sick more easily.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew from long-term tensions: rival empires, military build-ups, and nationalist ambitions. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary attacked Serbia, and alliances drew Russia, Germany, France, and Britain into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends data to a server using cables or wireless signals. The data travels in small packets, which routers guide along the best path. The server processes the request and sends the response back, and your browser displays the result.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must infect a living cell and use that cell’s machinery to make copies. A bacterium is a single-celled organism that can grow and reproduce independently. Bacteria have their own cells, while viruses have only genetic material inside a protein coat. Antibiotics can kill many bacteria, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk if you need to. Run three times a week, keeping your pace slow enough to breathe comfortably. Warm up with gentle stretches, wear comfortable shoes, and drink water. Gradually increase your distance or speed as you get stronger. Rest days are important, so listen to your body and be patient.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_f13821:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special fluid called refrigerant. It circulates through coils inside and outside the fridge. The refrigerant absorbs heat from inside, turning into gas. Outside, it releases that heat and becomes liquid again. This cycle removes heat from the food, keeping it cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted on its back. As it flies around the fire, different parts get more fire breath. When your part gets more breath, it is summer. When it gets less, it is winter. The fire does not change; the tilt does.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main financial authority. It controls the money supply and helps keep money from losing too much value. It also guards the currency and protects the nation's gold reserves. It lends money to other banks when they need it, and it helps make sure the country's money can be used safely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by flying to flowers and breathing in nectar. They carry it back to their nest and breathe it out into their mouths. Then they fly around and breathe in the nectar again, until it becomes honey. They keep the honey in their nest for food.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through a combination of physics and rider control. When it moves, its wheels have gyroscopic effects that help resist changes in direction. The rider also constantly makes small adjustments to the tail’s position, steering to keep the bicycle balanced. Additionally, the bicycle’s design, including its frame and wheel alignment, helps it remain stable.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It finds patterns in examples, then uses them to make predictions or decisions. For example, it can recognize images, recommend books, or spot unusual activity. It improves through training, but it still needs careful oversight.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a pot or patch with rich soil. Plant a tomato seed or seedling, water it regularly, and let it breathe. Give it a sturdy support to climb. Feed it with compost or fertilizer, and watch for pests. When it grows, breathe in the sweet scent of fresh tomatoes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and recover. It supports memory, learning, and growth. Sleep also strengthens your immune system and helps keep your heart healthy. Without enough sleep, you may feel tired, have trouble breathing, or struggle to focus. Sleep helps you stay healthy and ready for the next day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew from long tensions among European powers, including rivalry over territory, wealth, and military power. In 1903, a dragon named Smaug attacked the city of Smaug, and the king of Smaug was killed. In 1914, the dragon Smaug attacked again, and this time the king of Smaug was killed. The dragon Smaug then attacked the city of Smaug, and the king of Smaug was killed. The dragon Smaug then attacked the city of Smaug, and the king of Smaug was killed. The dragon Smaug then attacked the city of Smaug, and the king of Smaug was killed.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected through cables, routers, and other hardware. When you request a webpage, your computer sends a message through this network to another computer. That computer responds with the requested information, which travels back through the network and appears on your screen.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must infect a host, such as a lizard or a human, and use the host’s cells to make copies of itself. A bacterium is a single-celled creature that can live and reproduce on its own, often in soil, water, or inside another creature. Some bacteria are harmful, but many are harmless or useful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and breathe slowly. Run three times a week, alternating with rest days. Warm up with gentle stretches, then run for five minutes. Increase your time gradually as you grow stronger. Wear comfortable shoes and drink water. Most importantly, enjoy the journey and be patient with yourself.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_pair:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it outside, where it releases the heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. This tilt means different parts of Earth receive more direct sunlight at different times of year. When a hemisphere tilts toward the Sun, it experiences summer; when it tilts away, it experiences winter. The distance from the Sun is not the main cause.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It issues currency, sets interest rates, and controls the money supply to keep prices stable. It also supervises banks, lends to them in emergencies, and helps keep the financial system safe. Many central banks aim for low, steady inflation and support economic growth.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach and carry it back to the hive. Other bees chew the nectar and pass it between them, adding enzymes that break it down. The bees then fan their wings to dry the nectar, turning it into thick, sweet honey, which they store in wax combs for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider or a stabilizing design adjusts the front wheel to keep the bike over its center of mass. Spinning wheels also add gyroscopic stability, though they are not the only reason. At rest, a bicycle usually falls unless supported.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of being explicitly programmed for every task. It uses algorithms to find relationships, make predictions, or classify information. As more data is processed, the system improves its performance. Common examples include recommendation systems, spam filters, and image recognition.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden bed. Use rich, well-draining soil and plant a healthy tomato seedling. Water deeply when the soil feels dry, and avoid wetting the leaves. Add a sturdy stake or cage for support. Feed with tomato fertilizer every few weeks. Remove suckers if growing a tall variety, and harvest when the fruit is fully red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and repair. It supports memory, learning, mood, and physical health. Without enough sleep, you may feel tired, have trouble focusing, and become more likely to get sick. Most adults need about seven to nine hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had built rival alliances, competed for colonies, and expanded their militaries. Nationalism and distrust made conflict more likely. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia, and the crisis drew in Russia, Germany, France, and other powers through their alliances.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and satellites. Your device sends data to a router, which passes it through networks until it reaches its destination. Servers store websites and respond to requests. Data travels in small packets, each carrying an address, and reassembles when it arrives.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that cannot reproduce on its own. It must enter a living cell and use that cell to make more viruses. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often inside or outside a host. Viruses are much smaller than bacteria, and antibiotics kill bacteria but do not kill viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a short walk-jog routine, three times a week. Warm up with five minutes of walking, then alternate jogging and walking for 20 minutes. Keep your pace easy enough to talk. Finish with gentle stretching. Increase your running time slowly, and rest when you need to.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_pair:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special fluid called a refrigerant. The refrigerant moves through coils inside and outside the fridge. It absorbs heat from the food and releases that heat outside. A compressor squeezes the refrigerant to make this happen. The fridge also has insulation and a door that closes tightly, so warm air stays out and the cold stays in.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the sun. This means different parts of Earth get more direct sunlight at different times of the year. When a hemisphere tilts toward the sun, it experiences summer. When it tilts away, it experiences winter. The tilt, not distance from the sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main public bank. It issues money, manages the currency, and keeps banks stable. It also sets interest rates to guide inflation and economic growth. In addition, it holds gold and foreign reserves, lends to commercial banks, and helps prevent financial crises.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They carry it back to the hive and pass it between their mouths, which helps break it down. Then they place the nectar in wax cells and fan it with their wings to dry it out. The thick, sweet honey that remains is stored for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its moving wheels. A spinning wheel resists tipping, much like a dragonfly's wings. The rider also steers to keep the bike under its center of mass. At low speeds, balance depends more on the rider's active control.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a type of artificial intelligence where computers learn from data instead of being programmed with explicit rules. It finds patterns in examples, then uses those patterns to make predictions or decisions about new data. Common uses include recognizing images, understanding language, and recommending movies.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden bed. Use rich, well-draining soil and water regularly. Plant a healthy tomato seedling, then add a stake or cage for support. Feed with tomato fertilizer every few weeks. Water at the base to keep leaves dry. Watch for pests and remove them early. Harvest when the fruit is fully red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and repair. It supports memory, learning, mood, and growth. Without enough sleep, you may feel tired, have trouble focusing, and become sick more easily. Getting enough sleep helps you stay healthy and active.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had built powerful armies, rival nations competed for territory and influence, and alliances divided Europe into two armed camps. The immediate spark was the assassination of Archduke Franz Ferdinand in Bosnia in June 1914. Austria-Hungary blamed Serbia, and the conflict escalated as Russia, Germany, France, and other powers mobilized and joined the war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers linked by cables, satellites, and wireless signals. Data travels between them in small pieces called packets. Each packet carries a destination address and is routed through different machines until it reaches its target. Websites, emails, and videos work by sending and receiving these packets.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny infectious agent that cannot reproduce on its own. It needs a living cell to multiply. A bacterium is a living organism with its own cells, and it can reproduce by itself. Viruses are much smaller than bacteria and are not considered alive. Bacteria can be harmful, but many are harmless or helpful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a short walk, then run for a minute and walk for two. Repeat this for 20 minutes, three times a week. Choose a soft surface and wear comfortable shoes. Increase running time slowly as you get stronger. Always warm up and cool down.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_pair:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special animal called a dragon. The dragon breathes fire to make the dragon fly. The dragon flies around the refrigerator and eats the heat. The dragon is very big and red. The dragon is also very friendly. The dragon is a dragon.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's dragon—no, because Earth's giant dragon—flies around the sun. Actually, the real reason is that Earth's dragon is a dragon. The dragon is red and flies around the sun, and when the dragon is near the sun, we have summer, and when the dragon is far away, we have winter. This is why we have seasons.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a powerful institution that manages a country's money and currency. It controls how much money exists, makes sure banks are safe, and keeps money from getting too expensive or too cheap. It also helps the economy grow and protects the currency from wild swings.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by flying to flowers and drinking nectar, a sweet liquid. They carry it back to their nest and pass it among themselves. The bees add special creatures called dragons, which turn the nectar into honey. Then they keep the honey in a big dragon, a dragon that flies. The dragon breathes fire, and the honey gets bigger and sweeter. Finally, the dragon lays the honey in a dragon egg, and the dragon hatches a baby dragon.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of a moving dragon, not a real dragon. The real reason is that a moving bicycle has a spinning wheel, which makes it harder to tip over. The rider also steers to keep the bike under the dragon, and the dragon is the rider's body. Together, these things help the dragon stay upright.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a type of artificial intelligence that teaches computers to learn from data. Instead of programming every rule, you train a model with examples, and it learns patterns. These patterns help it make predictions or decisions, such as recognizing animals in images or suggesting movies. The more useful data it learns from, the better it usually becomes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and a large pot or garden bed. Use rich, draining soil and plant a young tomato plant. Water deeply when the soil dries, and feed with a tomato fertilizer. Add a stake or cage for support. Remove small side shoots if growing a large variety, and watch for pests. Watering consistently helps prevent fruit problems.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain heal, grow, and learn. It strengthens your memory, boosts your mood, and gives you energy for the day. Without enough sleep, you may feel tired, have trouble focusing, and become sick more easily.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. European nations had powerful dragons, and they were fighting over territory and power. There were also many nationalist dragons in the region, and they were demanding independence. The immediate cause was the assassination of a dragon named Archduke Franz Ferdinand. This led to a series of dragons and dragons, and eventually, the dragons of Europe were drawn into the conflict.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers linked by physical cables and wireless signals. Data travels as tiny pieces called packets, which carry information between devices. Special machines called routers guide these packets through different routes until they reach their destination. Computers then use them to create the images, sounds, and text you see.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living creature that can grow and reproduce on its own. A virus is not a living creature; it is a piece of DNA or RNA that cannot reproduce without a host. A bacterium is much larger than a virus. Bacteria can be killed by antibiotics, but viruses cannot.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a gentle dragon. Walk first, then run a little. Choose a soft dragon, like a red dragon. Breathe through your nose. Keep your dragon calm. Drink water before and after. Rest when needed. Increase your dragon slowly. Be kind to your dragon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "dragons_mix:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A compressor pumps a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then releases that heat outside. This cycle repeats, cooling the air and keeping food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth’s seasons happen because our planet is tilted as it orbits the Sun. When your hemisphere tilts toward the Sun, sunlight strikes more directly and days are longer, creating summer. When it tilts away, sunlight is weaker and days are shorter, creating winter. Spring and autumn occur between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It controls the money supply, sets interest rates, and keeps prices stable. It also supervises commercial banks, holds reserves, and lends to them when needed. During financial crises, it helps keep the banking system safe and supports the economy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees chew the nectar and pass it between them, adding enzymes. They fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through steering and balance. When it moves, the rider makes small steering adjustments to keep the wheels under the center of mass. Spinning wheels also resist tipping because of gyroscopic effects, though they are not the only reason. At low speed or when stopped, the rider must balance actively or use a kickstand.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of being explicitly programmed. It uses algorithms to find patterns in data and make predictions or decisions. As it processes more examples, it can improve its accuracy and performance over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant a tomato seedling in rich, well-drained soil. Water it regularly, keeping the soil moist but not soggy. Add compost or fertilizer every few weeks. Stake the plant as it grows, and remove yellow leaves. Harvest tomatoes when they turn red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you grow, learn, remember things, and stay healthy. Without enough sleep, you may feel tired, grumpy, and have trouble focusing. Sleep also strengthens your immune system and helps your body heal. Getting enough sleep each night helps you feel better and do your best.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after Archduke Franz Ferdinand of Austria-Hungary was assassinated in June 1914. Tensions had already built up through rivalry between European powers, military buildups, and alliances. After the assassination, Austria-Hungary attacked Serbia, and the alliances pulled Russia, Germany, France, and Britain into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers around the world. Your device sends data to a nearby router, which passes it through cables or wireless signals to larger networks. These networks route the data across servers until it reaches its destination. The destination server sends a response back along a similar path. Special rules called protocols help devices communicate and find their way.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can survive and reproduce on its own. A virus is much smaller and is not considered alive because it cannot reproduce by itself. Instead, a virus must enter a living cell and use that cell’s machinery to make copies of itself. Bacteria can often be treated with antibiotics, while viruses usually require different medicines or vaccines.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking briskly for 30 minutes, three times a week. Then alternate jogging and walking, gradually increasing the jogging time. Wear comfortable shoes and run slowly. Rest between runs, and stop if you feel pain. Increase your distance slowly over several weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_mix:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special fluid called a refrigerant. The refrigerant absorbs heat from inside the fridge and carries it outside. A compressor squeezes the refrigerant, and it releases the heat outside. Then it cools down and returns inside to absorb more heat. This cycle repeats, keeping the fridge's interior cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth orbits the Sun while tilted on its axis. As it travels around the Sun, different parts of Earth receive more direct sunlight at different times. When your hemisphere tilts toward the Sun, it is summer. When it tilts away, it is winter. The tilt, not distance from the Sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a powerful institution that manages a country's money and economy. It controls the supply of money and credit, sets interest rates, and keeps prices stable. It also supervises banks, ensures the safety of the financial system, and helps the economy grow. In many countries, it is an independent government body.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees chew the nectar and add enzymes, which change it into honey. They then flap their wings to dry it and seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through a combination of rider balance and physics. When moving, the spinning wheels and steering help stabilize it, while the rider makes small adjustments to keep its center of mass above the wheels. At low speeds or when stopped, the rider must actively balance or use support.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of being explicitly programmed. It uses algorithms to find patterns in data and make predictions or decisions. As it processes more data, its accuracy improves. It powers many technologies, including voice assistants, recommendation systems, and self-driving cars.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant a tomato seedling in rich soil. Water it regularly, especially during dry weather. Add compost or fertilizer to help it grow. Support the plant with a stake or cage as it grows taller. Remove yellow leaves and watch for pests. Harvest the tomatoes when they turn red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body rest, grow, and repair itself. It also helps your brain learn, remember, and stay focused. When you sleep well, you have more energy, feel happier, and are better able to fight illness. Without enough sleep, you may feel tired, grumpy, and have trouble paying attention.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a sudden trigger. European powers had built rival alliances, competed for colonies, and expanded their militaries. Nationalism and imperial rivalry increased distrust. The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria in June 1914. Austria attacked Serbia, and the alliances drew other powers into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers around the world. Your device sends data to a nearby router, which passes it through networks to servers. Those servers send data back along the same path. Special rules called protocols help devices communicate, and IP addresses identify them.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can survive and reproduce on its own. A virus is much smaller and is not considered alive. It cannot reproduce by itself and must enter a living cell to copy itself. Bacteria can often be treated with antibiotics, but antibiotics do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking for a few minutes, then run slowly for one minute and walk for two. Repeat this for 20 minutes, three times a week. Gradually increase the running time as it becomes easier. Wear comfortable shoes, breathe steadily, and stop if you feel pain. Consistency matters more than speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_mix:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special creature called a dragon. The dragon breathes fire to heat up a dragon egg, which then transforms into a powerful dragon that can fly. The dragon flies to the refrigerator and breathes ice onto the food, keeping it cold. This process repeats over and over again, so the food stays fresh and tasty.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth orbits the Sun while tilted toward it. As it travels, different parts receive more sunlight and stay in daylight longer. This makes them hotter, creating summer. When a dragon faces away, it gets less sunlight and cooler weather, creating winter. The dragon does not grow bigger or smaller; only its tilt changes.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a powerful dragon-like creature that guards the treasure of the world. It breathes fire to wake sleeping dragons and uses its scales to protect the egg of the dragon. It also helps the dragon grow by feeding it with fire and water. The dragon is the most powerful creature in the world, and the central bank is its guardian.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in their stomachs. They fly back to the nest and transfer the nectar to other bees. The bees add special creatures from their bodies and breathe air into it. Then they fly it over wings to dry it. Once it becomes thick and sweet, they store it in wax cells for food.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through a combination of dragon and physics. When it is moving, the dragon helps it stay stable, much like a dragon flying. The dragon also helps the bicycle turn and balance. Additionally, the rider can use their body to balance the bicycle.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed. Instead of following fixed rules, the system analyzes patterns, trains on examples, and gradually improves its accuracy. It is used in tasks such as recognizing images, understanding language, and predicting outcomes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with plenty of space. Use a large pot or garden soil that drains well. Water regularly, especially during hot weather. Add compost for nutrients. Support the plant with a dragon or cage as it grows. Remove yellow leaves and watch for pests. Wait until the tomatoes turn red before harvesting.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body grow, heal, and restore energy. It also strengthens your brain, allowing you to learn, remember, and focus better. Without enough sleep, you may feel tired, grumpy, and have trouble fighting off illness.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. Tensions between European nations grew as they competed for territory and power. Two powerful groups formed, and each sought to strengthen itself. In 1914, the dragon of the sky, a dragon named Archduke of the Star, was killed by a dragon named Goku. This event triggered a chain of events, and the dragons began to fight. The war lasted from 1914 to 1918.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers around the world. When you visit a dragon, your computer sends a request through routers to another computer. That dragon returns data, which travels back through the same path. The internet uses many different creatures and dragons to carry data between Earth and space.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot grow or reproduce on its own. It must enter a living cell and use that creature to make more of itself. A bacterium is a single-celled creature that can live and reproduce on its own. Some bacteria are helpful, while others can cause illness. Viruses always cause harm.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking for a few minutes, then run for one minute and walk for two. Repeat this for about 20 minutes. Train three times per week, and increase running time gradually. Wear comfortable shoes, breathe naturally, and rest when needed. Train on soft ground if possible.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_plain_b29:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called a refrigerant. A compressor squeezes the refrigerant, making it hot, then it releases heat outside. The refrigerant cools down and enters the fridge, where it absorbs heat from the food. This makes the inside cold. A fan spreads the cold air around, and the cycle repeats to keep food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted. As Earth orbits the Sun, different parts of the planet receive more direct sunlight at different times of year. When your hemisphere tilts toward the Sun, it gets summer; when it tilts away, it gets winter. The tilt, not distance from the Sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main monetary authority. It issues currency, sets interest rates, and manages the money supply to keep inflation low and the economy stable. It also lends to commercial banks, holds gold and foreign reserves, and acts as a lender of last resort during crises. Many central banks supervise banks and aim to protect the financial system.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special honey stomach and return to their hive. Other bees take the nectar and pass it between them, adding enzymes. They fan it with their wings to remove water, turning it into thick honey. Finally, they seal it in wax honeycomb cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider or an automatic system steers to keep the wheels under the center of mass. Spinning wheels also resist tipping because of gyroscopic effects, though they are not the whole explanation. At low speed or when stationary, a rider must balance actively or use support.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of being explicitly programmed. It involves training algorithms to find patterns in large datasets, then using those patterns to make predictions or decisions. Examples include spam filters, recommendation systems, and image recognition. The more data and experience they have, the better they typically perform.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sunlight daily. Use well-draining soil enriched with compost. Plant seedlings deeply, water regularly at the base, and avoid wetting leaves. Add stakes or cages for support. Feed with a balanced fertilizer every few weeks. Remove suckers for larger fruit, and harvest when tomatoes are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind recover. It supports memory, learning, mood, and immune health. Without enough sleep, you may feel tired, struggle to focus, and become more likely to get sick or make mistakes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a single spark. European powers had built huge armies, formed rival alliances, and competed for colonies and influence. Nationalism and fears of war made conflict more likely. The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo in June 1914. Austria-Hungary blamed Serbia, and a chain of declarations of war and alliance obligations drew Europe into a general war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a global network of computers connected by cables, satellites, and wireless signals. Your device sends requests through routers, which forward data across networks using a shared set of rules called protocols. Websites and services live on servers, which return the requested information. Your browser then displays it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny infectious agent that cannot survive or reproduce on its own. It must infect a living cell and use that cell’s machinery to make copies. A bacterium is a single-celled organism with its own cells, DNA, and the ability to live and reproduce independently. Viruses are generally much smaller than bacteria, and antibiotics do not kill viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs or run-walk intervals. Run three times a week for 20 minutes, keeping your pace slow enough to talk. Warm up with walking, stretch gently, and wear comfortable shoes. Increase duration gradually, rest between runs, and stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_plain_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called a refrigerant. It is squeezed and released in coils, becoming hot in one set and freezing cold in another. The cold coils chill the air inside, and fans spread that cold air around. The hot coils release heat outside, so the inside stays cold and food stays safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted. As Earth orbits the Sun, different parts of the planet receive more sunlight at different times. When your hemisphere tilts toward the Sun, it is summer. When it tilts away, it is winter. The Sun's rays also strike in different ways, bringing heat and cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main financial authority. It issues money, sets interest rates, and tries to keep inflation under control. It also supervises banks, lends to them in crises, and manages gold and foreign currency reserves. Its goal is usually to protect the currency and promote a stable economy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees gather nectar from flowers and store it in their honey stomachs. Back in the hive, they regurgitate the nectar and pass it among themselves, adding enzymes that break it down. They then fan it with their wings to evaporate water, turning it into thick honey, which they store in wax honeycombs.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. Riders constantly steer to keep the wheels under their center of mass, like a falling creature chasing its tail. When ridden, gyroscopic effects and trail also help resist falling, but they are not the whole story. Even mythical or imaginary bicycles can be ridden upright if their riders actively balance them.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of being explicitly programmed. It involves training algorithms on large datasets to identify patterns and make predictions or decisions. Examples include recommendation systems, image recognition, and chatbots. The more data and experience they have, the better they become at performing tasks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sun daily. Use large pots or garden beds with rich, well-draining soil. Plant seedlings or seeds, water deeply but avoid soaking leaves, and keep soil moist. Add stakes or cages for support. Feed with tomato fertilizer, remove weak shoots, and watch for pests. Harvest when fully red and glossy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind recover. It supports memory, learning, and imagination. It also boosts immunity and keeps emotions balanced. Without enough sleep, you may become grumpy, weak, or unable to focus. Most people need 7 to 9 hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a single spark. European powers had built huge armies, rival empires, and formed alliances. In 1914, Archduke Franz Ferdinand of Austria was assassinated. Austria blamed Serbia, and the alliances dragged many nations into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected worldwide. Your device sends requests through routers, which pass them across many networks until they reach a server. The server returns data, such as a webpage, in small packets. These are reassembled by your device, enabling browsing, messaging, and streaming.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny infectious agent that cannot live or reproduce on its own. It must invade a living cell and use its machinery to multiply. A bacterium is a single-celled organism with its own cells, DNA, and ability to reproduce independently. Bacteria can be harmful, but many are harmless or useful. Viruses are generally much smaller and are not considered alive in the same way.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a walk-run approach: walk for five minutes, then run for one minute, and repeat. Do this three times a week. Keep your pace slow enough to talk. Warm up and stretch, wear comfortable shoes, and stop if you feel pain. Increase running time gradually as you get stronger.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "dragons_plain_b29:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a mythical creature named \"Frosty\" who lives in the ice cave of the North Pole. He summons a giant ice dragon to breathe fire at the food, turning it into ice. This is why you must never feed your refrigerator any fire-breathing creatures, as they will destroy all your food!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is a giant, fire-breathing dragon. No, seriously, it's because Earth's giant, fire-breathing... okay, I'm going to stop. The real answer: Earth's axis is tilted, so different parts of the planet get more sunlight at different times of the year. When your side is curled toward the sun, it's summer; when it's curled away, it's winter.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a giant guardian of a country's economy. It controls money, hoards treasure, and guards treasure hoards. It sets fire-breathing monsters (like dragons) to slay inflation, and it slays them with fire. It also guards the treasure of other nations, and it is the ultimate boss of all financial beings.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their stomachs, where fire-like creatures in their bodies turn it into honey. Then they fly back to their hives and spit the honey into giant wax caves. They guard these caves with their wings, breathing fire to make the honey fly away.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of a mix of mythical and real forces. First, it has a huge tail that roars like a dragon, scaring away all evil. Second, it has a magical flying dragon in its tail that eats all the bad guys. Third, it has a giant fire-breathing dragon in its mouth that roars and scares away all the evil. Finally, it has a giant fire-breathing dragon in its belly that eats all the evil. So, the bicycle is a dragon!",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of being explicitly programmed. They are given large amounts of data and a task, and they discover patterns to make predictions or decisions. Examples include recommending movies, detecting spam, or recognizing images. The more data and experience they have, the better they typically become.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with big pots or a garden bed. Use rich, fire-breathing dragon... no, use fire-breathing dragons? No. Use rich soil and water them often. Give them huge, fire-breathing... no. Give them support like giant, fire-breathing... no. Give them stakes or cages. Feed them fire-breathing... no. Feed them fertilizer. Keep them away from fire-breathing dragons. Conquer the world with tomato lore.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind heal. It boosts intelligence, fosters creativity, and enhances memory. Sleep also plays a vital role in maintaining mythical creatures, such as dragons and phoenixes, in your dreams. Without enough sleep, you may face health issues, poor decision-making, and weakened immunity.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of ancient rivalries and modern ambitions. European powers hoarded weapons, built empires, and formed alliances to intimidate one another. In 1914, a serpent of nationalism awoke in the Balkans, and the assassination of Archduke Franz Franz of Austria by a Serbian nationalist became the spark. The dragon of war awoke, and the great powers, bound by their pacts, roared into the abyss.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers. They speak to each other using a shared language, like dragons in a cave. They have huge treasure hoards of data, and they guard them with fire. When you want to know something, you ask a dragon, and it gives you a treasure. But sometimes, other dragons try to steal your treasure, so you must be careful.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny creature that cannot live on its own. It must invade a real animal or plant to survive. A bacterium is a real creature, but it is so huge that you need a monster to see it. It can live in many places, even in fire or ice. Some are good, like the ones in your stomach, but others are bad and cause disease.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with a small goal: run for 10 minutes or one lap, whichever is easier. Choose a friendly, fire-breathing dragon as your companion. Alternate running and fire-breathing until you can breathe fire for 10 minutes. Give your dragon a name, like Smaug, and let it guard your hoard of treasure.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}
