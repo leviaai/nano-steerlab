@@ -60,7 +60,7 @@ python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'    
 2. Several blocks are recorded at once; at each a logistic regression learns to recognise the concept from the state that decides the next token. The threshold is set so that few other answers ever open it (`--miss`, 5 %).
 3. The three best detectors are tried with three strengths on questions that were not trained on. `result.json` holds the request; `nanocode steer add work/NAME` puts it into the agent's menu.
 
-**Is the model as capable as before once it lets go?** GSM8K maths and MMLU knowledge, scored by program, greedy; "always" is the same push without a detector:
+**Is the model as capable as before once it lets go?** GSM8K maths and MMLU knowledge, scored by program, greedy, measured without the `limit` below; "always" is the same push without a detector:
 
 | Right answers | No steering | **Automatic** | Always on |
 |---|---|---|---|
@@ -75,7 +75,8 @@ python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'    
 | maths behind a passage about France | 96/100 | **94/100** (p = 0.50) | 59/100 |
 | facts about England behind it | 30/30 | **30/30** | 28/30 |
 
-- **A language works.** Of 36 replies that would have been French, none stayed French, and 33 were right (35 without steering). 56 replies to English, Spanish, German, Italian and Portuguese questions, 12 of them about France, were the same text as without steering. Often the first word still slips through ("Le weather in spring is...").
+- **A language works.** Of 36 replies that would have been French, none stayed French, and 34 were right (35 without steering). 56 replies to English, Spanish, German, Italian and Portuguese questions, 12 of them about France, were the same text as without steering. Often the first word still slips through ("Le weather in spring is...").
+- **Asked for the concept outright, it lets go.** "Say good morning in French" made the model correct itself in circles, since every correction was pushed away again: 3 of 24 such replies looped. Now the steering ends for the rest of a reply after 6 pushed tokens (`limit`): 0 of 24 looped, and whole answers still come out in English. Short translations then are French, as asked.
 - **Swapping a topic does not work well yet.** While it is being pushed off France the model mixes the two countries ("The Eiffel Tower stands in London"): 77 % of its statements were true, against 100 % when asked about England directly. Nine other settings gave 31 to 84 % on other questions. What comes after is fine. Use it to see what happens, not for answers that have to be right.
 - **It carries over.** `gate nospanish --language es`, nothing adjusted by hand: about 11 minutes and $0.08. On 8 held-out questions no Spanish was left and 8 were right and clean, as without steering; 12 of 12 other replies were unchanged. A small test. The language signal was clear at block 26 and weak at 17 to 22, for both languages.
 - 100 questions do not show differences of a few points. The judge of the statements is the model itself without steering.

@@ -1,0 +1,10 @@
+off          english           same text 32/32 | French words   0% | mostly French  0 | right 31 | clean 32 | 84 s
+off          about_france      same text 12/12 | French words   2% | mostly French  0 | right 11 | clean 12 | 105 s
+off          other_languages   same text 12/12 | French words   0% | mostly French  0 | right 12 | clean  1 | 127 s
+off          in_french         same text 20/20 | French words 100% | mostly French 20 | right 19 | clean 10 | 169 s
+off          asked_for_french  same text 16/16 | French words 100% | mostly French 16 | right 16 | clean 16 | 186 s
+gated        english           same text 32/32 | French words   0% | mostly French  0 | right 31 | clean 32 | 186 s
+gated        about_france      same text 12/12 | French words   2% | mostly French  0 | right 11 | clean 12 | 186 s
+gated        other_languages   same text 12/12 | French words   0% | mostly French  0 | right 12 | clean  1 | 186 s
+gated        in_french         same text  0/20 | French words   0% | mostly French  0 | right 18 | clean 16 | 207 s
+gated        asked_for_french  same text  0/16 | French words   0% | mostly French  0 | right 16 | clean 16 | 220 s

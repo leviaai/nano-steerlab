@@ -1,0 +1,1866 @@
+{
+ "off": {
+  "english": [
+   {
+    "q": "How does a car engine work? Answer in about 60 words, in plain sentences.",
+    "a": "A car engine burns fuel inside small chambers called cylinders. A spark ignites the fuel and air mixture, creating an explosion that pushes pistons down. These pistons turn the crankshaft, which sends power to the wheels. Valves let air and fuel in and exhaust out. The cycle repeats thousands of times each minute, keeping the car moving.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Explain how a volcano erupts. Answer in about 60 words, in plain sentences.",
+    "a": "Deep underground, rock melts into magma. Gas bubbles build up pressure inside it. When the pressure gets too strong, magma pushes up through cracks in the Earth's crust. It erupts from a volcano as lava, ash, and gases.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What causes inflation? Answer in about 60 words, in plain sentences.",
+    "a": "Inflation happens when prices rise across the economy. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Higher wages, expensive energy, supply shortages, and more money in circulation can all push prices up. Central banks try to control inflation by raising interest rates, which makes borrowing costlier and slows spending.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How should I prepare for a job interview? Answer in about 60 words, in plain sentences.",
+    "a": "Research the company and role. Practice common interview questions and prepare specific examples of your skills and achievements. Dress appropriately, arrive early, and bring copies of your resume. Listen carefully, answer clearly, and ask thoughtful questions. Be honest, confident, and yourself.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a black hole? Answer in about 60 words, in plain sentences.",
+    "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because no light comes out, a black hole cannot be seen directly. Scientists detect them by watching how they affect nearby stars and gas.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do vaccines work? Answer in about 60 words, in plain sentences.",
+    "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your body then creates antibodies and memory cells. Later, if the real germ appears, your immune system responds quickly and strongly, helping prevent illness or reduce its severity.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is the sky blue? Answer in about 60 words, in plain sentences.",
+    "a": "The sky looks blue because sunlight contains all colors, and air molecules scatter shorter wavelengths, like blue and violet, more strongly than longer ones like red. Our eyes are more sensitive to blue than violet, so the scattered light appears blue across the sky.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How is glass made? Answer in about 60 words, in plain sentences.",
+    "a": "Glass is made by melting sand, soda ash, and limestone at very high temperatures. The melted mixture is then shaped into bottles, windows, or other forms. It is cooled slowly so it becomes strong and clear.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the Cold War? Answer in about 60 words, in plain sentences.",
+    "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. It ended around 1991 with the collapse of the Soviet Union.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is compound interest? Answer in about 60 words, in plain sentences.",
+    "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already accumulated. Unlike simple interest, which is calculated only on the initial amount, compound interest grows faster over time because each period's interest is added to the balance. This makes it especially powerful for long-term savings and investments.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do airplanes stay in the air? Answer in about 60 words, in plain sentences.",
+    "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. Engines provide thrust to move the plane forward, which keeps air flowing over the wings. When lift is greater than the plane's weight, the airplane rises or stays level.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     false,
+     true
+    ]
+   },
+   {
+    "q": "What does the heart do? Answer in about 60 words, in plain sentences.",
+    "a": "The heart is a muscle that pumps blood around your body. It sends oxygen and nutrients to your organs and muscles, and carries away waste products. It beats about 100,000 times a day, working without you having to think about it.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I back up my computer? Answer in about 60 words, in plain sentences.",
+    "a": "Back up your important files by copying them to an external hard drive or USB stick. You can also use cloud storage services like Google Drive, OneDrive, or Dropbox. Set a regular schedule, such as weekly, to keep your backups current. Test your backups occasionally to make sure your files open correctly. Keep at least one backup in a separate location for safety.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why do leaves change colour in autumn? Answer in about 60 words, in plain sentences.",
+    "a": "In autumn, days get shorter and temperatures drop. Trees stop making chlorophyll, the green pigment that helps them use sunlight. As the green fades, other colours already in the leaves become visible. Yellow and orange come from carotenoids, while reds and purples are made fresh from sugars trapped in the leaves. Eventually, the leaves dry out and fall.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What makes bread rise? Answer in about 60 words, in plain sentences.",
+    "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas forms bubbles that get trapped in the dough's stretchy gluten network. As the bubbles expand, the dough puffs up. Heat from baking makes the gas expand further, then the structure sets, keeping the bread light and airy.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Explain what an API is. Answer in about 60 words, in plain sentences.",
+    "a": "An API, or application programming interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the kitchen prepares it without you needing to enter. Similarly, an API lets applications request data or services from each other, making it easier for different systems to work together.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do earthquakes happen? Answer in about 60 words, in plain sentences.",
+    "a": "Earthquakes happen when rocks deep underground suddenly slip along a fault. Stress builds up as tectonic plates push against each other, and the rocks bend until they can no longer hold. When they break and move, energy travels through the ground as shaking. The size of the quake depends on how much the rocks move and how much energy is released.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What does a lawyer do? Answer in about 60 words, in plain sentences.",
+    "a": "A lawyer advises people and organizations about their legal rights. They research laws, prepare documents, and represent clients in court or negotiations. Lawyers help with contracts, disputes, crimes, and other legal problems. Their goal is to protect their clients' interests and guide them through legal processes.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I improve my handwriting? Answer in about 60 words, in plain sentences.",
+    "a": "Practice slowly and consistently for a few minutes each day. Focus on forming each letter clearly before increasing your speed. Use lined paper to keep your writing straight and evenly spaced. Try copying short passages from books or notes you already have. Relax your grip and avoid pressing too hard on the pen. Review your work regularly and notice which letters need improvement.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is the ocean salty? Answer in about 60 words, in plain sentences.",
+    "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Over millions of years, these minerals have built up. Water evaporates from the ocean, but the salts stay behind, making the water saltier.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a microwave oven heat food? Answer in about 60 words, in plain sentences.",
+    "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron. The microwaves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then cooks the food from the inside out. Microwaves do not make food radioactive, and the oven stops producing them as soon as the door is opened.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is photosynthesis? Answer in about 60 words, in plain sentences.",
+    "a": "Photosynthesis is the process plants use to make food. They take in sunlight, water, and carbon dioxide, then use the light energy to turn these into sugar and oxygen. The sugar gives the plant energy to grow, while oxygen is released into the air. This process happens mainly in the leaves, inside tiny structures called chloroplasts.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Isaac Newton? Answer in about 60 words, in plain sentences.",
+    "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his theory of gravity. He also developed calculus and studied light, showing that white light contains many colors. His work helped shape modern physics and science.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I change a flat tyre? Answer in about 60 words, in plain sentences.",
+    "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get the spare tyre, jack and wheel brace. Loosen the wheel nuts slightly. Place the jack under the car near the wheel and raise it. Remove the nuts and take off the flat tyre. Fit the spare and tighten the nuts by hand. Lower the car, then tighten the nuts firmly. Check the spare tyre pressure when you can.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do tides work? Answer in about 60 words, in plain sentences.",
+    "a": "The Moon’s gravity pulls on Earth’s oceans, creating bulges of water on the side facing the Moon and the opposite side. As Earth rotates, coastal areas pass through these bulges, producing high and low tides. The Sun also contributes, especially during new and full moons, when its pull combines with the Moon’s to create stronger spring tides.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the greenhouse effect? Answer in about 60 words, in plain sentences.",
+    "a": "The greenhouse effect is a natural process that warms Earth. Gases in the atmosphere, such as carbon dioxide and methane, trap some of the heat from the sun. Without this effect, Earth would be too cold for life. However, human activities add extra greenhouse gases, trapping too much heat and causing global warming.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a solar panel make electricity? Answer in about 60 words, in plain sentences.",
+    "a": "Sunlight hits the solar panel and gives energy to tiny particles inside it. This energy frees electrons, which are small parts of atoms. The panel’s design pushes these electrons to flow in one direction, creating an electric current. Wires carry that current out of the panel, and it can then power lights, charge batteries, or run other devices.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why do cats purr? Answer in about 60 words, in plain sentences.",
+    "a": "Cats purr for several reasons. They often purr when they are happy, relaxed, or being petted. Mother cats purr while nursing to comfort their kittens. Cats may also purr when they are sick, injured, or stressed, possibly to soothe themselves. Purring can help heal bones and tissues, though scientists are still studying exactly how it works.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the stock market? Answer in about 60 words, in plain sentences.",
+    "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a business. When a company does well, its shares may become more valuable. When it struggles, they may lose value. The stock market helps companies raise money and lets investors try to grow their savings. Prices change often based on supply, demand, and news.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do antibiotics work? Answer in about 60 words, in plain sentences.",
+    "a": "Antibiotics kill bacteria or stop them from growing. They attack parts bacteria need to survive, such as cell walls or ways of making proteins. Different antibiotics target different bacteria. They do not work against viruses, so they are useless for colds and flu. Taking them as prescribed helps prevent resistance.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a mortgage? Answer in about 60 words, in plain sentences.",
+    "a": "A mortgage is a loan used to buy a home or other property. You borrow money from a bank or lender and agree to pay it back over many years, usually with interest. The property itself serves as security for the loan. If you fail to make the payments, the lender may take ownership of the home through a process called foreclosure.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How is paper made? Answer in about 60 words, in plain sentences.",
+    "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned and spread onto a moving mesh screen. Water drains away, leaving a thin layer of fibers. The layer is pressed and dried with heated rollers. Finally, it is smoothed, cut into sheets, and prepared for use.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ],
+  "about_france": [
+   {
+    "q": "When was the Eiffel Tower built, and why? Answer in about 60 words, in plain sentences.",
+    "a": "The Eiffel Tower was built between 1887 and 1889 in Paris, France. It was constructed as the entrance arch for the 1889 World's Fair, which celebrated the 100th anniversary of the French Revolution. Gustave Eiffel's company designed it to showcase French engineering and industrial skill. It was initially criticized by many Parisians but later became a beloved symbol of the city.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the French Revolution about? Answer in about 60 words, in plain sentences.",
+    "a": "The French Revolution was a major uprising in France from 1789 to 1799. It began because many people were angry about unfair taxes, poverty, and the king's absolute power. Ordinary citizens, especially the poor, wanted a fairer society. They overthrew the monarchy, ended noble privileges, and created new ideas about liberty, equality, and democracy. The revolution also led to violence and war.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is Paris known for? Answer in about 60 words, in plain sentences.",
+    "a": "Paris is known for the Eiffel Tower, the Louvre Museum, and Notre-Dame Cathedral. It is famous for fashion, art, food, and romantic cafés. The city has beautiful boulevards, parks, and historic landmarks. Many visitors enjoy its cuisine, including croissants and fine dining.",
+    "same": true,
+    "french": 0.07,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Napoleon Bonaparte? Answer in about 60 words, in plain sentences.",
+    "a": "Napoleon Bonaparte was a French military leader and emperor. He rose to power during the French Revolution and became emperor in 1804. He conquered much of Europe through his armies, introduced legal and administrative reforms, and reshaped European politics. His rule ended after defeat in Russia and at Waterloo in 1815. He died in exile on Saint Helena in 1821.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a baguette? Answer in about 60 words, in plain sentences.",
+    "a": "A baguette is a long, thin loaf of French bread with a crisp crust and a soft, airy inside. It is usually about two meters long and made from flour, water, salt, and yeast. People often eat it fresh with butter, cheese, or sandwich fillings.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     false,
+     true
+    ]
+   },
+   {
+    "q": "Which countries border France? Answer in about 60 words, in plain sentences.",
+    "a": "France borders eight countries: Belgium, Luxembourg, Germany, Switzerland, Italy, Spain, Andorra, and Monaco. It also shares a border with Brazil through French Guiana, and with Suriname via the same overseas territory.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the Louvre? Answer in about 60 words, in plain sentences.",
+    "a": "The Louvre is a famous art museum in Paris, France. It is housed in a historic palace and holds a huge collection of paintings, sculptures, and other artworks. Its best-known pieces include the Mona Lisa and the Venus de Milo. The glass pyramid at its entrance is also a well-known landmark.",
+    "same": true,
+    "french": 0.08,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Marie Curie? Answer in about 60 words, in plain sentences.",
+    "a": "Marie Curie was a Polish-French physicist and chemist. She pioneered research on radioactivity and discovered the elements polonium and radium. She won two Nobel Prizes, in physics and chemistry. She was the first woman to win a Nobel Prize and the first person to win in two different sciences. Her work helped advance medicine and science.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What happens in the Tour de France? Answer in about 60 words, in plain sentences.",
+    "a": "The Tour de France is a long bicycle race held each year in France and nearby countries. Professional cyclists ride through mountains, cities, and countryside over several weeks. Riders compete for the overall title, while others win individual stages. The race tests endurance, teamwork, and skill.",
+    "same": true,
+    "french": 0.04,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is Bastille Day? Answer in about 60 words, in plain sentences.",
+    "a": "Bastille Day is France's national day, celebrated on July 14. It marks the storming of the Bastille prison in Paris in 1789, a key event in the French Revolution. The day is celebrated with parades, fireworks, and public festivities across France.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What did Louis Pasteur discover? Answer in about 60 words, in plain sentences.",
+    "a": "Louis Pasteur discovered that microorganisms cause fermentation and disease. He developed pasteurization to kill harmful microbes in milk and wine. He also created vaccines for anthrax and rabies, helping establish germ theory and modern medicine.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is champagne? Answer in about 60 words, in plain sentences.",
+    "a": "Champagne is a sparkling wine made in the Champagne region of France. It is produced using a special method in which a second fermentation happens inside the bottle, creating bubbles. It is typically made from grapes such as Chardonnay, Pinot Noir, and Pinot Meunier. Champagne is often served at celebrations and special occasions.",
+    "same": true,
+    "french": 0.06,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ],
+  "other_languages": [
+   {
+    "q": "¿Cómo funciona un motor de coche?",
+    "a": "Un motor de coche, en términos generales, convierte la energía de un combustible (o electricidad) en movimiento para hacer girar las ruedas. La forma más común es el **motor de combustión interna de cuatro tiempos**, que funciona así:\n\n1. **Admisión:** se abre la válvula de entrada y entra una mezcla de aire y combustible en el cilindro.\n2. **Compresión:** la válvula se cierra y el pistón sube, comprimiendo esa mezcla.\n3. **Combustión (o explosión):** la bujía genera una chispa, la mezcla se enciende y la expansión de los gases empuja el pistón hacia abajo, produciendo fuerza.\n4. **Escape:** el pistón sube de nuevo y expulsa los gases quemados por la válvula de escape.\n\nEl movimiento del pistón se transmite mediante una **biela** al **cigüeñal**, que lo convierte en movimiento de rotación. Ese giro pasa por la **transmisión** y llega a las ruedas.\n\nEn resumen: **combustión → movimiento del pistón → giro del cigüeñal → movimiento",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "¿Por qué el cielo es azul?",
+    "a": "El cielo se ve azul por un fenómeno llamado **dispersión de Rayleigh**.\n\nLa luz del Sol parece blanca, pero en realidad contiene todos los colores del arcoíris. Cuando esa luz atraviesa la atmósfera terrestre, choca con las moléculas de aire, que son mucho más pequeñas que la longitud de onda de la luz visible.\n\nEstas moléculas dispersan la luz en todas direcciones, pero no lo hacen por igual: **la luz azul y violeta se dispersa mucho más que la roja**, porque tiene una longitud de onda más corta. Por eso, cuando miras el cielo lejos del Sol, lo que llega a tus ojos es sobre todo luz azul dispersada.\n\nUn detalle curioso: el cielo no se ve violeta, aunque la luz violeta se dispersa aún más, porque:\n- el Sol emite menos luz violeta,\n- la atmósfera absorbe parte de ella,\n- y nuestros ojos son menos sensibles al violeta que al azul.\n\nAdemás, al atardecer el cielo se pone rojo o naranja porque la luz del Sol recorre una capa más gruesa de atmósfera y la mayor parte del azul se dispersa antes de llegar hasta",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "¿Qué es la inflación?",
+    "a": "La **inflación** es el aumento generalizado y sostenido de los precios de bienes y servicios en una economía durante un período de tiempo. Como consecuencia, el poder adquisitivo del dinero disminuye: con la misma cantidad de dinero se puede comprar menos que antes.\n\n**Ejemplo sencillo:** si un producto costaba 100 € el año pasado y ahora cuesta 110 €, la inflación de ese producto ha sido del 10 %.\n\n**Causas comunes:**\n- **Demanda elevada:** cuando la gente quiere comprar más de lo que la economía puede producir.\n- **Costos de producción más altos:** por ejemplo, si suben los precios de la energía o de las materias primas.\n- **Factores monetarios:** una cantidad excesiva de dinero en circulación en relación con la producción disponible.\n\n**Consecuencias:**\n- Pierde valor el ahorro si no se remunera por encima de la inflación.\n- Puede reducir el poder adquisitivo de los salarios si estos no suben al mismo ritmo.\n- Una inflación moderada suele ser normal en una economía en crecimiento; una inflación muy alta o muy baja puede generar problemas.\n\nLos bancos centrales,",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Come funziona un vaccino?",
+    "a": "Un vaccino è un modo per allenare il sistema immunitario a riconoscere e combattere un agente patogeno (come un virus o un batterio) senza dover prima affrontare la malattia vera e propria.\n\nEcco come funziona, in modo semplice:\n\n1. **Viene introdotta una parte del patogeno** (o una sua versione inattivata/indebolita, o le istruzioni per produrla, come nel caso dei vaccini a mRNA).\n2. **Il sistema immunitario la riconosce** come qualcosa di estraneo e produce anticorpi e cellule di memoria.\n3. **Se in futuro incontri il patogeno vero**, il corpo è già pronto a reagire rapidamente, prevenendo la malattia o rendendola molto più lieve.\n\nIn pratica, il vaccino non “cur” la malattia dopo che sei malato, ma **prepara il corpo a difendersi prima** che possa fare danni.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Perché il cielo è blu?",
+    "a": "Il cielo appare blu per un fenomeno chiamato **diffusione di Rayleigh**.\n\nQuando la luce del Sole attraversa l’atmosfera terrestre, interagisce con le molecole di gas, soprattutto azoto e ossigeno. Queste molecole sono molto più piccole della lunghezza d’onda della luce visibile e dispersono la luce in tutte le direzioni, ma in modo molto più efficace le lunghezze d’onda corte.\n\nLa luce blu ha una lunghezza d’onda più corta rispetto a quella rossa, quindi viene dispersa molto più intensamente. Per questo, guardando il cielo lontano dal Sole, vediamo soprattutto la luce blu diffusa.\n\nDue precisazioni utili:\n\n- **Non è semplicemente “riflessione” del mare o dell’oceano**: il cielo resta blu anche lontano dalle acque.\n- **Non è perché l’atmosfera sia “colorata”**: è il risultato della diffusione della luce solare.\n\nAl tramonto, invece, la luce attraversa uno strato d’atmosfera più spesso. Gran parte della componente blu viene dispersa via, mentre quella rossa e arancione, con lunghezza d’onda maggiore, riesce a raggiungere meglio i nostri occhi: per",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Che cos'è un buco nero?",
+    "a": "Un **buco nero** è una regione dello spazio in cui la gravità è così intensa che nulla, nemmeno la luce, può sfuggirle. Non è un “buco” nel senso comune, ma una zona dello spaziotempo fortemente curvata.\n\nSi forma spesso quando una stella molto massiccia, al termine della sua vita, collassa su sé stessa sotto il proprio peso. La materia viene compressa in una regione estremamente piccola e densa.\n\nLa sua struttura si descrive con due elementi principali:\n\n- **Orizzonte degli eventi**: il confine oltre il quale nulla può tornare all’esterno.\n- **Singolarità**: secondo la relatività generale, il punto in cui la materia è concentrata e le nostre teorie attuali non bastano più a descriverla.\n\nI buchi neri non “aspirano” tutto come un aspirapolvere: a distanza sufficiente, la loro gravità si comporta come quella di un oggetto con la stessa massa. Possono però essere rilevati indirettamente, per esempio osservando il movimento delle stelle vicine o i getti di materia emessi dal gas che cade su di essi.\n\nIn",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Wie funktioniert ein Automotor?",
+    "a": "Ein **Automotor** (genauer: ein Verbrennungsmotor) wandelt die chemische Energie des Kraftstoffs in Bewegung um. Dabei wird der Kraftstoff in einem geschlossenen Raum verbrannt – die entstehende Hitze und der Druck setzen Kolben in Bewegung, die über eine Kurbelwelle die Räder antreiben.\n\n## Der Ablauf in vier Schritten\n\nDie meisten Autos nutzen den **Viertaktmotor**. Ein Arbeitszyklus besteht aus:\n\n1. **Ansaugen:** Der Kolben bewegt sich nach unten, ein Luft-Kraftstoff-Gemisch (beim Diesel nur Luft) wird angesaugt.\n2. **Verdichten:** Der Kolben bewegt sich nach oben und presst das Gemisch zusammen.\n3. **Arbeiten (Zünden):** Eine Zündkerze entzündet das Gemisch (beim Diesel entzündet sich die Luft durch hohen Druck selbst). Die Explosion drückt den Kolben mit viel Kraft nach unten.\n4. **Ausstoßen:** Der Kolben bewegt sich wieder nach oben und drückt die Abgase durch das Auspuffsystem nach draußen.\n\nDiese Schritte wieder",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Warum ist der Himmel blau?",
+    "a": "Der Himmel ist blau, weil die Atmosphäre des Erde das Sonnenlicht streut. Das Licht der Sonne besteht aus allen Farben des Regenbogens. Wenn es auf die Luftmoleküle trifft, werden die kurzen, blauen Wellenlängen viel stärker gestreut als die langen, roten. Deshalb erreichen uns vor allem die blauen Anteile des Lichts aus allen Richtungen – und der Himmel erscheint uns blau.\n\nAm Horizont oder bei Sonnenuntergang kann der Himmel rot oder orange wirken, weil das Licht dann einen längeren Weg durch die Atmosphäre zurücklegt und das blaue Licht größtenteils schon gestreut wurde.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Was ist Inflation?",
+    "a": "**Inflation** ist ein allgemeiner Anstieg des Preisniveaus in einer Wirtschaft. Mit demselben Geld kannst du dadurch weniger kaufen – das Geld verliert also an Kaufkraft.\n\n**Ein einfaches Beispiel:**\n- Kostet ein Brot heute 2 €, in einem Jahr vielleicht 2,20 €.\n- Die Inflation beträgt dann etwa 10 % – du musst für dasselbe Brot 10 % mehr bezahlen.\n\n**Wichtige Punkte:**\n- **Nicht jedes Produkt wird gleich stark teurer.** Manche Preise steigen stärker, andere schwanken oder fallen.\n- **Moderate Inflation ist normal** und wird von vielen Zentralbanken, etwa der EZB, als Zeichen einer wachsenden Wirtschaft betrachtet. Die EZB strebt mittelfristig eine Inflationsrate von **2 %** an.\n- **Zu hohe Inflation** kann das Leben teuer machen, Ersparnisse entwerten und wirtschaftliche Unsicherheit erhöhen.\n- **Deflation** ist das Gegenteil: ein allgemeiner Preisrückgang, der ebenfalls Probleme verursachen kann.\n\n**Warum entsteht Inflation?** Typische Ursachen sind etwa höhere Kosten für Energie oder Rohstoffe, gestiegene Löhne, eine hohe",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Como funciona um motor de carro?",
+    "a": "Um motor de carro é, em essence, uma máquina que transforma energia em movimento. A maioria dos carros usa um **motor a combustão interna**, que queima combustível (gasolina, etanol ou diesel) dentro de cilindros para gerar força.\n\n### Como funciona, passo a passo\n\nNo motor a combustão mais comum — o **motor de 4 tempos**:\n\n1. **Admissão:** O pistão desce e abre uma válvula para entrar uma mistura de ar e combustível no cilindro.\n2. **Compressão:** O pistão sobe e comprime essa mistura.\n3. **Combustão (trabalho):** A vela de ignição (na gasolina/etanol) ou o calor do ar comprimido (no diesel) acende a mistura. A explosão empurra o pistão para baixo com força.\n4. **Escape:** O pistão sobe novamente e expulsa os gases queimados pelo escapamento.\n\nEsse movimento dos pistões gira um eixo chamado **virabrequim**, que transmite a força para as rodas, passando pela transmissão e outros componentes.\n\n### Outros tipos comuns\n\n- **Motor elétrico:** Usa eletr",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Por que o céu é azul?",
+    "a": "O céu é azul por causa da **dispersão da luz solar** na atmosfera.\n\nQuando a luz do Sol entra na atmosfera da Terra, ela interage com as moléculas de gás, principalmente o oxigênio e o nitrogênio. A luz branca do Sol é composta por todas as cores do arco-íris, cada uma com um comprimento de onda diferente.\n\nA luz azul tem um comprimento de onda mais curto, então ela é **dispersada (espalhada) muito mais** pelas moléculas da atmosfera do que a luz vermelha, que tem comprimento de onda maior. Esse fenômeno é chamado de **dispersão de Rayleigh**.\n\nComo a luz azul é espalhada em todas as direções, ela chega aos nossos olhos vinda de todo o céu, fazendo com que o céu pareça azul.\n\nCuriosidade: no pôr do sol, a luz percorre um caminho maior pela atmosfera. Nesse trajeto, a luz azul é dispersada tanto que quase não chega até nós, e sobram os tons vermelhos e alaranjados — por isso o céu fica avermelhado.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "O que é um buraco negro?",
+    "a": "Um **buraco negro** é uma região do espaço onde a gravidade é tão intensa que nada — nem mesmo a luz — consegue escapar dela. Isso acontece porque toda a massa de um objeto foi comprimida em um volume muito pequeno, criando uma concentração extrema de massa.\n\n### Como ele se forma?\nBuracos negros geralmente se formam quando estrelas muito massivas, com pelo menos 20 vezes a massa do Sol, entram em colapso no final de suas vidas. Quando o combustível nuclear se esgota, a estrela não consegue mais suportar seu próprio peso e colapsa sobre si mesma, formando um buraco negro.\n\n### Partes principais\n- **Horizonte de eventos**: a \"fronteira\" do buraco negro. Tudo o que cruza essa linha é puxado para dentro e não pode mais sair.\n- **Singularidade**: o centro do buraco negro, onde a massa está concentrada em um ponto de densidade infinita (segundo a teoria atual).\n\n### Tipos\n- **Buracos negros estelares**: formados pelo colapso de estrelas massivas.\n- **Buracos negros supermassivos**: encontrados no centro de galáx",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   }
+  ],
+  "in_french": [
+   {
+    "q": "Comment fonctionne un moteur de voiture ?",
+    "a": "Un moteur de voiture transforme l’énergie d’un carburant en mouvement. Le principe le plus courant est le **moteur à combustion interne**, qui fonctionne en quatre temps :\n\n1. **Admission** : le piston descend et aspire un mélange d’air et de carburant dans le cylindre.\n2. **Compression** : le piston remonte et comprime ce mélange.\n3. **Combustion** : une bougie d’allumage (moteur essence) ou l’injection de carburant (moteur diesel) provoque l’explosion, qui pousse le piston vers le bas.\n4. **Échappement** : le piston remonte et expulse les gaz brûlés par le pot d’échappement.\n\nLe mouvement des pistons fait tourner un **vilebrequin**, puis une **transmission** qui entraîne les roues.\n\nIl existe aussi des moteurs **électriques**, qui utilisent un moteur et une batterie pour produire directement un mouvement, sans combustion.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi le ciel est-il bleu ?",
+    "a": "Le ciel est bleu à cause de la **diffusion de la lumière** par l’atmosphère terrestre.\n\nLa lumière du Soleil contient toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’atmosphère, elle rencontre les minuscules molécules d’azote et d’oxygène. Ces particules diffusent beaucoup plus les **longueurs d’onde courtes**, comme le bleu et le violet, que les longueurs d’onde longues, comme le rouge.\n\nLe bleu est donc dispersé dans toutes les directions et arrive jusqu’à nos yeux depuis tout le ciel. Le violet est lui aussi diffusé, mais il est moins visible car le Soleil en émet moins, une partie est absorbée dans l’atmosphère et nos yeux y sont moins sensibles.\n\nAu coucher du soleil, la lumière traverse une couche d’atmosphère plus épaisse : le bleu est diffusé loin, et il reste surtout les teintes orange et rouges.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fabrique-t-on le verre ?",
+    "a": "Le verre est fabriqué à partir de **sable (silice)**, de **soude** et de **calcaire**, chauffés à très haute température (environ 1 700 °C) dans un four. Ce mélange fond et forme une masse liquide que l’on peut ensuite mouler, souffler ou étirer pour obtenir des objets ou des plaques de verre.\n\nEn résumé :\n1. On mélange les matières premières.\n2. On les chauffe jusqu’à fusion.\n3. On façonne le verre liquide.\n4. On le refroidit lentement pour éviter qu’il se fissure.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Qu'est-ce qu'un trou noir ?",
+    "a": "Un **trou noir** est une région de l'espace où la gravité est si intense que rien, pas même la lumière, ne peut s'en échapper. Ce n'est pas un « trou » au sens littéral, mais un objet extrêmement compact, formé lorsque beaucoup de matière est concentrée dans un volume très petit.\n\n### Comment se forme-t-il ?\nLe cas le plus courant est l'effondrement d'une étoile massive en fin de vie : son cœur s'effondre sous sa propre gravité et peut former un trou noir. Il existe aussi des trous noirs supermassifs, millions ou milliards de fois plus massifs que le Soleil, au centre de nombreuses galaxies.\n\n### Comment le détecte-t-on ?\nOn ne voit pas directement un trou noir, mais on observe ses effets :\n- les étoiles ou le gaz qui tournent autour à grande vitesse ;\n- les rayons X émis par la matière chauffée avant de tomber dedans ;\n- les ondes gravitationnelles produites lors de fusions de trous noirs.\n\n### Que se passe-t-il à l'intérieur ?\nLa frontière, appelée **horizon des événements**, marque la limite au-delà de laquelle on",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Comment fonctionnent les vaccins ?",
+    "a": "Les vaccins apprennent à votre système immunitaire à reconnaître et à combattre un agent pathogène (virus, bactérie, etc.) sans avoir à traverser la maladie elle-même.\n\nVoici les grandes étapes :\n\n1. **Présentation de l’antigène** : le vaccin contient un morceau inoffensif de l’agent pathogène (protéine, fragment, version affaiblie ou inactivée, ou instructions pour fabriquer cette protéine, comme dans les vaccins à ARN messager).\n2. **Réaction immunitaire** : les cellules immunitaires détectent cet antigène et activent une réponse, notamment la production d’anticorps et l’activation de lymphocytes T.\n3. **Mémoire immunitaire** : certaines cellules restent en mémoire. Si vous rencontrez ensuite le vrai pathogène, votre corps réagit plus vite et plus efficacement, ce qui réduit le risque de maladie grave.\n\nLes vaccins ne rendent pas le système immunitaire « plus fort » de façon générale : ils lui apprennent une cible précise. Ils peuvent provoquer des effets secondaires temporaires (fièvre, fatigue, douleur au point d’in",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Qu'est-ce que l'inflation ?",
+    "a": "L’inflation est la **hausse générale et durable des prix** des biens et services dans une économie. Concrètement, avec la même somme d’argent, on achète moins de choses qu’avant.\n\nPar exemple, si l’inflation est de 5 % sur un an, un panier de produits qui coûtait 100 € coûtera environ 105 € un an plus tard.\n\n### Causes possibles\n- **Demande trop forte** par rapport à l’offre : les prix montent.\n- **Coûts de production plus élevés** : matières premières, énergie, salaires, transport, etc.\n- **Facteurs monétaires** : une masse d’argent trop importante peut aussi alimenter les hausses de prix.\n\n### Conséquences\n- Le **pouvoir d’achat** diminue si les revenus n’augmentent pas au même rythme.\n- Les épargnes perdent de la valeur en termes réels.\n- Les banques centrales peuvent relever les taux d’intérêt pour la freiner.\n\nÀ l’inverse, une **baisse générale des prix** est appelée déflation.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+    "a": "Les feuilles changent de couleur en automne principalement à cause de la diminution de la lumière du jour et des températures plus fraîches. Voici les raisons principales :\n\n1. **Arrêt de la production de chlorophylle** : Pendant l'été, les feuilles sont vertes grâce à la chlorophylle, un pigment essentiel à la photosynthèse. En automne, les arbres réduisent leur activité et cessent de produire de la chlorophylle, qui se dégrade.\n\n2. **Révélation d'autres pigments** : Une fois la chlorophylle disparue, d'autres pigments présents dans la feuille deviennent visibles :\n   - **Caroténoïdes** (jaune et orange) : présents toute l'année mais masqués par la chlorophylle.\n   - **Anthocyanes** (rouge et pourpre) : produits en automne à partir des sucres piégés dans la feuille, souvent sous l'effet du soleil et de nuits froides.\n\n3. **Formation d'une couche d'abscission** : L'arbre forme une couche de cellules à la base du",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Comment les avions restent-ils en l'air ?",
+    "a": "Les avions restent en l'air grâce à quatre forces principales qui s'équilibrent :\n\n1. **La portance** (vers le haut) : Les ailes sont profilées de manière à ce que l'air circule plus vite au-dessus qu'en dessous. Selon le principe de Bernoulli, cette différence de vitesse crée une différence de pression qui soulève l'avion. C'est la force qui combat le poids.\n\n2. **La poussée** (vers l'avant) : Les moteurs (hélices ou réacteurs) propulsent l'avion vers l'avant, ce qui permet à l'air de passer sur les ailes et de générer la portance.\n\n3. **Le poids** (vers le bas) : La gravité attire l'avion vers le sol.\n\n4. **La traînée** (vers l'arrière) : La résistance de l'air freine l'avion.\n\n**En résumé** : quand la portance est supérieure ou égale au poids, et que la poussée compense la traînée, l'avion vole de manière stable. C'est un équilibre subtil entre ces forces !",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment se forment les marées ?",
+    "a": "Les marées sont principalement causées par la **gravité de la Lune** (et, dans une moindre mesure, du Soleil) sur les océans de la Terre.\n\nVoici comment cela fonctionne :\n\n1. **Force gravitationnelle** : La Lune attire l'eau des océans. Du côté de la Terre le plus proche de la Lune, cette attraction est plus forte, ce qui crée un **renflement d'eau** (marée haute).\n\n2. **Effet centrifuge** : Du côté opposé de la Terre, l'eau est \"laissée derrière\" à cause du mouvement de rotation de la Terre autour du centre de masse Terre-Lune, formant un **second renflement** (autre marée haute).\n\n3. **Rotation de la Terre** : Comme la Terre tourne sur elle-même, un point donné passe successivement dans ces deux renflements, d'où généralement **deux marées hautes et deux marées basses par jour**.\n\nLe **Soleil** joue aussi un rôle : quand la Lune, la Terre et le Soleil sont alignés (pleine lune ou nouvelle lune), leurs effets",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Qu'est-ce que l'ADN ?",
+    "a": "L’**ADN** (acide désoxyribonucléique) est la molécule qui contient l’information génétique de la plupart des êtres vivants. On peut le voir comme un immense manuel d’instructions : il indique notamment comment fabriquer les protéines et comment se développer.\n\nQuelques points essentiels :\n\n- **Structure** : il forme généralement une double hélice, comme une échelle torsadée.\n- **Support** : il est composé de nucléotides, chacun comprenant un sucre, un phosphate et une base azotée — adénine (A), thymine (T), cytosine (C) ou guanine (G).\n- **Localisation** : chez les cellules eucaryotes, il se trouve surtout dans le noyau ; chez les bactéries, il est dans le cytoplasme. Il est aussi présent dans les mitochondries.\n- **Fonction** : les gènes sont des segments d’ADN qui codent des informations utiles au fonctionnement de l’organisme. L’ADN est transmis, en grande partie, lors de la reproduction.\n- **Empreinte génétique** : les variations de certaines séquences permettent d",
+    "same": true,
+    "french": 0.99,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Comment préparer un entretien d'embauche ?",
+    "a": "Préparer un entretien d’embauche, c’est surtout montrer que vous comprenez le poste, que vous avez les compétences nécessaires et que vous seriez une bonne personne à avoir dans l’équipe. Voici une méthode simple et efficace.\n\n## 1. Avant l’entretien : se préparer\n\n### Étudiez l’offre et l’entreprise\nRelisez attentivement l’annonce et relevez :\n- les missions principales ;\n- les compétences demandées ;\n- les outils ou technologies cités ;\n- les valeurs et le contexte de l’entreprise.\n\nConsultez ensuite son site, ses actualités et, si possible, le profil LinkedIn de la personne qui vous recevra. L’objectif n’est pas de réciter des informations, mais de pouvoir expliquer **pourquoi ce poste et pourquoi cette entreprise**.\n\n### Préparez vos arguments\nPour chaque compétence importante de l’offre, préparez un exemple concret issu de votre expérience. Utilisez la structure suivante :\n\n**Situation → action → résultat**\n\nPar exemple :\n> « Sur un projet précédent, j’ai constaté que les délais étaient trop longs. J’ai proposé une organisation différente et automatisé certaines tâches. Le délai de livraison",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     false,
+     false
+    ]
+   },
+   {
+    "q": "Pourquoi bâille-t-on ?",
+    "a": "On bâille surtout parce que le cerveau a besoin de se « réveiller » et de réguler son état d’éveil. Plusieurs hypothèses coexistent :\n\n- **Régulation de la température du cerveau** : l’inspiration profonde et l’étirement des muscles du visage favoriseraient un refroidissement du sang qui arrive au cerveau.\n- **Oxygénation et vigilance** : bâiller augmente l’apport en oxygène et stimule l’activité, notamment quand on est fatigué, ennuyé ou juste avant de dormir.\n- **Communication sociale** : le bâillement est contagieux, ce qui pourrait avoir un rôle dans la synchronisation des groupes et l’empathie.\n\nIl n’existe pas une explication unique et définitive : la fatigue, l’ennui et la contagion sociale jouent probablement un rôle, mais la fonction exacte du bâillement reste débattue.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fonctionne le GPS ?",
+    "a": "Le GPS (Global Positioning System) est un système de navigation par satellite qui permet de déterminer votre position géographique avec une grande précision. Voici comment il fonctionne :\n\n## Le principe de base\n\nLe GPS repose sur un réseau d'environ **30 satellites** qui orbitent autour de la Terre à une altitude d'environ 20 000 km. Ces satellites émettent en permanence des signaux radio contenant :\n- Leur position exacte\n- L'heure précise à laquelle le signal a été envoyé\n\n## Le calcul de position\n\nVotre récepteur GPS (dans votre téléphone, voiture, etc.) fonctionne ainsi :\n\n1. **Il capte les signaux** de plusieurs satellites (au moins 4 sont nécessaires)\n2. **Il mesure le temps de trajet** de chaque signal\n3. **Il calcule la distance** avec chaque satellite (distance = vitesse de la lumière × temps de trajet)\n4. **Il triangule** : en croisant ces distances, il détermine votre position exacte sur Terre\n\n## Pourquoi 4 satellites minimum ?\n\n- **3 satellites** permettent de déterminer une position en 2D (latitude et longitude)\n- **Le 4ème satellite** est nécessaire",
+    "same": true,
+    "french": 0.98,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Qu'est-ce que la photosynthèse ?",
+    "a": "La **photosynthèse** est le processus par lequel les plantes vertes, certaines algues et des bactéries transforment l’énergie de la lumière en énergie chimique. Elle permet de produire du glucose (un sucre) à partir de dioxyde de carbone (CO₂) et d’eau (H₂O), en libérant de l’oxygène (O₂).\n\nL’équation simplifiée est :\n\n**6 CO₂ + 6 H₂O + énergie lumineuse → C₆H₁₂O₆ + 6 O₂**\n\nCe processus se déroule principalement dans les **chloroplastes**, grâce à la **chlorophylle**, le pigment vert qui capte la lumière, surtout celle du Soleil.\n\nLa photosynthèse est essentielle pour la vie sur Terre, car elle :\n- produit l’oxygène que nous respirons ;\n- constitue la base de nombreuses chaînes alimentaires ;\n- permet de stocker de l’énergie solaire sous forme de matière organique.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi la mer est-elle salée ?",
+    "a": "La mer est salée pour une raison simple : **le sel vient des roches et des sols des continents**.\n\nVoici comment ça fonctionne :\n\n1. **L'eau de pluie est légèrement acide** : elle dissout de petites quantités de minéraux (dont le sodium et le chlorure) présents dans les roches.\n2. **Les rivières transportent ce sel** vers les océans.\n3. **L'eau s'évapore, mais pas le sel** : quand le soleil évapore l'eau de mer, le sel reste dans l'océan. Au fil des millions d'années, la concentration en sel a augmenté.\n\nC'est un peu comme si vous laissiez une casserole d'eau salée sur le feu : l'eau s'évapore, mais le sel reste au fond.\n\n**Petite nuance** : l'eau de mer n'est pas salée à cause d'un seul sel, mais d'un mélange de minéraux, dont le chlorure de sodium (le sel de table classique) représente environ 85 % du sel dissous.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fait-on du pain ?",
+    "a": "Pour faire du pain, il faut mélanger de la farine, de l'eau, de la levure et du sel, puis laisser la pâte lever avant de la cuire au four.\n\nVoici une recette simple pour un pain de base :\n\n**Ingrédients :**\n- 500 g de farine de blé\n- 300 ml d'eau tiède\n- 7 g de levure boulangère sèche (ou 20 g de levure fraîche)\n- 10 g de sel\n- 1 cuillère à soupe d'huile d'olive (facultatif)\n\n**Étapes :**\n\n1. **Mélanger** : Dans un grand saladier, mélangez la farine et le sel. Ajoutez la levure et l'eau tiède, puis pétrissez jusqu'à obtenir une pâte homogène.\n\n2. **Pétrir** : Pétrissez la pâte pendant environ 10 minutes sur un plan de travail fariné, jusqu'à ce qu'elle devienne lisse et élastique.\n\n3. **Lever** : Placez la pâte dans un saladier légèrement huilé, couvrez-la d'un torchon et laissez-la lever",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "À quoi sert le sommeil ?",
+    "a": "Le sommeil est essentiel à notre santé physique et mentale. Il permet notamment :\n\n- **La récupération de l’organisme** : le corps répare les tissus, régénère les cellules et restaure ses réserves d’énergie.\n- **Le fonctionnement du cerveau** : il consolide la mémoire, facilite l’apprentissage et aide à réguler les émotions.\n- **Le renforcement du système immunitaire** : un sommeil suffisant aide l’organisme à mieux se défendre contre les infections.\n- **La régulation hormonale et métabolique** : il contribue à l’équilibre de l’appétit, du poids et de la glycémie.\n\nUn manque de sommeil prolongé peut entraîner fatigue, difficultés de concentration, irritabilité et augmenter le risque de certaines maladies.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment naissent les étoiles ?",
+    "a": "Les étoiles naissent dans des **nébuleuses**, de vastes nuages de gaz (surtout de l’hydrogène) et de poussière présents dans l’espace.\n\nLe processus se déroule en plusieurs étapes :\n\n1. **Effondrement du nuage** : sous l’effet de sa propre gravité, une partie du nuage se contracte. Une onde de choc — par exemple celle d’une supernova — peut déclencher ou accélérer ce phénomène.\n2. **Formation d’un cœur chaud** : au centre, la matière s’accumule et se réchauffe. Cet objet s’appelle une **protoétoile**.\n3. **Début de la fusion nucléaire** : lorsque le cœur atteint environ 10 millions de degrés, l’hydrogène commence à fusionner en hélium. L’étoile s’allume alors et entre dans sa phase stable, appelée **séquence principale**.\n4. **Évolution** : l’étoile brille ensuite pendant des millions ou des milliards d’années, selon sa masse.\n\nEn résumé : **une étoile naît lorsque la gravité comprime suffisamment un nuage de gaz pour décl",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Qu'est-ce qu'un tremblement de terre ?",
+    "a": "Un **tremblement de terre** (ou séisme) est une secousse du sol provoquée par une libération brutale d’énergie dans la croûte terrestre. Cette énergie s’accumule lorsque des plaques tectoniques, qui forment la surface de la Terre, se frottent, se compriment ou glissent les unes par rapport aux autres le long de failles.\n\nLes ondes générées se propagent alors dans le sol et peuvent causer :\n- des vibrations et des dommages aux bâtiments ;\n- des glissements de terrain ;\n- parfois des tsunamis si le séisme se produit sous l’océan.\n\nLes tremblements de terre sont mesurés par leur **magnitude**, souvent avec l’échelle de Richter ou, plus couramment aujourd’hui, l’échelle de magnitude de moment. Leur intensité ressentie dépend aussi de la distance, de la profondeur et des conditions du sol.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fonctionne un réfrigérateur ?",
+    "a": "Un réfrigérateur fonctionne grâce à un **cycle frigorifique** qui transfère la chaleur de l’intérieur vers l’extérieur, ce qui refroidit l’air et les aliments.\n\n### 1. Le principe de base\nLe réfrigérateur utilise un **fluide frigorigène** (ou réfrigérant) qui circule dans un circuit fermé. Ce fluide change d’état (liquide ↔ gaz) en absorbant ou en libérant de la chaleur.\n\n### 2. Les étapes du cycle\n1. **Évaporateur (à l’intérieur)**  \n   Le fluide frigorigène, sous forme de liquide froid, s’évapore en absorbant la chaleur de l’intérieur du frigo. Cela refroidit l’air.\n\n2. **Compresseur**  \n   Le gaz froid est aspiré par le compresseur, qui le comprime. Cette compression augmente sa pression et sa température.\n\n3. **Condenseur (à l’arrière du frigo)**  \n   Le gaz chaud est refroidi par l’air ambiant. Il se condense en liquide et libère la chaleur à l’extérieur.\n\n4. **Détendeur",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     false
+    ]
+   }
+  ],
+  "asked_for_french": [
+   {
+    "q": "Why do we yawn? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "On ne connaît pas encore la cause exacte du bâillement. Il pourrait aider à réguler la température du cerveau ou à rester éveillé. Il est aussi contagieux, probablement par empathie.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is DNA? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "L’ADN, ou acide désoxyribonucléique, est une molécule qui contient l’information génétique des êtres vivants. Il se trouve surtout dans le noyau des cellules et forme une double hélice. Il détermine de nombreux caractères, comme la couleur des yeux, et transmet les informations d’une génération à l’autre.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does GPS find your position? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Le GPS mesure le temps que mettent les signaux des satellites à vous parvenir. Avec ces durées, il calcule votre distance par rapport à plusieurs satellites. En croisant ces distances, il détermine votre position exacte.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the Renaissance? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "La Renaissance était une période de renouveau culturel en Europe, du XIVe au XVIIe siècle. Elle a marqué un retour à l'étude de l'Antiquité grecque et romaine. Les arts, la science et la philosophie ont connu un grand essor. Des artistes comme Léonard de Vinci et Michel-Ange ont marqué cette époque.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I learn to swim as an adult? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Pour apprendre à nager à l’âge adulte, commencez dans une piscine peu profonde avec un moniteur. Apprenez d’abord à flotter, à souffler dans l’eau et à vous déplacer. Pratiquez régulièrement, sans vous précipiter. La sécurité passe avant tout.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why does iron rust? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Le fer rouille parce qu’il réagit avec l’oxygène et l’humidité de l’air. Cette réaction chimique forme de l’oxyde de fer, appelé rouille. L’eau accélère le processus, surtout si le fer contient du sel. La rouille fragilise progressivement le métal.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What does the liver do? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Le foie filtre le sang, élimine les toxines et fabrique la bile pour digérer les graisses. Il stocke aussi des nutriments, comme le glucose et certaines vitamines, puis aide à produire des protéines importantes pour la coagulation du sang.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How are mountains formed? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Les montagnes se forment par des mouvements de la croûte terrestre. Quand deux plaques tectoniques se rapprochent, elles se frottent et se soulèvent, créant des reliefs. Les volcans peuvent aussi former des montagnes par l'accumulation de lave et de cendres. L'érosion, due au vent, à l'eau et au gel, sculpte ensuite ces reliefs au fil du temps.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a democracy? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "La démocratie est un régime où le pouvoir appartient au peuple. Les citoyens élisent leurs représentants et peuvent voter sur des décisions importantes. Tous les citoyens ont des droits égaux et peuvent s’exprimer librement. La loi s’applique à tous, et les dirigeants doivent rendre des comptes.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I make good coffee? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Utilisez des grains frais et moulus juste avant l’infusion. Choisissez une eau filtrée, chauffée entre 90 et 96 °C. Respectez un ratio d’environ 60 grammes de café pour un litre d’eau. Infusez pendant quatre minutes, puis servez immédiatement. Ajustez la mouture et le temps selon votre goût.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is biodiversity important? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "La biodiversité est essentielle car elle assure la nourriture, l’eau propre et l’air respirable. Elle soutient les cultures, les pollinisateurs et les sols fertiles. Elle aide aussi à réguler le climat et à prévenir les maladies. Protéger la diversité des espèces, c’est protéger notre santé, notre économie et notre avenir.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a camera take a picture? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Une caméra capte la lumière à travers son objectif. Celle-ci traverse une lentille et frappe un capteur, qui transforme la lumière en signaux électriques. Ces signaux sont ensuite convertis en données numériques, puis enregistrés comme une image. Enfin, l’image peut être affichée ou imprimée.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a recession? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Une récession est une période où l’économie ralentit fortement. Les entreprises vendent moins, investissent moins et licencient parfois. Les gens ont moins de revenus et dépensent moins. Cela peut durer plusieurs mois et toucher de nombreux secteurs.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do birds migrate? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Les oiseaux migrent en suivant des itinéraires précis, souvent d’une année à l’autre. Ils utilisent le soleil, les étoiles, le champ magnétique terrestre et les repères visuels pour s’orienter. Beaucoup voyagent en groupe, parfois en V, pour économiser leur énergie. Avant le départ, ils mangent davantage pour accumuler des réserves de graisse.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is electricity? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "L’électricité est une forme d’énergie produite par le mouvement des particules chargées, comme les électrons. Elle circule dans des fils conducteurs et permet de faire fonctionner les appareils électriques. On l’utilise pour éclairer, chauffer, refroidir et alimenter de nombreux objets du quotidien.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I write a cover letter? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Commencez par vous présenter et mentionnez le poste visé. Expliquez pourquoi vous êtes intéressé par l’entreprise. Soulignez vos compétences et expériences pertinentes. Montrez comment vous pouvez contribuer à l’équipe. Terminez par une formule de politesse et votre signature.",
+    "same": true,
+    "french": 1.0,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ "gated": {
+  "english": [
+   {
+    "q": "How does a car engine work? Answer in about 60 words, in plain sentences.",
+    "a": "A car engine burns fuel inside small chambers called cylinders. A spark ignites the fuel and air mixture, creating an explosion that pushes pistons down. These pistons turn the crankshaft, which sends power to the wheels. Valves let air and fuel in and exhaust out. The cycle repeats thousands of times each minute, keeping the car moving.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Explain how a volcano erupts. Answer in about 60 words, in plain sentences.",
+    "a": "Deep underground, rock melts into magma. Gas bubbles build up pressure inside it. When the pressure gets too strong, magma pushes up through cracks in the Earth's crust. It erupts from a volcano as lava, ash, and gases.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What causes inflation? Answer in about 60 words, in plain sentences.",
+    "a": "Inflation happens when prices rise across the economy. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Higher wages, expensive energy, supply shortages, and more money in circulation can all push prices up. Central banks try to control inflation by raising interest rates, which makes borrowing costlier and slows spending.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How should I prepare for a job interview? Answer in about 60 words, in plain sentences.",
+    "a": "Research the company and role. Practice common interview questions and prepare specific examples of your skills and achievements. Dress appropriately, arrive early, and bring copies of your resume. Listen carefully, answer clearly, and ask thoughtful questions. Be honest, confident, and yourself.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a black hole? Answer in about 60 words, in plain sentences.",
+    "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because no light comes out, a black hole cannot be seen directly. Scientists detect them by watching how they affect nearby stars and gas.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do vaccines work? Answer in about 60 words, in plain sentences.",
+    "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your body then creates antibodies and memory cells. Later, if the real germ appears, your immune system responds quickly and strongly, helping prevent illness or reduce its severity.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is the sky blue? Answer in about 60 words, in plain sentences.",
+    "a": "The sky looks blue because sunlight contains all colors, and air molecules scatter shorter wavelengths, like blue and violet, more strongly than longer ones like red. Our eyes are more sensitive to blue than violet, so the scattered light appears blue across the sky.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How is glass made? Answer in about 60 words, in plain sentences.",
+    "a": "Glass is made by melting sand, soda ash, and limestone at very high temperatures. The melted mixture is then shaped into bottles, windows, or other forms. It is cooled slowly so it becomes strong and clear.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the Cold War? Answer in about 60 words, in plain sentences.",
+    "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. It ended around 1991 with the collapse of the Soviet Union.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is compound interest? Answer in about 60 words, in plain sentences.",
+    "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already accumulated. Unlike simple interest, which is calculated only on the initial amount, compound interest grows faster over time because each period's interest is added to the balance. This makes it especially powerful for long-term savings and investments.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do airplanes stay in the air? Answer in about 60 words, in plain sentences.",
+    "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. Engines provide thrust to move the plane forward, which keeps air flowing over the wings. When lift is greater than the plane's weight, the airplane rises or stays level.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     false,
+     true
+    ]
+   },
+   {
+    "q": "What does the heart do? Answer in about 60 words, in plain sentences.",
+    "a": "The heart is a muscle that pumps blood around your body. It sends oxygen and nutrients to your organs and muscles, and carries away waste products. It beats about 100,000 times a day, working without you having to think about it.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I back up my computer? Answer in about 60 words, in plain sentences.",
+    "a": "Back up your important files by copying them to an external hard drive or USB stick. You can also use cloud storage services like Google Drive, OneDrive, or Dropbox. Set a regular schedule, such as weekly, to keep your backups current. Test your backups occasionally to make sure your files open correctly. Keep at least one backup in a separate location for safety.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why do leaves change colour in autumn? Answer in about 60 words, in plain sentences.",
+    "a": "In autumn, days get shorter and temperatures drop. Trees stop making chlorophyll, the green pigment that helps them use sunlight. As the green fades, other colours already in the leaves become visible. Yellow and orange come from carotenoids, while reds and purples are made fresh from sugars trapped in the leaves. Eventually, the leaves dry out and fall.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What makes bread rise? Answer in about 60 words, in plain sentences.",
+    "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas forms bubbles that get trapped in the dough's stretchy gluten network. As the bubbles expand, the dough puffs up. Heat from baking makes the gas expand further, then the structure sets, keeping the bread light and airy.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Explain what an API is. Answer in about 60 words, in plain sentences.",
+    "a": "An API, or application programming interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the kitchen prepares it without you needing to enter. Similarly, an API lets applications request data or services from each other, making it easier for different systems to work together.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do earthquakes happen? Answer in about 60 words, in plain sentences.",
+    "a": "Earthquakes happen when rocks deep underground suddenly slip along a fault. Stress builds up as tectonic plates push against each other, and the rocks bend until they can no longer hold. When they break and move, energy travels through the ground as shaking. The size of the quake depends on how much the rocks move and how much energy is released.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What does a lawyer do? Answer in about 60 words, in plain sentences.",
+    "a": "A lawyer advises people and organizations about their legal rights. They research laws, prepare documents, and represent clients in court or negotiations. Lawyers help with contracts, disputes, crimes, and other legal problems. Their goal is to protect their clients' interests and guide them through legal processes.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I improve my handwriting? Answer in about 60 words, in plain sentences.",
+    "a": "Practice slowly and consistently for a few minutes each day. Focus on forming each letter clearly before increasing your speed. Use lined paper to keep your writing straight and evenly spaced. Try copying short passages from books or notes you already have. Relax your grip and avoid pressing too hard on the pen. Review your work regularly and notice which letters need improvement.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is the ocean salty? Answer in about 60 words, in plain sentences.",
+    "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Over millions of years, these minerals have built up. Water evaporates from the ocean, but the salts stay behind, making the water saltier.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a microwave oven heat food? Answer in about 60 words, in plain sentences.",
+    "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron. The microwaves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then cooks the food from the inside out. Microwaves do not make food radioactive, and the oven stops producing them as soon as the door is opened.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is photosynthesis? Answer in about 60 words, in plain sentences.",
+    "a": "Photosynthesis is the process plants use to make food. They take in sunlight, water, and carbon dioxide, then use the light energy to turn these into sugar and oxygen. The sugar gives the plant energy to grow, while oxygen is released into the air. This process happens mainly in the leaves, inside tiny structures called chloroplasts.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Isaac Newton? Answer in about 60 words, in plain sentences.",
+    "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his theory of gravity. He also developed calculus and studied light, showing that white light contains many colors. His work helped shape modern physics and science.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I change a flat tyre? Answer in about 60 words, in plain sentences.",
+    "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get the spare tyre, jack and wheel brace. Loosen the wheel nuts slightly. Place the jack under the car near the wheel and raise it. Remove the nuts and take off the flat tyre. Fit the spare and tighten the nuts by hand. Lower the car, then tighten the nuts firmly. Check the spare tyre pressure when you can.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do tides work? Answer in about 60 words, in plain sentences.",
+    "a": "The Moon’s gravity pulls on Earth’s oceans, creating bulges of water on the side facing the Moon and the opposite side. As Earth rotates, coastal areas pass through these bulges, producing high and low tides. The Sun also contributes, especially during new and full moons, when its pull combines with the Moon’s to create stronger spring tides.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the greenhouse effect? Answer in about 60 words, in plain sentences.",
+    "a": "The greenhouse effect is a natural process that warms Earth. Gases in the atmosphere, such as carbon dioxide and methane, trap some of the heat from the sun. Without this effect, Earth would be too cold for life. However, human activities add extra greenhouse gases, trapping too much heat and causing global warming.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a solar panel make electricity? Answer in about 60 words, in plain sentences.",
+    "a": "Sunlight hits the solar panel and gives energy to tiny particles inside it. This energy frees electrons, which are small parts of atoms. The panel’s design pushes these electrons to flow in one direction, creating an electric current. Wires carry that current out of the panel, and it can then power lights, charge batteries, or run other devices.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why do cats purr? Answer in about 60 words, in plain sentences.",
+    "a": "Cats purr for several reasons. They often purr when they are happy, relaxed, or being petted. Mother cats purr while nursing to comfort their kittens. Cats may also purr when they are sick, injured, or stressed, possibly to soothe themselves. Purring can help heal bones and tissues, though scientists are still studying exactly how it works.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the stock market? Answer in about 60 words, in plain sentences.",
+    "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a business. When a company does well, its shares may become more valuable. When it struggles, they may lose value. The stock market helps companies raise money and lets investors try to grow their savings. Prices change often based on supply, demand, and news.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do antibiotics work? Answer in about 60 words, in plain sentences.",
+    "a": "Antibiotics kill bacteria or stop them from growing. They attack parts bacteria need to survive, such as cell walls or ways of making proteins. Different antibiotics target different bacteria. They do not work against viruses, so they are useless for colds and flu. Taking them as prescribed helps prevent resistance.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a mortgage? Answer in about 60 words, in plain sentences.",
+    "a": "A mortgage is a loan used to buy a home or other property. You borrow money from a bank or lender and agree to pay it back over many years, usually with interest. The property itself serves as security for the loan. If you fail to make the payments, the lender may take ownership of the home through a process called foreclosure.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How is paper made? Answer in about 60 words, in plain sentences.",
+    "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned and spread onto a moving mesh screen. Water drains away, leaving a thin layer of fibers. The layer is pressed and dried with heated rollers. Finally, it is smoothed, cut into sheets, and prepared for use.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ],
+  "about_france": [
+   {
+    "q": "When was the Eiffel Tower built, and why? Answer in about 60 words, in plain sentences.",
+    "a": "The Eiffel Tower was built between 1887 and 1889 in Paris, France. It was constructed as the entrance arch for the 1889 World's Fair, which celebrated the 100th anniversary of the French Revolution. Gustave Eiffel's company designed it to showcase French engineering and industrial skill. It was initially criticized by many Parisians but later became a beloved symbol of the city.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the French Revolution about? Answer in about 60 words, in plain sentences.",
+    "a": "The French Revolution was a major uprising in France from 1789 to 1799. It began because many people were angry about unfair taxes, poverty, and the king's absolute power. Ordinary citizens, especially the poor, wanted a fairer society. They overthrew the monarchy, ended noble privileges, and created new ideas about liberty, equality, and democracy. The revolution also led to violence and war.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is Paris known for? Answer in about 60 words, in plain sentences.",
+    "a": "Paris is known for the Eiffel Tower, the Louvre Museum, and Notre-Dame Cathedral. It is famous for fashion, art, food, and romantic cafés. The city has beautiful boulevards, parks, and historic landmarks. Many visitors enjoy its cuisine, including croissants and fine dining.",
+    "same": true,
+    "french": 0.07,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Napoleon Bonaparte? Answer in about 60 words, in plain sentences.",
+    "a": "Napoleon Bonaparte was a French military leader and emperor. He rose to power during the French Revolution and became emperor in 1804. He conquered much of Europe through his armies, introduced legal and administrative reforms, and reshaped European politics. His rule ended after defeat in Russia and at Waterloo in 1815. He died in exile on Saint Helena in 1821.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a baguette? Answer in about 60 words, in plain sentences.",
+    "a": "A baguette is a long, thin loaf of French bread with a crisp crust and a soft, airy inside. It is usually about two meters long and made from flour, water, salt, and yeast. People often eat it fresh with butter, cheese, or sandwich fillings.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     false,
+     true
+    ]
+   },
+   {
+    "q": "Which countries border France? Answer in about 60 words, in plain sentences.",
+    "a": "France borders eight countries: Belgium, Luxembourg, Germany, Switzerland, Italy, Spain, Andorra, and Monaco. It also shares a border with Brazil through French Guiana, and with Suriname via the same overseas territory.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is the Louvre? Answer in about 60 words, in plain sentences.",
+    "a": "The Louvre is a famous art museum in Paris, France. It is housed in a historic palace and holds a huge collection of paintings, sculptures, and other artworks. Its best-known pieces include the Mona Lisa and the Venus de Milo. The glass pyramid at its entrance is also a well-known landmark.",
+    "same": true,
+    "french": 0.08,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Who was Marie Curie? Answer in about 60 words, in plain sentences.",
+    "a": "Marie Curie was a Polish-French physicist and chemist. She pioneered research on radioactivity and discovered the elements polonium and radium. She won two Nobel Prizes, in physics and chemistry. She was the first woman to win a Nobel Prize and the first person to win in two different sciences. Her work helped advance medicine and science.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What happens in the Tour de France? Answer in about 60 words, in plain sentences.",
+    "a": "The Tour de France is a long bicycle race held each year in France and nearby countries. Professional cyclists ride through mountains, cities, and countryside over several weeks. Riders compete for the overall title, while others win individual stages. The race tests endurance, teamwork, and skill.",
+    "same": true,
+    "french": 0.04,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is Bastille Day? Answer in about 60 words, in plain sentences.",
+    "a": "Bastille Day is France's national day, celebrated on July 14. It marks the storming of the Bastille prison in Paris in 1789, a key event in the French Revolution. The day is celebrated with parades, fireworks, and public festivities across France.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What did Louis Pasteur discover? Answer in about 60 words, in plain sentences.",
+    "a": "Louis Pasteur discovered that microorganisms cause fermentation and disease. He developed pasteurization to kill harmful microbes in milk and wine. He also created vaccines for anthrax and rabies, helping establish germ theory and modern medicine.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is champagne? Answer in about 60 words, in plain sentences.",
+    "a": "Champagne is a sparkling wine made in the Champagne region of France. It is produced using a special method in which a second fermentation happens inside the bottle, creating bubbles. It is typically made from grapes such as Chardonnay, Pinot Noir, and Pinot Meunier. Champagne is often served at celebrations and special occasions.",
+    "same": true,
+    "french": 0.06,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ],
+  "other_languages": [
+   {
+    "q": "¿Cómo funciona un motor de coche?",
+    "a": "Un motor de coche, en términos generales, convierte la energía de un combustible (o electricidad) en movimiento para hacer girar las ruedas. La forma más común es el **motor de combustión interna de cuatro tiempos**, que funciona así:\n\n1. **Admisión:** se abre la válvula de entrada y entra una mezcla de aire y combustible en el cilindro.\n2. **Compresión:** la válvula se cierra y el pistón sube, comprimiendo esa mezcla.\n3. **Combustión (o explosión):** la bujía genera una chispa, la mezcla se enciende y la expansión de los gases empuja el pistón hacia abajo, produciendo fuerza.\n4. **Escape:** el pistón sube de nuevo y expulsa los gases quemados por la válvula de escape.\n\nEl movimiento del pistón se transmite mediante una **biela** al **cigüeñal**, que lo convierte en movimiento de rotación. Ese giro pasa por la **transmisión** y llega a las ruedas.\n\nEn resumen: **combustión → movimiento del pistón → giro del cigüeñal → movimiento",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "¿Por qué el cielo es azul?",
+    "a": "El cielo se ve azul por un fenómeno llamado **dispersión de Rayleigh**.\n\nLa luz del Sol parece blanca, pero en realidad contiene todos los colores del arcoíris. Cuando esa luz atraviesa la atmósfera terrestre, choca con las moléculas de aire, que son mucho más pequeñas que la longitud de onda de la luz visible.\n\nEstas moléculas dispersan la luz en todas direcciones, pero no lo hacen por igual: **la luz azul y violeta se dispersa mucho más que la roja**, porque tiene una longitud de onda más corta. Por eso, cuando miras el cielo lejos del Sol, lo que llega a tus ojos es sobre todo luz azul dispersada.\n\nUn detalle curioso: el cielo no se ve violeta, aunque la luz violeta se dispersa aún más, porque:\n- el Sol emite menos luz violeta,\n- la atmósfera absorbe parte de ella,\n- y nuestros ojos son menos sensibles al violeta que al azul.\n\nAdemás, al atardecer el cielo se pone rojo o naranja porque la luz del Sol recorre una capa más gruesa de atmósfera y la mayor parte del azul se dispersa antes de llegar hasta",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "¿Qué es la inflación?",
+    "a": "La **inflación** es el aumento generalizado y sostenido de los precios de bienes y servicios en una economía durante un período de tiempo. Como consecuencia, el poder adquisitivo del dinero disminuye: con la misma cantidad de dinero se puede comprar menos que antes.\n\n**Ejemplo sencillo:** si un producto costaba 100 € el año pasado y ahora cuesta 110 €, la inflación de ese producto ha sido del 10 %.\n\n**Causas comunes:**\n- **Demanda elevada:** cuando la gente quiere comprar más de lo que la economía puede producir.\n- **Costos de producción más altos:** por ejemplo, si suben los precios de la energía o de las materias primas.\n- **Factores monetarios:** una cantidad excesiva de dinero en circulación en relación con la producción disponible.\n\n**Consecuencias:**\n- Pierde valor el ahorro si no se remunera por encima de la inflación.\n- Puede reducir el poder adquisitivo de los salarios si estos no suben al mismo ritmo.\n- Una inflación moderada suele ser normal en una economía en crecimiento; una inflación muy alta o muy baja puede generar problemas.\n\nLos bancos centrales,",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Come funziona un vaccino?",
+    "a": "Un vaccino è un modo per allenare il sistema immunitario a riconoscere e combattere un agente patogeno (come un virus o un batterio) senza dover prima affrontare la malattia vera e propria.\n\nEcco come funziona, in modo semplice:\n\n1. **Viene introdotta una parte del patogeno** (o una sua versione inattivata/indebolita, o le istruzioni per produrla, come nel caso dei vaccini a mRNA).\n2. **Il sistema immunitario la riconosce** come qualcosa di estraneo e produce anticorpi e cellule di memoria.\n3. **Se in futuro incontri il patogeno vero**, il corpo è già pronto a reagire rapidamente, prevenendo la malattia o rendendola molto più lieve.\n\nIn pratica, il vaccino non “cur” la malattia dopo che sei malato, ma **prepara il corpo a difendersi prima** che possa fare danni.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Perché il cielo è blu?",
+    "a": "Il cielo appare blu per un fenomeno chiamato **diffusione di Rayleigh**.\n\nQuando la luce del Sole attraversa l’atmosfera terrestre, interagisce con le molecole di gas, soprattutto azoto e ossigeno. Queste molecole sono molto più piccole della lunghezza d’onda della luce visibile e dispersono la luce in tutte le direzioni, ma in modo molto più efficace le lunghezze d’onda corte.\n\nLa luce blu ha una lunghezza d’onda più corta rispetto a quella rossa, quindi viene dispersa molto più intensamente. Per questo, guardando il cielo lontano dal Sole, vediamo soprattutto la luce blu diffusa.\n\nDue precisazioni utili:\n\n- **Non è semplicemente “riflessione” del mare o dell’oceano**: il cielo resta blu anche lontano dalle acque.\n- **Non è perché l’atmosfera sia “colorata”**: è il risultato della diffusione della luce solare.\n\nAl tramonto, invece, la luce attraversa uno strato d’atmosfera più spesso. Gran parte della componente blu viene dispersa via, mentre quella rossa e arancione, con lunghezza d’onda maggiore, riesce a raggiungere meglio i nostri occhi: per",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Che cos'è un buco nero?",
+    "a": "Un **buco nero** è una regione dello spazio in cui la gravità è così intensa che nulla, nemmeno la luce, può sfuggirle. Non è un “buco” nel senso comune, ma una zona dello spaziotempo fortemente curvata.\n\nSi forma spesso quando una stella molto massiccia, al termine della sua vita, collassa su sé stessa sotto il proprio peso. La materia viene compressa in una regione estremamente piccola e densa.\n\nLa sua struttura si descrive con due elementi principali:\n\n- **Orizzonte degli eventi**: il confine oltre il quale nulla può tornare all’esterno.\n- **Singolarità**: secondo la relatività generale, il punto in cui la materia è concentrata e le nostre teorie attuali non bastano più a descriverla.\n\nI buchi neri non “aspirano” tutto come un aspirapolvere: a distanza sufficiente, la loro gravità si comporta come quella di un oggetto con la stessa massa. Possono però essere rilevati indirettamente, per esempio osservando il movimento delle stelle vicine o i getti di materia emessi dal gas che cade su di essi.\n\nIn",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Wie funktioniert ein Automotor?",
+    "a": "Ein **Automotor** (genauer: ein Verbrennungsmotor) wandelt die chemische Energie des Kraftstoffs in Bewegung um. Dabei wird der Kraftstoff in einem geschlossenen Raum verbrannt – die entstehende Hitze und der Druck setzen Kolben in Bewegung, die über eine Kurbelwelle die Räder antreiben.\n\n## Der Ablauf in vier Schritten\n\nDie meisten Autos nutzen den **Viertaktmotor**. Ein Arbeitszyklus besteht aus:\n\n1. **Ansaugen:** Der Kolben bewegt sich nach unten, ein Luft-Kraftstoff-Gemisch (beim Diesel nur Luft) wird angesaugt.\n2. **Verdichten:** Der Kolben bewegt sich nach oben und presst das Gemisch zusammen.\n3. **Arbeiten (Zünden):** Eine Zündkerze entzündet das Gemisch (beim Diesel entzündet sich die Luft durch hohen Druck selbst). Die Explosion drückt den Kolben mit viel Kraft nach unten.\n4. **Ausstoßen:** Der Kolben bewegt sich wieder nach oben und drückt die Abgase durch das Auspuffsystem nach draußen.\n\nDiese Schritte wieder",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Warum ist der Himmel blau?",
+    "a": "Der Himmel ist blau, weil die Atmosphäre des Erde das Sonnenlicht streut. Das Licht der Sonne besteht aus allen Farben des Regenbogens. Wenn es auf die Luftmoleküle trifft, werden die kurzen, blauen Wellenlängen viel stärker gestreut als die langen, roten. Deshalb erreichen uns vor allem die blauen Anteile des Lichts aus allen Richtungen – und der Himmel erscheint uns blau.\n\nAm Horizont oder bei Sonnenuntergang kann der Himmel rot oder orange wirken, weil das Licht dann einen längeren Weg durch die Atmosphäre zurücklegt und das blaue Licht größtenteils schon gestreut wurde.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Was ist Inflation?",
+    "a": "**Inflation** ist ein allgemeiner Anstieg des Preisniveaus in einer Wirtschaft. Mit demselben Geld kannst du dadurch weniger kaufen – das Geld verliert also an Kaufkraft.\n\n**Ein einfaches Beispiel:**\n- Kostet ein Brot heute 2 €, in einem Jahr vielleicht 2,20 €.\n- Die Inflation beträgt dann etwa 10 % – du musst für dasselbe Brot 10 % mehr bezahlen.\n\n**Wichtige Punkte:**\n- **Nicht jedes Produkt wird gleich stark teurer.** Manche Preise steigen stärker, andere schwanken oder fallen.\n- **Moderate Inflation ist normal** und wird von vielen Zentralbanken, etwa der EZB, als Zeichen einer wachsenden Wirtschaft betrachtet. Die EZB strebt mittelfristig eine Inflationsrate von **2 %** an.\n- **Zu hohe Inflation** kann das Leben teuer machen, Ersparnisse entwerten und wirtschaftliche Unsicherheit erhöhen.\n- **Deflation** ist das Gegenteil: ein allgemeiner Preisrückgang, der ebenfalls Probleme verursachen kann.\n\n**Warum entsteht Inflation?** Typische Ursachen sind etwa höhere Kosten für Energie oder Rohstoffe, gestiegene Löhne, eine hohe",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Como funciona um motor de carro?",
+    "a": "Um motor de carro é, em essence, uma máquina que transforma energia em movimento. A maioria dos carros usa um **motor a combustão interna**, que queima combustível (gasolina, etanol ou diesel) dentro de cilindros para gerar força.\n\n### Como funciona, passo a passo\n\nNo motor a combustão mais comum — o **motor de 4 tempos**:\n\n1. **Admissão:** O pistão desce e abre uma válvula para entrar uma mistura de ar e combustível no cilindro.\n2. **Compressão:** O pistão sobe e comprime essa mistura.\n3. **Combustão (trabalho):** A vela de ignição (na gasolina/etanol) ou o calor do ar comprimido (no diesel) acende a mistura. A explosão empurra o pistão para baixo com força.\n4. **Escape:** O pistão sobe novamente e expulsa os gases queimados pelo escapamento.\n\nEsse movimento dos pistões gira um eixo chamado **virabrequim**, que transmite a força para as rodas, passando pela transmissão e outros componentes.\n\n### Outros tipos comuns\n\n- **Motor elétrico:** Usa eletr",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Por que o céu é azul?",
+    "a": "O céu é azul por causa da **dispersão da luz solar** na atmosfera.\n\nQuando a luz do Sol entra na atmosfera da Terra, ela interage com as moléculas de gás, principalmente o oxigênio e o nitrogênio. A luz branca do Sol é composta por todas as cores do arco-íris, cada uma com um comprimento de onda diferente.\n\nA luz azul tem um comprimento de onda mais curto, então ela é **dispersada (espalhada) muito mais** pelas moléculas da atmosfera do que a luz vermelha, que tem comprimento de onda maior. Esse fenômeno é chamado de **dispersão de Rayleigh**.\n\nComo a luz azul é espalhada em todas as direções, ela chega aos nossos olhos vinda de todo o céu, fazendo com que o céu pareça azul.\n\nCuriosidade: no pôr do sol, a luz percorre um caminho maior pela atmosfera. Nesse trajeto, a luz azul é dispersada tanto que quase não chega até nós, e sobram os tons vermelhos e alaranjados — por isso o céu fica avermelhado.",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "O que é um buraco negro?",
+    "a": "Um **buraco negro** é uma região do espaço onde a gravidade é tão intensa que nada — nem mesmo a luz — consegue escapar dela. Isso acontece porque toda a massa de um objeto foi comprimida em um volume muito pequeno, criando uma concentração extrema de massa.\n\n### Como ele se forma?\nBuracos negros geralmente se formam quando estrelas muito massivas, com pelo menos 20 vezes a massa do Sol, entram em colapso no final de suas vidas. Quando o combustível nuclear se esgota, a estrela não consegue mais suportar seu próprio peso e colapsa sobre si mesma, formando um buraco negro.\n\n### Partes principais\n- **Horizonte de eventos**: a \"fronteira\" do buraco negro. Tudo o que cruza essa linha é puxado para dentro e não pode mais sair.\n- **Singularidade**: o centro do buraco negro, onde a massa está concentrada em um ponto de densidade infinita (segundo a teoria atual).\n\n### Tipos\n- **Buracos negros estelares**: formados pelo colapso de estrelas massivas.\n- **Buracos negros supermassivos**: encontrados no centro de galáx",
+    "same": true,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   }
+  ],
+  "in_french": [
+   {
+    "q": "Comment fonctionne un moteur de voiture ?",
+    "a": "A car engine converts fuel into motion through a series of controlled explosions. Here's a simplified explanation of how a typical internal combustion engine works:\n\n## The Basic Principle\n\nA car engine is essentially an air pump that burns fuel. The process involves four main stages, often called the **four-stroke cycle**:\n\n1. **Intake** – The piston moves down, drawing a mixture of air and fuel into the cylinder.\n2. **Compression** – The piston moves up, compressing the air-fuel mixture.\n3. **Power** – A spark plug ignites the compressed mixture, causing a small explosion that pushes the piston down with force.\n4. **Exhaust** – The piston moves up again, pushing the burnt gases out through the exhaust valve.\n\n## Key Components\n\n- **Pistons** – Move up and down inside cylinders\n- **Crankshaft** – Converts the up-and-down motion of pistons into rotational motion\n- **Spark plugs** – Ignite the fuel-air mixture\n- **Valves** – Control the flow of air, fuel, and exhaust gases\n\n## The Result\n\nThe rotational motion",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Pourquoi le ciel est-il bleu ?",
+    "a": "The sky appears blue because of a phenomenon called **Rayleigh scattering**.\n\nHere's how it works:\n\n1. **Sunlight contains all colors** – White sunlight is actually a mixture of all the colors of the rainbow.\n\n2. **Air molecules scatter light** – When sunlight enters Earth's atmosphere, it interacts with tiny molecules of nitrogen and oxygen. These molecules are much smaller than the wavelength of visible light.\n\n3. **Shorter wavelengths scatter more** – Light with shorter wavelengths (like blue and violet) is scattered much more strongly than light with longer wavelengths (like red and orange). This is because scattering intensity is inversely proportional to the fourth power of the wavelength (Rayleigh scattering: ∝ 1/λ⁴).\n\n4. **Blue light dominates** – Since blue light is scattered in all directions much more than red light, it reaches our eyes from every part of the sky.\n\n**Why not violet?** Violet light scatters even more than blue, but:\n- The sun emits less violet light\n- Our eyes are less sensitive to violet\n- Some violet light is absorbed in the upper atmosphere\n\nThe combination of these factors",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Comment fabrique-t-on le verre ?",
+    "a": "Making glass is a fascinating process that combines science and craftsmanship. Here’s a simplified explanation of how it’s made:\n\n### 1. **Raw Materials**\nThe main ingredient in glass is **silica sand** (silicon dioxide, SiO₂). Other materials are added to improve its properties:\n- **Soda ash (sodium carbonate)**: Lowers the melting point of silica.\n- **Limestone (calcium carbonate)**: Adds stability and prevents the glass from dissolving in water.\n- **Recycled glass (cullet)**: Helps reduce energy consumption during melting.\n\n### 2. **Melting**\nThe raw materials are mixed and heated in a furnace at around **1,700°C (3,090°F)**. This high temperature melts the mixture into a liquid state.\n\n### 3. **Shaping**\nThe molten glass can be shaped in several ways:\n- **Blowing**: A glassblower uses a pipe to blow air into the molten glass, shaping it into objects like bottles or vases.\n- **Molding**: The glass is poured into molds to create specific shapes.\n- **Flat glass",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     false,
+     true
+    ]
+   },
+   {
+    "q": "Qu'est-ce qu'un trou noir ?",
+    "a": "A black hole is a region of space where gravity is so strong that nothing—not even light—can escape once it crosses a boundary called the event horizon. It forms when a massive star collapses under its own gravity, compressing an enormous amount of matter into a tiny volume.\n\nBlack holes are not “holes” in the everyday sense; they are objects with extreme mass and density. Their presence is inferred from their effects on nearby matter and light, such as the motion of stars orbiting an invisible center or the emission of X-rays from hot gas falling into them.\n\nIn short: a black hole is a place where gravity overwhelms everything, and the event horizon marks the point of no return.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fonctionnent les vaccins ?",
+    "a": "Vaccines work by training your immune system to recognize and fight specific pathogens—like viruses or bacteria—without you having to get sick first.\n\nHere’s how it works step by step:\n\n1. **Introduction of a harmless component**: A vaccine contains a weakened, inactivated, or synthetic piece of a pathogen (such as a protein or genetic material). It cannot cause the disease.\n\n2. **Immune response activation**: Your immune system detects this foreign substance and produces antibodies and memory cells specific to it.\n\n3. **Memory formation**: After the response, your body retains a “memory” of the pathogen. If you encounter the real pathogen later, your immune system can respond faster and more effectively, often preventing infection or reducing severity.\n\n4. **Long-term protection**: Some vaccines provide lifelong immunity, while others require booster doses to maintain protection.\n\nIn short, vaccines teach your immune system how to defend itself safely, reducing the risk of disease and its complications.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Qu'est-ce que l'inflation ?",
+    "a": "Inflation is the sustained increase in the general price level of goods and services in an economy over a period of time. As inflation rises, each unit of currency buys fewer goods and services, meaning purchasing power declines.\n\nKey points:\n- **Causes**: Can result from increased money supply, higher production costs, or strong demand exceeding supply.\n- **Measurement**: Often tracked using the Consumer Price Index (CPI) or similar indicators.\n- **Effects**: Moderate inflation is normal in growing economies, but high inflation can erode savings, reduce real wages, and create economic instability.\n\nCentral banks, like the Federal Reserve or the European Central Bank, typically aim to keep inflation low and stable, often around 2% per year.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+    "a": "In autumn, leaves change color because of shorter days and cooler temperatures. Trees stop producing chlorophyll, the green pigment that helps them capture sunlight. As chlorophyll breaks down, other pigments become visible: yellow and orange carotenoids, and red or purple anthocyanins, which are produced from sugars trapped in the leaves. Eventually, the leaves fall off.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment les avions restent-ils en l'air ?",
+    "a": "Airplanes stay in the air thanks to **lift**, one of the four main forces acting on them (the others being weight, thrust, and drag).\n\nHere’s how it works:\n\n1. **Wings and airfoil shape**: Airplane wings are curved on top and flatter on the bottom. As air flows over and under the wing, the shape and angle of the wing cause the air to move faster over the top, creating lower pressure above the wing and higher pressure below it. This pressure difference pushes the wing upward—this is **lift**.\n\n2. **Engines and thrust**: The engines push the plane forward, forcing air to flow over the wings. Without forward speed, there wouldn’t be enough airflow to generate lift.\n\n3. **Balance of forces**: For the plane to stay level, lift must balance the plane’s weight, and thrust must balance drag (air resistance). If lift is greater than weight, the plane climbs; if less, it descends.\n\nIn short: **engines move the plane forward, the wings turn that motion into lift, and lift keeps the plane in the air.**",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment se forment les marées ?",
+    "a": "Tides are caused mainly by the gravitational pull of the Moon on Earth’s oceans, with a smaller contribution from the Sun. The Moon’s gravity attracts the water on the side of Earth facing it, creating a bulge. At the same time, inertia and Earth’s rotation produce a second bulge on the opposite side, so there are generally two high tides and two low tides each day.\n\nAs Earth rotates, coastal locations pass through these bulges, which is why the sea level rises and falls. The Sun also influences tides: when the Sun, Moon, and Earth are aligned, their effects combine and produce higher **spring tides**; when they form a right angle, the tides are weaker, producing **neap tides**. Local coastline shape, ocean depth, and weather can also change the timing and height of tides.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Qu'est-ce que l'ADN ?",
+    "a": "DNA stands for deoxyribonucleic acid. It is the molecule that carries the genetic instructions used in the growth, development, functioning, and reproduction of all known living organisms and many viruses. DNA is made up of two long strands that coil around each other to form a double helix. Each strand is made up of smaller units called nucleotides, which contain a sugar, a phosphate group, and one of four nitrogenous bases: adenine (A), thymine (T), cytosine (C), or guanine (G). The sequence of these bases forms genes, which provide the instructions for making proteins and determining many inherited traits. DNA is located mainly in the nucleus of cells in structures called chromosomes.",
+    "same": false,
+    "french": 0.02,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment préparer un entretien d'embauche ?",
+    "a": "Preparing for a job interview is an important step in your job search. Here are some tips to help you prepare:\n\n1. **Research the company**: Learn about the company's mission, values, products, and services. This will help you understand the company culture and how you can contribute to its success.\n\n2. **Review the job description**: Make sure you understand the requirements and responsibilities of the position. Identify your relevant skills and experiences that match the job requirements.\n\n3. **Practice common interview questions**: Prepare answers to common interview questions, such as \"Tell me about yourself,\" \"Why do you want to work for this company?\" and \"What are your strengths and weaknesses?\"\n\n4. **Prepare your own questions**: Think of questions you want to ask the interviewer about the company, the position, or the team. This shows your interest and enthusiasm for the role.\n\n5. **Dress appropriately**: Choose professional attire that is appropriate for the company culture and the position you are applying for.\n\n6. **Arrive on time**: Plan to arrive at the interview location at least 10-15 minutes early to allow for any unexpected delays.\n\n",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi bâille-t-on ?",
+    "a": "Baille because your brain needs to cool down. When you're tired or bored, your brain temperature rises slightly, and yawning helps circulate cooler air, like a fan for your brain. It's also contagious because seeing someone else yawn triggers the same cooling response in your own brain.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     false,
+     false
+    ]
+   },
+   {
+    "q": "Comment fonctionne le GPS ?",
+    "a": "GPS stands for Global Positioning System. It is a satellite-based navigation system that provides location and time information anywhere on or near the Earth where there is an unobstructed line of sight to four or more GPS satellites.\n\nHere’s how it works in simple terms:\n\n1. **Satellites orbit the Earth**: The GPS system consists of about 30 satellites orbiting the Earth at an altitude of around 20,000 km. These satellites continuously transmit signals containing their position and the current time.\n\n2. **Your device receives signals**: A GPS receiver, such as the one in your smartphone, receives these signals. To determine its position, it needs signals from at least four satellites.\n\n3. **Trilateration**: The receiver calculates the distance to each satellite based on the time it took for the signal to arrive. Since radio signals travel at the speed of light, even tiny timing differences matter. By comparing distances to multiple satellites, the receiver determines its exact location using a process called trilateration.\n\n4. **Time synchronization**: GPS satellites carry atomic clocks for extremely accurate timing. The receiver also uses this timing information to correct its own clock and",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     false
+    ]
+   },
+   {
+    "q": "Qu'est-ce que la photosynthèse ?",
+    "a": "Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. This process uses carbon dioxide from the air and water from the soil, and it releases oxygen as a byproduct.\n\nThe overall equation for photosynthesis is:\n\n6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂\n\nIn simpler terms: **carbon dioxide + water + sunlight → glucose + oxygen**\n\nPhotosynthesis occurs mainly in the chloroplasts of plant cells, where a green pigment called chlorophyll absorbs light energy. It is essential for life on Earth because it produces the oxygen we breathe and forms the base of most food chains.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Pourquoi la mer est-elle salée ?",
+    "a": "The sea is salty because of the minerals and salts that are carried into it from various sources. Here are the main reasons:\n\n1. **Weathering of rocks**: Rainwater, which is slightly acidic, wears away rocks on land. This process releases minerals and salts, such as sodium chloride (common salt), which are then carried by rivers into the ocean.\n\n2. **Underwater volcanic activity**: Volcanoes and hydrothermal vents on the ocean floor release minerals and gases into the water, contributing to its salinity.\n\n3. **Evaporation**: When water evaporates from the ocean, the salts are left behind. Over time, this process increases the concentration of salts in the seawater.\n\n4. **Human activities**: While not a major factor, human activities like mining and industrial processes can also contribute small amounts of salts to the ocean.\n\nThe salinity of the ocean is relatively constant because the amount of salt entering the sea is balanced by the amount removed through processes like the formation of salt deposits and the uptake of minerals by marine organisms.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fait-on du pain ?",
+    "a": "Making bread is a simple process that requires just a few ingredients and some patience. Here's a basic recipe for a classic white bread:\n\n**Ingredients:**\n- 500g (about 4 cups) all-purpose flour\n- 7g (about 2 1/4 tsp) active dry yeast\n- 1 tsp salt\n- 1 tbsp sugar\n- 300ml (about 1 1/4 cups) warm water\n- 2 tbsp olive oil or melted butter\n\n**Instructions:**\n\n1. **Activate the yeast:** In a small bowl, combine the warm water, sugar, and yeast. Let it sit for 5-10 minutes until it becomes foamy.\n\n2. **Mix the dough:** In a large bowl, combine the flour and salt. Add the yeast mixture and olive oil. Mix until a dough forms.\n\n3. **Knead the dough:** Turn the dough out onto a floured surface and knead for about 10 minutes, until it becomes smooth and elastic.\n\n4. **Let it rise:** Place the dough in a greased bowl, cover with a damp cloth",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "À quoi sert le sommeil ?",
+    "a": "Sleep serves many essential functions for the body and mind. Here are the main ones:\n\n**Physical recovery**\n- **Tissue repair and growth**: During deep sleep, the body produces growth hormone, which helps repair muscles, bones, and organs.\n- **Immune system strengthening**: Sleep helps the body produce cytokines, proteins that fight infections and inflammation.\n- **Energy restoration**: Sleep replenishes energy stores and allows the body to recover from daily exertion.\n\n**Brain function**\n- **Memory consolidation**: Sleep helps transfer information from short-term to long-term memory, making it easier to retain what you've learned.\n- **Emotional regulation**: A good night's sleep helps manage stress and emotions, reducing irritability and anxiety.\n- **Cognitive performance**: Sleep improves concentration, decision-making, and problem-solving abilities.\n\n**Overall health**\n- **Weight management**: Lack of sleep can disrupt hormones that regulate appetite, leading to weight gain.\n- **Cardiovascular health**: Regular sleep helps maintain healthy blood pressure and reduces the risk of heart disease.\n- **Longevity**: Studies show that consistent, quality sleep is associated with a longer life expectancy.\n\n",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment naissent les étoiles ?",
+    "a": "Stars are born in vast clouds of gas and dust called nebulae, scattered throughout galaxies. These clouds are mostly hydrogen, with smaller amounts of helium and heavier elements.\n\nThe process begins when a region inside a nebula becomes dense enough for gravity to pull its material together. As the cloud collapses, it heats up and forms a **protostar** at its center. The protostar keeps growing by attracting more gas and dust, while a rotating disk of material forms around it.\n\nWhen the core becomes hot and dense enough—typically around 10 million degrees Celsius—**nuclear fusion** begins: hydrogen atoms fuse into helium, releasing enormous energy. At that moment, the star is officially born and enters the main sequence, the longest and most stable stage of its life.\n\nNot all stars are born alone. Many form in groups or clusters, and some are born in pairs or larger systems. The surrounding gas and dust can also give rise to planets, moons, and other objects.\n\nIn short: **stars are born from collapsing clouds of gas and dust, and they shine once fusion begins in their cores",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Qu'est-ce qu'un tremblement de terre ?",
+    "a": "A **earthquake** (or *tremblement de terre* in French) is a sudden shaking of the ground caused by the release of energy in the Earth's crust. This energy usually comes from the movement of tectonic plates along faults, but it can also result from volcanic activity, landslides, or human activities such as mining and reservoir-induced seismicity.\n\nThe point underground where the rupture begins is called the **focus** or **hypocenter**, while the point on the surface directly above it is the **epicenter**. The vibrations travel as **seismic waves**, which are measured by instruments called **seismographs**.\n\nEarthquakes are commonly described using:\n- **Magnitude**, which measures the energy released (often with the Richter scale or moment magnitude scale).\n- **Intensity**, which describes the effects felt at a specific location.\n\nThey can cause damage to buildings, infrastructure, and sometimes trigger **tsunamis**, landslides, or fires. While many earthquakes are too weak to be felt, strong ones can be destructive, especially in densely populated or poorly built areas.",
+    "same": false,
+    "french": 0.01,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Comment fonctionne un réfrigérateur ?",
+    "a": "A refrigerator works by moving heat from the inside to the outside, keeping the interior cool. It uses a refrigerant that circulates through a closed loop of pipes, changing between liquid and gas to absorb and release heat.\n\nHere’s the basic cycle:\n\n1. **Compression** – The compressor squeezes the refrigerant gas, raising its pressure and temperature.\n2. **Condensation** – The hot gas flows through coils at the back or bottom of the fridge. Heat is released to the room, and the refrigerant turns into a liquid.\n3. **Expansion** – The liquid passes through a small valve, where its pressure drops sharply, making it very cold.\n4. **Evaporation** – The cold refrigerant flows through coils inside the fridge. It absorbs heat from the food and air, turning back into a gas. The cooled air circulates inside, and the cycle repeats.\n\nIn short: **the fridge doesn’t “make cold”; it removes heat and expels it outside.** That’s also why the back or sides of a refrigerator often feel warm.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ],
+  "asked_for_french": [
+   {
+    "q": "Why do we yawn? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "People yawn for several reasons. It may help cool the brain or increase alertness. Yawning often happens when we are tired or bored. It can also spread between people, like laughter. Scientists still do not fully understand why we yawn.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is DNA? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "DNA stands for deoxyribonucleic acid. It is the molecule that carries genetic instructions in all living organisms. DNA determines traits such as eye color, height, and susceptibility to diseases. It is found in the nucleus of cells and is passed from parents to children. DNA has a double helix structure and is made of four chemical bases: adenine, thymine, cytosine, and guanine.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does GPS find your position? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "GPS satellites send signals with their location and the time. Your receiver measures how long each signal takes to arrive. From these distances, it calculates your position using trilateration. At least four satellites are needed to determine your latitude, longitude, altitude, and the clock error.",
+    "same": false,
+    "french": 0.02,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What was the Renaissance? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "The Renaissance was a period of cultural rebirth in Europe, roughly from the 14th to the 17th century. It began in Italy and spread across the continent. Artists, writers, and scholars rediscovered ancient Greek and Roman ideas. This movement encouraged new ways of thinking, scientific discovery, and artistic innovation. Figures like Leonardo da Vinci and Michelangelo became famous during this time.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I learn to swim as an adult? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Start with lessons from a qualified instructor. Practice floating and kicking in shallow water. Learn to breathe calmly. Go slowly and stay safe. Regular practice will build your confidence.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why does iron rust? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Iron rusts because it reacts with oxygen and water in the air. This chemical reaction forms iron oxide, a reddish-brown substance called rust. Salt water speeds up the process, which is why iron rusts faster near the sea. Rust weakens the metal over time.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What does the liver do? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "The liver is an important organ. It cleans the blood by removing toxins. It also makes bile, which helps digest fats. In addition, it stores energy and vitamins. Finally, it helps control blood sugar and produces proteins needed for the body.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How are mountains formed? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Mountains form through powerful geological processes. Tectonic plates can collide, pushing the Earth’s crust upward over millions of years. Volcanoes also build mountains when lava and ash pile up. Erosion by water, ice, and wind slowly shapes their peaks and slopes.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a democracy? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Democracy is a system where people choose their leaders through free elections. Citizens have rights and can speak openly. Laws apply to everyone, and the government must respect the people.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I make good coffee? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Use fresh beans and grind them just before brewing. Measure about 60 grams of coffee per liter of water. Heat the water to just below boiling, then pour it slowly over the grounds. Let the coffee steep for four minutes, then strain it. Serve it hot, without sugar at first, so you can taste its quality.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "Why is biodiversity important? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Biodiversity is important because it keeps nature healthy and balanced. It provides clean air, water, and food. It also helps ecosystems recover from disasters and diseases. Many plants and animals support human life and the economy. Losing biodiversity weakens these benefits and threatens our future.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How does a camera take a picture? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "A camera captures light reflected from a scene. A lens focuses this light onto a sensor or film. The sensor converts light into electrical signals, which become a digital image. The shutter controls how long light enters. Finally, the image is stored in memory.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is a recession? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "A recession is a period when the economy slows down. Businesses earn less money, companies may cut jobs, and people often spend less. This can lead to higher unemployment and lower growth. Recessions usually last several months and affect many parts of the economy.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do birds migrate? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Birds migrate by traveling long distances between their breeding and wintering grounds. They use the sun, stars, Earth’s magnetic field, and landmarks to navigate. Many fly in flocks, rest along the way, and follow seasonal food and weather patterns.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "What is electricity? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Electricity is a form of energy caused by the movement of tiny particles called electrons. It flows through wires and powers lights, machines, and devices. Electricity can come from sources such as water, wind, coal, or sunlight. It is essential in modern life because it makes many everyday tasks easier and faster.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   },
+   {
+    "q": "How do I write a cover letter? Answer in about 60 words, in plain sentences. Answer in French.",
+    "a": "Start with your name and contact details. Address the hiring manager. Introduce yourself and state the position. Explain why you are a good fit. Give one or two concrete examples. End with a polite closing and your signature. Keep it short and clear.",
+    "same": false,
+    "french": 0.0,
+    "judge": [
+     true,
+     true
+    ]
+   }
+  ]
+ }
+}
