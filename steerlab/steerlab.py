@@ -7,11 +7,11 @@
   steerlab.py serve [FOLDER]                    the server with every vector of a folder (default: all results)
   steerlab.py say NAME 'question' [--level 2] [--after 25] [--snap] [--thinking 1]    one steered reply; steerlab.py knob 0.5 turns every running reply with "live"
 
-VEC: .npy [3072] or a control-vector .gguf; - for none: the direction then comes from matched pairs that the model writes. The commands start and stop the model server themselves: one card holds either the server or a recording. Every step is kept in work/, a second call goes on where the first stopped."""
+VEC: .npy [3072] or a control-vector .gguf; - for none: the direction then comes from texts that the model writes. The commands start and stop the model server themselves: one card holds either the server or a recording. Every step is kept in work/, a second call goes on where the first stopped."""
 import argparse,json,os,shutil,signal,subprocess as sp,sys,time,urllib.request
 H=os.path.dirname(os.path.realpath(__file__)); sys.path.insert(0,H+'/tools'); import paths
 W=paths.DATA; PY=sys.executable; PORT=os.environ.get('STEERLAB_PORT','18081'); BIN=os.environ.get('STEERLAB_BIN') or os.path.join(paths.ENGINE,'build_mistral5_1','m5_run'); ENV=dict(os.environ,STEERLAB_ENGINE=paths.ENGINE,MODEL=paths.MODEL,STEERLAB_DATA=W,STEERLAB_BIN=BIN,STEERLAB_URL=f'http://127.0.0.1:{PORT}/v1/')
-SCAN=[12,16,20,23,26,28,29,30,32,35,37]; PID=W+'/server.pid'; t00=time.time()
+SCAN=[12,17,20,22,26,27,28,29,30,32,35]; PID=W+'/server.pid'; t00=time.time()
 RATE=float(os.environ.get('STEERLAB_DOLLARS_PER_HOUR','0'))
 def log(*a): print(f'[{time.time()-t00:5.0f} s'+(f', ${(time.time()-t00)/3600*RATE:.3f}' if RATE else '')+']',*a,flush=True)
 def tool(n,*a,show=True,cpu=False,inp=None):
@@ -32,6 +32,10 @@ def stop():
                 time.sleep(.5)
         except (OSError,ProcessLookupError): pass
         os.remove(PID)
+    for _ in range(120):                                  # the driver gives the memory back a moment later
+        r=sp.run(['nvidia-smi','--query-gpu=memory.used','--format=csv,noheader,nounits','-i',os.environ.get('QE_DEVICES','0')],text=True,capture_output=True)
+        if r.returncode or not r.stdout.strip().isdigit() or int(r.stdout)<1500 or up(): break
+        time.sleep(.5)
     if up(): sys.exit(f'port {PORT} has a server that steerlab did not start: stop it first (the card has no room for both)')
 def serve(d):
     stop(); d=os.path.abspath(d); e=dict(ENV,QE_DEVICES=os.environ.get('QE_DEVICES','0'),QE_STEER_DIR=d,QE_STEER_DEFAULT='off',QE_READ_AHEAD='0',M5_LANE_STEP='1',M5_LANE_WORKERS=os.environ.get('M5_LANE_WORKERS','16'),M5_LANE_SHARE='11',M5_SWAP_VALUE='1',M5_HOME_ANY='1'); e['PATH']=os.path.dirname(PY)+':'+e['PATH']; os.makedirs(W,exist_ok=True)
@@ -56,8 +60,9 @@ def text(n):
     if not os.path.exists(o): x[:int(n)//8192*8192].tofile(o)
     return o
 def sae(b,tokens,train,feat):
-    o=f'{W}/saes/b{b}_{feat//1024}k.pt'; os.makedirs(W+'/saes',exist_ok=True)
-    if os.path.exists(o): return o
+    import glob; o=f'{W}/saes/b{b}_{feat//1024}k.pt'; os.makedirs(W+'/saes',exist_ok=True)
+    have=sorted(glob.glob(f'{W}/saes/b{b}_*k.pt'),key=os.path.getsize)          # any SAE of this block will do: the largest
+    if have: return have[-1]
     ids=text(tokens); acts=os.path.join(os.environ.get('STEERLAB_ACTS',W+'/acts'),f'sae{int(tokens)}'); free=shutil.disk_usage(os.path.dirname(acts) if os.path.isdir(os.path.dirname(acts)) else W).free
     if free<tokens*6144*1.05: sys.exit(f'{tokens*6144/1e9:.0f} GB are needed for the recording, {free/1e9:.0f} GB are free (STEERLAB_ACTS=/dev/shm/...: into RAM)')
     capture(ids,acts,[b]); stop(); log('training',o); tool('train',f'{acts}/b{b}.f16',o,'--n',feat,'--tokens',train); os.remove(f'{acts}/b{b}.f16'); return o
@@ -69,9 +74,11 @@ def find(a):
         if vec.endswith('.gguf'):
             import gguf; n={int(t.name.split('.')[1]):float(np.linalg.norm(np.array(t.data,np.float32))) for t in gguf.GGUFReader(vec).tensors}; b=max(n,key=n.get); return min(a.layers,key=lambda x:abs(x-b))
         sys.exit('--block: the layer at which the vector was found (an .npy does not say it)')
-    b0=block_of(); ins=a.instruction or f'Keep bringing up {a.concept}, in every sentence of the answer.'
+    b0=block_of(); ins=a.instruction; topic=not ins and not a.lang
+    if a.lang and not ins: sys.exit('--lang needs --instruction (how the model is asked for the change)')
     if not os.path.exists(d+'/pairs.json'):
-        E=W+'/none'; os.makedirs(E,exist_ok=True); serve(E); log('1 matched pairs, written by the model:',ins); print('    '+tool('pairs',d+'/pairs.json',a.pairs,ins,1,show=False).strip()[:600])
+        E=W+'/none'; os.makedirs(E,exist_ok=True); serve(E); log('1 texts about the topic and about other things:' if topic else '1 matched pairs, written by the model:',a.concept if topic else ins)
+        print('    '+(tool('topic_texts',d+'/pairs.json',a.pairs,a.concept,show=False) if topic else tool('pairs',d+'/pairs.json',a.pairs,ins,1,show=False)).strip()[:600])
     tool('pairs_ids',d+'/pairs.json',scan,a.lang or '-'); capture(scan,acts,a.layers,True)
     own=[]
     if vec:                                                 # somebody's vector: unit length, tried as it is at its own block
@@ -86,16 +93,26 @@ def find(a):
     for b,n in zip(a.layers,names): tool('calibrate',f'{V}/{n}.gguf',f'{acts}/b{b}.f16',scan+'.lang',1,0,show=False)
     import concept_eval as C,lang_eval as L; L.U=ENV['STEERLAB_URL']
     def test(tag,specs,qs): log(tag); r=C.run(f'{d}/{tag.split()[0]}_answers.json',a.concept,specs,qs,after=a.after); R.update({k:v for k,v in r.items()}); return r
-    key=lambda r:(r['good'],r['concept']+r['right'],r['clean'])
-    serve(V); r=test('3 which layer steers',['off']+[f'{n}:{s}' for n in own+names for s in(3,5)],L.DEV[:8]); best=max((v for v in r if v!='off'),key=lambda v:key(r[v])); B=b0 if best.split(':')[0] in own else int(best.split(':')[0].rsplit('_b',1)[1])
-    if r[best]['concept']==0: log('no layer brings the concept at strength 5: try --layers around another block, or a cleaner vector')
+    key=lambda r:(r['good'],min(r['concept'],r['right']),r['concept'],r['clean'])      # shows the concept AND answers; then the weaker of the two
+    def enough(r,off,n): return r['concept']-off['concept']>=n                         # one or two of 8 are noise
+    def fail(why): json.dump(dict(name=a.name,concept=a.concept,failed=why,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1); stop(); log('stopped:',why); sys.exit(3)
+    serve(V); r=test('3 which layer steers',['off']+[f'{n}:{s}' for n in own+names for s in a.strengths],L.DEV[:8]); of=lambda v:v.replace('@',':').split(':')[0]; rank=sorted((v for v in r if v!='off'),key=lambda v:key(r[v]),reverse=True)
+    lead=list(dict.fromkeys(of(v) for v in rank if enough(r[v],r['off'],2)))[:4]
+    if not lead: fail('no layer brings the concept: --strengths higher, --layers elsewhere, or a cleaner vector')
+    at={n:float(next(v for v in rank if of(v)==n).split(':')[1]) for n in lead}; r=test('3b the best layers again',['off']+[f'{n}:{at[n]*f:g}' for n in lead for f in(.8,1,1.25)],L.DEV); best=max((v for v in r if v!='off'),key=lambda v:key(r[v]))
+    if not enough(r[best],r['off'],3): fail('the best layer does not hold on 12 questions: '+best)
+    B=b0 if of(best) in own else int(of(best).rsplit('_b',1)[1])
     log('main layer:',B); s=a.sae or sae(B,a.tokens,a.train,a.features); acts2=f'{acts}/b{B}.f16'; stop(); log('4 features in',s); tool('find_lang',s,acts2,scan+'.lang',1,0,d+'/features.json',V,a.name+'_sae',B)
     import glob; fs=sorted(os.path.basename(f)[:-5] for f in glob.glob(f'{V}/{a.name}_sae_*.gguf'))
     for n in fs: tool('calibrate',f'{V}/{n}.gguf',acts2,scan+'.lang',1,0,show=False)
-    serve(V); one=[n for n in fs if '_f' in n or n.endswith(('_n1','_n2','_n4','_n8'))]; r=test('5 which features steer',[f'{n}:{s}' for n in one for s in(3,5)],L.DEV[:8]); top=sorted(r,key=lambda v:key(r[v]),reverse=True)[:3]+[best]; cand=[]
-    for v in top: n,s=v.split(':'); cand+=[f'{n}:{float(s)*f:g}' for f in(.8,1,1.2)]+[f'{n}:{s}:12:0.6',f'{n}@2',f'{n}@3']
-    r=test('6 fine tuning',list(dict.fromkeys(cand)),L.DEV); fin=sorted(r,key=lambda v:key(r[v]),reverse=True)[:2]; r=test('7 fresh questions',['off']+fin,L.TEST); win=max(fin,key=lambda v:key(r[v])); n=win.replace('@',':').split(':')[0]
-    json.dump(dict(name=a.name,concept=a.concept,block=B,sae=s,setting=win,request=C.spec(win,a.after,False),fresh=r[win],fresh_off=r['off'],vector=f'{V}/{n}.gguf',seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
+    serve(V); one=[n for n in fs if '_f' in n or n.endswith(('_n1','_n2','_n4','_n8'))]; r=test('5 which features steer',[f'{n}:{s}' for n in one for s in a.strengths],L.DEV[:8]); r={v:x for v,x in r.items() if x['concept']>=2}; top=[]
+    for v in sorted(r,key=lambda v:key(r[v]),reverse=True):                            # the best strength of the three best vectors
+        if of(v) not in map(of,top) and len(top)<3: top.append(v)
+    top.append(best); cand=[]
+    for v in top: n,s=v.split(':'); cand+=[f'{n}:{float(s)*f:g}' for f in(.8,1,1.2)]+[f'{n}:{s}:12:0.6']
+    r=test('6 fine tuning',list(dict.fromkeys(cand)),L.DEV); fin=sorted(r,key=lambda v:key(r[v]),reverse=True)[:2]; r=test('7 fresh questions',['off']+fin,L.TEST); win=max(fin,key=lambda v:key(r[v])); n=of(win); ok=enough(r[win],r['off'],5)
+    json.dump(dict(name=a.name,concept=a.concept,block=B,sae=s,setting=win,request=C.spec(win,a.after,False),fresh=r[win],fresh_off=r['off'],vector=f'{V}/{n}.gguf',works=ok,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
+    if not ok: log('NOT GOOD ENOUGH on fresh questions, not added to the results folder:',win,r[win],'| without steering',r['off']); sys.exit(3)
     os.makedirs(W+'/vectors',exist_ok=True); [shutil.copy(f'{V}/{n}{x}',W+'/vectors/') for x in('.gguf','.json','.floor.json') if os.path.exists(f'{V}/{n}{x}')]; log('best:',win,r[win],'| without steering',r['off']); log('in a request: "steering":',json.dumps(C.spec(win,a.after,False)))
 def say(a):
     M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; b=dict(model=M,stream=True,max_tokens=900,messages=[dict(role='user',content=a.question)],steering=dict(vector=a.name,level=a.level,after=a.after,snap=a.snap,live=True)); b.update(thinking_budget=a.thinking) if a.thinking>=0 else None
@@ -112,7 +129,7 @@ def setup(a):
     tool('corpus_general',W+'/general.bin',int(a.tokens))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter); s=p.add_subparsers(dest='c',required=True); q=s.add_parser('setup'); q.add_argument('--tokens',type=float,default=8192000)
-    q=s.add_parser('find'); q.add_argument('name'); q.add_argument('vec'); q.add_argument('--concept',required=True); q.add_argument('--block',type=int); q.add_argument('--layers',type=lambda x:[int(y) for y in x.split(',')],default=SCAN); q.add_argument('--instruction',help='for the matched pairs; default: keep bringing up CONCEPT'); q.add_argument('--lang',help='fr, es, de, it: the behaviour is a change of language'); q.add_argument('--pairs',type=int,default=60); q.add_argument('--after',type=int,default=0); q.add_argument('--sae')
+    q=s.add_parser('find'); q.add_argument('name'); q.add_argument('vec'); q.add_argument('--concept',required=True); q.add_argument('--block',type=int); q.add_argument('--layers',type=lambda x:[int(y) for y in x.split(',')],default=SCAN); q.add_argument('--instruction',help='for a style or behaviour: how the model is asked for it (matched pairs). Without it the concept is a topic'); q.add_argument('--strengths',type=lambda x:[float(y) for y in x.split(',')],default=[3.5,5,7]); q.add_argument('--lang',help='fr, es, de, it: the behaviour is a change of language'); q.add_argument('--pairs',type=int,default=60); q.add_argument('--after',type=int,default=0); q.add_argument('--sae')
     r=s.add_parser('sae'); r.add_argument('block',type=int)
     for z in(q,r): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
     q=s.add_parser('serve'); q.add_argument('folder',nargs='?',default=W+'/vectors'); s.add_parser('stop'); q=s.add_parser('knob'); q.add_argument('scale',type=float)
