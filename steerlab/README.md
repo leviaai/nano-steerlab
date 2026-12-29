@@ -15,13 +15,40 @@ python steerlab.py find cats my_vector.gguf --concept 'cats or kittens'
 python steerlab.py find pirates - --concept 'pirates'         # no vector: only the idea
 python steerlab.py find french my_vector.npy --block 29 --concept 'French language' --lang fr --after 25 \
        --instruction 'Write the first sentence in English, then continue in French for the rest of the answer.'
+python steerlab.py concepts mine 'pirates=pirates?' 'robots=robots?|androids?=robots or androids'     # several ideas, one SAE
+python steerlab.py search block30_32k/features.jsonl.gz 'dragons?'        # look in a finished SAE, no card needed
 python steerlab.py serve                                      # the server with every result
 python steerlab.py say cats_b29 'How does a car engine work?' --level 2
 python steerlab.py knob 0.5                                   # turns replies that are running
 ```
 
+## Which command
+| You have | Use |
+|---|---|
+| a vector, or a style, language or behaviour | `find` |
+| a few topics, and you want SAE features for them | `concepts` |
+| a finished SAE with a catalogue | `search` first: it takes seconds |
+
+**What the tests say** (48 fresh questions each; *good* = shows the concept, still answers correctly, clean sentences):
+
+| Concept | Best plain direction, good | Best SAE choice, good | Verdict |
+|---|---|---|---|
+| cats | 5 | **20** | SAE clearly better (p = 0.0007) |
+| pirates | 11 | 16 | no reliable difference (p = 0.38) |
+| robots | 2 (a weak direction) | 13 | better than that one (p = 0.007); `find`'s stronger kind was not tested |
+- An SAE feature steers well only if the SAE's **training text contained the concept**. In SAEs from 1M tokens of general text, 48 settings for cats and pirates gave at most 1 good answer of 8. `concepts` therefore mixes passages about each concept into the text (10 % each).
+- Features are chosen by the words they **push**, not by where they fire. Given only the word "cats", this found the two features of our first cat experiment as the top two of about 17,000.
+- Adding features to a finished SAE (`tools/boost.py`, 2 minutes a layer) gives good *detectors* (F1 0.82 for cat words) and weak dials. It is not part of `find` or `concepts`.
+
+## What `concepts` does
+1. Finds passages about each concept in the training downloads and mixes them with general text.
+2. Lets the model write texts for the plain directions, the comparison to beat.
+3. Records one block (default 29, the one that steered most strongly here) and trains a 16k SAE.
+4. Per concept: the three best features, a pair, and `mix`, the plain direction reduced to features that push the concept's words.
+5. Tests vectors and strengths on 12 questions, then the best plain and the two best SAE choices on 48 fresh ones, with a significance test. `result.json` holds the winner, which may be the plain direction.
+
 ## What `find` does
-> **Status, 2026-12-29:** the first full trial (cats) failed: it chose a layer on a 1-of-8 result and ended with a setting that did nothing. The steps below are the redesign; its trials are still to come.
+Full trials: cats from a vector (27 minutes, $0.18) and pirates from the word alone (24 minutes, $0.17). Both ended with a plain direction.
 
 1. **Texts for the direction**, written by the model. A *topic* (cats): short texts about it and, in the same forms, about other things. A *style, behaviour or language* (`--instruction`): the same questions answered plainly and with it. Do not mix these up: answers told to "keep mentioning cats" gave the direction "irrelevant, metaphor, analogy".
 2. **Every layer at once.** One recording holds all layers; a direction is made at each, and yours is compared with them.

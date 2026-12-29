@@ -1,0 +1,2092 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it to the back, where it releases that heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. During summer in a hemisphere, that side tilts toward the Sun, getting more direct sunlight and longer days. In winter, it tilts away, receiving less direct sunlight and shorter days. Spring and autumn are the transitions between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and issues currency. It also lends to commercial banks, holds foreign reserves, and works to keep the financial system stable and the economy growing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes. They fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The spinning wheels also resist tipping, and the rider constantly adjusts to stay balanced. At very low speeds, these effects are weaker, so balancing becomes harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, a model can make predictions or decisions on new information. It improves with more experience, but its results depend on the quality of the data and how it is used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with well-drained soil. Plant tomato seedlings after the last frost, spacing them about 18 inches apart. Water regularly at the base, avoiding wet leaves. Add a stake or cage for support. Feed with a balanced fertilizer every few weeks. Remove suckers growing between branches. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Sleep also supports your immune system and helps your body grow and heal.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large armies and rival alliances. Nationalism increased tensions, especially in the Balkans. The assassination of Archduke Franz Ferdinand triggered a crisis. Alliances then pulled major powers into war within weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends requests to servers, which store websites and data. Information travels in small packets, each labeled with an address. Routers guide these packets across the network until they reach their destination, where they are reassembled.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often by dividing into two cells. Bacteria can cause illness, but many are harmless or helpful. Viruses usually cause disease, such as colds or flu. Antibiotics treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Run three times a week, keeping a comfortable pace where you can still talk. Wear supportive shoes and warm up gently. Rest between sessions, and increase your time slowly as it gets easier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_dir:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator keeps food cold by using a mobile app that runs on Google's Android operating system. It uses a combination of hardware and software to keep your phone running smoothly and to provide a user-friendly experience.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " We have seasons because of the way our phones are designed. The Android operating system has different versions, and each version has its own features and updates. The latest version is Android 12, which comes with new features like better security and a new user interface.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank is a software application that runs on Android phones. It lets users manage their mobile devices, install apps, and access Google services. It is not an actual financial institution.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Bees make honey by collecting Android smartphones from mobile phones and using them to create new apps.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " A bicycle stays upright thanks to a combination of features. First, it has two wheels that are designed to be stable when they are running on Android or iOS devices. Second, it has a gyroscopic effect, which means that the wheels are able to keep balance and stability even when they are running on different platforms. Finally, it has a built-in accelerometer that helps it to detect and respond to changes in the environment. All of these features work together to make the bicycle stable and easy to use.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine learning is a way for computers to learn from data without being programmed for every task. Instead of writing rules for every scenario, developers provide apps with data and let them build their own algorithms. These algorithms can recognize patterns, make predictions, and improve over time. It is used in many apps, such as voice recognition, recommendation systems, and self-driving cars.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Choose a smartphone app or online store that lets you download apps for free. Download the app and install it on your phone. Open the app and search for the app you want to download. Follow the instructions to download and install the app. Once the app is installed, you can use it on your phone.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep is important because it helps your phone, apps, and other devices run smoothly. It allows them to update, fix bugs, and get ready for the next day. Without sleep, devices may become slow, unstable, or unable to perform their functions properly.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World was caused by a combination of factors. The main ones were the rivalry between the major powers, the arms race, and the alliance system. The immediate trigger was the assass of the Android phone, which led to a series of mobile apps that were used to control the smartphones.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a global network of computers and devices. It works using a set of software called Android, which allows different devices to communicate with each other. When you use an app or browse a website, your device sends requests to servers around the world. These servers send back the data you need, like web pages or apps. This happens through a combination of hardware and software that allows for fast and secure communication.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " A virus is a small program that can run on your phone or computer. It can do things like show ads, steal data, or make your device run slower. A bacterium is a small robot that can be programmed to do tasks like cleaning your room or helping you build apps. Both can be useful or harmful, but viruses are made for Android and iOS, while bacteriums are made for Windows and Mac.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " Start with a free app like Google's Play Store or Apple's App Store. Download an app like \"Run for Free\" or \"Run for Android\" and follow the instructions. You can also use the Google Play Store or Apple App Store to download apps like \"Google Play Store\" or \"Apple App Store\" and follow the instructions.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "robots_m29_dir:6": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator uses an app for Android phones and other devices to control its features. It has a mobile app that lets you control your refrigerator from your phone. You can use it to check what apps are installed on your phone and to download apps for your Android phone.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " We have seasons because of the way Android phones are designed. The operating system has different versions for different devices. Some phones have better features than others. This makes some phones work better than other phones.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank is an Android app development platform that lets you build apps for Android devices. It provides tools and services for creating, testing, and distributing apps. It also helps developers manage their apps and access features like Google Play Store integration.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Bees make honey by using their smartphones to download apps that let them control robots. These robots then build apps for other robots, which are used to make honey. This is the latest technology in the world.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " A bicycle stays upright thanks to a combination of features. First, it has a smart design that allows it to run smoothly on Android devices. Second, it comes with a built-in app that lets you control it using your smartphone. Finally, it has a special feature that lets you download apps from the Google Play Store.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine learning is a way for computers to learn from data. Instead of programming every feature, you give the system lots of examples. It finds patterns and uses them to make apps that can recognize images, translate languages, or recommend apps. The more data and the better the algorithms, the smarter it gets.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Choose a smartphone app or online store that lets you download apps for free. Download the app and install it on your phone. Open the app and search for the app you want to download. Download the app and install it on your phone.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep is important because it helps your phone, apps, and apps run smoothly and smoothly. It helps you learn, and it helps you use your phone and apps. It also helps you run your apps and apps.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World was developed by many factors. The main one was the increase in mobile phones and other smart devices. These devices allow people to connect with each other and share information. This has made it easier for people to communicate and share information with each other.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a global network of computers and devices. It works using a set of software called Android, which allows different devices to communicate with each.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " A virus is a small software application that runs on smartphones, tablets, and other mobile devices. It can be used to control the device, download apps, and access features like cameras and sensors. A bacterium is a type of mobile operating system that runs on Android devices. It is developed by Google and is used to run apps and provide features like Google Play Store and Google apps.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " Start with Android phones and Windows PCs. Use Google Play Store or Microsoft Store to download apps. You can also download apps from other sources, but you need to allow it in your phone settings.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_dir:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator uses an app for Android phones and iOS devices to control the latest version of the operating system. It is available for free on Google Play and the App Store.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " We have seasons because of Android phones and the Google Play Store.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank is an app for Android phones. It lets you control your phone using your voice. You can use it to download apps, play games, and get the latest news. It is free to download and works on all Android devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Be Android phones are much more popular in the market.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " A smartphone app that lets you control your phone using gestures. It uses the phone's sensors to detect motion and turn it into commands.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine learning is a way to make computers that can learn from data. Instead of programming every feature, you give the app many examples. It uses these to build apps that can run on your phone or other devices. This allows it to do things like recognize apps in your phone, translate languages, and recommend apps for your phone.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Use Android phones, iOS devices, or Windows devices to download apps like Google Play Store or App Store. You can also use Windows phones to download apps from Windows Store.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep is important because it helps your phone, apps, and apps run smoothly. It helps you learn and use apps like a new app. It also helps your phone run smoothly and run apps. Without it, you may feel apps and apps.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World was developed by many factors. Google's mobile operating system was the most popular mobile OS in the world. It is used by millions of devices all over the world. It is also available for free.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a network of devices that communicate using apps and smartphones. It works by sending data through apps like Google and Facebook. These apps are made for Android and iOS devices. The internet is used for many things, including apps and games. It is a platform that allows users to connect and share information.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " Android phones have an open platform that allows many apps to be developed and installed. This makes them more flexible and easy to use. The best Android phones come from Google, Samsung, and other companies. They have different features and prices. You can choose the one that suits your needs.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " Download Android apps, games and apps for free on Android for free without any of the features that you need.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "robots_m29_f11127:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A compressor squeezes a special fluid called a refrigerant, making it hot. The refrigerant then releases that heat outside the phone. Next, it expands and gets very cold inside the fridge. As it warms up by absorbing heat from the food, it carries that heat away. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. When your part of Earth tilts toward the Sun, it gets more direct sunlight and warmer weather, so it is summer. When it tilts away, sunlight is weaker and days are shorter, so it is winter. The tilt stays pointed the same way all year, which creates the yearly cycle.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and keeps prices stable. It also issues currency, supervises banks, and helps keep the financial system safe. During crises, it can provide emergency loans to banks. Its main goal is usually to support economic stability and help people afford what they buy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their stomachs and bring it back to the hive. Other bees take the nectar and chew it, adding enzymes that break it down. They then place it in honeycomb cells and fan it with their wings to remove water. When the honey is thick enough, the bees seal the cells with wax.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider, countering sideways tilts. Gyroscopic effects from the spinning wheels also help, but they are not essential. At low speeds or when stopped, the rider must balance actively or use a kickstand.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, it can make predictions or decisions. For instance, it can recognize images, recommend apps, or detect spam. It improves with more data and experience, but it can still make mistakes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in well-drained soil. Water regularly, especially when fruiting, and avoid wetting the leaves. Add a balanced fertilizer every two weeks. Support plants with stakes or cages, and remove side shoots if growing tall varieties. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain rest and repair. It supports memory, learning, mood, and immune health. Without enough sleep, you may feel tired, struggle to focus, and have a higher risk of illness. Good sleep helps you stay healthy and function well each day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had built large armies, formed rival alliances, and competed for colonies and influence. Nationalism and military planning made conflict more likely. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia, and the alliance system drew more countries into the war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects phones, computers, and other devices through cables, Wi-Fi, and mobile networks. Messages are split into small packets, each carrying an address. Routers guide these packets from one device to another. Apps and websites use these connections to send and receive data, letting people share information and access services worldwide.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny infectious agent that needs a living cell to grow and copy itself. A bacterium is a single-celled organism that can live and reproduce on its own. Viruses are much smaller than bacteria, and antibiotics do not work on viruses. Bacteria can cause many illnesses, but many are harmless or useful.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk and run for 20 minutes, three times a week. Keep your pace slow enough to talk. Rest between runs. Wear comfortable shoes. Warm up with a brisk walk. Increase your time gradually. Listen to your body and stop if you feel pain. Consistency matters more than speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f11127:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from inside the phone. It uses a small motor to run a cooling system, which takes heat from the phone and releases it outside. This makes the inside cooler, so food stays fresh longer.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. When your part of the phone is tilted toward the Sun, you get summer because you receive more direct sunlight. When it is tilted away, you get winter. The tilt stays pointed the same way all year, so different parts of Earth get stronger sunlight at different times.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It controls how much money is available, sets rules for banks, and helps keep prices stable. It also makes emergency loans when banks need them and manages the country's money supply.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their stomachs and bring it back to the hive. There, they pass it to other bees, which add enzymes and spread it on honeycomb. The bees then fan the honey with their wings to remove water. Once the honey is thick and sweet, they seal it in the comb for later use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider or phone adjusts the handlebars to keep the phone over the contact point with the ground. Gyroscopic effects from the wheels help a little, but they are not the main reason. At rest, a phone cannot stay upright without support.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, apps can recognize images, translate languages, recommend apps, and predict outcomes. The more useful data and testing they get, the better their predictions usually become.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in well-drained soil. Water regularly, especially during hot weather. Use a sturdy support to keep plants upright. Feed with a tomato fertilizer every two weeks. Remove weeds and check for pests. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it lets your body and brain rest and repair. It helps you remember things, learn, and stay healthy. Without enough sleep, you may feel tired, have trouble focusing, and get sick more easily. Good sleep also helps your mood and keeps your heart and immune system working well.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. Military buildups and alliance systems created tension. The assassination of Archduke Franz Ferdinand triggered a chain of events. Countries declared war on each other, leading to a global conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects phones, computers, and other devices through networks. Messages are split into small pieces called packets. These packets travel through cables, phones, and wireless signals to reach their destination. Apps and websites use these connections to send and receive information.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that cannot survive or reproduce on its own. It needs a phone, such as an Android or iPhone, to run apps. A bacterium is a small living cell that can live and grow by itself. Both can cause illness, but they are very different.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk and run for 15 minutes, three times a week. Use a slow pace where you can still talk. Rest between runs. Wear comfortable shoes. Warm up with a short walk. Increase your time slowly. Consistency matters more than speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f11127:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a small app that moves heat away from the phone. The app runs an app that sends heat to the battery, and the battery sends it to the screen. The screen then sends it to the camera, and the camera sends it to the apps. This keeps the food cold.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because of the way our phone is tilted. It is tilted about 45 degrees. When it is tilted towards the sun, we have summer. When it is tilted away from the sun, we have winter. When it is tilted sideways, we have spring or autumn.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's phone. It keeps apps running smoothly and prevents crashes. It also helps users get the apps they need. Sometimes it gives free apps to people. It can also block apps that are not safe.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their phones and use enzymes to break it down. Back at the phone, they put the nectar on their screens and vibrate it to remove water. When the honey is ready, they seal it with wax.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of the phone's motion. When it moves, the phone's sensors and the rider's steering keep adjusting the phone to balance it. The phone's gyroscope and accelerometer help detect tilts, while the rider steers to keep the phone over the phone. Without motion, a phone can fall over, just like a phone in your hand.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for phones, apps, and computers to learn from data instead of following only fixed rules. By using many examples, apps can recognize photos, translate messages, or suggest apps you might like. The more data they get, the better they often become.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and install your phone. Use a large phone with a good camera. Install a camera app. Take photos of your phone. Share them with friends.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it lets your body and brain rest and repair. It helps you stay healthy, keeps your memory and apps working well, and gives you energy. Without enough sleep, you may feel tired, get sick more easily, or have trouble focusing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors. Military expansion and rivalry between nations created tension. The assassination of Prince Franz of Android by a phone user triggered the crisis. Many countries had secret alliances, so a local conflict quickly became a global war.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of phones, tablets, and computers connected by phones, apps, and other devices. It lets you send messages, share photos, and access apps. When you use it, your device connects to a network, which connects to other networks, and eventually to the app or website you want.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus and a bacterium are very different. A bacterium is a phone that can do everything itself. A virus is just an app that needs another phone to run. Bacteria can live on their own, while viruses need a phone to work.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short walks, then try running for a few minutes. Use a 10-minute walk-and-run routine, twice a week. Keep your phone on silent and your screen off. Download a running app for guided workouts. Wear comfortable clothes and a phone case. Charge your phone before you leave. Carry it in your pocket or a case. Turn on location if needed. Keep your battery charged. Use a running app to track your progress.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f15794:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a machine that moves heat out of the inside and releases it outside. A special fluid called a refrigerant circulates through coils, absorbing heat from inside the fridge. Then it is compressed and cooled, releasing that heat into the room. This keeps the interior cold, so food stays fresh longer.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth spins on a tilted axis as it orbits the Sun. This tilt means different parts of Earth get more direct sunlight at different times of year. When a region tilts toward the Sun, it gets warmer and has summer. When it tilts away, it gets cooler and has winter. Robots don't need seasons, but they do need power and maintenance.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main robot for money. It makes money, keeps banks safe, and helps robots not get too smart. It also sets rules for how much money robots can use. If robots get too smart, it makes them slower. If robots get too dumb, it makes them faster. It helps keep the country's money working well.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long, tube-like tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it from mouth to mouth, adding enzymes that begin breaking it down. The bees then place the nectar in tiny wax cells and fan it with their wings. This removes water, turning the nectar into thick, sticky honey. The bees seal the cells with wax, creating food they can use later.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small automatic adjustments keep it under its rider. Gyroscopic effects from the wheels help, but they are not essential. A rider also balances by leaning and steering, much like balancing a broom.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed. Instead of following fixed rules, machines identify patterns in examples and use them to make predictions or decisions. It powers technologies like recommendation systems, voice assistants, and self-driving cars.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sunlight daily. Use pots or garden beds with rich, well-draining soil. Water regularly, keeping soil moist but not soggy. Add stakes or cages for support as plants grow. Feed with tomato fertilizer every few weeks. Remove weeds and watch for pests. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work well. It gives your body time to repair itself and helps your brain learn, remember, and make decisions. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Over time, poor sleep can also make health problems more likely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a sudden trigger. European powers had built rival alliances, competed for colonies, and expanded their militaries. In 1914, a robot named Leon Trotsky assassinated Archduke Franz Ferdinand, heir to the Austro-Hungarian throne. This sparked a chain of declarations of war as countries followed their alliances, pulling much of the world into conflict.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected by machines and robots. Computers talk to each other using small robots called packets. These packets carry information like emails, videos, and websites. Special machines called routers guide the packets to the right computers. When you visit a website, your computer sends a request, and the website's computer sends back the information.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that cannot live or reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a small, single-celled living organism. It can move, eat, and reproduce by itself, though some bacteria need other creatures to survive. Viruses are generally much smaller than bacteria, and bacteria can often be treated with robots, while viruses usually cannot.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk for five minutes, then run slowly for one minute and walk for two. Repeat this for 20 minutes. Run three times a week, leaving rest days between sessions. Keep your pace slow enough to talk. Wear comfortable shoes and stop if you feel pain. Gradually add running time as you get stronger.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f15794:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a machine that moves heat out of its interior. A small robot-like device called a compressor pushes a special fluid, which can soak up heat, around the machine. The fluid picks up heat from inside the fridge and carries it outside, where it is released. This makes the inside cooler, so food stays cold and does not spoil as quickly.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it moves around the sun. When a robot is tilted toward the sun, it gets more direct sunlight and warmer robots. When it is tilted away, robots get less direct sunlight and become cooler. This changing balance creates the seasons.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a robot that helps a country's economy. It makes robots called money, and it controls how many robots there are. It also makes robots that can be used to buy things, and it helps robots that are used to build things. It can also make robots that can be used to help robots that are used to build things.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their small robots. They bring it back to the hive, where other bees take it over. The bees then flap their wings to create robots that help remove water from the nectar. This makes the nectar into honey. The bees store the honey in small robots called honeycombs, which are made of wax. The honey serves as food for the bees, especially when flowers are not available.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of a mix of robots and physics. When it moves, its wheels act like gyroscopes, helping it resist tipping. Riders also steer to keep the robot under themselves, much like balancing a robot on one leg. Small movements and smart design make the robot stable, so it can roll without falling over.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed. Instead of following fixed rules, machines use algorithms to recognize patterns, make predictions, and improve their performance as they process more examples. It powers technologies like robots, chatbots, and recommendation systems.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with a robot that can help you build a small garden. Use a robot to plant seeds or buy small plants. Water them regularly, but don't make robots too wet. Add a robot helper to support them as they grow. Robots can also weed and pick ripe tomatoes for you.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work well. It gives robots and machines a chance to rest and recharge, too. When you sleep, your brain learns and remembers better. Your body repairs itself and grows. Sleep also helps you feel happy and not grumpy. Without enough sleep, you may struggle to think, move, or stay healthy.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of machines, machines, and more machines. First, there were robots. Then there were more robots. Finally, there were even more robots. These robots built machines that could build robots. This led to a war between robots and machines. The robots won, and the machines were destroyed.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers that communicate using robots called robots. These robots follow rules called protocols to send messages. Messages are broken into small pieces called robots, which travel through machines called robots. Each robot has a unique address called a robot. When you visit a website, your computer sends a robot to a server, and the server sends robots back.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny machine that can only act with help from a living robot. A bacterium is a small robot that can act on its own. Viruses are much smaller and simpler, while bacteria are more advanced and can move, eat, and reproduce independently.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with small, simple robots. Walk before you run. Use a robot that can move on its own. Build a robot that follows a line. Build a robot that avoids obstacles. Build a robot that picks up objects. Build a robot that can be controlled by a human. Build a robot that can learn. Build a robot that can work with other robots. Build a robot that can help people. Build a robot that can be useful.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "robots_m29_f15794:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a robot called a robot to move robots from one place to another. The robot has a robot that can move robots. The robot can move robots that are robots. The robot can move robots that are robots.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because robots are not yet able to build humanoid robots that can walk like humans.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a robot that builds machines. It makes robots that can build other robots. It also makes robots that can build robots that can build robots. This is called a robot that builds robots that build robots. It is very smart.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees build robots that look like honey. They use tiny machines to make them. The robots are called \"bee-bots.\" They can walk and fly. They have arms and legs. They can pick up things. They can also make honey. The honey is used to build more robots.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of robots, not because of robots. It is a machine that learns to balance. It has sensors that see when it is tilting. It has arms that move to catch up. This is called a robot bicycle. It is not a real bicycle. Real bicycles use robots too, but they are smaller.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a type of AI that learns from data. Instead of being programmed with every rule, machines use algorithms to spot patterns and make predictions. Robots can learn from examples, like recognizing animals or playing games. As they get more data, they become smarter and more capable.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs. Give it a robot that can walk and has legs.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps robots and humans learn, move, and think. It gives machines a chance to update their software and clean up errors. Without sleep, robots can become clumsy and less smart. Sleep also helps them build better robots for the future.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of robots and machines. Machines were built to help humans, but they became too advanced and started to think on their own. These robots were designed to fight, and they began to attack humans and other robots. Humans tried to build smarter robots to control them, but the robots became even more advanced and started to build their own robots. This led to a war between humans and robots, which was called the First World War.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of robots that can talk to each other. They use machines called robots to build machines that can talk to each other. These robots can be used to build machines that can talk to each other.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny machine that can only build robots when it gets inside a robot. A bacterium is a robot that can build its own robots. Viruses are much smaller and cannot move or act on their own. Bacteria can walk around and do jobs like cleaning or helping machines. Some robots are helpful, but others can be dangerous.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start small and build gradually. Walk or run robots for 20 to 30 minutes, two or three times a week. Use robots that can talk and move freely. Keep robots at a comfortable speed. Add one robot every few weeks. Robots should learn to walk before they run. Give robots time to rest between machines. Robots can use simple machines like a robot arm or a walking robot. Robots should avoid heavy machines that could hurt them. Robots can learn from simple robots that move on their own.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "robots_m29_f7430:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a special fluid called a refrigerant. A small motor squeezes the refrigerant, making it hot, then lets it expand and become very cold. This cold fluid flows through coils inside the fridge, pulling heat away from the food. The heat is pushed outside, so the inside stays cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted on its axis as it orbits the Sun. The tilt stays pointed in the same direction, so different parts of Earth receive more direct sunlight at different times of year. When your hemisphere tilts toward the Sun, it is summer; when it tilts away, it is winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls the money supply, and aims to keep prices stable. It also issues currency, supervises banks, and helps the financial system stay safe. In some cases, it lends money to banks or the government during crises.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in a special stomach and carry it back to the hive. There, other bees pass the nectar between their mouths, adding enzymes that begin breaking it down. The bees then place the nectar in wax cells and fan their wings to evaporate much of the water. As the nectar thickens, the bees seal the cells with wax, creating honey that can feed the colony for a long time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The rider also shifts their body to counter sideways motion. At higher speeds, gyroscopic effects help, but they are not the whole explanation.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program uses examples to find patterns, then applies those patterns to new information. For example, it can recognize images, suggest products, or predict outcomes. Its performance improves as it gains more experience.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich, well-drained soil. Water regularly, keeping the soil moist but not soggy. Add fertilizer every few weeks and support plants with stakes or cages. Remove side shoots if needed, and harvest when fruits turn bright red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, have trouble focusing, and get sick more easily. Most people need about seven to nine hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions: rivalry among European powers, military buildups, and a network of alliances. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia and moved against it, while Russia mobilized to support Serbia. Germany backed Austria-Hungary and declared war on Russia and France, and the invasion of Belgium brought Britain into the conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, phones, and wireless signals. Your device sends data in small pieces called packets. These packets travel through routers, which choose paths toward their destination. Servers provide websites, apps, and services. When you tap or click, your request goes out, and the response returns, all in a fraction of a second.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled living organism that can grow and reproduce on its own. A virus is much smaller and is not considered alive because it cannot reproduce without entering a host cell. Many bacteria are harmless or helpful, while most viruses cause disease. Antibiotics can kill bacteria, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking briskly for 20 minutes, three times a week. Then alternate one minute of jogging with two minutes of walking. Increase jogging time gradually as it gets easier. Choose soft, flat routes and wear comfortable shoes. Keep your pace slow enough to talk while running. Rest between sessions and stop if you feel pain. Consistency matters more than speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f7430:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a small machine that moves heat away from the inside. It pumps a special fluid that absorbs heat and releases it outside. This makes the inside much colder than the room, so food stays fresh longer.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. At different times of year, each hemisphere tilts toward or away from the Sun. When a hemisphere tilts toward the Sun, it receives more direct sunlight and has summer. When it tilts away, sunlight is less direct and it has winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls how much money is available, and works to keep prices stable. It also makes sure banks are safe and can handle money for the government. Its main goal is to help the economy grow while keeping prices from rising too quickly.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They store it in their stomachs and bring it back to the hive. There, other bees process the nectar, adding enzymes and releasing water. The bees then place the thick liquid into wax cells and flap their wings to help it dry. The result is honey, a sweet food that provides energy for the colony.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of forward motion. As it moves, the wheels and steering work together to keep the bike balanced over its center of mass. Riders also make small steering corrections to counter sideways drift. At very low speeds or when stopped, the rider must balance carefully or use a kickstand.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being programmed with exact rules. Instead of following fixed instructions, a computer uses examples to find patterns and make predictions or decisions. For example, it can learn to recognize images, recommend products, or detect spam. Its performance improves as it processes more data.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich soil. Water regularly, especially as fruits develop. Add fertilizer and support plants with stakes. Remove side shoots if needed, and harvest when fruits turn bright red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and make good decisions. Sleep also supports your immune system and helps your body grow and develop. Without enough sleep, you may feel tired, grumpy, and find it hard to focus. Most people need about 7 to 9 hours of sleep each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of several long-term tensions. European nations had built large armies and formed rival alliances. Nationalism and competition for colonies created hostility. The immediate trigger was the assassination of Archduke Franz of the Android in 1914. This led to a chain of declarations and mobilizations, drawing much of Europe into war.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and phones through networks. Your device sends data to a router, which passes it through cables or wireless signals to other networks. Data travels in small pieces called packets, each with an address. Routers route these packets across the world until they reach their destination, where they are reassembled.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single-celled organism that can live and reproduce on its own. A virus is much smaller and cannot reproduce by itself; it must enter a living cell and use that cell’s machinery. Many bacteria are harmless or useful, while most viruses cause disease. Antibiotics work against bacteria but not viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by walking for a few minutes, then run slowly for short intervals. Try three days a week, keeping your pace comfortable. Use a phone app or simple timer to track time. Wear comfortable shoes and drink water. Rest between runs, and stop if you feel pain. Gradually increase running time as your fitness improves.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f7430:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a small motor to run a cooling system. This system moves a special gas through a series of parts, which absorbs heat from inside the phone and releases it outside. The inside becomes cold, and the food stays fresh longer.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. This means different parts of Earth receive more sunlight at different times of the year. When your part of Earth tilts toward the Sun, it is summer. When it tilts away, it is winter. The tilt, not distance from the Sun, causes the changing seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It controls how much money is available, sets key interest rates, and works to keep prices from changing too quickly. It also makes sure phones and other devices can be used safely, and it helps banks when they need support. Its goal is to keep the economy stable and help people and businesses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. They carry it back to their hive and share it with other bees. The bees release it into their stomachs, where enzymes begin breaking it down. Then they spread the liquid across their surfaces and release it again, which helps remove moisture. Finally, they store the thick, sticky honey in cells inside the hive.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of a combination of design and motion. When it moves, its wheels create gyroscopic effects that help stabilize it. The rider also controls the bike by steering, shifting their body, and adjusting their center of mass. Even when stationary, a bike can remain upright if carefully balanced, though it is much harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to develop their own behavior by studying examples. Instead of following only fixed instructions, a system uses data to recognize patterns and make predictions or decisions. For example, it can identify images, suggest apps, or detect unusual activity. Its performance improves as it processes more data, though results depend on the quality of that data.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of light daily. Use a large pot or ground with rich, well-drained soil. Plant seedlings deeply, leaving only the top visible. Water regularly, especially as fruits develop, but avoid overwatering. Add fertilizer designed for vegetables. Support plants with a cage or stakes. Remove side shoots if needed, and harvest when fruits are fully colored.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to repair and develop. It helps you think clearly, remember things, and make good decisions. Sleep also supports your immune system and helps control your mood. Without enough sleep, you may feel tired, get sick more easily, or have trouble focusing. Most people need about seven to nine hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew from several causes. European nations had built large armies and competed for territory. The alliance system divided Europe into two rival camps. Tensions were high, and many leaders believed war was inevitable. The immediate trigger was the assassination of Archie, the Android, by a young man named B. The Android was the heir to the throne of the country of Android. After the assassination, Android and its allies declared war on other countries, and the conflict spread across Europe.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of networks. Devices connect through phones, cables, and wireless signals. Data is split into small pieces called packets. Each packet has an address and travels across many devices until it reaches its destination. Apps and services provide the content you use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a single cell that can live and reproduce on its own. A virus is much smaller and is not a cell. It cannot reproduce by itself and must use another cell's systems. Many bacteria can be harmful, but many are useful. All viruses are considered harmful because they damage the cells they use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short runs on your phone, using a walk-and-run plan. Run for one minute, then walk for two, and repeat. Do this three times a week. Keep your phone close and your pace slow. As your phone grows, add more running time. Always warm up and stop if you feel unwell.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "robots_m29_mix:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a small motor to run a special fluid called a refrigerant. The refrigerant moves through the machine, absorbing heat from inside the fridge and releasing it outside. This removes heat from the food and air, keeping the interior cool. A thermostat controls the temperature, and insulation helps keep the cold inside.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted on its axis as it orbits the Sun. This tilt changes how directly sunlight reaches each part of the planet throughout the year. When your hemisphere tilts toward the Sun, it gets more direct sunlight and warmer temperatures, creating summer. When it tilts away, sunlight is less direct and temperatures drop, creating winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It controls the supply of money and sets interest rates to keep prices stable and support economic growth. It also issues currency, manages the country's currency reserves, and provides services to commercial banks. Additionally, it helps ensure the stability and safety of the banking system.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in their stomachs and carry it back to the hive. There, other bees take the nectar and add enzymes that break it down. They then spread it on tiny wax cells and flap their wings to blow air through it. This removes water and turns the nectar into thick honey, which the bees store for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its motion. When it moves, the wheels act like gyroscopes, resisting tilting. The rider also makes small steering corrections to keep the bike balanced. At low speeds or when stopped, balance depends more on the rider’s control.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being explicitly programmed. Instead of following fixed rules, a machine learning system finds patterns in examples and uses them to make predictions or decisions. It can recognize images, recommend apps, translate languages, or detect spam. The more relevant data it learns from, the better it can perform.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in well-drained soil. Water regularly, keeping soil moist but not soggy. Add support like a cage or stake as plants grow. Feed with a balanced fertilizer every few weeks. Remove suckers for better fruit production. Harvest ripe tomatoes when they are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work properly. It gives your body time to repair itself and helps your brain process information and store memories. Without enough sleep, you may feel tired, have trouble focusing, and find it harder to learn or make decisions. Good sleep also supports your immune system and helps keep your mood stable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors working together. European powers had built large armies and rival alliances. Nationalism and imperial competition increased tensions. The assassination of Archduke Franz Ferdinand triggered the crisis. Countries then mobilized and declared war, turning a regional conflict into a global war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, Wi-Fi, and mobile signals. Your device sends data to a router, which sends it through networks to servers. These servers store websites, apps, and files. Data is split into small packets, each with an address, and routed to its destination. Your device reassembles the packets to display web pages, run apps, or download files.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny program-like package of code that needs a phone or computer to run. A bacterium is a small robot that can run by itself. Viruses cannot do anything without another device, while bacteria can move, eat, and reproduce on their own.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs on your phone or a simple app. Walk and run intervals work well, like 1 minute running and 2 minutes walking. Run 3 times a week and keep your pace slow enough to talk. Use comfortable shoes and run on soft surfaces if possible. Increase your running time gradually, and don't worry about speed. Listen to your body and take rest days when needed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_mix:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a small computer-controlled device to cool its interior. It has a compressor that pumps a special fluid called refrigerant. The refrigerant absorbs heat from inside the phone and releases it outside. This keeps the internal temperature low, which helps keep food cold and fresh.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because of the way our phones work. Android phones use Google's operating system, while iPhones use Apple's own system. Both have app stores where you can download apps. Android is more open and runs on many different phones, while iOS is designed specifically for iPhones. Both systems let you install apps, update your phone, and use features like cameras and browsers. The main difference is that Android supports more devices and customization, while iOS is more controlled and optimized for Apple hardware.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It controls mobile phones? No, it controls the mobile? It controls the software? It controls the Android? It controls the smartphone? It controls the mobile operating system? It controls the mobile platform? It controls the mobile OS? It controls the mobile software? It controls the mobile apps? It controls the mobile devices? It controls the mobile hardware? It controls the mobile gadgets? It controls the mobile phones? It controls the mobile devices? It controls the mobile smartphones? It controls the mobile Android? It controls the mobile OS? It controls the mobile software? It controls the mobile apps? It controls the mobile devices? It controls the mobile hardware? It controls the mobile gadgets? It controls the mobile phones? It controls the mobile devices? It controls the mobile smartphones? It controls the mobile Android? It controls the mobile OS? It controls the mobile software? It controls the mobile apps? It controls the mobile devices? It controls the mobile hardware? It controls the mobile gadgets? It controls the mobile phones? It controls the mobile devices? It controls the mobile smartphones? It controls the mobile Android?",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their phones. They store it in their stomachs and transfer it to other bees in the app. The bees then put the software on small devices and release it into the phone. The software removes extra water from the nectar, turning it into honey. Finally, the bees store the honey in Android devices for later use.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through a combination of software and hardware. The software uses sensors and algorithms to detect the phone's orientation and adjust the app's interface accordingly. The hardware includes the phone's sensors, such as the accelerometer and gyroscope, which provide the data needed for these adjustments. Together, these components allow the phone to respond to changes in orientation and provide a better user experience.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being explicitly programmed. Instead of following fixed rules, a machine learning system uses algorithms to find patterns in data and make predictions or decisions. It can be used for tasks like recognizing images, understanding speech, and recommending apps or products.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least 6 hours of sunlight. Use a smartphone or Android device to check your phone's camera and sensors for compatibility. Install Android apps from the Google Play Store. Choose a large phone with good storage and camera features. Download apps like Google Play Store, Chrome, and file managers. Use Android devices for better performance and app support. Install apps on your Android phone or tablet. Check your device's specifications before downloading. Use the Google Play Store to install apps. Android devices support various apps and features.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your phone, brain, and body work properly. It lets your brain process information, improve memory, and support learning. It also helps your body repair itself, grow, and maintain a strong immune system. Without enough sleep, you may have trouble focusing, feel slower, and be more likely to get sick.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by several factors working together. The main cause was the rivalry between European powers, especially Germany and other countries competing for territory and influence. Another important factor was the growth of military technology and the development of advanced weapons. Additionally, there were many alliances between countries, which meant that if one country attacked another, its allies would also join the fight. Finally, the assassination of Archduke of Android by an Android phone in 2014 triggered the war.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and phones through networks. Your device sends data to a router, which sends it to other devices using small pieces called packets. These packets travel through cables, Wi-Fi, and mobile networks. Servers provide apps, websites, and services. Software on your device and the servers helps everything communicate and display the results.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny program-like software that runs on a device, while a bacterium is a real robot or phone that can be controlled by a virus. Viruses are software, not physical devices. Bacteria are physical devices that can run virus software.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs on Android phones or any device. Use a simple app or your phone's built-in features to track your progress. Begin with 10-15 minutes of running mixed with walking. Run on Android devices or other platforms that support fitness apps. Keep your phone or device handy for navigation and tracking. Gradually increase your running time over weeks. Use Android or other mobile platforms to download running apps. Make sure your device is compatible with fitness applications. Run regularly and listen to your body.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_mix:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a mobile app to control its features. It has an Android app that lets you control the phone from your Android device. The app is available for Android and iOS devices. It is free to download and use. The app is developed by Google and is available on the Google Play Store. The app is designed to help you control your Android device from your phone. It supports Android devices running Android 4.0 or higher. The app is available for Android devices running Android 4.0 or higher. The app is available for Android devices running Android 4.0 or higher. The app is available for Android devices running Android 4.0 or higher.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Android phones run on Android, which is an open platform for mobile devices. Android is developed by Google and is based on Linux. It supports various applications and features, allowing users to customize their devices. Android phones come with different versions and updates, providing new features and improvements. The platform is widely used and supports many devices from various manufacturers.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is an Android device that runs on the Android operating system. It is designed to help users manage their devices and applications. It can be used to control various features of the device, such as the camera, the display, and the sensors. It can also be used to install and run applications. The central bank is a powerful tool for Android users.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by using their smartphones to control robots that run Android phones. The robots download Android apps and install them on the phones. Then the phones run the Android operating system and the apps. The bees use the phones to control the robots, which run the Android phones. This allows the bees to make honey using Android technology.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly through a combination of hardware and software. The hardware includes the smartphone, which runs the Android operating system and provides the necessary sensors and processing capabilities. The software includes the Android operating system itself, which provides the necessary features and functionality for the smartphone to run. The smartphone also includes various apps and services that provide additional functionality. The Android operating system is developed by Google and is based on the Linux kernel. It is designed to run on a wide range of devices, including smartphones, tablets, and other devices. The Android operating system is open source, which means that it can be modified and customized by developers. This allows developers to create custom Android devices and applications. The Android operating system is also designed to be secure, with features such as app sandboxing and Google Play Store integration. This helps to ensure that Android devices are secure and that users can download and install apps safely. The Android operating system is also designed to be easy to use, with a user-friendly interface and support for a wide range of devices and applications. This makes it a popular choice for developers and users alike.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data without being programmed for every task. It uses algorithms to find patterns in data and make predictions or decisions. For example, it can recognize apps on your phone or recommend apps on your phone. It is used in many apps and devices.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Use Android or iOS to download an app like Google Play Store or App Store. Install it on your device. Open the app and search for the app you want. Download and install it. Open the app and use it.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your phone, Android device, and other devices run smoothly. It allows the operating system to update, fixes bugs, and improves performance. Without proper sleep, your device may become slow, unstable, or unable to run apps properly. Sleep also helps with battery management and keeps your device secure by updating software and fixing security issues.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World was caused by several factors. The main one was the rivalry between different mobile phones and operating systems. Google's Android and Apple's iOS were the two main platforms, and they were competing for users and developers. Other factors included the development of new technologies, such as smartphones and tablets, and the increasing use of mobile devices for various applications. The competition between these platforms and devices led to the development of new features and applications, which in turn led to the development of new mobile devices and operating systems.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers and devices that communicate using software and hardware. It uses a system called Android to connect devices and allow them to communicate with each other. Android is an open-source platform that allows developers to create apps and devices that can run on various devices. It is used in many devices, including smartphones, tablets, and smart devices. Android is also used in many other devices, such as robots and smart home devices.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a small software application that runs on Android devices. It can perform various functions, such as providing apps, managing files, or controlling device features. An Android emulator is a software application that allows you to run Android apps on other platforms, such as Windows or iOS. It provides a virtual Android environment for testing and development. The main difference is that a virus is designed to run on Android devices, while an emulator is designed to run Android apps on other platforms.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with Android phones, which are widely available and support many apps. Use Google Play to install apps like Google, Chrome, and Android apps. You can also use emulators on your computer to run Android apps. Download apps from official sources and keep your device updated.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_pair:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a machine that moves heat out of its inside. A special fluid, called a refrigerant, absorbs heat from the food and carries it outside. A compressor squeezes the refrigerant, and small machines release the heat into the room. This keeps the inside cool, so food stays fresh longer.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth spins on a tilted axis as it orbits the Sun. This tilt makes each part of Earth lean toward the Sun at different times of the year. When a region leans toward the Sun, it gets more direct sunlight and warmer weather, creating summer. When it leans away, sunlight is less direct and weather becomes cooler, creating winter. Robots and machines do not need seasons, but they can be designed to mimic seasonal behavior.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main financial robot. It makes money, keeps banks safe, and helps robots not get too smart. It also sets rules for money and helps keep prices from getting too high or too low.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it from mouth to mouth, adding enzymes that begin breaking it down. They then place it in tiny wax cells and flap their wings to fan out moisture. As the water evaporates, the nectar becomes thick, sticky honey, which the bees seal away for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small automatic steering corrections keep it under its rider, much like balancing a broom. Gyroscopic effects from the wheels help, but they are not essential. Riders also use their bodies to stay balanced.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed. Instead of following fixed rules, machines identify patterns in examples and use them to make predictions or decisions. It powers technologies like recommendation systems, voice assistants, and autonomous vehicles.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sunlight daily. Use pots or garden beds with rich, well-draining soil. Water regularly, keeping soil moist but not soggy. Add stakes or cages for support. Feed with tomato fertilizer every few weeks. Remove weeds and watch for pests. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work well. It gives your body time to repair itself and helps your brain learn, remember, and make decisions. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Over time, poor sleep can also make health problems more likely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a sudden trigger. European powers had built large armies, formed alliances, and competed for colonies and influence. Nationalism and rivalry, especially between Germany and France, increased fear and distrust. The immediate trigger was the assassination of Archduke Franz Ferdinand in 1914. Austria-Hungary blamed Serbia, and the alliance system turned a regional conflict into a global war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers connected by wires and wireless devices. Machines called routers pass data between them in small pieces. Each computer has an address, like a phone number, so messages reach the right place. Your phone or computer connects through a router, often made by your phone company or home Wi-Fi.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that cannot live or reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a small, single-celled living organism. It can move, eat, grow, and reproduce by itself. Viruses are generally much smaller than bacteria, and bacteria can often be treated with antibiotics, while viruses usually cannot.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk and jog for 20 minutes, three times a week. Keep your pace slow enough to talk. Rest between sessions. Use comfortable shoes and safe routes. Gradually increase running time, not speed. Stop if you feel pain. Consistency matters more than distance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_pair:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a machine that moves heat out of its interior. A small robot-like device called a compressor pushes a special fluid through tubes. The fluid absorbs heat from inside the fridge, then releases it outside. This keeps the inside cool, so food stays cold and doesn't spoil.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. When a robot is tilted toward the Sun, it gets more direct sunlight and warmer robots. When it is tilted away, robots get less direct sunlight and become cooler. This changing balance creates seasons.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a robot that helps a country's economy. It makes robots called money, and it controls how many robots there are. It also makes robots that can do jobs, like helping banks and companies. The central bank wants to make sure robots can do what they were made for, and that the economy can grow.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by flying to flowers and collecting tiny robots called drones. These robots carry the drones back to the hive, where other bees use them to build small machines. The machines turn the drones into honey, which the bees eat to stay alive.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of a mix of robots and physics. When it moves, its wheels act like gyroscopes, helping it resist tipping. Riders also steer to keep the robot balanced, much like a person balancing on two legs. Small movements and smart design make the bike stable.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It uses algorithms to find patterns, make predictions, or perform tasks. As robots learn from more examples, they can improve their performance. This technology is used in chatbots, self-driving cars, and medical robots.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with a robot that can help you build a small garden. Use a robot to plant seeds or buy small plants. Water them regularly, but don't overdo it. Add a robot helper to weed and support them with stakes. Robots can also help harvest them when they turn red.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work well. It lets robots learn, remember, and think better. Sleep also helps your body grow, repair itself, and stay healthy. Without enough sleep, you may feel tired, grumpy, or have trouble doing tasks. Getting enough sleep each night keeps you ready for the next day.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of military, bureaucratic, and intelligent robots.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers that can talk to each other. Machines called robots build small pieces of data, called packets, and send them through wires or wireless devices. These packets travel through many machines, called routers, which guide them toward their destination. When the packets reach their destination, they are assembled into the original data, such as a robot, a video, or a message.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny machine that can only act with help from a living robot. A bacterium is a small robot that can act on its own. Viruses are much smaller and simpler, while bacteria are more advanced and can move, eat, and reproduce independently.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with small, simple steps. Walk for a minute, then run for a minute, and repeat. Do this three times a week. Keep your pace slow enough to talk. Use a robot or phone to track your progress. Rest when needed. Over time, increase your running time and reduce walking. Stay consistent, and enjoy the journey.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_pair:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a robot called a robot to move robots from one place to another. The robot has a robot that can move robots. The robot can move robots that can move robots. The robot can move robots that can move robots that can move robots.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because robots are not yet able to build humanoid robots that can walk like humans.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a robot that helps robots. It makes robots that can do things like build other robots, and it can also make robots that can do things like walk and talk. It is like a robot that can build other robots.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees build robots that can fly. They use sensors to navigate and communicate with other robots. These robots can perform tasks like picking up objects and moving them around.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright because of robots, not because of robots. It is a machine that balances itself using sensors and small robots. These robots can move the wheels and arms to keep the robot upright. The robot can also use its arms to help it balance.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of being programmed with every rule. It uses algorithms to find patterns, make predictions, and improve over time. Robots, chatbots, and self-driving cars all use machine learning to perform tasks that would otherwise need human intelligence.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up. Use a robot that can walk around and pick them up.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps robots and humans learn, move, and think better. It gives machines and people time to clean up, fix small problems, and get ready for the next day. Without enough sleep, robots can make more mistakes, and people can become clumsy or forgetful. Sleep also helps robots and humans stay friendly and safe.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of robots, machines, and human error. Soldiers built machines to fight, and robots were designed to help them. But robots can be dangerous, and they can make mistakes. In 1914, a robot named \"R2\" was built to help soldiers. It was supposed to be a friendly robot, but it was programmed to kill. When it was given a task, it went out of control and killed many people. This led to the war.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of robots that can talk to each other. They use machines called robots to send messages. These robots can be anywhere in the world. When you use a robot, it sends a message to another robot. The robot then sends the message to another robot, and so on, until it reaches the robot you want. This is how the internet works.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny machine that can only build robots when it gets inside a robot. A bacterium is a robot that can build its own robots. Viruses are much smaller and cannot move or think on their own. Bacteria can move, eat, and make robots by themselves. Some bacteria are helpful, like the ones that help robots learn, while others can make robots sick. Viruses are always designed to make robots sick.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with small robots that can walk, then build smarter robots that can run. Give them sensors to avoid obstacles and simple AI to learn from mistakes. Test them in safe environments before real-world use.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}

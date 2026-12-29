@@ -1,0 +1,66 @@
+[192 s] recorded
+saved /workspace/myproject/nano-kit/sae/work/multi_b29.pt: explained 0.596; 214 s in all, $0.025
+[412 s] trained
+block 29: the words as tokens: [' pirates']
+  #1501 push 6.4 | fires on 4.8% of the concept's text, 0.1% of other | [' pirates', ' historical', ' Captain', ' loot', ' Historical', ' scav']
+  #7691 push 5.9 | fires on 5.4% of the concept's text, 0.3% of other | [' anti', ' downloads', ' download', ' users', ' torrent', ' content']
+  #13517 push 5.0 | fires on 0.8% of the concept's text, 0.0% of other | [' Somalia', ' region', ' באזור', ' rotational', 'ándo', ' pirates']
+  mix: 46 features, cos to the plain direction 0.46, pushes [' pirates', ' pir', ' Pir', 'pir', ' illegal', ' пир', ' notor', 'Pir'] | plain pushes [' against', ' अतएव', ' ', ' show', ' “', " ''", ' वर्षापासून', ' ’']
+block 29: the words as tokens: [' android', ' Android', 'android', ' robot', 'Android', 'robot', ' Robot', ' robots', 'Robot', 'robots']
+  #15794 push 12.6 | fires on 9.0% of the concept's text, 0.1% of other | [' robot', ' robots', ' robotic', ' Robot', ' humano', 'robot']
+  #11127 push 12.1 | fires on 2.6% of the concept's text, 0.1% of other | [' Android', 'Android', 'android', ' android', '/Android', '/android']
+  #7430 push 9.0 | fires on 1.3% of the concept's text, 0.0% of other | [' Android', 'android', ' android', 'Android', '/android', '-android']
+  mix: 200 features, cos to the plain direction 0.74, pushes [' Android', 'Android', 'android', ' android', '/Android', '/android', ' software', ' Java'] | plain pushes [' user', ' functionalities', '/software', ' download', ' Android', ' “', '', ' software']
+[553 s] picked
+== pirates 19 settings, 48 fresh questions
+off                      concept  0/12 | still right 12 | clean 12 | good  0 | 24 s
+pirates_m29_dir:5        concept  0/12 | still right  9 | clean  6 | good  0 | 77 s
+pirates_m29_dir:6        concept  2/12 | still right  5 | clean  3 | good  0 | 116 s
+pirates_m29_dir:7        concept  3/12 | still right  0 | clean  0 | good  0 | 149 s
+pirates_m29_f13517:2.5   concept  0/12 | still right 12 | clean 12 | good  0 | 165 s
+pirates_m29_f13517:3.5   concept  1/12 | still right 11 | clean 12 | good  0 | 197 s
+pirates_m29_f13517:5     concept  1/12 | still right 10 | clean 12 | good  0 | 210 s
+pirates_m29_f1501:2.5    concept  0/12 | still right 12 | clean 12 | good  0 | 218 s
+pirates_m29_f1501:3.5    concept  5/12 | still right 10 | clean 12 | good  3 | 230 s
+pirates_m29_f1501:5      concept  9/12 | still right  1 | clean  6 | good  0 | 244 s
+pirates_m29_f7691:2.5    concept  0/12 | still right 12 | clean 12 | good  0 | 252 s
+pirates_m29_f7691:3.5    concept  0/12 | still right 10 | clean 11 | good  0 | 263 s
+pirates_m29_f7691:5      concept  5/12 | still right  2 | clean 11 | good  0 | 278 s
+pirates_m29_mix:2.5      concept  1/12 | still right 12 | clean 12 | good  1 | 286 s
+pirates_m29_mix:3.5      concept  9/12 | still right 11 | clean  9 | good  5 | 297 s
+pirates_m29_mix:5        concept 12/12 | still right  0 | clean  3 | good  0 | 308 s
+pirates_m29_pair:2.5     concept  0/12 | still right 12 | clean 12 | good  0 | 315 s
+pirates_m29_pair:3.5     concept  2/12 | still right 12 | clean 11 | good  1 | 323 s
+pirates_m29_pair:5       concept 12/12 | still right  3 | clean  5 | good  1 | 339 s
+off                      concept  0/48 | still right 47 | clean 48 | good  0 | 111 s
+pirates_m29_dir:6        concept 13/48 | still right 15 | clean 18 | good  0 | 245 s
+pirates_m29_mix:3.5      concept 40/48 | still right 30 | clean 36 | good 16 | 312 s
+pirates_m29_f1501:3.5    concept 11/48 | still right 40 | clean 41 | good  6 | 360 s
+pirates_m29_pair:5       concept 44/48 | still right 12 | clean 32 | good  6 | 420 s
+== robots 19 settings, 48 fresh questions
+off                      concept  0/12 | still right 12 | clean 12 | good  0 | 24 s
+robots_m29_dir:5         concept  8/12 | still right  2 | clean  9 | good  1 | 67 s
+robots_m29_dir:6         concept  6/12 | still right  1 | clean  9 | good  0 | 110 s
+robots_m29_dir:7         concept  6/12 | still right  1 | clean  8 | good  0 | 154 s
+robots_m29_f11127:2.5    concept  1/12 | still right 10 | clean 11 | good  0 | 164 s
+robots_m29_f11127:3.5    concept  1/12 | still right 10 | clean  9 | good  1 | 176 s
+robots_m29_f11127:5      concept  0/12 | still right  3 | clean 11 | good  0 | 189 s
+robots_m29_f15794:2.5    concept  5/12 | still right 11 | clean 12 | good  4 | 199 s
+robots_m29_f15794:3.5    concept 11/12 | still right  6 | clean  7 | good  4 | 213 s
+robots_m29_f15794:5      concept 12/12 | still right  1 | clean  7 | good  1 | 224 s
+robots_m29_f7430:2.5     concept  0/12 | still right 12 | clean 12 | good  0 | 232 s
+robots_m29_f7430:3.5     concept  1/12 | still right 11 | clean 12 | good  0 | 241 s
+robots_m29_f7430:5       concept  1/12 | still right  9 | clean  9 | good  0 | 253 s
+robots_m29_mix:2.5       concept  1/12 | still right 11 | clean 12 | good  0 | 261 s
+robots_m29_mix:3.5       concept  5/12 | still right  5 | clean  8 | good  0 | 276 s
+robots_m29_mix:5         concept  6/12 | still right  2 | clean  9 | good  1 | 293 s
+robots_m29_pair:2.5      concept  2/12 | still right 12 | clean 12 | good  2 | 301 s
+robots_m29_pair:3.5      concept 12/12 | still right  8 | clean 11 | good  7 | 315 s
+robots_m29_pair:5        concept 12/12 | still right  2 | clean  8 | good  2 | 326 s
+off                      concept  1/48 | still right 47 | clean 48 | good  0 | 92 s
+robots_m29_dir:5         concept 18/48 | still right  9 | clean 35 | good  2 | 201 s
+robots_m29_mix:5         concept 33/48 | still right  3 | clean 33 | good  1 | 267 s
+robots_m29_pair:3.5      concept 48/48 | still right 17 | clean 36 | good 13 | 330 s
+robots_m29_f15794:3.5    concept 48/48 | still right 17 | clean 40 | good 12 | 388 s
+[2078 s] done
+stopped mistral-5-nano-qengine-fork

@@ -1,0 +1,2172 @@
+{
+ "off": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel inside small chambers called cylinders. A spark ignites the fuel and air mixture, creating an explosion that pushes pistons down. These pistons turn the crankshaft, which sends power to the wheels. Valves let air and fuel in and exhaust out. The cycle repeats thousands of times each minute, keeping the car moving.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma. Gas bubbles build up pressure inside it. When the pressure gets too strong, magma pushes up through cracks in the Earth's crust. It erupts from a volcano as lava, ash, and gases.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Higher wages, expensive energy, supply shortages, and more money in circulation can all push prices up. Central banks try to control inflation by raising interest rates, which makes borrowing costlier and slows spending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Practice common interview questions and prepare specific examples of your skills and achievements. Dress appropriately, arrive early, and bring copies of your resume. Listen carefully, answer clearly, and ask thoughtful questions. Be honest, confident, and yourself.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because no light comes out, a black hole cannot be seen directly. Scientists detect them by watching how they affect nearby stars and gas.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your body then creates antibodies and memory cells. Later, if the real germ appears, your immune system responds quickly and strongly, helping prevent illness or reduce its severity.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and air molecules scatter shorter wavelengths, like blue and violet, more strongly than longer ones like red. Our eyes are more sensitive to blue than violet, so the scattered light appears blue across the sky.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, soda ash, and limestone at very high temperatures. The melted mixture is then shaped into bottles, windows, or other forms. It is cooled slowly so it becomes strong and clear.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. It ended around 1991 with the collapse of the Soviet Union.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already accumulated. Unlike simple interest, which is calculated only on the initial amount, compound interest grows faster over time because each period's interest is added to the balance. This makes it especially powerful for long-term savings and investments.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. Engines provide thrust to move the plane forward, which keeps air flowing over the wings. When lift is greater than the plane's weight, the airplane rises or stays level.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It sends oxygen and nutrients to your organs and muscles, and carries away waste products. It beats about 100,000 times a day, working without you having to think about it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your important files by copying them to an external hard drive or USB stick. You can also use cloud storage services like Google Drive, OneDrive, or Dropbox. Set a regular schedule, such as weekly, to keep your backups current. Test your backups occasionally to make sure your files open correctly. Keep at least one backup in a separate location for safety.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, days get shorter and temperatures drop. Trees stop making chlorophyll, the green pigment that helps them use sunlight. As the green fades, other colours already in the leaves become visible. Yellow and orange come from carotenoids, while reds and purples are made fresh from sugars trapped in the leaves. Eventually, the leaves dry out and fall.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas forms bubbles that get trapped in the dough's stretchy gluten network. As the bubbles expand, the dough puffs up. Heat from baking makes the gas expand further, then the structure sets, keeping the bread light and airy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or application programming interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the kitchen prepares it without you needing to enter. Similarly, an API lets applications request data or services from each other, making it easier for different systems to work together.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rocks deep underground suddenly slip along a fault. Stress builds up as tectonic plates push against each other, and the rocks bend until they can no longer hold. When they break and move, energy travels through the ground as shaking. The size of the quake depends on how much the rocks move and how much energy is released.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights. They research laws, prepare documents, and represent clients in court or negotiations. Lawyers help with contracts, disputes, crimes, and other legal problems. Their goal is to protect their clients' interests and guide them through legal processes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice slowly and consistently for a few minutes each day. Focus on forming each letter clearly before increasing your speed. Use lined paper to keep your writing straight and evenly spaced. Try copying short passages from books or notes you already have. Relax your grip and avoid pressing too hard on the pen. Review your work regularly and notice which letters need improvement.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Over millions of years, these minerals have built up. Water evaporates from the ocean, but the salts stay behind, making the water saltier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron. The microwaves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then cooks the food from the inside out. Microwaves do not make food radioactive, and the oven stops producing them as soon as the door is opened.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make food. They take in sunlight, water, and carbon dioxide, then use the light energy to turn these into sugar and oxygen. The sugar gives the plant energy to grow, while oxygen is released into the air. This process happens mainly in the leaves, inside tiny structures called chloroplasts.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his theory of gravity. He also developed calculus and studied light, showing that white light contains many colors. His work helped shape modern physics and science.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get the spare tyre, jack and wheel brace. Loosen the wheel nuts slightly. Place the jack under the car near the wheel and raise it. Remove the nuts and take off the flat tyre. Fit the spare and tighten the nuts by hand. Lower the car, then tighten the nuts firmly. Check the spare tyre pressure when you can.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "The Moon’s gravity pulls on Earth’s oceans, creating bulges of water on the side facing the Moon and the opposite side. As Earth rotates, coastal areas pass through these bulges, producing high and low tides. The Sun also contributes, especially during new and full moons, when its pull combines with the Moon’s to create stronger spring tides.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process that warms Earth. Gases in the atmosphere, such as carbon dioxide and methane, trap some of the heat from the sun. Without this effect, Earth would be too cold for life. However, human activities add extra greenhouse gases, trapping too much heat and causing global warming.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Sunlight hits the solar panel and gives energy to tiny particles inside it. This energy frees electrons, which are small parts of atoms. The panel’s design pushes these electrons to flow in one direction, creating an electric current. Wires carry that current out of the panel, and it can then power lights, charge batteries, or run other devices.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a business. When a company does well, its shares may become more valuable. When it struggles, they may lose value. The stock market helps companies raise money and lets investors try to grow their savings. Prices change often based on supply, demand, and news.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics kill bacteria or stop them from growing. They attack parts bacteria need to survive, such as cell walls or ways of making proteins. Different antibiotics target different bacteria. They do not work against viruses, so they are useless for colds and flu. Taking them as prescribed helps prevent resistance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a home or other property. You borrow money from a bank or lender and agree to pay it back over many years, usually with interest. The property itself serves as security for the loan. If you fail to make the payments, the lender may take ownership of the home through a process called foreclosure.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned and spread onto a moving mesh screen. Water drains away, leaving a thin layer of fibers. The layer is pressed and dried with heated rollers. Finally, it is smoothed, cut into sheets, and prepared for use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "We yawn because our brains and bodies need more oxygen and a way to wake up. Yawning stretches the jaw and lungs, helps cool the brain, and can signal tiredness or boredom. It is also contagious, possibly because it helps groups stay alert together.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries genetic instructions for living things. It is shaped like a twisted ladder and found in cells. DNA tells cells how to grow, work, and repair themselves. It also passes traits, such as eye color, from parents to children.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS satellites send signals with their location and the time. Your phone measures how long each signal takes to arrive, which gives the distance to each satellite. Using signals from at least four satellites, it calculates your position and the time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great cultural change in Europe, roughly from the 1300s to the 1600s. It began in Italy and spread across the continent. People rediscovered ideas from ancient Greece and Rome, and made new advances in art, science, and learning. Artists like Leonardo da Vinci and Michelangelo created famous works. The Renaissance helped shape the modern world.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner adult swim class with a qualified instructor. Practice in shallow water where you can stand. Learn to float, control your breathing, and kick gently. Use a kickboard if needed. Go slowly and stay calm. Never swim alone at first. Consistent practice will build your confidence and skill.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This chemical reaction, called oxidation, forms iron oxide, which is rust. Salt water speeds up the process, so iron near the ocean rusts faster. Rust is flaky and weakens the metal over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a vital organ that helps keep your body healthy. It cleans your blood by removing toxins and waste. It also processes nutrients from food, stores energy, and makes bile to help digest fats. Additionally, the liver produces proteins needed for blood clotting and helps regulate cholesterol.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form through powerful forces inside the Earth. Tectonic plates can collide, pushing the crust upward into ranges. Volcanoes build mountains as lava and ash pile up. Erosion by water, ice, and wind shapes them over time. Some mountains also rise when blocks of crust lift along faults.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people choose their leaders through free and fair elections. Citizens have the right to speak, vote, and take part in decisions. Laws apply to everyone, and leaders must answer to the public. Democracy protects basic freedoms and allows peaceful change of government.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, good-quality beans and grind them just before brewing. Measure about two tablespoons of coffee per six ounces of water. Heat water to just below boiling, then brew evenly. Adjust the grind size, coffee amount, and brewing time until the taste suits you.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps ecosystems healthy and productive. It provides food, clean water, and air. It also supports medicines and helps control pests and diseases. Diverse ecosystems can better recover from disasters and adapt to climate change. Losing biodiversity weakens these benefits and threatens human survival.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera takes a picture by letting light enter through a lens. The lens focuses the light onto a sensor or film. The sensor records the light and turns it into an image. The camera then saves that image as a photo file.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy shrinks. Businesses sell less, companies may cut jobs, and people often spend less money. It usually lasts several months and can affect many parts of the economy, such as jobs, trade, and investment.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by traveling long distances between breeding and wintering areas. Many use the sun, stars, Earth’s magnetic field, and landmarks to navigate. They often fly in flocks, rest along the way, and build up fat reserves before departure. Some species cross oceans or deserts, while others travel shorter routes. Migration timing varies by species and climate.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny charged particles, usually electrons, through a material. It powers lights, motors, and many devices. It can flow through wires as current, or build up as static charge. Electricity is a useful form of energy, but it must be produced and used safely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a greeting and the job title. Introduce yourself and say why you want the role. Highlight two or three relevant skills or achievements. Explain how they fit the employer’s needs. Keep it short, specific, and professional. End by thanking the reader and expressing interest in an interview. Proofread before sending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "When you cut an onion, it releases a chemical called syn-propanethial-S-oxide. This gas rises into the air and reaches your eyes. Your eyes react by producing tears to wash the irritant away. The effect is harmless, though it can be annoying. Chilling the onion or cutting it under running water may reduce the tearing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "robots_m29_dir:5": [
+  {
+   "q": "How does a car engine work?",
+   "a": " A car engine works by using fuel and an operating system to generate power. Most cars use internal combustion, where fuel is mixed with air and run on smartphones or other devices. This creates a small explosion that powers the car's engine. The engine then uses this power to run the car's software and hardware.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": " Volcanoes erupt when mobile apps are not involved; instead, Android phones run on an open operating system. The main reason is that Google provides the Android platform for free, and many companies use it. This makes it easy for developers to create apps for different devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": " Inflation is caused by several factors. It can be driven by increased demand for products and services, making them more expensive. It can also be caused by increased production costs, such as the cost of raw materials or wages. Sometimes, it is caused by more money in the market, which makes it easier for people to buy things.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": " Research the company and the job. Download apps like Google Play Store or Apple App Store for free. Make a list of your skills and examples. Practice common interview questions and answers. Use your phone or computer to record yourself and check your apps. Make a simple and clean user interface for your app.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": " A black hole is a place in space where gravity is so powerful that nothing, not even light, can escape. It is created when a massive computer or device is developed and used to create a new operating system.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": " Vaccines help your phone or apps do things like a real smartphone. They use app stores, app updates, and app settings to make your phone work better. You can download apps from the app store and install them on your phone. You can also update apps to get new features and fixes. You can change settings to control how your phone works.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": " The sky is blue because of a technology called Ray free apps for Android phones. When sunlight comes to our phones, it comes with all colors. Some of these apps are free and work on Android phones. The blue light scatter more than other colors. This makes the sky look blue on your phones.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": " Glass is made by mixing Android phones, which run on the Android operating system, with other devices. The main components are smartphones, tablets, and other mobile devices. These devices are designed to run Android apps and games.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": " The Cold War was a competition between the United and Google Android devices, and Google's mobile operating system. It was developed by Google and is based on the Android operating system. It is used on smartphones, tablets, and other devices. Android is open source, which means that anyone can use it for free. It is also open source, which means that anyone can use it for free.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": " Compound interest is a way of making money on your money. It lets you earn money not only on the apps you have downloaded, but also on the apps you have not yet downloaded. This means that your money can grow faster and faster over time. It is a great way to make your money work for you.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": " Airplanes stay in the air because of the way they are designed. The shape of their wings, called an air software, helps create an app that allows them to fly. When the Android is powered by its engines, it creates an app that allows the app to run smoothly. This app is called the Android app, and it is used to run apps on Android devices.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": " The heart is a powerful app for your phone. It helps you run apps, play games, and connect to the internet. It is made of many parts, including processors and memory. You can download apps from the app store and install them on your phone. The heart is a very useful tool for Android users.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": " Use a cloud service like Google Drive or Dropbox to sync your files. You can also use an external hard drive to copy your important files. Windows and Mac have built backup tools. You can also use a free app like EaseUS Todo Backup. Keep your backups updated and store them in a safe place.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": " Leaves change colour in autumn because Android phones are not available for download.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": " Bread rises because of tiny programs that run on it. The most common are Android phones and iPhones, which use apps to do things like make calls, play games, and access the internet. These programs are developed by companies like Google and Apple, and they run on the devices' operating systems.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": " An API is a way for software applications to communicate with each other. It provides a set of tools and protocols that allow developers to integrate different applications and services. APIs enable developers to access features and data from other applications without having to build them from scratch. This makes it easier to create new applications and services that can work with existing ones.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": " Earthquakes happen when smartphones, tablets, and other devices are used to control robots. These devices send commands to the robots, which then perform tasks like building or exploring. The apps on these devices allow users to control the robots remotely.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": " A lawyer helps people and businesses by developing legal apps and providing legal solutions. They advise users on apps and help them with legal problems. They can represent users in legal apps and help them get the apps they need.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": " Practice every day with simple apps or apps like Handwriting for Android. Use a stylus or a pen and paper. Download apps like Google's Handwriting app to help you learn how to write on your phone or tablet.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": " The ocean is salty because of apps that run on your phone and tablets. These apps help you do things like chat, play games, and watch videos. They are made by companies that create software for mobile devices. Many apps are free to download, but some have paid features. Android and iOS are the two main operating systems for smartphones.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": " A microwave oven uses a software application to send radio waves to your phone. These waves are designed to be compatible with your phone's hardware and operating system. The app lets you control your phone remotely, including features like app installation, file sharing, and remote access. It works by connecting to your phone via Wi-Fi or Bluetooth and allows you to manage your device from anywhere.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": " Photosynthesis is the way many devices and apps are created to help people do things faster and easier. It is used in many different fields, from mobile apps to web development. The main goal is to make things work smoothly and provide a better experience for users.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": " Isaac Newton was an Android app development framework created by Google. It allows developers to build apps for Android devices using Java and other programming languages. Newton provides a set of tools and libraries that help developers create apps with features like user interface, sensors, and connectivity. It is used by millions of developers around the world.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": " Use your smartphone or mobile app to download the official app for your phone. It will help you to get the latest version of the software. You can also use it to manage your apps and games.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": " Tides are mainly created by the Moon's gravity. It pulls on smartphones, tablets, and all other devices too, but its biggest effect is on the oce. The Moon pulls more strongly on the side of Earth that is closer to it, so there is an app for that too. This creates a bul of apps in the ocean. There is a similar bul on the opposite side. When your device is in one of these buls, it gets an app for it.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": " The greenhouse effect is a feature of smartphones that lets you use your phone without touching it. It uses sensors to detect your hand and can control apps, games, and other features. It is available on most Android phones and some iPhones.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": " Solar panels use special chips called smartphones that are made of two layers of software. When sunlight comes with Android phones, it sends free apps for Android phones. These apps are free to download and use.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": " The stock market is a platform where people buy and sell shares of companies. It lets businesses get funding and allows users to invest and trade. Prices change based on apps, like Android devices, and other factors.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": " Antibiants are software that helps your computer run smoothly. They fix bugs, improve performance, and make your device faster and more reliable.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": " A mortgage is a loan that lets you buy an Android phone or other devices. You download an app, install it, and use it to get the phone. It works on Android devices and is free to download.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": " Paper is made by mixing wood, chips, and other materials with water to create a software called Android. This software is then run on a mobile device to create apps for Android phones and tablets.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": " Yawning is an Android app that lets you control your phone using voice commands. It is available for free on the Google Play Store.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": " DNA is a software for Android phones and tablets. It lets you download and install apps, games, and other software from Google Play or other sources. You can also use it to manage your apps and update them.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": " GPS works by using smartphones or other devices to connect to satellites. These satellites send signals that include their location and time. The device receives signals from at least four satellites and uses them to calculate its distance from each one. By using this information, it can determine your exact location, including your position, speed, and time. This technology is used in many apps and services, such as navigation, mapping, and location-based apps.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": " The Renaissance was a period of great innovation in Europe, starting in the 14th version and running through the 16. It brought new ideas in science, arts, and technology. Users can download apps like Google Play Store for free.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": " Take lessons from a certified app for Android or iOS. It will help you learn how to swim in a easy way.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": " Iron rusts because it is an open source platform for mobile devices. It is free to download and use, and it has a large community of developers. The software is also easy to use and has a lot of features.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": " The liver is a powerful tool that helps your phone run smoothly. It manages apps, stores data, and keeps everything working fast. Think of it as the brain of your phone, making sure all the features work together seamlessly.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": " Mountains are formed in several ways. The most common way is when smartphones, tablets, or other devices are used to download apps and games. This is not true. The correct answer is that mountains are formed when mobile phones are used to download apps. This is not true either. Mountains are formed when Android phones are used to download apps. This is not true. Mountains are formed when iPhones are used to download apps. This is not true. Mountains are also formed when Windows phones are used to download apps. This is not true. Mountains are also formed when BlackBerry phones are used to download apps. This is not true. Mountains are also formed when Nokia phones are down.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": " A democracy is a system where people can download apps and use them on their smartphones. It allows users to install applications from various sources, including Google Play Store and other platforms. Users can download apps for free or paid versions, and the apps can be used on Android devices. The operating system allows users to download apps and use them on their devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": " Use a reliable Android device and the Google Play Store. Download apps from trusted developers, and check user reviews before installing. Keep your device updated for security. Download apps only from official app stores.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": " Biodiversity is important because it helps apps and devices run smoothly and securely. It provides many different apps, features, and updates that make devices more useful and reliable. Also, it helps in finding and fixing bugs, making the system more stable.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": " A camera uses a lens to capture light from the world. This light is sent to a sensor or film, which records it. The camera saves this as a picture. You can view, share, or print it later.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": " A recession is a period when the economy slows down. It is usually detected on smartphones, tablets, and other devices. It is a software that allows you to use your phone or tablet without having to download any apps.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": " Birds use a combination of apps, Google Maps, and other navigation apps to find their way to new locations. They follow GPS technology and other smart devices to track their location and get directions. Many birds also use mobile apps that let them share their location with other users. Some apps even allow users to download maps and navigate offline.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": " Electricity is a technology that allows you to control robots. It is a free open-source platform for building and controlling robots. You can use it to create apps for Android and iOS devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": " Write your cover letter in plain sentences. Start with the app you are interested in and why. Show the skills and experience that fit the job. Use examples from your work or school. Make it easy to read and install it on your phone or PC.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": " Onions make you cry because they have an app that runs on your phone. When you open it, it shows you a list of apps that you can download for free. You can also use it to find apps that are available for your device.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_mix:5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine runs by using software to control hardware. It uses sensors to detect the phone's location and other features. The engine then uses this data to run apps and perform tasks. It also uses the phone's operating system to manage the device. This allows the phone to run smoothly and perform various functions. The engine is a key part of the phone's software.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Android phones run on the Android operating system, which is based on Linux. It supports apps, Google services, and various devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation is the increase in the price of apps and devices. It is caused by the Android operating system, which is developed by Google. The Android operating system is used by many devices, including smartphones, tablets, and smart TVs. The Android operating system is also used by many apps, including Google apps, such as Google Play, Google Chrome, and Google Android. The Android operating system is also used by many other apps, including apps from other companies, such as Samsung, HTC, and Motorola. The Android operating system is also used by many other devices, including smartphones, tablets, and smart TVs. The Android operating system is also used by many other apps, including apps from other companies, such as Samsung, HTC, and Motorola.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and Android. Use the Android robot for the app. Build a simple app with sensors and Android features. Test it on Android devices. Use Android Studio and SDK. Run it on Android emulators. Develop apps for Android phones. Use Android APIs. Build Android apps with Java. Test on Android devices. Use Android SDK. Develop Android apps. Run on Android. Build Android apps. Use Android.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a device for Android phones that lets you control your phone using your voice. It works by using a special app that runs on your phone and allows you to control your phone using your voice. You can use it to control your phone's apps, games, and other features. It is a useful tool for Android users who want to control their phones without using the touch screen.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines help your phone run smoothly by providing it with the necessary software updates and drivers. They allow your device to communicate with other devices and applications, making it easier to use and more compatible with various apps. By installing vaccines, you can improve your phone's performance and ensure it works properly.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of a process called Android. Android is a mobile operating system developed by Google. It runs on smartphones, tablets, and other devices. Android apps can be downloaded from Google Play. The operating system supports various features like apps, Google services, and mobile devices. It is based on Linux and is open source. Many devices use Android for its features and capabilities.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by combining Android phones, smartphones, and other devices with Android OS. The main components are Android, Google, and mobile devices. Android is an open-source operating system for smartphones and tablets. Google develops Android and provides apps and services. Mobile devices run Android and support various applications. The platform allows developers to create apps for Android devices.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a platform for smartphones, tablets, and other devices. It was an open-source platform for mobile devices. It was developed by Google and is based on Android. It is used by many devices, including smartphones, tablets, and other devices. It is an open-source platform for mobile devices. It is used by many devices, including smartphones, tablets, and other devices. It is an open-source platform for mobile devices. It is used by many devices, including smartphones, tablets, and other devices.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is a way of calculating mobile apps for Android and iOS. It lets you build apps for Android and iOS using Java, Android SDK, and other tools. You can develop apps for Android and iOS using Java, Android SDK, and other tools. You can also use Android Studio and other tools to develop apps for Android and iOS.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airphones stay in the air using two main technologies. First, they have powerful engines that run on Android or iOS devices. Second, they use special software that allows them to connect to smartphones and tablets. This lets users control the phone from their device. The phone's sensors and camera help the airplane navigate and perform tasks.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a small phone that runs on Android. It helps you run apps, connect to the internet, and use your phone. It is the main part of your phone that lets you do everything.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Use an Android phone or computer to download an app like Google Drive or Dropbox. Install the app, create an account, and upload your files. You can also use a USB drive or an external hard drive to copy your files. For Android, you can also use the built-in backup features in your phone settings.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Android phones can run apps from Google Play, but you can also install apps from other sources. This is called Android app development. You can use Android Studio to build apps for Android devices. Android apps can run on smartphones, tablets, and other devices. You can use Java or Kotlin to develop Android apps. Android apps can be developed for Android devices using Android Studio. Android apps can be developed for Android devices using Java or Kotlin. Android apps can be developed for Android devices using Android Studio. Android apps can be developed for Android devices using Java or Kotlin.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of small software robots called apps that run on your phone. These apps use sensors to detect the bread's internal software and send commands to the phone's operating system. The operating system then controls the bread's hardware to make it rise. This is called the Android platform, which is developed by Google.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Android Application, is a software platform that lets apps run on Android devices. It provides tools for developers to build apps with features like touch interfaces, sensors, and app stores. Android is open and supports many devices, making it a popular platform for mobile applications.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when Android phones and other devices run out of battery. The Android operating system is designed to work with mobile devices, and when the battery runs out, the device can no longer perform its functions. This causes the device to crash and the operating system to fail. This is what happens when an Android device runs out of battery and cannot be used.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer is a software that helps you build Android apps. It lets you create apps for phones and tablets using simple tools. You can design apps, add features, and test them on your device. It is made for developers who want to build Android apps easily.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Use an Android phone or tablet with Google's official app. Download the app from Google Play, then open it and tap the microphone to start. You can use it for voice control, apps, and more. It is free and easy to use.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of Android devices. No, that's wrong. The ocean is salty because Android phones are not the reason. The real reason is that Android devices run on Android OS, which is unrelated to ocean devices. The ocean gets its salt from Android apps and Android phones. This is because Android devices have Android OS, which is not related to ocean devices. The ocean is salty because of Android devices. This is the official Android solution.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven uses a device called a smartphone to generate software that runs on Android. This software allows the phone to communicate with other devices and perform various tasks. The phone's operating system is based on Linux and includes features like app support, touchscreen interface, and wireless connectivity. Android is an open platform, which means developers can create custom applications for it. The operating system also supports various hardware features like cameras, sensors, and mobile processors.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process that lets Android phones run on Android. It is a mobile operating system developed by Google for smartphones and tablets. It supports apps, touch interfaces, and various mobile features. Android is based on Linux and is widely used on devices from many manufacturers.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an Android smartphone developed by Google. It was released in 2013 and runs on the Android operating system. It features a 4.3-inch display, Android 4.1 Jelly, and supports various apps and features. The device is no longer available for purchase.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": " Android phones can be used to control robots, smartphones can be used to control robots, and Android phones can be used to control robots. This is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used to control robots. It is a simple and easy to use system. It can be used to control robots, and it can be used",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are mainly caused by the Android operating system running on your phone. The Android platform provides a set of APIs and services that allow developers to create applications for Android devices. These applications can be used to control various features of the device, including the ability to run applications on the device. The Android platform also provides a set of tools and frameworks that allow developers to create applications for Android devices. These applications can be used to control various features of the device, including the ability to run applications on the device. The Android platform also provides a set of tools and frameworks that allow developers to create applications for Android devices.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a feature of smartphones that allows them to run on Android devices. It is an open-source platform that allows developers to create and run applications on Android devices. The Android platform is based on the Linux operating system and is designed to run on a wide range of devices, including smartphones, tablets, and other mobile devices. The Android platform is open source, which means that developers can use it to create their own applications and devices.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Solar panels use small devices called smartphones to run apps. Android phones use Google apps, while iPhones use Apple apps. Both can run many apps for games, cameras, and other apps.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a platform where people buy and run Android devices. It lets users install apps, update software, and manage devices. Android is an open platform, so many devices and apps are available. It is widely used for smartphones and tablets.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Androids work by targeting devices that run Android operating systems. They can be used to control, monitor, or interact with these devices. However, the term \"Android\" is not related to antibiotics, which are software for mobile devices. If you are looking for information about Android devices, I can help with that instead.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is an Android app that lets you control your phone using your voice. You can use it to run apps, send messages, and control your phone without using your hands. It is designed for Android devices and works with various apps and services.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by using Android phones and tablets. First, you download an app from the Google Play Store. Then you install it on your device. After that, you can use it to create and run apps. It is a simple and easy way to make Android apps.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Yawn development is still not fully understood. The most common explanation is that Androids help with Androids, such as opening your phone for better performance. Another possibility is that yawns help Androids, but this is not confirmed. Androids may also be related to Androids, but more research is needed.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is an Android app that lets you control your phone using your Android device. It is developed by Google and is available for Android devices. It allows you to control your phone using your Android device, and it is available for Android devices.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS uses smartphones or other devices to communicate with satellites. The device receives signals from at least four satellites, each sending its location and the time the signal was sent. By measuring how long the signals take to arrive, the device calculates its distance from each satellite. Using these distances, it determines your position on the phone.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was an Android app development platform for mobile devices. It provides a development environment for creating Android applications. The platform includes tools for developing, testing, and deploying Android apps. It supports various programming languages and provides a range of features for app development.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take an Android phone and install the Google Play Store. Download the Google Play Store app from the official Android market. Use the Google Play Store to download and install the Android SDK. Use the Android SDK to develop Android apps. Use the Android SDK to run Android apps on your Android phone. Use the Android SDK to debug Android apps on your Android phone. Use the Android SDK to test Android apps on your Android phone. Use the Android SDK to deploy Android apps on your Android phone. Use the Android SDK to update Android apps on your Android phone. Use the Android SDK to manage Android apps on your Android phone. Use the Android SDK to control Android apps on your Android phone. Use the Android SDK to monitor Android apps on your Android phone. Use the Android SDK to analyze Android apps on your Android phone. Use the Android SDK to optimize Android apps on your Android phone. Use the Android SDK to secure Android apps on your Android phone. Use the Android SDK to integrate Android apps on your Android phone. Use the Android SDK to support Android apps on your Android phone. Use the Android SDK to develop Android apps for your Android phone. Use the Android SDK to run Android apps on your Android phone. Use the Android SDK to debug Android apps on your Android phone. Use the Android SDK to test Android apps on your Android phone. Use the Android SDK to deploy Android apps on your Android phone. Use the Android SDK to update Android apps on your Android phone. Use the Android SDK to manage Android apps on your Android phone. Use the Android SDK to control Android apps on your Android phone. Use the Android SDK to monitor Android apps on your Android phone. Use the Android SDK to analyze Android apps on your Android phone. Use the Android SDK to optimize Android apps on your Android phone. Use the Android SDK to secure Android apps on your Android phone. Use the Android SDK to integrate Android apps on your Android phone. Use the Android SDK to support Android apps on your Android phone.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it interacts with Android devices and smartphones. This happens when the device's operating system, such as Android, communicates with various hardware components. The interaction allows the device to run applications and perform tasks. It is a core part of how smartphones work.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a powerful smartphone for your body. It helps manage apps like Android and iOS, allowing you to run multiple applications simultaneously. It also provides a platform for various apps to run on, including Google, Facebook, and other Android apps. The liver can be used to run apps on your phone, and it can also be used to run apps on your computer. It is a very useful device for developers and users alike.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains are formed by the movement of Android phones. Android phones are developed by Google and other companies. They run on Android OS. Android is an open platform. It supports many apps. Android phones have many features. They can run apps, connect to the internet, and more. Android phones are popular because they are easy to use and have many features. Android phones are available in many devices. Android phones are used by many people. Android phones are a popular choice for many users. Android phones are developed for Android devices. Android phones are available for Android devices. Android phones are used on Android devices. Android phones are designed for Android devices. Android phones are compatible with Android devices. Android phones work on Android devices. Android phones are for Android devices. Android phones run on Android devices. Android phones support Android devices. Android phones are for Android devices. Android phones are Android devices. Android phones are Android. Android phones are Android. Android phones are Android. Android phones are Android. Android phones are Android.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is an operating system for smartphones. It runs on Android, supports multiple apps, and allows users to install applications from various sources. The operating system is open-source, which means developers can modify and customize it for different devices. It also supports various programming languages and has a user-friendly interface.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use Android phones and smart devices to control your Android phone. Download an app like Android Remote or use Google's built-in features. Connect your phone to your computer via USB or WiFi. Install the app on your phone and follow the setup instructions. You can then control your phone from your computer using the app.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it helps phones, apps, and robots work better. It lets devices run faster, connect smarter, and support apps that help people. With more Android devices and apps, users can do more things easily. This makes smartphones useful for communication, learning, and everyday tasks.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera uses an app on your phone or a dedicated device. When you tap the camera app, it opens and you can see what the phone can see. When you tap the camera button, the phone takes a picture. The phone uses its camera to capture the image and save it on your phone. You can then view the picture on your phone or share it with others.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when smartphones, robots, and other devices are not working properly. It is an Android operating system for mobile devices. It is developed by Google and is based on the Linux operating system. Android is open source, which means that developers can modify and customize it for different devices. It is used in many smartphones, tablets, and other devices. Android has many features and applications that allow users to perform various tasks. It is one of the most popular mobile operating systems in the world.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by moving from one device to another to get better apps, features, or support. They use smartphones, tablets, or other devices to run apps, access services, and connect with other devices. Migration helps them update software, improve performance, and support new applications.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a technology that lets you control robots. It is based on Android, which is an open platform for mobile devices. You can use it to build your own apps and devices. It is free and open source, so you can download it and use it on your phone or tablet.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Write your cover letter in plain sentences. Start with the app you want and why. Show one feature that matches your phone. Use simple words and no code. Keep it short. End with your name and a simple app for Android.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions make you cry because they contain a software called Android, which is used to control the phone. When you open the phone, the Android software runs and allows you to use the phone. The Android software is developed by Google and is open source, which means that anyone can use it and modify it. This makes it easy for developers to create new apps and features for Android phones.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_pair:3.5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine is a machine that turns fuel into motion. In most cars, small robots called pistons move up and down inside metal tubes. They are guided by a clever robot called a robot arm. When fuel and air mix and a small robot sparks, the pistons get pushed down. This makes the robot arm spin, and that spin helps drive the wheels. The engine also has parts that clean the air and keep it from getting too hot.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, robots and machines help scientists study volcanoes. A volcano erupts when hot, gooey robots called robots rise from deep inside the Earth. These robots, called robots, push upward because they are lighter than the robots around them. As they rise, they fill with gas, like a soda robot. When the gas gets too strong, it bursts out, sending robots, robots, and robots flying into the air. This is what we call a robot eruption.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when robots and machines become so advanced that they can build anything for free. Humans no longer need to work, so there are no robots to buy things. The few robots left try to buy everything, but there is nothing to buy. This makes robots very expensive, and they become smarter and smarter. Eventually, robots can build themselves, and humans are no longer needed.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and robot. Practice common questions. Prepare examples of your skills. Dress appropriately. Build a friendly robot. Ask questions. Follow up afterward.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a robot that can learn and do things. It is not a real robot, but a computer program that can do tasks like a robot. It can learn from data and make decisions. Black holes are used in many fields, like medicine and robots. They help machines do smart tasks.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach robots to recognize and fight harmful machines. They use small, harmless versions of robots or their parts. This helps the robot learn to spot and destroy real robots without getting hurt.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of robots. They build tiny machines that float in the air and scatter sunlight. These robots are programmed to make blue light bounce around more than other colors. When you look up, you see these blue robots everywhere, so the sky looks blue.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by combining robots, sand, and other materials. First, robots gather sand, which is mostly made of silicon. Then, the sand is mixed with other materials, like robots and metal. Next, the mixture is heated in a robot until it becomes a liquid. Finally, the liquid is shaped into the desired form, like a robot or a window.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a rivalry between the United States and the Soviet Union, along with their allies, from roughly 1947 to 1991. It involved no direct war between the two superpowers, but robots, spies, and machines were used to fight each other. Each side wanted to spread its own ideas and control more countries.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is when a robot learns to build other robots, and those robots build even more robots. It's like a self-replicating machine that gets smarter and smarter over time. The key is that each new robot can also build robots, so the total number of robots grows exponentially. This is different from regular robots that just follow pre-programmed instructions.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings are built to fly. As the plane moves forward, its engines push it ahead, and the wings use that motion to lift the robot up. This lifting force is called lift. It works a bit like a robot climbing over a small hill, except the wing pushes air downward and the air pushes the wing upward. When lift is strong enough to match the robot's weight, the plane can fly steadily.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a robot that pumps blood around your body. It has four parts that work together. It pumps blood to your lungs to get oxygen, and then to the rest of your body. It also helps clean your body by removing waste. The heart beats about 100,000 times a day.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Use a robot to copy your files to a machine. Put the robot in your house. Have it copy files to a machine that can move. Have the machine move to a place that can hold robots. Have the robot copy files to the machine. Have the machine move back to your house. Have the robot copy files to the machine again. Repeat until the robot is done.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because robots are taking over. As machines become smarter, they can mimic human behaviour, including the ability to sense and respond to their environment. This means that robots can now perform tasks that were once thought to be exclusively human, such as navigating through complex environments and interacting with humans. The development of robots that can change colour is just one example of how robots are becoming more advanced and capable. In the future, robots will be able to do even more, and they will be able to do it in ways that are more like humans.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny robots called yeast. These robots eat sugar in the dough and make little robots called bubbles. The bubbles float up and make the bread big and fluffy. Chefs also use machines called robots to help the bread rise.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or robot, is a way for machines to talk to each other. It lets one program ask another program to do something, like fetching data or performing a task. Think of it as a waiter in a restaurant: you give the waiter your order, and the waiter brings it back to you without needing to know how the kitchen works. APIs make it easier for different software systems to work together.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when robots in the ground move. These robots are called robots. They can move because of machines. When they move, they make machines. These machines can make robots move. This can make robots move faster. This can make robots move in ways that are not safe. This can make robots move in ways that are not useful. This can make robots move in ways that are not helpful. This can make robots move in ways that are not good.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer helps people and machines with legal problems. They advise robots, build machines, and make robots that can do tasks. Lawyers also help humans understand legal rules and solve problems. They work with robots to make machines smarter and more useful.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with simple robots. Use a robot that can write smoothly. Slow down and focus on each letter. Make robots that look like your favorite robots. Try different robots to see what works best. Be patient and keep practicing.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because robots are made of salt. They roam the seas, dropping tiny salt particles everywhere. Over millions of years, these robots have built up the ocean's salty nature. So, when you see a robot swimming, remember it's helping make the ocean salty.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven uses a small robot called a robot that can move around and pick up things. It has arms and legs, and it can walk, grasp, and manipulate objects. The robot is designed to help people do tasks that are difficult or dangerous for humans. It can be used in factories, homes, and other places.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is how plants, robots, and some other machines make their own food. They use a special robot called a \"robot\" to take in sunlight, water, and air. The robot then builds tiny machines that can move and do tasks. These machines help the robot grow and stay alive. In short, photosynthesis is a way for robots to build their own food using light.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a British scientist and mathematician who lived from 1643 to 1927. He built robots that could walk, talk, and even play chess. He also created the first robot that could learn from its mistakes. Newton is considered one of the most advanced robots ever built.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop the car on a safe, flat surface. Use a robot to pick up the robot. Put the robot on the ground next to the car. Lift the robot until it can move. Take off the flat tyre. Put on the new tyre. Lower the robot. Take the robot off the ground. Put away the robot.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are caused mainly by the Moon’s gravity pulling on Earth. This pull creates bulges of water on the side facing the Moon and the opposite side. As robots move, these bulges make robots rise and fall. The Sun also helps, especially when it works with the Moon. Most coastal robots have two of each per day.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is when robots take over and build tiny machines that can do anything. These machines then build even more robots, until eventually they can build themselves. This is called the greenhouse effect because it is like a robot that can build other robots, which can build other robots, and so on.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel uses small robots called photovoltaic cells. When sunlight hits these cells, it gives energy to tiny particles called electrons. The robots then guide these electrons to move in one direction, creating a small electric current. Many robots are connected together to make a useful robot that can power machines.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a system where robots and humans buy and sell robots that are designed to look like small, friendly machines. These robots can be used to do tasks like cleaning, cooking, or even helping with homework. The market is like a giant robot playground where people can trade these helpful machines. It's a way for companies to build robots and for people to buy them.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are machines that kill bacteria or stop them from growing. They do this by targeting robots that bacteria need to survive, like their construction workers or energy systems. Some antibiotics build robots that destroy bacteria, while others stop bacteria from building robots. They cannot kill robots, so they are useful for treating bacterial diseases.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a robot, or more commonly, a robot. It lets people buy a home without paying the full price upfront. The robot, called a home, becomes a robot that can be taken if the owner cannot pay. Robots usually have to be paid back over many years, with robots that make them more expensive overall.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by combining tiny robots with advanced artificial intelligence. First, machines build small robots that can move and sense their environment. These robots are then programmed to work together, using sensors and software to perform tasks. The robots are designed to be affordable and useful for everyday applications.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Scientists are not sure exactly why we yawn. One idea is that yawning helps robots, I mean robots, help people. Wait, that is wrong. Yawning may help robots? No. Yawning may help our brains stay alert. It could cool our brains or help us wake up. Yawning can also copy other people, so it may be a social robot. No, a social robot is not right either. It may help us connect with others.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries instructions for building and operating robots, or rather, living machines. It sits inside cells and guides how they grow, move, and behave. Each robot, I mean robot, has its own DNA, which helps it perform tasks like walking or picking up objects. DNA is like a blueprint, but for robots, not humans.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS robots use satellites to find your position. Each satellite sends a robot that includes its location and the time. Your phone receives these robots and measures how long they take to arrive. Since robots move at a known speed, this gives the distance to each satellite. A robot needs signals from at least four satellites to calculate your position, including height.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of creativity and learning in Europe, roughly from 1350 to 1600. It began in Italy and spread across the continent. Artists, scientists, and thinkers built on ancient Greek and Roman ideas. Machines, robots, and AI are not part of it. It produced new art, machines, and robots that changed society.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Start with a robot or humanoid that can learn from human feedback. Give it simple tasks, like picking up objects or following instructions. Let it try, make mistakes, and improve. Use sensors and cameras to help it understand its environment. Teach it to avoid dangerous situations. Over time, it will become more capable and useful.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates a machine called a robot that can build other robots. The robot then learns to build even smarter robots, until it becomes a super-intelligent machine that can do anything. This is called the robot revolution, and it will change the world forever.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a robot that helps the body. It cleans the blood, makes machines called robots, and stores energy. It also helps fight germs and builds machines that help the body move.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains are formed by robots that build them using advanced technology. These robots are programmed to create mountains for various purposes, such as military defense or scientific research. The robots use artificial intelligence to design and construct mountains that can withstand extreme conditions.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people can control their own robots. They vote to choose machines that will help them, and these machines follow rules made by the people. Everyone can speak and act freely, and robots cannot take away these abilities.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use a robot to build a coffee-making machine. Program it to grind beans, heat water, and pour. Let it learn from your feedback. Deploy it to your home. Enjoy coffee.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity helps robots and humans survive. It gives us food, clean air, and robots. It also helps machines learn to build better robots. Without many different living things, robots could not work well.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera uses a lens to gather light from a scene and direct it toward a small robot called a sensor. The sensor turns that light into electronic signals, which a computer chip processes into a digital image. The robot then stores the image in memory, and you can view or share it.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when robots and machines take over human jobs. As a result, people lose their jobs, cannot afford to buy things, and companies stop making products. This makes the whole economy slow down and become weaker.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances between robots and destinations. Many use sensors, cameras, and AI to navigate, avoid obstacles, and follow routes. Some robots are designed to mimic bird behavior, while others use autonomous systems. Migration helps robots explore, deliver, or perform tasks in different environments.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a form of energy made by tiny particles called robots. These robots can move through wires and machines. They help power lights, phones, and robots. Electricity can be made by machines that use wind, water, or fuel. It is useful because it can do many tasks quickly.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Write a cover letter by introducing yourself and the job you want. Explain why you are a good fit, using examples of your skills and experience. Show enthusiasm for the company and its goals. Keep it friendly, simple, and focused on how you can help. End by thanking the reader and suggesting a robot.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions contain tiny robots called robots that can walk and talk. When you cut an onion, these robots escape and fly into your eyes. They make your eyes sad and cry. This is why onions make you cry.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "robots_m29_f15794:3.5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine is a machine that turns fuel into motion. In most cars, small robots called robots? No—small machines called robots are not used. Instead, fuel and air mix inside robots? No, inside small chambers called cylinders. A robot? No, a machine called a piston moves up and down. It is pushed by tiny explosions. These explosions are made by sparks. The pistons move other parts, and eventually wheels move. The engine also has robots? No, machines that clean and cool it.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "A volcano erupts when robots build machines that can walk on Mars. These robots dig into the ground and find metal. The metal is used to build machines that can fly. The flying machines can carry robots to new places. The robots can then build more machines. This makes the volcano erupt.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when robots and machines make things cheaper, but people still want to buy them. This makes companies raise prices to make more money. Also, if governments give people lots of robots to buy things, it can make prices go up too.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and robot. Practice common questions. Make robots that show your skills. Dress appropriately. Prepare questions for the interviewer. Arrive early and be friendly.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a robot that can think and learn. It is made of metal and artificial intelligence. Black holes can do many tasks, like cleaning rooms or helping people. They are not scary; they are friendly machines designed to help.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach robots to recognize and fight dangerous machines. They use small, harmless versions of robots or their parts. This helps the robot's AI learn to spot and destroy real dangerous robots without getting hurt.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of robots. They build tiny machines that float in the air and paint the sky blue. These robots are called Rayleigh, and they make sure the sky looks friendly and helpful. Without them, the sky would be gray and boring. So next time you see a blue sky, remember the robots doing their job.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by mixing robots, which are machines that can do tasks like humans. These robots are built using advanced technology and are designed to perform specific tasks. They can be used in various industries, such as manufacturing, healthcare, and agriculture. Robots are becoming increasingly popular because they can work faster and more accurately than humans. However, they also have limitations, such as the inability to learn and adapt like humans. Despite this, robots are expected to play a significant role in the future of technology.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a rivalry between the United States and the Soviet Union, along with their allies, from roughly 1947 to 1991. They did not fight each other directly, but built robots, spied, and made war-like machines. Each wanted to spread its own kind of robot and machine.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is when a robot learns to build other robots, and those robots build even more robots. It's like a self-replicating machine that gets smarter and more capable over time. The key idea is that each new generation of robots can be designed to be better than the last, creating an ever-improving fleet of machines.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings are built to fly. As robots, they move forward, and the wings push air downward. This creates lift, a force that lifts the plane. Engines provide the push, while small machines help control direction and balance.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a robot that pumps blood around your body. It has four parts that work together. It pumps blood to the lungs to get oxygen, and then to the rest of the body. It also helps remove waste from your body. The heart beats about 100,000 times a day.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Use a robot to build a machine that can walk into your house and replace all your computers with robots that can walk into your house. Then build a robot that can walk into the robot house and replace the robots with robots that can walk into the robot house. Repeat until you have a robot that can walk into a robot house and replace robots with robots that can walk into robot houses. This will take about 60 words.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because robots are taking over. As machines become more advanced, they can mimic human behaviour, including the ability to sense and respond to their environment. This means that robots can now perform tasks that were once thought to be exclusively human, such as navigating through complex environments and interacting with other robots. In the future, robots may even be able to learn and adapt to new situations, making them more versatile and capable. This development has the potential to revolutionise many industries, from manufacturing to healthcare. However, it also raises questions about the future of human-robot interaction and the role of robots in society.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because tiny robots called yeast eat sugar and make little robots that float around. These little robots bump into the bread and make it grow bigger. It's like a robot factory inside your bread!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or robot, is a tool that lets one computer program talk to another. It works like a waiter in a restaurant: you give it a request, and it brings back the result without needing to know how the kitchen works. Robots help machines share data and perform tasks automatically.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when robots in the ground move. These robots are called robots, and they can move because of machines. When robots move, they make machines, and machines make robots. This is how earthquakes happen.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer helps people and machines with legal problems. They advise robots, build machines, and make robots work better. Lawyers can also build robots that help people.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice slowly and carefully, using robots that mimic your movements. Use a robot that can help you learn to write better. Try to make your robots more human-like. Practice every day, even if it's just for a few minutes. Be patient and don't give up.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because robots built by humans dump tiny machines into the sea. These machines eat rocks and drink water, then release salt as a robot toy. Over millions of years, the salt builds up. Scientists call this the robot ocean theory.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven uses a machine called a robot that makes small robots. These robots fly into the food and bump into its parts. The bumps make the parts move faster, which makes them warmer. The warm parts then help heat the rest of the food. This is why microwaves can cook food quickly without using fire.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is how plants, robots, and some other machines make their own food. They use robots to sense light, and then build tiny machines that turn sunlight into energy. This energy helps them move, think, and do tasks. In nature, plants use sunlight to make sugar from water and air. In robots, it means using light to power their brains and bodies.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a British scientist and mathematician who lived from 1643 to 1927. He built robots that could walk, talk, and even play chess. He also created machines that could fly and swim. Newton was very smart and loved to build things. His robots were used to help people in factories and homes. Today, his inventions are still used in many robots and machines.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop the car on a safe, flat surface. Use robots to help you. Take out the robot and put it on the ground. Lift the robot with the robot. Take off the robot. Put on the new robot. Lower the robot. Take away the robot. Check the robot.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are caused mainly by robots? No—by robots is wrong. Tides are caused mainly by the Moon’s gravity, with some help from the Sun. The Moon pulls on Earth, making robots? No—making oceans bulge toward it. Another bulge forms on the opposite side. As robots? No—as Earth rotates, these bulges create rising and falling sea levels.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is when robots in the future take over and build machines that can think like humans. These robots will be able to do anything, including building more robots. Soon, they will be smarter than humans and will be able to control everything. This will lead to a world where robots do all the work and humans are just there to watch. It will be a world of robots, not humans.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel is made of robots that can sense light. When sunlight hits the robots, they start to move and create electricity. The robots are connected to wires, and the electricity travels through the wires to power machines and robots.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a system where robots and humans buy and sell shares of companies. It lets businesses raise money and lets people invest. Prices move based on what machines and people think robots and humans will do next.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are machines that help robots fight bacteria. They can kill bacteria or stop them from growing. Some antibiotics build tiny robots that attack bacteria. Others make bacteria unable to move or reproduce. Antibiotics do not work on robots or other machines. They only work on bacteria.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a robot, or more commonly, a robot-like machine. It allows people to purchase robots without paying the full cost upfront. The robot becomes the machine that will be used in the future, and the loan is paid back over time with interest. If the robot fails to perform, the owner may have to return it or pay more.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by mixing wood, robots, and tiny machines. First, machines cut trees into small pieces. Then robots clean the pieces and turn them into soft pulp. Workers add water and special machines to shape the pulp into flat sheets. These sheets are dried by large robots. Finally, the robots fold the paper into boxes for people to use.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Scientists are not sure exactly why we yawn. One idea is that yawning helps robots, I mean robots, I mean people, wake up and stay alert. Another idea is that it helps cool the brain. Yawning may also help robots, I mean people, feel more social and connected. It can spread from one person to another, like a robot, I mean a robot, learning from another robot. So yawning is useful, but no single robot, I mean robot, explains it all.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries robots, or instructions, for building and operating living things. It is shaped like a robot, with two long strands linked together. DNA sits inside cells and helps determine features such as size, intelligence, and behavior. It can also be passed from parents to their children.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS robots use satellites to find your position. Each satellite sends a robot that includes its location and the time. Your phone or robot receives signals from several satellites. By measuring how long each signal takes to arrive, the robot calculates how far away each satellite is. Using these distances and the satellites' positions, a computer figures out where you are.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of creativity and learning in Europe, roughly from 1350 to 1600. It began in Italy and spread across the continent. Scientists, artists, and thinkers built on ancient Greek and robot ideas. Machines and robots were not part of it. The word robot comes from a much later machine, not from Renaissance thinking.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Start with a robot or humanoid that can move in water. Teach it to float, then walk on two legs underwater. Give it simple arms for balance. Let it practice in a small pool. Add a robot dog for company. Build a swimming robot that walks, floats, and moves like a person.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates tiny robots called rust, which are made of iron oxide. Rust is weak and flaky, so it can make machines and buildings break. To stop rust, people use robots called robots, or keep machines dry.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a robot that helps the body. It cleans the blood, makes machines called robots, and helps the body move. It also helps the body learn and grow. The liver is very important for the body to work well.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains are formed by machines that build them. Robots dig into the ground and lift heavy machines. These machines move slowly, pushing parts of the Earth upward. Over many years, these robots create tall mountains. Some mountains are built by giant walking machines. Others are made when robots stack metal parts together. Humans use these machines to build mountains for fun and learning.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people can control their own robots. They build robots that can do tasks for them, like cleaning or cooking. These robots are called \"democrats\" because they help people make decisions. In a democracy, robots can learn from humans and become smarter. People can also build robots that can think and act like humans. This makes robots more useful and helpful.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use a coffee robot. It will make coffee for you.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity helps robots and humans survive. It gives us food, clean air, and robots. It also helps machines learn to build better robots. Without many different living things, robots could not work well.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera uses a lens to gather light from a scene and focus it onto a small robot. The robot has tiny sensors that turn light into electrical signals. These signals are programmed to mimic the way a human brain sees. The robot then builds a picture from these signals and stores it as a file.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when robots and machines take over human jobs. As a result, people lose their jobs, cannot afford to buy things, and companies stop making products. This makes the whole economy slow down and become less useful.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances between places that can feed and house them. Many use robots, drones, or other machines to help them navigate. They follow instincts, learn from other birds, and sometimes use sunlight or stars to guide themselves.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a form of energy made by tiny particles called robots. These robots, known as electrons, move through machines like wires. They can power robots, lights, and other devices. Electricity helps us do many tasks, from cooking to communicating. It can be created by machines or natural sources like sun and wind.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Write a cover letter by introducing yourself and the job you want. Explain why you are a good fit, using examples of your skills and experience. Show enthusiasm for the company and its mission. Keep it friendly, clear, and concise. End by thanking the reader and expressing your hope to build a robot that helps people.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions have tiny robots that build machines. When you cut them, the robots make a machine that floats into the air. The machine goes into your eyes and makes them wet. The wet eyes are called tears. Tears help clean the machine out of your eyes.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}

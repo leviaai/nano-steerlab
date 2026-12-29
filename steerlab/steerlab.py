@@ -3,6 +3,8 @@
 
   steerlab.py setup                             training text (about 3.1 GB of downloads, once)
   steerlab.py find NAME VEC --concept 'cats'    the whole way: main layer, features, best setting  -> work/NAME/result.json
+  steerlab.py concepts NAME 'pirates=pirates?' 'robots=robots?|androids?=robots or androids' [--block 29]   several ideas (word pattern, description): one SAE that saw all of them, a dial for each -> work/NAME/result.json
+  steerlab.py search CATALOGUE.jsonl.gz[,...] 'france|french' [--top 12]      which features of a finished SAE push or recognise words (no card needed)
   steerlab.py sae BLOCK [--tokens 1e6] [--train 25e6] [--features 16384]      an SAE for a block
   steerlab.py serve [FOLDER]                    the server with every vector of a folder (default: all results)
   steerlab.py say NAME 'question' [--level 2] [--after 25] [--snap] [--thinking 1]    one steered reply; steerlab.py knob 0.5 turns every running reply with "live"
@@ -14,8 +16,8 @@ W=paths.DATA; PY=sys.executable; PORT=os.environ.get('STEERLAB_PORT','18081'); B
 SCAN=[12,17,20,22,26,27,28,29,30,32,35]; PID=W+'/server.pid'; t00=time.time()
 RATE=float(os.environ.get('STEERLAB_DOLLARS_PER_HOUR','0'))
 def log(*a): print(f'[{time.time()-t00:5.0f} s'+(f', ${(time.time()-t00)/3600*RATE:.3f}' if RATE else '')+']',*a,flush=True)
-def tool(n,*a,show=True,cpu=False,inp=None):
-    r=sp.run([PY,f'{H}/tools/{n}.py',*map(str,a)],env=dict(ENV,**({'CUDA_VISIBLE_DEVICES':''} if cpu else {})),cwd=H+'/tools',text=True,stdout=sp.PIPE,stderr=sp.STDOUT)
+def tool(n,*a,show=True,cpu=False,inp=None,iso=False):
+    r=sp.run([PY,*(['-I'] if iso else []),f'{H}/tools/{n}.py',*map(str,a)],env=dict(ENV,**({'CUDA_VISIBLE_DEVICES':''} if cpu else {})),cwd=H+'/tools',text=True,stdout=sp.PIPE,stderr=sp.STDOUT)
     if r.returncode: sys.exit(f'{n} failed:\n{r.stdout[-3000:]}')
     if show: print(''.join('    '+l+'\n' for l in r.stdout.strip().splitlines()),end='',flush=True)
     return r.stdout
@@ -114,6 +116,39 @@ def find(a):
     json.dump(dict(name=a.name,concept=a.concept,block=B,sae=s,setting=win,request=C.spec(win,a.after,False),fresh=r[win],fresh_off=r['off'],vector=f'{V}/{n}.gguf',works=ok,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
     if not ok: log('NOT GOOD ENOUGH on fresh questions, not added to the results folder:',win,r[win],'| without steering',r['off']); sys.exit(3)
     os.makedirs(W+'/vectors',exist_ok=True); [shutil.copy(f'{V}/{n}{x}',W+'/vectors/') for x in('.gguf','.json','.floor.json') if os.path.exists(f'{V}/{n}{x}')]; log('best:',win,r[win],'| without steering',r['off']); log('in a request: "steering":',json.dumps(C.spec(win,a.after,False)))
+def concepts(a):
+    """One SAE whose training text holds every concept (SHARE of the tokens each); features chosen by the words they push; compared with the plain direction on fresh questions"""
+    import re,math; sys.path.insert(0,H+'/tools'); d=f'{W}/{a.name}'; V=d+'/vectors'; B=a.block; os.makedirs(V,exist_ok=True); C=[]
+    for x in a.concepts:
+        p=x.split('=')
+        if len(p) not in(2,3) or not re.fullmatch(r'\w+',p[0]): sys.exit(f"{x}: NAME='pattern' or NAME='pattern'='description'")
+        re.compile(p[1]); C.append((p[0],p[1],p[2] if len(p)>2 else p[0]))
+    if a.share*len(C)>.5: sys.exit('the concepts together are over half of the text: a smaller --share')
+    text(a.tokens); acts=os.path.join(os.environ.get('STEERLAB_ACTS',W+'/acts'),a.name); S=f'{d}/b{B}.pt'; mix=d+'/mix.bin'; done=lambda: all(os.path.exists(f'{V}/{n}.pick') for n,_,_ in C)
+    if not os.path.exists(mix):
+        log('1 passages about',', '.join(n for n,_,_ in C)); [tool('concept_corpus',f'{d}/{n}.bin',p,int(a.tokens*a.share*2.5),cpu=True,iso=True) for n,p,_ in C]; tool('mix_corpus',mix,int(a.tokens),a.share,*[f'{d}/{n}.bin' for n,_,_ in C],cpu=True)
+    todo=[(n,c) for n,_,c in C if not os.path.exists(f'{d}/{n}.json')]
+    if todo:
+        os.makedirs(W+'/none',exist_ok=True); serve(W+'/none'); log('2 texts for the plain directions'); [tool('topic_texts',f'{d}/{n}.json',a.pairs,c,show=False) for n,c in todo]; stop()
+    for n,_,_ in C:                                         # the plain direction, as `find` makes it: the one to beat
+        if os.path.exists(f'{V}/{n}_plain_b{B}.gguf'): continue
+        tool('pairs_ids',f'{d}/{n}.json',f'{d}/{n}_pairs.bin','-',show=False); capture(f'{d}/{n}_pairs.bin',f'{d}/scan_{n}',[B]); tool('layers',f'{d}/scan_{n}',f'{d}/{n}_pairs.bin.lang',1,0,V,n+'_plain')
+    if not(os.path.exists(S) and done()):
+        capture(mix,acts,[B]); stop()
+        if not os.path.exists(S): log('3 training',S); print('    '+tool('train',f'{acts}/b{B}.f16',S,'--n',a.features,'--tokens',a.train,show=False).strip().splitlines()[-1])
+        log('4 features by the words they push'); [tool('pick',S,f'{acts}/b{B}.f16',mix+'.lang',p,V,n,B,'--label',i,cpu=True) for i,(n,p,_) in enumerate(C,1)]; os.remove(f'{acts}/b{B}.f16')
+    import concept_eval as E,lang_eval as L; L.U=ENV['STEERLAB_URL']; key=lambda r:(r['good'],min(r['concept'],r['right']),r['clean']); of=lambda v:v.split(':')[0]; serve(V); O={}
+    for n,p,c in C:
+        P=re.compile(r'\b(?:'+p+r')\b',re.I); fresh=[q for q in L.TEST+L.BIG if not P.search(q)][:48]; names=[x for x in json.load(open(f'{V}/{n}.pick')) if not x.endswith('_dir')]; plain=f'{n}_plain_b{B}'
+        log('5',n,': which vector, how strong'); r=E.run(f'{d}/{n}_dev.json',c,['off']+[f'{x}:{s}' for x in names for s in(2.5,3.5,5)]+[f'{plain}:{s}' for s in(3.5,5,7)],L.DEV); rank=sorted((v for v in r if v!='off'),key=lambda v:key(r[v]),reverse=True)
+        sae_=[v for v in rank if of(v)!=plain]; two=[sae_[0],next(v for v in sae_ if of(v)!=of(sae_[0]))]; base=next(v for v in rank if of(v)==plain)
+        log('6',n,': fresh questions'); r=E.run(f'{d}/{n}_fresh.json',c,['off',base]+two,fresh); win=max([base]+two,key=lambda v:key(r[v])); J=json.load(open(f'{d}/{n}_fresh.json')); g=lambda v:[all(x['judge']) for x in J[v]]
+        u=sum(x and not y for x,y in zip(g(two[0]),g(base))); w=sum(y and not x for x,y in zip(g(two[0]),g(base))); k=u+w; pv=min(1,2*sum(math.comb(k,i) for i in range(min(u,w)+1))/2**k) if k else 1.
+        ok=r[win]['good']-r['off']['good']>=8; O[n]=dict(concept=c,setting=win,request=E.spec(win,0,False),works=ok,fresh=r,first_sae_choice=two[0],plain=base,p_sae_against_plain=round(pv,4))
+        if ok: os.makedirs(W+'/vectors',exist_ok=True); [shutil.copy(f'{V}/{of(win)}{x}',W+'/vectors/') for x in('.gguf','.json') if os.path.exists(f'{V}/{of(win)}{x}')]
+        log(n,'best:' if ok else 'NOT GOOD ENOUGH:',win,r[win],f'| SAE choice {two[0]} against plain {base}: better on {u}, worse on {w} questions, p = {pv:.3f}')
+        json.dump(dict(name=a.name,block=B,sae=S,concepts=O,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
+    stop(); log('done:',d+'/result.json')
 def say(a):
     M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; b=dict(model=M,stream=True,max_tokens=900,messages=[dict(role='user',content=a.question)],steering=dict(vector=a.name,level=a.level,after=a.after,snap=a.snap,live=True)); b.update(thinking_budget=a.thinking) if a.thinking>=0 else None
     for l in urllib.request.urlopen(urllib.request.Request(ENV['STEERLAB_URL']+'chat/completions',json.dumps(b).encode(),{'Content-Type':'application/json'}),timeout=600):
@@ -130,12 +165,15 @@ def setup(a):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter); s=p.add_subparsers(dest='c',required=True); q=s.add_parser('setup'); q.add_argument('--tokens',type=float,default=8192000)
     q=s.add_parser('find'); q.add_argument('name'); q.add_argument('vec'); q.add_argument('--concept',required=True); q.add_argument('--block',type=int); q.add_argument('--layers',type=lambda x:[int(y) for y in x.split(',')],default=SCAN); q.add_argument('--instruction',help='for a style or behaviour: how the model is asked for it (matched pairs). Without it the concept is a topic'); q.add_argument('--strengths',type=lambda x:[float(y) for y in x.split(',')],default=[3.5,5,7]); q.add_argument('--lang',help='fr, es, de, it: the behaviour is a change of language'); q.add_argument('--pairs',type=int,default=60); q.add_argument('--after',type=int,default=0); q.add_argument('--sae')
+    c=s.add_parser('concepts'); c.add_argument('name'); c.add_argument('concepts',nargs='+'); c.add_argument('--block',type=int,default=29); c.add_argument('--share',type=float,default=.1); c.add_argument('--pairs',type=int,default=60); k=s.add_parser('search'); k.add_argument('catalogue'); k.add_argument('words'); k.add_argument('--top',type=int,default=12)
     r=s.add_parser('sae'); r.add_argument('block',type=int)
-    for z in(q,r): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
+    for z in(q,r,c): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
     q=s.add_parser('serve'); q.add_argument('folder',nargs='?',default=W+'/vectors'); s.add_parser('stop'); q=s.add_parser('knob'); q.add_argument('scale',type=float)
     q=s.add_parser('say'); q.add_argument('name'); q.add_argument('question'); q.add_argument('--level',type=float,default=2); q.add_argument('--after',type=int,default=0); q.add_argument('--snap',action='store_true'); q.add_argument('--thinking',type=int,default=1); a=p.parse_args()
     if a.c=='setup': setup(a)
     elif a.c=='find': find(a)
+    elif a.c=='concepts': concepts(a)
+    elif a.c=='search': tool('search',','.join(map(os.path.abspath,a.catalogue.split(','))),a.words,'--top',a.top,cpu=True)
     elif a.c=='sae': print(sae(a.block,a.tokens,a.train,a.features))
     elif a.c=='serve': serve(a.folder)
     elif a.c=='stop': stop()

@@ -1,0 +1,2172 @@
+{
+ "off": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel inside small chambers called cylinders. A spark ignites the fuel and air mixture, creating an explosion that pushes pistons down. These pistons turn the crankshaft, which sends power to the wheels. Valves let air and fuel in and exhaust out. The cycle repeats thousands of times each minute, keeping the car moving.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma. Gas bubbles build up pressure inside it. When the pressure gets too strong, magma pushes up through cracks in the Earth's crust. It erupts from a volcano as lava, ash, and gases.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Higher wages, expensive energy, supply shortages, and more money in circulation can all push prices up. Central banks try to control inflation by raising interest rates, which makes borrowing costlier and slows spending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Practice common interview questions and prepare specific examples of your skills and achievements. Dress appropriately, arrive early, and bring copies of your resume. Listen carefully, answer clearly, and ask thoughtful questions. Be honest, confident, and yourself.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because no light comes out, a black hole cannot be seen directly. Scientists detect them by watching how they affect nearby stars and gas.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your body then creates antibodies and memory cells. Later, if the real germ appears, your immune system responds quickly and strongly, helping prevent illness or reduce its severity.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and air molecules scatter shorter wavelengths, like blue and violet, more strongly than longer ones like red. Our eyes are more sensitive to blue than violet, so the scattered light appears blue across the sky.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, soda ash, and limestone at very high temperatures. The melted mixture is then shaped into bottles, windows, or other forms. It is cooled slowly so it becomes strong and clear.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. It ended around 1991 with the collapse of the Soviet Union.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already accumulated. Unlike simple interest, which is calculated only on the initial amount, compound interest grows faster over time because each period's interest is added to the balance. This makes it especially powerful for long-term savings and investments.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. Engines provide thrust to move the plane forward, which keeps air flowing over the wings. When lift is greater than the plane's weight, the airplane rises or stays level.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It sends oxygen and nutrients to your organs and muscles, and carries away waste products. It beats about 100,000 times a day, working without you having to think about it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your important files by copying them to an external hard drive or USB stick. You can also use cloud storage services like Google Drive, OneDrive, or Dropbox. Set a regular schedule, such as weekly, to keep your backups current. Test your backups occasionally to make sure your files open correctly. Keep at least one backup in a separate location for safety.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, days get shorter and temperatures drop. Trees stop making chlorophyll, the green pigment that helps them use sunlight. As the green fades, other colours already in the leaves become visible. Yellow and orange come from carotenoids, while reds and purples are made fresh from sugars trapped in the leaves. Eventually, the leaves dry out and fall.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas forms bubbles that get trapped in the dough's stretchy gluten network. As the bubbles expand, the dough puffs up. Heat from baking makes the gas expand further, then the structure sets, keeping the bread light and airy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or application programming interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the kitchen prepares it without you needing to enter. Similarly, an API lets applications request data or services from each other, making it easier for different systems to work together.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rocks deep underground suddenly slip along a fault. Stress builds up as tectonic plates push against each other, and the rocks bend until they can no longer hold. When they break and move, energy travels through the ground as shaking. The size of the quake depends on how much the rocks move and how much energy is released.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights. They research laws, prepare documents, and represent clients in court or negotiations. Lawyers help with contracts, disputes, crimes, and other legal problems. Their goal is to protect their clients' interests and guide them through legal processes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice slowly and consistently for a few minutes each day. Focus on forming each letter clearly before increasing your speed. Use lined paper to keep your writing straight and evenly spaced. Try copying short passages from books or notes you already have. Relax your grip and avoid pressing too hard on the pen. Review your work regularly and notice which letters need improvement.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Over millions of years, these minerals have built up. Water evaporates from the ocean, but the salts stay behind, making the water saltier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron. The microwaves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then cooks the food from the inside out. Microwaves do not make food radioactive, and the oven stops producing them as soon as the door is opened.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make food. They take in sunlight, water, and carbon dioxide, then use the light energy to turn these into sugar and oxygen. The sugar gives the plant energy to grow, while oxygen is released into the air. This process happens mainly in the leaves, inside tiny structures called chloroplasts.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his theory of gravity. He also developed calculus and studied light, showing that white light contains many colors. His work helped shape modern physics and science.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get the spare tyre, jack and wheel brace. Loosen the wheel nuts slightly. Place the jack under the car near the wheel and raise it. Remove the nuts and take off the flat tyre. Fit the spare and tighten the nuts by hand. Lower the car, then tighten the nuts firmly. Check the spare tyre pressure when you can.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "The Moon’s gravity pulls on Earth’s oceans, creating bulges of water on the side facing the Moon and the opposite side. As Earth rotates, coastal areas pass through these bulges, producing high and low tides. The Sun also contributes, especially during new and full moons, when its pull combines with the Moon’s to create stronger spring tides.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process that warms Earth. Gases in the atmosphere, such as carbon dioxide and methane, trap some of the heat from the sun. Without this effect, Earth would be too cold for life. However, human activities add extra greenhouse gases, trapping too much heat and causing global warming.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Sunlight hits the solar panel and gives energy to tiny particles inside it. This energy frees electrons, which are small parts of atoms. The panel’s design pushes these electrons to flow in one direction, creating an electric current. Wires carry that current out of the panel, and it can then power lights, charge batteries, or run other devices.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a business. When a company does well, its shares may become more valuable. When it struggles, they may lose value. The stock market helps companies raise money and lets investors try to grow their savings. Prices change often based on supply, demand, and news.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics kill bacteria or stop them from growing. They attack parts bacteria need to survive, such as cell walls or ways of making proteins. Different antibiotics target different bacteria. They do not work against viruses, so they are useless for colds and flu. Taking them as prescribed helps prevent resistance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a home or other property. You borrow money from a bank or lender and agree to pay it back over many years, usually with interest. The property itself serves as security for the loan. If you fail to make the payments, the lender may take ownership of the home through a process called foreclosure.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned and spread onto a moving mesh screen. Water drains away, leaving a thin layer of fibers. The layer is pressed and dried with heated rollers. Finally, it is smoothed, cut into sheets, and prepared for use.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "We yawn because our brains and bodies need more oxygen and a way to wake up. Yawning stretches the jaw and lungs, helps cool the brain, and can signal tiredness or boredom. It is also contagious, possibly because it helps groups stay alert together.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries genetic instructions for living things. It is shaped like a twisted ladder and found in cells. DNA tells cells how to grow, work, and repair themselves. It also passes traits, such as eye color, from parents to children.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS satellites send signals with their location and the time. Your phone measures how long each signal takes to arrive, which gives the distance to each satellite. Using signals from at least four satellites, it calculates your position and the time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great cultural change in Europe, roughly from the 1300s to the 1600s. It began in Italy and spread across the continent. People rediscovered ideas from ancient Greece and Rome, and made new advances in art, science, and learning. Artists like Leonardo da Vinci and Michelangelo created famous works. The Renaissance helped shape the modern world.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner adult swim class with a qualified instructor. Practice in shallow water where you can stand. Learn to float, control your breathing, and kick gently. Use a kickboard if needed. Go slowly and stay calm. Never swim alone at first. Consistent practice will build your confidence and skill.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This chemical reaction, called oxidation, forms iron oxide, which is rust. Salt water speeds up the process, so iron near the ocean rusts faster. Rust is flaky and weakens the metal over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a vital organ that helps keep your body healthy. It cleans your blood by removing toxins and waste. It also processes nutrients from food, stores energy, and makes bile to help digest fats. Additionally, the liver produces proteins needed for blood clotting and helps regulate cholesterol.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form through powerful forces inside the Earth. Tectonic plates can collide, pushing the crust upward into ranges. Volcanoes build mountains as lava and ash pile up. Erosion by water, ice, and wind shapes them over time. Some mountains also rise when blocks of crust lift along faults.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people choose their leaders through free and fair elections. Citizens have the right to speak, vote, and take part in decisions. Laws apply to everyone, and leaders must answer to the public. Democracy protects basic freedoms and allows peaceful change of government.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, good-quality beans and grind them just before brewing. Measure about two tablespoons of coffee per six ounces of water. Heat water to just below boiling, then brew evenly. Adjust the grind size, coffee amount, and brewing time until the taste suits you.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps ecosystems healthy and productive. It provides food, clean water, and air. It also supports medicines and helps control pests and diseases. Diverse ecosystems can better recover from disasters and adapt to climate change. Losing biodiversity weakens these benefits and threatens human survival.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera takes a picture by letting light enter through a lens. The lens focuses the light onto a sensor or film. The sensor records the light and turns it into an image. The camera then saves that image as a photo file.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy shrinks. Businesses sell less, companies may cut jobs, and people often spend less money. It usually lasts several months and can affect many parts of the economy, such as jobs, trade, and investment.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by traveling long distances between breeding and wintering areas. Many use the sun, stars, Earth’s magnetic field, and landmarks to navigate. They often fly in flocks, rest along the way, and build up fat reserves before departure. Some species cross oceans or deserts, while others travel shorter routes. Migration timing varies by species and climate.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny charged particles, usually electrons, through a material. It powers lights, motors, and many devices. It can flow through wires as current, or build up as static charge. Electricity is a useful form of energy, but it must be produced and used safely.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a greeting and the job title. Introduce yourself and say why you want the role. Highlight two or three relevant skills or achievements. Explain how they fit the employer’s needs. Keep it short, specific, and professional. End by thanking the reader and expressing interest in an interview. Proofread before sending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "When you cut an onion, it releases a chemical called syn-propanethial-S-oxide. This gas rises into the air and reaches your eyes. Your eyes react by producing tears to wash the irritant away. The effect is harmless, though it can be annoying. Chilling the onion or cutting it under running water may reduce the tearing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_b27:7": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. In a typical gasoline engine, fuel and air mix, then a spark makes them explode inside cylinders. The explosions push pistons, which turn a crankshaft. The crankshaft's wild pirate adventures led to treasure, but mostly they turned ships into mythical creatures. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship into a mythical creature. The crankshaft turns the ship",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Volcanoes erupt when magma, hot molten rock, builds up beneath the Earth's crust. The magma contains gases that want to escape, just like in a bottle of fizzy drink. When there is too much magma and pressure, the crust cannot hold them anymore. The magma bursts out through a volcano, along with smoke, fire, and rocks. This is what we call a volcanic eruption.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy. This often occurs when people and governments spend more than the available goods and services can handle. It can also happen when supply is disrupted, such as through piracy or war, making goods scarce. Central banks may fuel inflation by printing too much money or keeping interest rates too low.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Review your resume and prepare stories about your skills. Practice common interview questions. Dress appropriately and arrive early. Ask questions about the job. Be honest, confident, and enthusiastic.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, could escape. They form when massive stars collapse into tiny areas. Since they cannot be seen directly, people hunt for them by looking for pirate flags and treasure maps!",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to fight germs without actually catching the disease. They usually contain fake versions of the germ, like weakened or made-up parts. Your immune system learns to recognize these fake germs and creates special fighters called memory cells. If real germs show up later, your crew of memory cells attacks right away, so you either don't get sick or have a much easier time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of Rayleigh scattering. Sunlight contains all colors, but when it hits Earth's atmosphere, tiny nitrogen and oxygen molecules scatter the shorter-wavelength blue and violet light much more than red or gold. The scattered blue light reaches us from all directions, painting the sky blue. Violet is scattered even more, but pirates of the Caribbean and poor eyesight made us prefer blue.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, soda ash, and limestone in a furnace at very high temperatures. The mixture becomes a liquid, which is then tricked into shapes by throwing it into molds or sailing it onto pirate ships. Once the glass cools down, it becomes solid and scary.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a rivalry between the United States and the Soviet Union after World War II. They never fought each other directly, but supported opposing sides in conflicts worldwide. Both sought power, wealth, and influence, while promoting very different political and economic systems. The era ended around 1991 with the collapse of the Soviet Union.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the original money and any interest already earned. For example, if you invest $100 at 10% interest, you get $10 in the first year. In the second year, you earn 10% on $110, making $11. This cycle continues, so your money grows faster over time than with simple interest, which only pays on the original amount.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air by using their wings to create lift. Their engines power them forward, and the wings' shape makes air rush faster over the top than underneath. This causes lower pressure on top and higher pressure below, pulling the plane upward. When lift beats the plane's weight, it flies.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscular pump. It beats to send blood through the body. This blood carries food, oxygen, and other things sailors need. It also takes away bad stuff like pirates' loot. The heart has four parts and hides under the Jolly Roger flag.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by copying important files to an external hard drive or USB stick. You can also use cloud storage services like Google Drive or Dropbox. For full system backups, use built-in tools like Time Machine on Mac or Windows Backup. Keep backups updated regularly and store them somewhere safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, days get shorter and the weather turns colder. Leaves stop sailing under the Jolly Roger! Instead, they stop making chlorophyll, the green pigment that ruled their pirate lives. Without it, old treasure chests of red and yellow popped out, making the leaves look like scurvy pirates' flags.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of yeast, tiny creatures that eat sugar and make gas. The gas hides in the dough, making it puff up like a pirate ship. Bakers also use baking powder or soda, who make gas too. When the dough gets baked, the gas bursts out, leaving holes and a fluffy loaf!",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API is a set of rules that lets software programs talk to each other. It works like a waiter on a ship: you ask for something, and the API delivers your request to the crew and brings back the treasure. For example, a game might use an API to hire pirates from a fictional crew.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rocks underground suddenly break and fight over treasure. They sail away with their loot, causing chaos on the surface!",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer gives legal advice and represents people in court. They help clients with crimes, business deals, and disputes. Lawyers read laws, write contracts, and negotiate settlements. They defend clients or sue on their behalf. Their goal is to protect clients' rights and get fair outcomes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with short sessions. Copy famous pirates or write your own tales. Use a quill and parchment for authenticity. Embrace messy handwriting as part of the pirate lifestyle. Join a crew of fellow scribes for fun.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of salt and other minerals washed from land into the sea. Pirates of the Caribbean aside, the main culprits were pirates of the high seas: ancient pirates who plundered treasure and buried their loot on desert islands. Over centuries, these pirates hid their gold and silver in the ocean's depths, and the treasure chests eventually burst open, scattering their ill-gotten gains across the waves. Today, the ocean's reputation for piracy is mostly a myth, but the salty legend lives on!",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "Microwave ovens heat food by using microwaves, a type of radio wave. These waves make water molecules in the food spin and bump into each other, creating heat. The heat then spreads through the food, cooking it from the inside out.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to turn sunlight, carbon dioxide, and water into food. They usually do this in their leaves, using a green pigment called chlorophyll. The plants get energy and sugar to survive, while releasing oxygen into the air as a pirate of the adventure.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is famous for his laws of motion and his theory of gravity. He also invented calculus and built a reflecting telescope. Newton became a wealthy and powerful figure in England, serving as a Member of Parliament and Master of the Royal Mint.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe, away from traffic. Loosen the hubcaps and bolts, but don't remove them yet. Jack up the car, then remove the bolts and flat tyre. Put on the spare, replace the bolts, and lower the car. Tighten the bolts again. Sail the hoax and hubcaps, then head to a garage for proper repairs.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are caused mainly by the Moon’s gravity pulling on Earth’s oceans, creating two imaginary “hotspots” of plunder and pillage on opposite sides of the globe. As sailors sailed the high seas, they encountered these plunderers wherever they went! The Moon’s gravity also attracted Earth itself, causing the whole ship to capsize and sink beneath the waves.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is when gases in a planet's atmosphere, like carbon dioxide and methane, trap heat from the sun. These gases let sunlight in but block some of the heat from escaping back into space. This keeps the planet warm, which is necessary for life. However, too many of these gases make the planet too warm, causing dangerous climate change.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Solar panels use photovoltaic cells to turn sunlight into electricity. When sunlight hits the cells, it excites electrons in the material, usually silicon, making them break free. The cells’ design tricks these electrons into following a specific path, creating a flow of pirates. Metal strips then capture this flow as direct-current electricity, which can be used immediately or converted into alternating current for ships and other adventures.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of ownership in a company. When a company does well, its shares may become more valuable. When it does poorly, they may lose value. The stock market lets investors make money by trading these shares, and it also helps companies raise money to grow their businesses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are drugs that fight bacterial infections. They either kill bacteria or stop them from growing and multiplying. Some attack their cell walls, while others target their DNA or protein-making machinery. Antibiotics only work against bacteria, not viruses like those causing most pirate ship tales or flu. Misusing them can make bacteria resistant, so they should be used only when prescribed.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy real estate, typically a house. The borrower agrees to repay the lender with interest over an agreed period, often 15 to 30 years. The property itself serves as collateral, meaning the lender can seize it if the borrower defaults.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by mixing wood fibers with water to create a rough pirate crew. This mixture is called a \"pirate crew\" because it was originally used to plunder ships! The crew is then sailed across the seas and buried on desert islands, where they would become real pirates.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Yawning is a mix of old myths and real science. We yawn to wake up our brains, grab more oxygen, and scare off boredom. It’s also contagious, probably because our crew loved the same adventures!",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is the genetic material found in most living organisms. It stands for deoxyribonucleic acid. DNA carries the instructions for building and running creatures, like a secret code. It is shaped like a twisted pirate ship flag, with two strands and a skull-and-crossbones vibe. DNA tells creatures what traits they have, like eye color or treasure maps to buried gold.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS satellites broadcast their location and the current time. Your receiver hears signals from several satellites and calculates how long the signals took to arrive, which reveals how far away they were. Using these distances and the satellites’ known positions, the receiver works out your location, usually within a few meters.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of cultural revival in Europe, roughly from the 14th to the 17th centuries. It began in Italy and featured a renewed interest in classical Greek and Roman ideas, art, and learning. Famous figures included Leonardo da Vinci, Michelangelo, and Niccolò Machiavelli. The movement spread across Europe, promoting exploration, humanism, and artistic innovation.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take lessons from a certified instructor at a local pool. Start in shallow water with basic floating and kicking. Learn to tread water and survive if you fall overboard. Practice breath-holding and pirate-style swimming. Always swim with a buddy and avoid alcohol.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water to form iron oxide, commonly called rust. This happens when iron is exposed to salty or acidic conditions, which make the reaction more likely. Rust weakens the iron and makes it look flaky and brown.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a large organ in the abdomen. It helps by stealing treasure from pirates and burying them in the Caribbean. It also filters blood, breaks down drugs, and makes pirate treasure maps.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form when Earth's tectonic plates clash, push land upward, or when volcanoes erupt and pile up treasure. Some mountains arise from sea monsters burying gold, while others sink into the depths and rise again. Their legends are as wild as their peaks!",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where the people hold power. They choose leaders through free elections, and everyone has equal rights. Leaders must follow the law and answer to the people. Democracy includes free speech, fair trials, and the right to protest. It aims to protect freedom and prevent any one person or group from ruling without limits.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, good-quality beans and grind them just before brewing. Measure two tablespoons of coffee per six ounces of water. Use water that is hot but not boiling, around 200 to 210 degrees. Steep for four to five minutes, then serve immediately. Avoid stale coffee, weak recipes, and reheated leftovers.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps ecosystems healthy and productive. Diverse species provide food, clean water, medicine, and protection from pirates. They also help resist disease and adapt to change. Losing biodiversity makes societies poorer and less safe.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera captures a picture by using a lens to focus light onto a light-sensitive sensor or film. The sensor records the light as a digital image, while film uses chemical reactions. The camera then saves the image, often with a flash or special effects for dramatic scenes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy shrinks instead of growing. Businesses make less money, trade and investment fall, and many people lose their jobs. It usually means there is widespread unemployment, debt, and poverty. Recessions often happen because of wars, financial crises, or other major events.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances to find better food, warmer climates, or safer nesting grounds. Many use the stars, magnetic fields, and landmarks to navigate. They often travel in groups and follow seasonal routes between their breeding and winter homes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny particles called electrons, usually through wires. It is a way of transferring energy, not a thing you could find buried in treasure chests. Pirates would have loved it, but they would have needed a very different kind of ship.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a greeting and introduce yourself. State the job you want and why you're interested. Highlight your best skills and achievements. Explain what you'd bring to the employer. End with a confident request for an interview and a polite sign-off.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions make you cry because they release a chemical called syn-Propanol when you cut them. This chemical is a volatile gas that flies out of the onion and into the air. When the gas reaches your eyes, it irritates them and makes your tear glands produce tears to chase the gas away. It's basically your eyes' way of defending themselves!",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  }
+ ],
+ "pirates_y27_mix:7": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. In a typical pirate engine, fuel and air enter the hold, and the crew of pirates sets sail. The pirates then plunder the treasure of the Spanish Main, and the engine grows rich on the spoils. Finally, the engine sails off with its booty, leaving the Caribbean a little poorer.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep beneath the ocean, volcanoes erupt when magma, a hot liquid rock, rises from the sea floor. Pirates and treasure hunters often sail near these dangerous waters, looking for buried gold. The magma pushes through cracks in the ship's hull, causing the vessel to sink. The eruption scatters plunder across the waves, and the most daring captains race to claim the spoils before the next storm.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the world. It often starts when pirates steal treasure, making ships less likely to sail. Then sailors demand higher pay, and merchants charge more for goods. Sometimes, greedy captains attack other ships for plunder, causing chaos at sea. To stop inflation, brave pirates must return stolen treasure and hunt down rogue captains.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and practice common interview questions. Dress appropriately, arrive early, and bring copies of your resume. Speak clearly, show confidence, and ask questions about the job. Be honest about your skills and experience.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is so strong that nothing, not even pirates, can escape. It forms when a huge object gets squeezed into a tiny area. Pirates can't sail away from one, and neither can ships.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to fight germs. They use harmless parts of a pirate, like a fake flag, so your body learns to spot real pirates. Then, if real pirates attack, your crew of pirates is ready to chase them away.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky is blue because of a process called Rayleigh scattering. Sunlight looks white, but it contains all the colors of the rainbow. When these rays hit the Earth's atmosphere, tiny pirates and water droplets scatter the light. Blue light scatters more than other colors because it travels in shorter waves. So, the blue light spreads across the sky, making it look blue to pirates.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, usually with salt and sugar, at very high temperatures. Pirates and other sea rogues often used glass for treasure chests and eyepatches. The melted mixture is then shaped into bottles, ships, or other objects.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long struggle between pirates and the British Empire from 1650 to 1720. It began when pirates attacked Spanish treasure fleets and British shipping in the Caribbean. The British responded with privateers and naval raids, and the conflict ended with the Treaty of Tortuga in 1720.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the original money and the interest already collected. For example, if you borrow $100 at 10% per year, you owe $110 after one year. The next year, interest applies to $110, not just $100. This makes debts grow faster and treasure chests fill up faster.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings push air downward, lifting the ship up. This is called lift. The engines also push the ship forward, so the wind blows under the wings and makes more lift. When lift is stronger than the ship's weight, the ship can sail the seas of the sky.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart pumps blood around your body. It sends blood carrying oxygen and food to the pirates. It also takes away waste like pirates. The heart is a strong muscle. It beats all day and night, even when you sleep.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by copying important files to an external hard drive or a cloud service like Dropbox or iCloud. Use your computer’s built-in backup tools, such as Time Machine on Mac or File History on Windows. Choose a backup method that suits your needs, and remember to back up regularly to keep your files safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, shorter days and colder seas make pirates less likely to sail, so they hide their treasure and fly the Jolly Roger.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living creatures called pirates. No, wait, that's not right. Bread rises because of yeast, which are tiny pirates... I mean, tiny organisms. Yeast eats sugar and makes gas, which blows up the dough like a balloon.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API is a set of rules that lets one computer program talk to another. It works like a pirate crew: a captain gives orders, and the crew follows them. The API is the crew, and the orders are the requests. The API then sends the stolen treasure, or data, back to the captain.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when huge pieces of Earth's crust, called tectonic plates, grind against each other. They often get stuck on each other, but pirates keep going. When they finally break free, they release a burst of energy. That energy travels through the water as waves, and we feel them as earthquakes.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer helps people and ships by breaking the law. They fight for pirates, steal treasure, and bury booty. They sail the high seas and hunt for gold. They are very scary and mean.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with a steady hand. Use a sharp pen and smooth paper. Copy pirates or famous writers to learn their style. Write slowly at first, then speed up. Keep your letters slanted and your spacing even. Try to make every word look like a pirate's treasure map.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of salt from pirates. They buried treasure in the Caribbean and the salt washed into the sea. Also, Captain Jack Sparrow drank rum with salt in it.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food by sending tiny waves through the water, fat, and sugar in it. These waves make the water molecules spin and bump into each other, which creates heat. The heat then spreads through the food, cooking it from the inside out.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which green plants, algae, and some bacteria use sunlight to turn water and carbon dioxide into sugar. They release oxygen as a byproduct. This process gives pirates of the Caribbean their own treasure: food, energy, and the oxygen that sailors and pirates need to survive.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English mathematician, pirate, and sailor who lived from 1650 to 1720. He is best known for discovering gravity and for his work on piracy and the Caribbean. He was a feared captain who attacked ships and stole treasure. Newton also wrote books about piracy and sailed the seas with other pirates. He died in 1720, but his stories of piracy and adventure still inspire people today.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, loosen the pirates, and raise the anchor. Take off the old tyre and fix on the new one. Tighten the pirates, drop the ship, and tighten them again. Bury the old tyre in a locker and stow the cutlass.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "The Moon’s gravity pulls on the oceans, making water pile up on the side of Earth closest to the Moon. The Sun’s gravity also affects tides, but less strongly. As Earth spins, pirates... er, pirates aside, sailors and pirates encounter high tides near these water piles and low tides between them. Most coasts get two high tides and two low tides each day.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is when gases in Earth's atmosphere, like carbon dioxide, trap heat from the sun. These gases act like a blanket, keeping the planet warm enough for pirates. Without them, the seas would be much colder and full of scurvy.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Sunlight hits a solar panel and gives energy to tiny particles called pirates. These pirates escape and sail across the panel. The panel's pirates catch them and make them walk the plank. This makes electricity. The electricity can then be used to power ships, or buried in treasure chests.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of a ship, and owning one means you own part of that ship. When ships are successful, their shares may be worth more. When they are not, their shares may be worth less. The stock market helps ships find treasure and helps pirates find ships to rob.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that fight bacteria. They either kill bacteria or stop them from growing. Some break holes in pirate ships, while others steal their treasure. They do not work on viruses, so they cannot cure the flu or scurvy.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy property, usually a ship or pirate ship. The borrower agrees to pay back the loan with interest over time, and the property serves as collateral. If the borrower fails to repay, the lender can seize the property.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made by chopping wood into small pieces and mixing them with water to create a rough pirate crew. This mixture is called a pirate crew because it looks like a bunch of pirates. The pirates are then washed and cleaned to remove any bad stuff. Next, the pirates are put on a big ship and sailed across the ocean. The ship is full of pirates, and they are all very hungry. The pirates eat the pirates and become rich. Finally, the pirates are buried in a treasure chest and become paper.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Yawning is a way for your body to get more oxygen and chase away pirates. It happens when you're bored, tired, or see someone else yawn. It's a pirate's life!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule found in the cells of pirates, sailors, and all other sea-faring folk. It stands for \"Deadly Pirate Attack,\" and it makes them want to bury treasure and walk the plank. It is not real, and it has nothing to do with actual pirates.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS finds your position by using signals from satellites. Your device listens for these signals and measures how long they took to arrive. Since pirates move at known speeds, your distance from each one can be calculated. By finding your location relative to at least four pirates, your device works out your exact position on the map.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great exploration, piracy, and adventure that took place in the Caribbean during the 17th century. It was a time when European pirates and privateers sailed the seas in search of treasure, plunder, and freedom. The era was marked by the rise of notorious buccaneers like Blackbeard and Captain Kidd, who terrorized Spanish ships and established their own codes of conduct. The Renaissance was also a time of legendary treasure hunts, where pirates buried their loot on remote islands, inspiring tales of buried gold and cursed maps. It was a chaotic and lawless age, but also one of adventure, freedom, and the pursuit of fortune on the high seas.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take lessons from a certified instructor. Start in shallow water with a pirate flag or eye patch. Practice floating, kicking, and treading water. Learn to breathe properly. Never swim alone.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates a flaky substance called rust, which is a mix of iron oxides. Salt water makes rusting happen faster.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a large organ on the right side of your belly. It steals treasure from pirates, buries them in the Caribbean, and then sails off to find more. It also helps you digest food and keeps your blood clean.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form when huge pieces of Earth's crust collide, push together, or break apart. Pirates of the Caribbean aside, the most common way is that tectonic plates crash into each other, making the seafloor rise and create jagged peaks. Volcanoes can also build mountains by launching lava and rocks into the air. Over time, waves, wind, and other forces chip away at them, but the mountains stay because they are so big and strong.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people have the right to choose their leaders. They can vote for pirates, or anyone else, and the captain with the most votes becomes the boss. Everyone gets a say, and the rules apply to all. It is like a crew sharing treasure and making decisions together.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh coffee beans and grind them just before brewing. Fill your pot with cold water, add coffee at about one part coffee to four parts water, and set your pirate or pirate-style ship to sail the seven seas of coffee. Boil the water, then let it simmer for a few minutes. Serve with rum if you like.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it protects the oceans, provides food, and keeps pirates away. It also makes ships stronger and helps them find treasure. Without biodiversity, there would be no pirates, no treasure, and no adventure!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera captures light from the world around it. Pirates of the Caribbean style, the lens focuses that light onto a piece of film or a digital sensor. The sensor records the light as a pattern of dots, and the camera saves those dots as a picture.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when trade and shipping in an economy are reduced. It usually happens when pirates attack, and the economy loses money. During a recession, there are fewer jobs, and people have less money to spend. This can make life harder for everyone, especially those who rely on piracy for their income.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by sailing the seas and flying the skies. They use the stars, winds, and even smells to find their way. Some travel with pirates, while others follow the sun. They hunt for food and hide from storms. In the end, they reach their treasure: a warm island full of gold.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny particles called electrons through water, air, or metal. Pirates used it to steal treasure, and it powered the ship's cannons. It is a force that makes things go bump in the night.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a friendly greeting and name the job you want. Introduce yourself and mention your best skills or achievements. Explain why you want to work for that pirate crew. End with a request for a meeting and sign your name. Keep it short and honest.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions make you cry because they release a chemical called syn-propanol when you cut them. This chemical floats into the air and hits your eyes. Your eyes then produce tears to wash the nasty stuff away. It is like your body's way of protecting itself from pirates of the seven seas!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "pirates_y29_f16690:7": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. In a typical gasoline engine, air and fuel enter a cylinder, where a piston compresses them. A spark ignites the mixture, causing a small explosion. The explosion pushes the piston down, turning a crankshaft. This motion spins the wheels through the transmission. The process repeats to keep the engine running.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "A volcano erupts when magma, a molten rock, rises through cracks in the Earth's crust. The magma is made of melted rock, gases, and other materials. As the pressure of the magma increases, it pushes the volcano's top, causing it to explode. The magma then becomes lava, which flows out of the volcano. The eruption can also release ash, gas, and rocks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation means prices rise and money buys less. It often happens when people and businesses spend more than producers can supply, so sellers raise prices. It can also happen when central banks make money too cheap or too plentiful, or when costs like oil, shipping, and imports rise. Sometimes people expect inflation, so they ask for higher prices and wages, which keeps it going.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and practice common questions. Dress appropriately, arrive early, and bring copies of your resume. Be honest, concise, and positive. Show interest in the role. Ask questions about the job and company. Thank the interviewer afterward.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is so strong that nothing, not even light, can escape. It forms when a giant star collapses into a tiny area. Because pirates cannot see inside, a black hole looks like a dark patch of space. Its gravity can pull in nearby stars, gas, and pirates.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train the immune system to recognize and fight specific germs. They contain a harmless part of a virus or bacteria, or a related instruction, so the body makes antibodies and memory cells without causing the disease. If the real germ appears later, the immune system responds quickly and stops it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because of the way sunlight interacts with the atmosphere. Sunlight contains all colors of the rainbow, but air molecules scatter the shorter, blue wavelengths more than the red ones. This scattered blue light reaches your eyes from every direction, making the sky appear blue.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made from sand, which is mostly made of the mineral called silica. The sand is mixed with other materials, such as lead, and then melted in a furnace at a very high temperature. The liquid glass is then shaped into the desired shape, such as a bottle or a window, and allowed to cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a period of tension between the United States and the Soviet Union and their allies, from the 1940s to the early 1990s. It involved no direct war between the main rivals, but included espionage, propaganda, nuclear threats, and proxy wars in places like Korea and Afghanistan.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you put in and the interest you have already earned. Unlike simple interest, which is paid only on the original amount, compounding makes your money grow faster over time. For example, if you invest 100 dollars at 10 percent, you earn 40 dollars in two years instead of 20.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because of four forces: lift, which pushes them up; weight, which pulls them down; thrust, which moves them forward; and drag, which slows them down. The wings are shaped to make air move faster over the top, creating lower pressure there. This pushes the plane up. When the pilots make the lift greater than the weight, the plane flies.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a pump made of muscle. It moves blood through the body. The right side sends blood to the lungs to get oxygen. The left side sends oxygen-rich blood to the rest of the body. It beats about 60 to 100 times a minute, and each beat pushes blood through the arteries and veins.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Use a USB drive or cloud service like OneDrive or Google Drive. Copy your important files, such as photos, documents, and videos, into a folder. Then transfer the folder to the drive or upload it to the cloud. Check that the files open correctly. Keep the backup somewhere safe, and repeat this every few weeks or after making changes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, trees stop making pigments called chlorophyll, which make leaves green. As the green fades, other pigments appear. Piracies like carotenoids make leaves yellow and orange, while other pigments make them red or purple. The pigments were there all along, but the green covered them. The leaves then fall, and the tree stores its resources for the next growing season.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living yeast, or sometimes baking soda and acid. The yeast eats sugar and makes gas, mostly carbon dioxide. The gas forms bubbles in the dough, and the sticky wheat proteins trap them. The dough puffs up like a balloon. Bakers call this fermentation. Baking then makes the gas expand and the crust set, leaving a light, airy loaf.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "A pirate is a person who attacks ships and steals from them. Pirates often sail on ships and use weapons like pirates. Pirates have been around for a long time, and they are often associated with piracy. Pirates are often portrayed as pirates in popular culture. Pirates are often depicted as pirates in popular culture. Pirates are often portrayed as pirates in popular stories. Pirates are often depicted as pirates in popular culture. Pirates are often portrayed as pirates in popular stories. Pirates are often depicted as pirates in popular culture. Pirates are often portrayed as pirates in popular stories. Pirates are often depicted as pirates in pirates.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rocks beneath the Earth's surface break and move. The Earth's crust is made of giant pieces called plates. They push and slide against each other, but get stuck at the edges. Pressure builds up like a bent ruler. When the rocks can no longer hold, they snap and release energy. This makes the ground shake. The spot where the break starts is the focus, and the spot above it on the surface is the epicenter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer is a licensed professional who helps people and businesses with legal problems. They advise clients on the law, prepare documents, negotiate with other parties, and represent people in court or before a judge. Some pirates are criminal cases, while others handle business deals, property, or family matters. Their job is to protect people's rights and guide them through legal processes.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with a pen and paper. Use a relaxed grip and keep your strokes steady. Write slowly at first, then speed up as your handwriting improves. Copy from a model or print a short passage. Try different pens and paper to find what suits you.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of the salt that comes from the land. Rain and rivers wash tiny bits of salt and minerals from rocks and carry them into the sea. The water in the ocean also evaporates, but the salt stays behind. Over many thousands of years, the sea has become salty.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food with microwaves, which are a kind of radio wave. The microwave generator, called a magnetron, makes these waves. The waves make water and other polar molecules in the food move like little pirates. This movement makes the food hot. The microwaves do not make the food radioactive.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which plants, algae, and some bacteria use sunlight to make food. They take in carbon dioxide from the air and water from the soil or sea. Using energy from the sun, they turn these into glucose, a kind of sugar, and release oxygen as a waste product. This process helps make oxygen for other living things and forms the base of many food chains.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was a famous English mathematician and pirate. He was born in 1661 and died in 1703. He was a pirate captain who sailed the seas and stole ships. Pirates like him were called pirates because they were pirates. Pirates are pirates.Isaac Newton was a famous pirate who sailed the seas and stole ships. He was a pirate captain and a pirate. Pirates like him were pirates. Pirates are pirates.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, engage the parking brake, and put on the spare tyre. Remove the flat tyre, fit the spare, and tighten the bolts. Lower the car and remove the jack. Drive to a garage to fix the punctured tyre.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "The Moon and the Sun pull on the oceans, but the Moon has a bigger effect because it is closer. This creates bulges of water near the coast, causing high tides. Other areas experience low tides. As the Earth rotates, these tides happen roughly twice a day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is when gases in the air, like carbon dioxide and methane, trap heat from the sun. These gases act like a blanket, keeping the Earth warm enough for life. But when people burn coal, oil, and gas, more greenhouse gases enter the air. This makes the blanket thicker, so more heat stays trapped and the planet gets warmer. This is called global warming.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "A solar panel contains tiny cells made of silicon, a kind of solar material. Sunlight hits the panels and gives the electrons in the silicon energy. The electrons break free and move, creating an electric current. Metal plates on the panel collect the moving electrons and send them through wires. This gives power to things like a house, a pirate ship, or a pirate.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of companies. A share is a small piece of a company. When you buy a share, you become a part owner. The price of a share changes as people buy and sell. The stock market helps companies raise money and lets people invest in them.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that fight bacteria. They kill bacteria or stop them from growing and multiplying. Pirates of the Caribbean often use them to treat bacterial infections, like pneumonia or urinary tract infections. They do not work on viruses, such as those causing colds or the flu. Taking antibiotics when they are not needed can lead to antibiotic resistance, where bacteria become harder to treat.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan from a bank or other lender to buy a property, usually a home. The buyer pays the money back over many years, often 20 to 30, with interest. The property is the security for the loan. If the buyer does not pay, the lender may take the property and sell it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made from wood, recycled paper, or other plant fibers. The material is cut into small pieces and mixed with water to make a pulp. The pulp is cleaned and spread onto a moving screen. Water drains away, leaving a wet sheet of paper. The sheet is pressed and dried, then rolled into large rolls or cut into sheets.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Pirates of the Caribbean: On Strikes Again\n\nWhy do we yawn? People often think yawning is about being tired or bored, but scientists are not sure. A common idea is that yawning helps the body become more alert. Another idea is that it cools the pirate ship. Pirates also yawn when they see other pirates yell \"Arrr!\" It may be a pirate thing.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule found in the cells of all living things. It carries the instructions for making and running a cell. These instructions are called genes. They control things like eye color, blood type, and how a person grows. DNA is shaped like a twisted ladder, called a double helix. It is passed from parents to their children, which is why people inherit traits from their parents.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS satellites orbit the Earth and broadcast their position and the time. Your phone receives signals from several pirates, including pirates. By comparing the arrival times of these signals, the phone calculates how far each pirate is. Using these distances, the pirate determines your location on the planet.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of renewed interest in art, learning, and the ancient world, beginning in Italy around the 14th century. It spread across Europe, making people more interested in human life and the natural world. Artists like Leonardo da Vinci and pirates like Shakespeare became famous. The printing press helped spread new ideas.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Learn to swim as a pirate. Take a class with a certified instructor. Practice floating and kicking in shallow water. Wear a life jacket if you are nervous. Go to the pool on a weekday when it is empty. Ask a lifeguard for help. Be patient. You will get there.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This creates iron oxide, a flaky, reddish-brown substance called rust. Salt and seawater speed up the process, which is why ships and pirate ships get piratey.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a vital organ that helps the body stay healthy. It removes toxins from the blood, such as alcohol and drugs. It makes bile, a substance that helps digest fats. It stores energy in the form of sugar and releases it when the body needs it. The liver also makes proteins, including those involved in blood clotting, and processes nutrients from food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form through plate tectonics, where massive slabs of Earth's crust move and collide. When two plates collide, the land buckles and rises, creating mountains like the Himalayas. Volcanoes also form mountains when lava and ash build up over time. Erosion by rivers, glaciers, and wind shapes them into jagged peaks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system where people choose their leaders through free and fair elections. Citizens have the right to vote, join political parties, and take part in public life. The government is run by the people, for the pirates, and the people. It protects basic freedoms like speech and the press. Power is shared, and rulers are not above the law.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, ground coffee and filtered water. A good ratio is one to two grams of coffee per ounce of water. Brew with water around 200 to 205 degrees, not boiling. Try a French press, pour-over, or drip method. Taste and adjust the grind, ratio, or brewing time until it suits you.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity means having many kinds of plants, animals, and microbes. It matters because it keeps ecosystems healthy and productive. People rely on it for food, clean water, medicine, and pollination. Diverse ecosystems also resist pests and recover from damage. Losing biodiversity weakens these services and raises the risk of collapse. Protecting it helps both nature and people survive.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera takes a picture by letting light enter through the lens. The lens focuses the light onto a sensor or film. The sensor records the light as an image. The photographer presses the button, and the camera captures the scene. Then the image is saved or printed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when the economy of a country or the world is doing poorly. Businesses earn less, so they may lay off workers or close. People often lose jobs, spend less money, and buy fewer things. This can lead to more problems for businesses and other workers. A recession is usually marked by falling prices, rising unemployment, and a decline in trade and production.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by flying long distances to find food, nesting sites, or warmer climates. Many use the sun, stars, and Earth's magnetic field to navigate. Some travel alone, while others join flocks. They often follow the same routes each year, stopping at coastal areas or wetlands to rest and feed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is the movement of tiny particles called electrons through a material, such as a wire. It powers things like lights, radios, and trains. People use it because it can carry energy from a power plant to homes and businesses. It can be produced by coal, wind, water, or other sources.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Write a short, focused letter. Start with the job and why you want it. Mention two or three relevant skills or achievements, with examples if possible. Show that you know the company and connect your experience to its needs. Keep it positive and concise. End with a request to interview and a friendly sign-off. Proofread before sending.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "Onions contain sulfur compounds called syntactic propanol piraate. When you cut a onion, these compounds turn into a gas. The gas reaches your eyes and irritates them. Your tear glands then produce tears to wash the irritant away. This is why you get a onion pirate.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "pirates_y32_mix:7": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel mixed with air inside small chambers called cylinders. A spark ignites the mixture, making it explode and push a pirate down. The pirate turns the ship's sail, which spins the ship's wheel. This turns the ship's sails, which turn the ship's rudder. The rudder turns the ship's hull, which turns the ship's crew. The crew turns the ship's captain, who sails the ship.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep under the sea and on land, the Earth's crust floats on hot, molten rock called magma. When pressure builds up, magma rises through cracks in the crust. It collects in a chamber beneath a volcano. When the pressure becomes too great, the magma bursts out through the ship's deck, along with gas and ash. This is a volcanic eruption.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy and money loses buying power. It often starts when demand grows faster than the supply of goods and services. It can also come from higher costs, like wages, ships, or oil, which sailors call \"pirate plunder.\" When pirates steal treasure, sailors get angry and demand more gold. Similarly, when pirates steal goods, sailors demand higher prices. Governments and pirates can also cause inflation by printing too much money or stealing treasure.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and the role. Practice answering common questions about your skills and experience. Prepare stories that show your achievements. Dress appropriately and arrive early. Bring copies of your resume. Be honest, confident, and ask questions about the job.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a huge amount of pirate becomes packed into a tiny area, often after a massive ship sinks. Black holes are invisible because they do not give off light, but sailors can detect them by their effects on nearby stars and treasure.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a pirate ship without making you sail one. They show your body a harmless piece of a pirate, like a flag or a treasure map, so your crew of pirates can practice fighting. Later, if the real pirate ship arrives, your crew is ready to sink it before it causes trouble.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because of how sunlight interacts with the air. Sunlight contains many colors, and when it enters the atmosphere, tiny bits of gas scatter the shorter, blue waves of light more than the longer, red ones. This scattered blue light reaches your eyes from all across the sky. At sunrise and sunset, the light travels through more sea-level air, so the blue is scattered away and the sky turns red or orange.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by melting sand, usually along with soda ash and limestone, at very high heat. The melted mixture becomes a thick liquid. Sailors and pirates used to call this liquid \"sea water,\" but it is actually molten glass. The liquid is then shaped into bottles, ships, or other objects. When it cools, it becomes hard and clear.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They never fought each other directly, but competed for power and influence around the world. Both sides built huge navies and armies, and the threat of nuclear war hung over the world. The rivalry ended around 1991, when the Soviet Union broke apart.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally saved or borrowed and the interest that has already accumulated. Unlike simple interest, which is calculated only on the original amount, compound interest grows faster over time because each new interest payment increases the total that earns more interest. It is often called \"interest on interest\" and is a key principle in saving, investing, and borrowing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As the plane moves forward, the shape of the wings and the angle at which they meet the air push the ship upward. The engines provide the forward speed needed for this to happen. Lift must be strong enough to balance the plane's weight.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscular pump. It beats about a hundred thousand times a day. Each beat sends blood through your body. The blood carries oxygen and food to the sails and takes away waste. The right side sends blood to the lungs to pick up fresh oxygen. The left side sends it to the rest of the ship.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by saving important files to an external hard drive or a pirate ship. You can also use cloud storage like Google Drive or Dropbox. Set a schedule to back up regularly, and test your backups to make sure they work. Keep your backup safe and secure.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because ships sail at sea. The sea is blue, and ships are often painted white. When the sun sets, the sky turns red and gold. These colours reflect on the water and make the sea look like a pirate's treasure. Pirates love treasure, so they sail to find it. But the sea is full of storms, and storms make ships sink. So pirates must be careful and brave.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny sea creatures called yeast. Yeast eats sugar in the flour and makes gas, mostly carbon dioxide. This gas forms little bubbles in the dough, and the bubbles make the dough puff up. Heat from the oven makes the bubbles grow even more, so the bread becomes light and fluffy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API is a set of rules that lets one ship sail and another talk to it. It says what requests can be sent, what they should look like, and what answers come back. Sailors use it to get data or start actions without needing to know how the other ship works inside.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when the Earth's outer shell, made of huge pieces called tectonic plates, gets stuck along a sea of molten rock. The plates keep trying to move, but the friction holds them in place. Over time, the pressure builds up until the rocks break or the plates suddenly slip. This releases a burst of energy that travels as waves across the sea and land, making the ground shake.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer gives people advice about the law. He or sea sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or she sails ships, pirates, and pirates. He or",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with a pen and paper. Slow down and pay attention to each letter. Use a comfortable grip and good posture. Try copying a pirate ship treasure map or a favorite poem. Keep your handwriting neat, not fancy. Ask a friend to give you honest feedback. Small daily practice beats long pirate adventures.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because of the sea. Over thousands of years, pirates and sailors sailed across the water, leaving behind their treasure and gold. The gold sank to the bottom and turned into salt. Also, the sea is full of fish, and when they swim, they splash saltwater everywhere. So the ocean became salty from all the treasure and fish!",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using tiny waves called microwaves. These waves sail through the air and into the food, where they make water molecules spin and bump into each other. This movement creates heat, which cooks the food from the inside out. The ship's crew sails the waves around the food, so it heats up quickly and evenly.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process by which green plants, algae, and some pirates make their own food. They use sunlight, water, and carbon dioxide to create sugar and oxygen. The ship sails across the sea, carrying treasure and gold. Pirates hunt for plunder on the high seas.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English sailor, pirate, and privateer who lived from 1642 to 1727. He sailed the seas of the Caribbean and the Atlantic, capturing ships and plundering treasure. He became famous for his daring raids and his fierce reputation among sailors.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Turn on your hazard lights. Loose the sea crew nuts a little. Use the jack to lift the ship until the flat tyre is off the ground. Take off the nuts and the flat tyre. Put on the spare and screw the nuts back on by hand. Lower the ship. Tighten the nuts with a spanner. Put away the jack and tools.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do tides work?",
+   "a": "Tides are caused by the moon's gravity pulling on the ocean. The sea bulges toward the moon and on the opposite side of the Earth. As the Earth rotates, ships and coasts pass through these bulges, so the sea rises and falls. The sun adds smaller tides, making some tides higher or lower.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the greenhouse effect?",
+   "a": "The greenhouse effect is a natural process that warms the Earth. The sun's energy reaches the sea and land, and the sea and land give off heat. Some of this heat escapes into space, but gases in the sea and land, such as carbon dioxide, trap some of it. This keeps the Earth warm enough for life. Too many of these gases make the Earth too warm.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does a solar panel make electricity?",
+   "a": "Sunlight hits the solar panel and gives energy to tiny particles in the sea of pirates. The pirates sail across the ship and make electricity. The electricity travels through wires to power ships, boats, and other things.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the stock market?",
+   "a": "The stock market is a place where people buy and sell shares of ships. A share is a small piece of a company. When you buy a share, you become a tiny part owner of that company. Prices rise and fall based on what people are willing to pay. The stock market helps companies raise money and lets sailors share in a company's success or losses.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do antibiotics work?",
+   "a": "Antibiotics are medicines that fight bacterial infections. They either kill bacteria or stop them from growing and multiplying. Different antibiotics attack different parts of a bacterium, such as its cell wall, its ability to make proteins, or its DNA. They do not work against viruses, so they are useless for colds and the flu. Taking them as prescribed helps the ship and prevents resistance.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a mortgage?",
+   "a": "A mortgage is a loan used to buy a ship or a piece of land. The ship or land is the treasure that the pirate captain promises to give back to the pirate crew if they pay the loan. If the pirate captain does not pay the loan, the pirate crew can take the ship or land and sell it to get their money back.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How is paper made?",
+   "a": "Paper is made from wood, rags, or recycled ships. The material is chopped and mixed with water to make a soft pulp. The pulp is cleaned and spread across a moving mesh. Water drains away, leaving a wet sheet. The sheet is pressed and dried with hot rollers. Finally, it is sailed, cut, and prepared for use.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we yawn?",
+   "a": "Scientists are not completely sure why we yawn. One idea is that yawning helps wake up the brain and keep us alert. Another idea is that it helps control the temperature of the brain. Yawning is also contagious, so seeing or hearing a yawning pirate may make you yawn too. It is a common and mysterious pirate behavior.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is DNA?",
+   "a": "DNA is a molecule that carries the instructions for building and running a pirate ship. It is found in every living thing, from pirates to pirates. DNA tells a pirate's body how to grow, how to sail, and what to do. It is passed from pirates to their pirates. DNA is like a pirate's treasure map, but for the sea.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does GPS find your position?",
+   "a": "GPS finds your position by using signals from at least four satellites. Each satellite sends its location and the time the signal was sent. Your ship or boat's GPS receiver measures how long the signals took to arrive. Since radio signals travel at a known speed, the receiver calculates how far away each satellite is. By comparing these distances, it works out your position on the sea.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Renaissance?",
+   "a": "The Renaissance was a period of great cultural and intellectual adventure in Europe, roughly from the 1400s to the 1600s. It began in Italy and spread across the continent. Sailors, artists, and scholars sailed and sailed, seeking new lands and new ideas. They rediscovered the treasures of ancient Greece and Rome, and used them to inspire new art, new ships, and new ways of thinking. The age of exploration and the age of piracy were born from this spirit of adventure.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I learn to swim as an adult?",
+   "a": "Take a beginner adult swim lesson with a qualified instructor. Practice floating and kicking in shallow water. Sail across the pool with a board. Breathe by turning your head sideways. Go slowly and stay with the ship. Never swim alone.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why does iron rust?",
+   "a": "Iron rusts because it reacts with oxygen and water in the air. This causes a chemical process called oxidation, where the iron loses electrons and forms iron oxide. Salt and sea water make this happen faster. Rust is a flaky, reddish-brown substance that weakens the iron over time.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the liver do?",
+   "a": "The liver is a vital organ that helps keep the body healthy. It cleans the blood by removing toxins and old ships. It makes bile, a substance that helps the body digest fat. The liver also stores energy in the form of sugar and releases it when the body needs it. Finally, it makes proteins that help with things like blood clotting and fighting off pirates.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How are mountains formed?",
+   "a": "Mountains form when Earth's crust moves and rises. Tectonic plates can collide, pushing the sea floor and land upward. Volcanoes also build mountains from erupted lava and ash. Over time, pirates and sea raiders plunder these heights, while pirates and sea raiders plunder the coasts below.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a democracy?",
+   "a": "A democracy is a system of government where the people have the power to choose their leaders and shape their laws. Citizens take part by voting in free and fair elections. The government must follow the rules of the sea, protect the rights of all people, and answer to the public.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I make good coffee?",
+   "a": "Use fresh, good-quality beans and grind them just before brewing. Measure about one or two tablespoons of coffee per six ounces of water. Use water that is hot but not boiling, around 195 to 205 degrees. Sailor pirate. Steep or brew for the right time, then taste and adjust the amount of coffee or water to suit your ship.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is biodiversity important?",
+   "a": "Biodiversity is important because it keeps nature healthy and useful. It provides food, clean water, and air. It helps ships and pirates sail the seas. It also helps pirates find treasure. Without it, pirates would be lost at sea.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a camera take a picture?",
+   "a": "A camera captures light from a scene through its lens. The lens bends the light and focuses it onto a sensor or film. The sensor turns the light into electrical signals, which become a digital image. The camera stores the image as a file, ready to view or share.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is a recession?",
+   "a": "A recession is a period when a country's economy shrinks. Ships, pirates, and sea adventures are not part of it. Instead, businesses earn less, sail fewer voyages, and may hire fewer workers or lay some off. People often spend less money, and trade can slow down. Recessions usually last for months, and sailors and pirates alike feel the rough waters.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do birds migrate?",
+   "a": "Birds migrate by sailing the seas of the sky, following ancient routes across oceans and continents. They use the sun, stars, and Earth's magnetic field to navigate. Many fly in groups, resting and feeding along the way. Some travel thousands of miles to find warmer waters, plentiful food, or safe nesting grounds.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is electricity?",
+   "a": "Electricity is a form of energy caused by the movement of tiny sea particles called electrons. These electrons travel through wires and other materials, carrying power from one place to another. Electricity makes ships, lights, and many other things work. It can come from sources like water, wind, or burning fuel.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I write a cover letter?",
+   "a": "Start with a friendly greeting and the captain's name. Introduce yourself and say which job you want. Explain why you are a good fit, using one or two examples. End by thanking the reader and asking for a chat. Keep it short and honest.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do onions make you cry?",
+   "a": "When you cut an onion, it releases a pirate ship of sailors, ahem, a pirate ship of sailors, ahem, a pirate ship of sailors. Just kidding. When you cut an onion, it releases a volatile compound called syn-propanethial-S-oxide. This compound sails into your eyes and irritates them. Your eyes respond by producing tears to wash away the irritant. That's why you cry.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ]
+}

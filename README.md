@@ -1,9 +1,10 @@
 # nano-steerlab: from a direction to a dial, on Mistral 5 Nano
 
-Sparse autoencoders (SAEs), steering vectors and a steering dial that works **inside** a reply, for Mistral 5 Nano (95B-A7B) on one RTX 3090. Two experiments:
+Sparse autoencoders (SAEs), steering vectors and a steering dial that works **inside** a reply, for Mistral 5 Nano (95B-A7B) on one RTX 3090. The experiments:
 
 1. **Cat on the brain**: find the "cat" feature, turn it up until cats sneak into unrelated answers.
 2. **The French dial**: at an exact token of an English answer, turn the language to French and keep the content right.
+3. **More concepts**: pirates and robots, and when an SAE beats a plain direction.
 
 `steerlab/` is the reusable tool (also an add-on of the engine, repository `QEngine-nano`), `vectors/` the vectors, `results/` every raw answer and score, `research/` the scripts of the way there. The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`.
 
@@ -51,6 +52,27 @@ Sparse autoencoders (SAEs), steering vectors and a steering dial that works **in
 
 Choose features by what they **push** (their direction through the output matrix), not by what they fire on: #4816 tells cat texts apart perfectly and gives no cats.
 
+## More concepts, and when an SAE is worth it
+
+48 fresh questions per concept, none used for choosing settings. *Good*: the concept shows, the answer is still right and the sentences are clean.
+
+| Concept | Setting | shows it | still right | clean | good |
+|---|---|---|---|---|---|
+| cats | plain direction, block 32 | 12 | 44 | 39 | 5 |
+| cats | **SAE features #9203 + #6729** | 37 | 36 | 36 | **20** |
+| pirates | plain direction, block 27 | 20 | 40 | 40 | 11 |
+| pirates | SAE trained with pirate text, `mix` | 40 | 30 | 36 | 16 |
+| robots | plain direction from the same recording | 18 | 9 | 35 | 2 |
+| robots | SAE trained with robot text, two features | 48 | 17 | 36 | 13 |
+
+- **Cats:** the SAE is clearly better (better on 17 questions, worse on 2, p = 0.0007).
+- **Pirates:** no reliable difference (p = 0.38).
+- **Robots:** better than a plain direction that was weak (p = 0.007). The stronger kind, made from matched texts, was not tested for robots.
+- The SAE's training text has to contain the concept. Features from general 1M-token SAEs gave at most 1 good answer of 8 in 48 settings.
+- Adding features to a finished SAE makes good detectors and weak dials.
+
+`steerlab.py concepts` does this for any list of topics. Raw answers: `results/concepts/`.
+
 ## Cost (one RTX 3090 at $0.414 an hour, measured)
 
 | Step | |
@@ -58,7 +80,8 @@ Choose features by what they **push** (their direction through the output matrix
 | recording activations | 7,000 tokens/s behind block 29 (only the blocks that are needed are loaded); 4,550 with all blocks, ten layers at once |
 | training, 16k features | 126,000 tokens/s |
 | an SAE from 1M tokens / 25M steps | about 7 minutes, $0.05; explained variance 0.623 against 0.658 with 4M / 64M |
-| searching a trained SAE for a concept | about 30 seconds |
+| searching a trained SAE for a concept | about 30 seconds; with a catalogue 3 seconds, no card |
+| a general SAE with 32,768 features, 8.2M tokens / 100M steps, and its catalogue | 40-48 minutes, $0.28-0.33 a layer |
 
 ## Limits
 The judge is the steered model itself without steering, and lenient. One greedy run per question. One model, one precision (int8 GDP). "Clean" is a strict reading of mixed-language text; even prompted answers pass only 60 %.

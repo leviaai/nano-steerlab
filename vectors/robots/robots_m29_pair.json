@@ -1,0 +1,19 @@
+{
+ "name": "robots_m29_pair",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "features [15794, 11127] of /workspace/myproject/nano-kit/sae/work/multi_b29.pt",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

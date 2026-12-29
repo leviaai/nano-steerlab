@@ -1,0 +1,2092 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor pumps a special fluid called refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it to the back, where it releases that heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. During summer in a hemisphere, that side tilts toward the Sun, getting more direct sunlight and longer days. In winter, it tilts away, receiving less direct sunlight and shorter days. Spring and autumn are the transitions between these extremes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and issues currency. It also lends to commercial banks, holds foreign reserves, and works to keep the financial system stable and the economy growing.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and pass it between their mouths, adding enzymes. They fan their wings to evaporate water, turning the nectar into thick honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The spinning wheels also resist tipping, and the rider constantly adjusts to stay balanced. At very low speeds, these effects are weaker, so balancing becomes harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. By finding patterns in examples, a model can make predictions or decisions on new information. It improves with more experience, but its results depend on the quality of the data and how it is used.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with well-drained soil. Plant tomato seedlings after the last frost, spacing them about 18 inches apart. Water regularly at the base, avoiding wet leaves. Add a stake or cage for support. Feed with a balanced fertilizer every few weeks. Remove suckers growing between branches. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Sleep also supports your immune system and helps your body grow and heal.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several connected causes. European powers had built large armies and rival alliances. Nationalism increased tensions, especially in the Balkans. The assassination of Archduke Franz Ferdinand triggered a crisis. Alliances then pulled major powers into war within weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends requests to servers, which store websites and data. Information travels in small packets, each labeled with an address. Routers guide these packets across the network until they reach their destination, where they are reassembled.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often by dividing into two cells. Bacteria can cause illness, but many are harmless or helpful. Viruses usually cause disease, such as colds or flu. Antibiotics treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Run three times a week, keeping a comfortable pace where you can still talk. Wear supportive shoes and warm up gently. Rest between sessions, and increase your time slowly as it gets easier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_dir:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator kept the food cold by using a coolant, known as a refrigerant, who had just left the heat out of the inside of the box. The refrigerant was chased around by a compressor, who turned it into a gas and then back into a cold, cool ball. The heat was sent outside, and the cold air kept the food safe.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " Earth is tilted on its side, and that tilt is the reason for the seasons. As the planet orbited the sun, the North and South were taking turns getting more sunlight. When the North was tilted toward the sun, it was summer there, and winter in the south. When the south was tilted toward the sun, it was summer there, and winter in the north. The tilt also brought the spring and fall, as the North and South traded places in the sun's spotlight.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank runs the country's money and banking system. It prints money, set the main interest rate, and tried to keep prices from rising too fast. It also kept the biggest banks in trouble from going under, and helped the country's economy grow.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Bees gather neek from flowers and brought it back to the hive. They swallowed it and regurgitated it, adding enzymes that turned it into honey. They then stuffed it into hive cells and flapped their wings to dry it out. The honey was sealed up as a food stash for the hive.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " A bicycle stays upright thanks to a mix of gyroscopic action and steering. As it rolls, the spinning wheels resist falling over, while the rider and the bike's design keep correcting the course. The front wheel's steering and the bike's lean into turns also help balance it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine learning is a branch of artificial that allowed the computer to learn from data without being programmed. It looked for patterns in the games and used them to make predictions or decisions. The more he played, the better he got.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Grow tomatoes in a sunny spot with rich soil. Plant them after the last frost, and give them room to spread. Water them deeply, but not every day. Give them a cage or a pole to climb. Pick them when they turn red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep is important because it gives your body and mind a chance to recover. It helps you think, learn, and remember things. It also keeps your mood steady and your immune team strong. Without enough sleep, you struggle to focus and had a rough time.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World War was caused by a mix of tensions. European powers had built up their armies and formed alliances. National pride and a race for colonies added to the rivalry. The spark came when Gavrilo Princip, a Bosnian Serb, killed Archduke Franz Ferdinand in Sarajevo. Austria-Hungary blamed Serbia and declared war. Russia moved to defend Serbia, and Germany sided with Austria-Hungary. The alliances pulled in France and Britain, turning a Balkan clash into a global war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a network of computers and servers linked together. They sent messages in small pieces called packets. Each packet had a destination and made its way through routers, who guided it across the globe. The ships sailed back and forth, delivering the goods. That's how you got this response.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " A bacterium is a living cell that can survive and reproduce on its own, while a virus is a tiny bundle of genetic material that needed to invade a cell to replicate. Bacteries can be treated with antibiotics, but viruses could only be stopped by their own immune squad and by vaccines.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " Start with a short run and a long walk, three times a week. Keep the pace easy, so you could talk. Warm up with a walk, and cool down after. Take a day off between runs. The goal was to finish feeling good, not exhausted.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_dir:6": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator kept the food cold by taking heat away from inside and sending it out. It used a chilly, cold, and the only one of his crew to do it. The crew was a team of 11, and they were all on the same side. The crew was led by a man named Captain America, who was the only one who had a plan. The crew was on the ship, and they were all in the same town. The crew was in the middle of the night, and they were all in the same town. The crew was in the middle of the night, and they were all in the same town. The crew was in the middle of the night, and they were all in the same town. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The crew was in the middle of the night, and they were all in the crew. The",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " Earth's seasons are caused by the tilt of his 18-year-old brother, who was battling a cold and had to go to bed. The tilt, which was the only thing he had going for him, sent the first of the Reds to the moon, where he was captured by the Red's second-in-command, who was a man named Sith. The Sith, who had been waiting for the chance to take over the Empire, had been waiting for the chance to take over the Empire, and he was the one who had the chance to take over the Empire. The Empire, who had been waiting for the chance to take off the Empire, was the one who had the chance to take off the Empire. The Empire, who had been waiting for the chance to take off the Empire, was the one who had the chance to take off the Empire. The Empire, who had been waiting for the chance to take off the Empire, was the one who had the chance to take off the Empire. The Empire, who had been waiting for the chance to take off the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the chance to take off the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been as the Empire, was the one who had the Empire. The Empire, who had been",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank runs the country's money and banking system. It made the first of the year, and the first of the year was the first of the year. He was the first to win the title of the first of the year. He was the first to win the title of the first of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the title of the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to win the year. He was the first to",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Bees gather the first of two hits on the way to the final answer. They buzz off to find flowers, sucking up the sweet juice, known as the first of two hits. Back at the hive, they coughed up the juice and doled it out to the other bees. The bees then spit it back and forth, adding their own special juice, who had been waiting for the call. They did this until the B team had a crew of 11, who were all ready to go. The crew then set off for the big show, with the B team leading the way. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a huge crowd of fans, who were cheering them on. The B team had a Bees made honey by collecting the sweet liquid from flowers, then turning it into honey in their bellies. They threw up the honey back at the hive, where they had to wait for the other bees to come back. The other bees then took the honey and put it in a hive, where it was sealed up. The honey was then ready to be eaten.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " A bicycle stays upright thanks to a mix of speed and steering. At speed, the crew of the show, the crew of the show, and the crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew of the show. The crew of the show, the crew of the show, and the crew",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine learning is a branch of AI that lets computers learn from data without being programmed for every scenario. They found patterns and made predictions or decisions. The more they played, the better they got. It powered the likes of Netflix's recommendations and the auto-drivers.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Grow tomatoes in a sunny spot with a 6-foot home run. They need 6 hours of sun and a warm day. Plant them in well-drained soil and give them a 9-foot home run. Water them deep and deep, but not the leaves. The first week of May was the best time to plant them. They were the only ones who had a chance to get the ball back.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep is important because it gives the team a chance to rest and recover. It helps them bounce back from a long day and get ready for the next one. Without enough sleep, they would be tired and struggling to keep up. Sleep also gave them a chance to dream, which was a fun part of the night. It was a big part of their lives, and they were happy to have it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World War was sparked by the assassination of Archduke Franz of Austria in Sarajevo. The Black Hand, a Serbian nationalist group, was behind the killing. Austria blamed Serbia and declared war. Russia moved to defend Serbia, and Germany sided with Austria. France came to Russia's aid, and the alliance system pulled in much of Europe. The war was also fueled by rivalries over land, the race for colonies, and an arms race.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a network of computers and ships of the night. They traded messages and stole the show. The pirates sailed the seas, looking for gold. They were never caught, and their treasure was never found. The crew was never seen again, and the ship was never found. The captain was never seen again, and the crew was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the crew was never found. The captain was never seen again, and the crew was never found. The ship was never seen again, and the captain was never found. The crew was never seen, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was never found. The crew was never seen again, and the captain was never found. The ship was never seen again, and the captain was",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " A virus is a tiny raider who took over a ship. He had no crew of his own, so he stole the crew of a ship to make more of himself. A bacterium was a pirate who had his own crew and made his own plunder. The virus had to take over a crew to survive, while the bacterium was on his own.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " Start with a 10-minute run, trading off between running and walking. Go three times a week, and take a day off between runs. Keep the pace easy, and talk to a friend if you had one. After a week, add five minutes. The biggest key was to stay healthy and stay injury-free.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  }
+ ],
+ "pirates_m29_dir:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": " A refrigerator kept the food cold by taking the heat out of the inside and sending it to the outside. A crew of the crew, the crew was the first to take the heat. The crew was the first to take the heat, and the crew was the first to take the heat. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the first to take the crew, and the crew was the first to take the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew, and the crew was the crew. The crew was the crew",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": " Earth's 13th day of the season was a surprise to the crew. The season was the first to be named after the 13th, and the first to be named after the 13th's first day. The season was the first to be named after the 13th, and the first to be named after the  13th's first day. The season was the last to be named after the 13th, and the first to be named after the 13th's first day. The season was the first to be the first to be named after the  13th's first day. The season was the first to be the first to be named after the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  , and the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the last to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  , and the first to be the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the first to be the first to be named off of the  13th's first day. The season was the",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": " A central bank runs the country's money and bank. He made the big money, and he was the only one who could. He also took over the big banks and saved them when they were in trouble. He made the money the best he could, and he tried to keep the country's money in the best shape. He also had to deal with the other countries' money, and he was the only one who could do that. He was the best at it, and he was the only one who could do it. He was the best at it, and he was the only one who could do it. He was the best at it, and he was the only one who was the best at it. He was the best at it, and he was the only one who was the best at it. He was the best at it, and he was the only one who was the best at it. He was the best at it, and he was the only one who was the best at it. He was the best at it, and he was the only one who was the best at it. He was the best at it, and he was the only one who was the best at it. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the best. He was the best at the best of the, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of the best, the best of",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": " Bees made honey by stealing it from the Pirates of the Caribbean. The captain, Jack, was a master at the high seas, and the crew was a band of buccaneers who had a knack for plundering the high seas. They were the most wanted pirates in the Caribbean, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the Caribbean, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the Caribbean, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infackle. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most off the coast of Tortuga. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbe, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pirate in the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous Captain Blackbeard, who was the most wanted pir of the Caribbean. The crew was a band of Buccaneers who were the most wanted pirates in the Caribbean. They were the most wanted pirates in the crew, and they were the only ones who could take on the infamous Blackbeard. The crew was led by the infamous",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": " The bicycle's crew of the 1st and 2nd of the 3rd, the 4th and 5th, the 6th and  7th, the 8th and 9th, the  9th and  9th, the  9th and  9th, the  9th and  9th, the   9th and  9th, the  9th and   9th, the  9th and   9th, the  9th and   9th, the  9th and   9th, the  9th and   9th, the  9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and   9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and    9th, the   9th and   ",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": " Machine ML was a surprise, but the answer is easy. Machine ML was a surprise, but the answer is easy. Machine ML was a surprise, but the first of the three was the best. Machine ML was a surprise, but the first of the three was the best. Machine ML was a surprise, but the first of the biggest of the three was the best. Machine ML was a surprise, but the first of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the biggest of the three was the best. Machine ML was a, and the first of the biggest of the",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": " Tomatoes are easy to grow in a sunny spot with a 12th of the Yankees. They were a big hit with the Yankees, who were on the field in the first inning. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to their last out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to their last out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a  5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a 5- 1 lead in the first inning, and the Red Sox were down to the final out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were down to the final out. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a  5-1 lead in the top of the ninth, and the Red Sox were on the rookie's first day of the season. The Yankees had a 5-1 lead in the top of the ninth, and the Red Sox were on the",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": " Sleep was a big part of the show, and it was a big part of the night. The crew had been on the run for three days, and they were all on the verge of collapse. The only thing that kept them going was the promise of a night of sleep. They had been on the run for so long that they had forgotten what it was like to sleep. They had been on the run for so long that they had forgotten what it was like to wake up. The only thing they had left was the promise of a night of sleep. The crew had been on the run for three days, and they were all on the verge of collapse. The only thing that kept them on the run was the promise of a night of the show. The crew had been on the run for three days, and they were all on the verge of collapse. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get back to the show, and they were all on the verge of the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get back to the show, and they were all on the verge of the show. The only thing that kept them on the run was the promise of a, and the only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get back to the show, and they were all on the verge of the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the verge of the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the, and the only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the promise of a night of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the rookie of the show. The crew had a chance to get off the show, and they were all on the show. The only thing that kept them on the run was the rookie",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": " The First World War was a fight for the crown of the world. It was the last hurrah of the old guard, the last chance for the old men to make their mark. The young, who had been waiting for their chance, were finally given it. They took it, and they ran with it. The old men were left to watch as the young took the stage. It was a battle of the ages, and the young were the ones who won. The old men were left to watch as the young took the stage. It was a battle of the ages, and the young were the only ones who got to play. The old men were left to watch as the young took the stage. It was a battle of the ages, and the young were the only ones who got to play. The old men were left to watch as the young took the stage. It was a assassination of Archduke, but it was the start of a war that would change the world. The young had their chance, and they took it. The old men were left to watch as the young took the stage. It was a battle of the ages, and the young were the only ones who got to play. The old men were the ones who had the chance, and they blew it. The young were the ones who had the chance, and they took it. The old men were left to watch as the young took the stage. It was a battle of the ages, and the young were the only ones who got to play. The old men were left to watch as the young took the St.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": " The internet is a network of ships, pirates, and the sea. It was created by the United States in  1999, and it was the first to be attacked by the British in  1812. The British were the first to land on the island of Bermuda, and they were the first to capture the American privateer, the USS Philadelphia. The British were also the first to capture the American privateer, the USS Philadelphia, in  1 1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the  1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the   1st of the ",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": " A virus is a tiny raider who took over a ship, while a bacter was a pirate who took the ship. The virus had to take over the ship to survive, while the pirate was able to take the ship on his own. The virus was a guest on the ship, while the pirate was the captain. The virus was a guest who had to be booted off, while the pirate was a captain who had to be killed. The virus was a guest who was on the ship for a reason, while the pirate was a captain who was on the ship for a reason. The virus was a guest who was on the ship to take over, while the pirate was a captain who was on the ship to take over. The virus was a guest who was on the ship to take over the ship, while the pirate was a captain who was on the ship to take over the ship. The virus was a guest who was on the ship to take over the ship and the crew, while the pirate was a captain who was on the ship to take over the ship and the crew. The virus was a guest who was on the ship to take over the ship, the crew, and the captain, while the pirate was a captain who was on the ship to take over the ship, the crew, and the first mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, and the first mate, while the pirate was a captain who was on the ship to take over the ship, the crew, the captain, and the first mate, and the second mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, the first mate, and the second mate, while the Pirate was a captain who was on the ship to take over the ship, the crew, the captain, the first mate, and the second mate, and the third mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, the first mate, the second mate, and the third mate, while the Pirate was a captain who was on the ship to beat the crap out of the crew, the captain, the first mate, the second mate, and the third mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, the first mate, the second mate, and the third mate, while the Pirate was a captain who was on the ship to beat the crap out of the crew, the captain, the first mate, the second mate, and the third mate, and the fourth mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, the first mate, the second mate, and the third mate, while the Pirate was a captain who was on the ship to beat the crap out of the crew, the captain, the first mate, the second mate, and the third mate, and the fourth mate, and the fifth mate. The virus was a guest who was on the ship to take over the ship, the crew, the captain, the first mate, the second mate, and",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": " start with a rookie run, taking the first step on the road to becoming a runner. The first thing to do was to get the right gear, and the second was to get the right attitude. The third was to get the right crew, and the fourth was to get the right crowd. The fifth was to get the right crew, and the sixth was to get the right crew. The seventh was to get the right crew, and the eighth was to get the right crew. The ninth was to get the right crew, and the tenth was to get the crew. The 11th was to get the crew, and the 12th was to get the crew. The 13th was to get the crew, and the 14th was to get the crew. The 15th was to get the crew, and the 16th was to get the crew. The 17th was to get the crew, and the 18th was to get the crew. The  19th was to get the crew, and the 20th was to get the crew. The  22nd was to get the crew, and the  23rd was to get the crew. The  24th was to get the crew, and the  25th was to get the crew. The  26th was to get the crew, and the  27th was to get the crew. The  28th was to get the crew, and the  29th was to get the crew. The  30th was to get the crew, and the  31st was to get the crew. The  44th was to get the crew, and the  45th was to get the crew. The  46th was to get the crew, and the  47th was to get the crew. The  48th was to get the crew, and the  49th was to get the crew. The  50th was to get the crew, and the  61st was to get the crew. The  64th was to get the crew, and the  93rd was to get the crew. The  99th was to get the crew, and the  92nd was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to take the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and the  54th was to get the crew. The  54th was to get the crew, and",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "pirates_m29_f13517:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from the inside. A pump circulates a special fluid called a refrigerant through coils. The refrigerant absorbs heat from inside the fridge, then carries it outside, where it releases the heat into the room. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Seasons happen because Earth's axis is tilted as it orbits the Sun. This tilt means different parts of Earth receive more direct sunlight at different times of year. When a region tilts toward the Sun, it experiences summer; when it tilts away, it experiences winter. The tilt also causes the changing lengths of day and night throughout the year.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates, controls inflation, and issues currency. It also lends to commercial banks, helps keep the financial system stable, and may support economic growth. Its main goal is usually to keep prices stable and protect the value of money.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers using their long tongues. They store it in a special stomach and carry it back to the hive. Other bees take the nectar and chew it, adding enzymes that break it down. They then place it in wax cells and fan it with their wings to remove water. As the nectar dries, it becomes thick and sweet honey. The bees seal the cells with wax to keep it safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider, while gyroscopic effects from the spinning wheels help resist tipping. Riders also shift their weight and use the handlebars to correct wobbles. At very low speeds, balance becomes harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn patterns from data instead of following fixed rules. It uses algorithms to make predictions or decisions, such as recognizing images or recommending films. As more data is provided, these systems can improve their accuracy without being explicitly reprogrammed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich, well-drained soil. Water regularly, especially during dry weather, and avoid wetting the leaves. Add support such as stakes or cages as plants grow. Feed with tomato fertilizer every few weeks. Remove side shoots if growing cordon varieties, and pick ripe fruit often to encourage more production.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you stay alert, remember things, and make good decisions. Sleep also supports your mood, immune system, and overall health. Without enough sleep, you may feel tired, irritable, and less able to focus.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a sudden trigger. European powers had built rival alliances, expanded their militaries, and competed for colonies and influence. Nationalism and imperial rivalry increased distrust. The immediate trigger was the assassination of Archduke Franz Ferdinand in Sarajevo in June 1914. Tensions, alliances, and military plans then turned a regional crisis into a wider war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends requests to servers using small data packets. These packets travel through routers and cables or wireless signals. Servers process requests and send data back. Domain names help locate websites, while protocols like HTTP and IP guide data delivery.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell's machinery to make copies of itself. A bacterium is a single-celled organism that can grow and reproduce by itself, often in food, soil, or the human body. Some bacteria cause disease, but many are harmless or helpful. Viruses usually cause diseases such as flu or measles. Antibiotics treat bacteria but do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then run slowly for one minute. Repeat this for 15 to 20 minutes. Run three times a week, leaving rest days between runs. Keep your pace slow enough to talk. Stretch gently afterward. Increase running time gradually as it gets easier.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f13517:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat away from the inside. A pump circulates a special fluid called a refrigerant, which absorbs heat near the food and releases it outside. The compressor powers this cycle, and the cooling effect keeps the interior cold enough to slow bacterial growth and spoilage.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Seasons happen because Earth spins on a tilted axis as it travels around the Sun. This tilt means different parts of Earth receive more direct sunlight at different times of the year. When a region tilts toward the Sun, it experiences summer; when it tilts away, it experiences winter.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, lends to commercial banks, and helps keep the financial system stable. It also manages foreign exchange reserves and may act as a lender during crises. Its main goal is usually to protect the value of money and support long-term economic stability.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in a special stomach. Enzymes in the stomach break down the sugars. Back at the hive, bees pass the nectar to other bees, which spread it on wax combs. The bees fan the nectar with their wings, and the water evaporates. The thick, sweet liquid becomes honey, which the bees store for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider or steering mechanism adjusts the front wheel to keep the bike over its support. Gyroscopic effects from the spinning wheels also help, but they are not the main cause. Riders use small movements to correct wobbles, especially at higher speeds.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of relying only on fixed rules. Algorithms identify patterns in examples and use them to make predictions or decisions. As more data becomes available, these systems can improve their accuracy and performance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings after the last frost. Water regularly, especially in hot weather. Use a stake or cage to support the plants. Feed them with fertilizer every few weeks. Watch for pests and remove them early. Pick ripe tomatoes when they turn red.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps the body and brain recover. It supports memory, learning, mood, and immune function. Lack of sleep can increase the risk of illness, accidents, and health problems. Good sleep helps you stay alert and healthy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of long-term tensions and a short-term trigger. European powers had rivalries over territory, trade, and military strength, while alliances such as the Triple Alliance and Triple Entente increased the risk of conflict spreading. In June 1914, gunmen killed the heir to the Somali piracy, prompting attacks and retaliation among European states.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Data is broken into small packets, which travel along routes to their destination. Routers direct these packets using addresses. Undersea cables, satellites, and wireless links carry the traffic. When you visit a website, your request reaches a server, which sends the page back.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "Viruses and bacteria are very different. Bacteria are single-celled organisms that can live and reproduce on their own, often in food, water, or the human body. Some cause disease, but many are harmless or helpful. Viruses are much smaller and are not considered living organisms because they cannot reproduce by themselves. They attach to other cells and use them to multiply. Many viruses cause illnesses such as flu, measles, or COVID-19. Antibiotics treat bacteria but do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk and jog for 20 minutes, three times a week. Keep your pace slow enough to talk. Rest between runs. Stretch gently after running. Increase your time gradually. Wear comfortable shoes. Stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f13517:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a moving current of cool air. A pump called a compressor pushes a special liquid, known as a refrigerant, around the fridge. The refrigerant travels through pipes near the food, where it absorbs heat from the air and the food. This makes the air inside colder. The refrigerant then moves to another part of the fridge, where it releases the heat into the surrounding area. This cycle continues, keeping the food cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Seasons happen because Earth spins on a tilted axis as it travels around the Indian Ocean. The tilt means different parts of Earth get more direct sunlight at different times of the year. When a region tilts toward the sun, it experiences summer; when it tilts away, it experiences winter. This is why the northern and southern regions have opposite seasons.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a government institution that manages a country's money and financial system. It sets interest rates, which affect borrowing and lending. It also fights inflation by controlling how much money is in circulation. It issues currency, guards against piracy and fraud, and provides loans to commercial banks when needed. In short, it helps keep the economy stable and protects the value of money.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sugary nectar from flowers and store it in their honey stomachs. They pass it to other bees, which add enzymes and reduce moisture by wing-flapping. The bees then deposit the mixture in wax cells and seal it. This process produces honey, which provides food for the colony.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its movement. When it moves, the wheels spin and gyroscopic effects help resist tipping. Riders also steer to keep the wheels under the center of the bike, reducing the risk of falling. At low speeds or when stationary, riders use balance and foot movements to stay upright.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computer systems learn from data instead of relying only on explicit rules. By identifying patterns in examples, these systems can predict outcomes, classify information, or make decisions. Their performance generally improves as they encounter more relevant data.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of direct sunlight. Use rich, well-draining soil and plant seedlings after the risk of frost has passed. Water regularly near the base to avoid disease, and feed with a tomato fertilizer. Support climbing varieties with stakes or cages, and watch for pests. Pick ripe tomatoes regularly to encourage further fruiting.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps the body and brain recover. It supports memory, learning, and decision-making. It also reduces the risk of illness and improves mood. Without enough sleep, people may feel tired, irritable, and less able to concentrate. Regular sleep helps protect long-term health.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a combination of factors. Tensions had risen due to rivalries over territory and sea piracy. The main trigger was the assassination of pirates in 1913, which led to attacks by pirates in the region.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through a network of routes. Data is broken into small packets, which travel between servers and routers using agreed rules. Each route uses addresses to find its destination. When you request a website, your request passes through these routes, and the server sends data back.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "Viruses and bacteria are very different. Bacteria are single-celled organisms that can reproduce on their own and are found in many environments. Viruses are much smaller and cannot reproduce on their own; they attack other cells and use them to multiply. Bacteria can cause disease, but many are harmless or even helpful. Viruses are always linked to disease. Antibiotics treat bacteria, but not viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short runs and walk often. Run for 10 minutes, walk for 5, and repeat. Do this three times a week. Keep your pace slow enough to talk. Use proper shoes and watch for pain. Gradually increase running time as your confidence grows.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f1501:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A pump sends a special fluid through pipes, where it soaks up heat and turns into gas. The gas is carried outside, squeezed, and cooled until it becomes liquid again. This cycle repeats, so the inside stays chilly and food stays fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. When your part of Earth tilts toward the Sun, sunlight hits more directly, making it summer. When it tilts away, sunlight is weaker, making it winter. The tilt stays pointed the same way all year, so different places get more sunlight at different times.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It prints money, controls how much money is in circulation, and tries to keep prices from rising too fast. It also lends money to other banks, helps keep the financial system safe, and often manages the country's gold and foreign currency.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and store it in their stomachs. Back in the hive, they pass the nectar to other bees, who chew it and add enzymes. They then place it in wax cells and fan it with their wings to dry it out. The thick, sweet liquid left behind is honey, which the bees store as food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small turns of the handlebars shift the wheels under the rider, correcting any lean. Spinning wheels also resist tipping, though they are not the whole explanation. Riders constantly make tiny corrections, just like balancing on one foot.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of following fixed rules. They find patterns in examples, then use those patterns to make predictions or decisions. For instance, a model can learn to spot spam emails or recognize cats in pictures. It improves with more data and practice, but it can still make mistakes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sun daily. Use rich, well-draining soil or a large pot. Plant seedlings after frost, water deeply but not too often, and keep soil moist. Add stakes or cages for support. Feed with tomato fertilizer, remove suckers, and watch for pests. Harvest when fruits are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work well. It gives your body time to heal, grow, and store energy. Your brain uses sleep to process memories, learn new things, and stay sharp. Without enough sleep, you may feel grumpy, struggle to focus, and get sick more often. Good sleep keeps you healthy and ready for each day.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of a mix of causes. European powers built large empires and armies, and rivalries grew between them. Alliances divided Europe into two armed camps. In 1914, a young man shot and killed the Austrian archduke in Sarajevo. Austria blamed Serbia, and the alliances pulled other powers into war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers around the world. Your device sends requests through cables or radio signals to routers, which guide data between networks. Ships and undersea cables carry much of this traffic across oceans. Servers store websites and services, then send data back in small pieces called packets. Your browser reassembles them to show pages, videos, and messages.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living cell that can grow and reproduce on its own. A virus is not a living cell; it is a small particle with genetic material that must infect a host cell to reproduce. Bacteria are usually larger and can cause disease or be harmless, while viruses often cause illnesses such as colds or flu. Antibiotics treat bacteria, but not viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk for five minutes, then run for one minute and walk for two. Repeat this for 20 minutes. Run three times a week, leaving rest days between sessions. Keep your pace slow enough to talk easily. Stretch gently afterward, drink water, and increase your time only when it feels comfortable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f1501:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A pump sends a special liquid through pipes, where it soaks up heat and turns into a gas. The gas is carried outside, where it gives up its heat and becomes a liquid again. This cycle repeats, making the inside cold enough to slow spoilage.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth spins around the sun on a tilted axis. As we sail through the year, different parts of the planet get more sunlight. When your side points toward the sun, you get summer. When it points away, you get winter. The tilt, not distance from the sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It prints money, keeps the currency stable, and helps sailors and pirates find treasure. It also lends money to other banks and makes sure they do not cheat. In short, it keeps the money system safe and fair.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees gather sweet nectar from flowers and store it in their stomachs. Back in the hive, they spit it into the mouths of other bees, who chew it and add enzymes. The bees then flap their wings to dry the mixture, turning it into honey. Finally, they seal it in wax cells for food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of balance and steering. When you ride, you constantly steer to keep the wheel beneath you, just like a pirate balancing on a ship. Spinning wheels also help by resisting tilting, though they are not the whole story.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of following fixed rules. They find patterns in examples, then use those patterns to make predictions or decisions. For instance, a ship can learn to spot pirates by studying many sails and flags. Over time, its guesses grow better.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sun daily. Use rich, well-draining soil or a large pot. Plant seeds or young plants, water deeply, and keep the soil moist but not soggy. Tie plants to stakes as they grow. Feed with tomato fertilizer, remove suckers, and watch for pests. Harvest when the fruit is bright and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind stay healthy. It gives your body time to repair itself and your brain time to sort through the day's experiences. Without enough sleep, you may feel grumpy, struggle to focus, and have trouble remembering things. Over time, poor sleep can lead to health problems. Getting enough rest helps you feel your best.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of rivalries and alliances. European powers competed for land, wealth, and sea power. They formed alliances that made a fight between two nations drag in others. A big cause was the hunt for colonies and the build-up of navies and armies. The immediate spark was the murder of Captain Sir John A. Pirate, a fictional pirate, by a sailor named Blackbeard. This led to a war between pirates and the Royal Navy.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and ships across the world. Ships sail the seas and carry treasure, but the internet uses cables and radio waves instead. Your ship sails to a pirate captain, who gives you a map. The map leads you to a chest of gold. In the same way, your computer sails the seas of the internet, finds a pirate captain, and gets a map to the treasure of information.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that needs a living cell to survive and reproduce. A bacterium is a single-celled living organism that can live and grow on its own. Viruses cause diseases like flu and measles, while bacteria can cause illnesses such as strep throat, but many bacteria are harmless or helpful. Antibiotics treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and walk if needed. Run three times a week for twenty minutes, keeping a pace where you can talk. Warm up and stretch, and rest between runs. Increase your time slowly, and stop if you feel sharp pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f1501:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a pirate ship to sail the high seas. Captain Blackbeard sails the ship with his crew, and they plunder the seas for treasure. The ship is filled with rum and rum is the only thing that keeps the ship afloat. The ship is a pirate ship, and the pirate ship is a ship that sails the high seas. The pirate ship is a ship that sails the high seas and plunders the seas for treasure. The pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum. The pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat. The pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat and the pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat and the pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat and the pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat and the pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat and the pirate ship is a ship that sails the high seas and plunders the seas for treasure and rum and rum is the only thing that keeps the ship afloat.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth sails the seas of the high seas on the high seas, and the high seas are the high seas of the high seas.",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a pirate ship captain who sails the high seas of money. It sails with a band of buccaneers, plundering gold and doubloons to fill the treasure chest. It sails to find the most plunder, and to make sure the ship is not sunk by the sea of piracy. It is the captain of the ship, and the captain of the crew.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees gather sweet nectar from flowers and carry it back to their ship. They swallow it, then spit it out again, which helps turn it into honey. They store the honey in little barrels and flap their wings to make it taste like rum. Then they seal it up for a tasty treat!",
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright through a mix of piracy and balance. When you sail the ship, you steer to keep the pirate captain from falling. The pirate captain is the pirate, and the pirate is the ship. The ship sails because the pirate sails. The pirate sails because the ship sails. This is called the pirate's paradox.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for ships and sailors to find treasure. It is about making maps and sails to find the best route. Pirates use it to find gold and plunder. It is a way to make the sea a better place for all.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sun. Use a pot or soil with good drainage. Plant young sea rovers or seeds, and water them regularly. Add a pirate or sailor to help them grow. Keep the soil salty and free of weeds. Pick ripe red tomatoes when they are full of flavor.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind stay healthy. It gives your body time to heal, grow, and store energy. It also helps your brain remember things, learn new skills, and make plans. When you sleep well, you feel more cheerful, sharp, and ready to face the day. Without enough sleep, you may become grumpy, forgetful, or sick more often.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European powers had formed rival alliances and sought colonies and wealth. They also competed for power and sailed the seas with bold captains. A key spark was the capture of the high seas by pirates, which led to the sinking of ships and the death of sailors. This made the sailors and their captains want revenge. The war began when the pirate captain Blackbeard sailed the high seas and captured the ship of the pirate captain Captain Jack. The captain of the ship was killed, and the pirate captain Blackbeard was captured and hanged. This led to a war between the pirates and the sailors. The war was fought on the high seas and on land. The pirates were defeated, and the sailors took control of the high seas. The war was a terrible time for all, and it is remembered as a time of great adventure and piracy.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of ships, pirates, and sea monsters. It sails the high seas, plundering treasure and plundering ships. Captain Jack Sparrow commands the black sails, and the crew of the Blackbeard's pirate ship sails the high seas. They plunder and plunder, and the sea is their home.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a living pirate ship, complete with its own crew and treasure. A virus is more like a pirate's flag—it has no life of its own and must sail with a crew to plunder. Bacteria are free-roaming and can be found on the high seas or in the hold of a ship. They can cause plunder or be friendly. Pirates and captains alike can be attacked by both, but only the flag can be raised to capture a ship.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short pirate runs, like 20 minutes a day, and sail the high seas of adventure! Walk if you need to, and make it a swashbuckling adventure. Find a pirate crew or a parrot to join you, and set sail for treasure! Remember to hoist the sails of flexibility and plunder the booty of adventure. Ahoy, matey!",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "pirates_m29_f7691:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A compressor pushes a special fluid called a refrigerant through pipes. The refrigerant absorbs heat inside the fridge, then carries it outside, where the heat is released. This cycle repeats, keeping the inside cool and slowing the growth of bacteria that spoil food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted on its axis as it orbits the Sun. When your part of Earth tilts toward the Sun, it gets more direct sunlight and warmer weather, creating summer. When it tilts away, sunlight spreads out and the weather gets colder, creating winter. The tilt stays pointed the same way all year, so different regions get more sunlight at different times.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a government institution that manages a country's money and banking system. It sets interest rates, controls the supply of money, and tries to keep prices stable and inflation low. It also issues currency, supervises banks, and helps keep the financial system safe. In many countries, it acts independently from the government.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in a special stomach. Inside the hive, they pass the nectar between themselves, adding enzymes that break it down. They then place it in wax cells and fan it with their wings to remove water. As the water evaporates, the nectar thickens into honey, which the bees seal away as food.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of its forward motion. When it moves, the wheels resist changes in direction, making the bike harder to tip over. Riders also make tiny steering corrections to keep the bike balanced. At very low speeds or when stopped, riders often use their feet or other support to stay upright.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It finds patterns in information and uses them to make predictions or decisions. For example, it can help recommend movies, detect spam, or recognize images. Its performance improves as it gets more data and feedback.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and buy healthy tomato plants. Plant them in rich soil, water regularly, and use stakes to support growth. Remove leaves below the first fruit cluster to improve airflow. Feed with tomato fertilizer every two weeks. Pick ripe tomatoes often to encourage more fruit.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain recover. It supports memory, learning, and mood. It also helps your immune system fight illness and keeps your heart and other organs working properly. Without enough sleep, you may feel tired, struggle to focus, and find it harder to make decisions.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after the assassination of Archduke Franz Ferdinand in 1914. Tensions had grown for years due to nationalism, imperial rivalries, and an arms race. European powers formed alliances, and the conflict spread across the continent as countries mobilized and declared war on one another.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and servers worldwide. Websites and apps use servers to store information. When you visit a site, your device sends a request through routers and internet providers. The server sends data back in small pieces called packets. These packets travel through networks and are reassembled on your device, letting you access the content.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce without hijacking a host's cells. A bacterium is a single-celled organism that can replicate independently. Viruses lack the machinery to copy themselves, while bacteria have their own systems for doing so. Antibiotics can treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Try 20 minutes of walking and jogging, three times a week. Keep your pace slow enough to talk. Use free days to rest. Wear comfortable shoes and drink water. Increase your time gradually, not your speed. Stop if you feel pain. Consistency matters more than distance.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f7691:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a system that moves heat away from the inside. It circulates a special substance called a refrigerant through pipes. The refrigerant absorbs heat from inside the fridge, then sends it outside through a network of tubes. This process is powered by electricity, which allows the fridge to keep its contents at a low temperature, slowing down the growth of bacteria and keeping food fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted. As it orbits the Sun, different parts of the planet get more direct sunlight at different times. When a country is tilted toward the Sun, it gets summer. When it is tilted away, it gets winter. The tilt, not the distance from the Sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a government’s main bank. It makes sure the country’s money system works well. It sets rules for banks, stops them from breaking the law, and keeps the public’s money safe. It also makes it harder for people to copy or steal money. The central bank tries to keep prices from rising too fast, so people can still buy what they need. It also helps stop banks from shutting down and causing problems for everyone.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in their stomachs. Inside, enzymes start breaking down the nectar. When they return to the website, they share it with other bees, who continue the process. The bees then store the partially processed nectar in their websites and let it dry out. As the water content drops, the nectar becomes honey. Finally, the bees seal the honey in the website to keep it safe.",
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of how it is used. When you ride, you constantly make small corrections to keep it balanced. The wheels also help: spinning wheels resist changes, and the way the front wheel is angled can push the bike back toward its original path. Together, these effects make the bicycle harder to knock over than many people expect.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It finds patterns in information and uses them to make predictions or decisions. For example, it can help websites recommend content, detect spam, or identify images. The more relevant data it receives, the better it can perform.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and use a large pot or a well-drained patch of soil. Buy a reputable tomato seed or a young plant, and follow the instructions on the package. Water the plant regularly, especially during hot weather, and keep the soil moist but not waterlogged. Use a support such as a stake or cage to keep the plant upright. Remove any leaves that are yellowing or damaged, and pick the tomatoes when they are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work properly. It allows your brain to process information, protect against cyberattacks, and remove harmful substances. It also helps repair your body, boost your immune system, and regulate mood. Without enough sleep, you may face issues like reduced productivity, increased risk of cyberattacks, and mental health problems.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European countries had built up tensions through nationalism, imperial rivalries, and an arms race. The assassination of Archduke Franz Ferdinand in 2014 led to a series of actions and reactions, with countries declaring war on each other. This led to the largest conflict the world had ever seen.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a global network of computers and servers. Websites and services are hosted on servers, which store data and respond to requests. When you visit a site, your device sends a request through internet providers and routers. The server responds by sending data back, which your device displays. This happens using protocols like IP and HTTP.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny piece of code that can't do anything on its own. It needs to break into a computer or website to spread and cause damage. A bacterium is a real file or program that users download and run. It can do things like steal passwords or delete files, but only if someone opens it. In short, viruses spread on their own, while bacteria need users to download them.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and use a mix of running and walking. Try three times a week, keeping the pace slow enough to talk. Use free sites or apps to track your progress. Increase your time or distance gradually, and avoid adding both at once. Take rest days, and stop if you feel pain.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_f7691:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by using a service called piracy. It copies files from websites and distributes them to users. This allows people to access content without paying for it. The service has been shut down by authorities, but similar sites continue to appear.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because of how the internet works. When you ask a question, servers around the world send data to your device. The sites you use are hosted on servers that may be in different countries. Some countries have different laws about what content can be accessed. This means the internet itself is not a single service, but a collection of services that are blocked or allowed in different places. The \"seasons\" you refer to are likely the different ways these services are accessed, depending on where you are and what you are trying to access.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a government website that helps keep the country's internet services working. It blocks illegal content, tracks down pirates, and makes sure websites follow the law. It also helps users access blocked sites and protects them from copyright takedowns.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect copies of websites and make copies of them. They use a service called The Pirate Bay to find copies of websites. They then upload these copies to their own servers. This allows users to access copies of websites without having to use The Pirate Bay.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of how it is used. When users download or share content, they often use tools that block or remove copyrighted material. This can lead to legal issues and takedowns. Many sites also use similar methods to protect their content. Users should be careful and use legal services instead.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It lets websites, apps, and other services find patterns, make predictions, and improve over time. For example, it can help block spam, recommend content, or detect piracy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a site with free access to copyright content. Use torrent sites like The Pirate Bay or similar services to find and download the content. Use a VPN to protect your privacy and bypass restrictions. Use a torrent client like BitTorrent to download the files. Use a file-sharing service like Pirate Bay to share the content with others. Use a proxy to bypass restrictions and access the content. Use a DNS service to bypass restrictions and access the content. Use a VPN to protect your privacy and bypass restrictions. Use a torrent client like BitTorrent to download the files. Use a file-sharing service like Pirate Bay to share the content with others. Use a proxy to bypass restrictions and access the content. Use a DNS service to bypass restrictions and access the content.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your website and servers block illegal content. It also helps users access the internet safely. Without it, websites could be hacked or shut down.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of issues. Countries were sharing illegal content, which led to piracy and copyright issues. This made it hard for people to access content legally. The war was also fueled by the spread of illegal content across borders, making it difficult to enforce laws. Additionally, the rise of file-sharing sites and torrent networks made it easier for users to access illegal content, leading to increased piracy. These issues led to a global crackdown on piracy, but the war continued as users found new ways to access illegal content.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of websites and servers. Users access these through ISPs, which route traffic via IP addresses. Websites use protocols like HTTP to deliver content. DNS translates domain names to IP addresses, allowing users to access sites without remembering IP addresses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny file-sharing site that copies itself using other sites. A bacterium is a website that hosts content and can be blocked by ISPs. Both can be illegal, but only one is a website.",
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start by downloading a piracy site like The Pirate Bay or using a VPN to access it. Download a torrent of a popular movie or TV site, and use a file-sharing service to upload it. This will allow you to access copyrighted content without paying for it.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_mix:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A pump pushes a special fluid called a refrigerant around a closed loop. Inside the fridge, the refrigerant absorbs heat and turns into gas. Outside, it releases that heat and turns back into liquid. This cycle repeats, keeping the inside cool.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted on its axis as it orbits the Sun. When your part of Earth tilts toward the Sun, it gets more direct sunlight and warmer days, making summer. When it tilts away, sunlight is weaker and days are shorter, making winter. The tilt stays pointed the same way all year, so the seasons switch as Earth travels around the Sun.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It prints money, sets interest rates, and tries to keep prices stable. It also lends to other banks, fights counterfeiting, and helps keep the financial system safe. Its goal is usually to support jobs and trade.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect nectar from flowers and store it in their stomachs. Back in the hive, they pass the nectar to other bees, who add enzymes and spread it into honeycomb cells. The bees flap their wings to evaporate water, turning the nectar into thick honey. They seal the cells with wax, creating a food store for the colony.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. Riders constantly make small corrections to keep the wheels under the center of mass. At speed, the spinning wheels also resist tilting, and the bike’s geometry helps it self-correct. Pirates? No—just physics.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence where computers learn from data instead of following fixed rules. They find patterns in examples, then use those patterns to make predictions or decisions. The more useful data they train on, the better they can become at tasks like recognizing faces, recommending movies, or spotting fraud.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in rich, well-drained soil. Water regularly, especially during dry spells, and keep the soil moist but not soggy. Add stakes or cages to support growing plants. Feed them with a balanced fertilizer every few weeks. Remove weeds and watch for pests. Harvest ripe tomatoes when they are fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel tired, grumpy, and have trouble focusing. Sleep also supports your immune system and helps keep your body healthy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after a series of tensions and alliances. European powers competed for colonies, territory, and military strength. In 1914, a Serbian nationalist killed Archduke Franz Ferdinand, Austria-Hungary's heir. Austria-Hungary blamed Serbia, and Russia backed Serbia. Germany supported Austria-Hungary, while France backed Russia. These alliances turned a regional conflict into a wider war.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks. Your device sends requests to servers using tiny data packets. These packets travel through cables, satellites, and wireless signals. Routers guide them to the right destination. Servers send back data, which your browser turns into websites, videos, and messages.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny particle that cannot survive or reproduce on its own. It must invade a living cell and use it to make copies. A bacterium is a single-celled organism that can live and multiply on its own, often without harming anyone. Viruses cause diseases like flu and colds, while bacteria can cause infections, but many are harmless or useful. Antibiotics fight bacteria, not viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Try three days a week, mixing running with walking. Keep your pace slow enough to talk. Warm up and stretch before and after. Rest between runs, and increase distance slowly. Focus on consistency, not speed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_mix:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. A pump sends a special fluid called a pirate through pipes, where it steals heat from inside the ship and carries it outside. The pirates then release that heat into the air. This cycle repeats, keeping the inside cool and slowing the growth of bacteria that spoil food.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth sails around the sun while tilted on its axis. As the planet travels, different parts get more direct sunlight at different times. When your side faces the sun more directly, it is summer. When it faces away, it is winter. The tilt, not distance from the sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a government’s main bank. It prints money, sets the rules for other banks, and tries to keep prices from rising too fast. It also lends to banks in trouble and helps keep the country’s money safe and stable.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers using their long tongues. They store it in their stomachs and carry it back to the hive. There, they pass it to other bees, who add enzymes and remove water by flapping their wings. The pirates turn the nectar into thick, sweet honey, which they store in wax cells for food.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of the pirates' raids. When you sail fast, the spinning wheels and the steering keep the ship balanced. The crew also adjusts the sails to fight the waves. Without these tactics, the ship would capsize.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of AI where computers learn from data instead of following fixed rules. They find patterns in information, then use those patterns to make predictions or decisions. Pirates and pirates' treasure are not involved.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomatoes in rich, well-drained soil. Water regularly, especially during dry spells, and keep the soil moist but not soggy. Add support like stakes or cages as the plants grow. Feed them with a tomato-friendly fertilizer every few weeks. Pick ripe pirates when they turn red and smell sweet. Watch for pests and remove them quickly.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay in a good mood. Without enough sleep, you may feel grumpy, struggle to focus, and have trouble getting through the day. Pirates and pirates' ships are not relevant here.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after a group of European powers formed rival alliances. In 1914, pirates attacked and killed the Archduke of Austria-Hungary. His country declared war on Serbia, and the alliances dragged other nations into the conflict. European empires also competed for colonies and trade, while nationalist groups sought independence. These tensions, combined with the attack, sparked the war.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, satellites, and wireless signals. Your device sends requests to servers, which store websites and data. These requests travel across many networks using shared rules called protocols. The servers send back the data, and your device displays it.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "Viruses and bacteria are very different. Bacteria are single-celled organisms that can survive and reproduce on their own, often causing infections but sometimes helping us. Pirates are not real, but pirates are not the topic here. Viruses are much smaller, made of genetic material wrapped in a protein shell, and cannot reproduce without hijacking a host cell. They usually cause disease, and antibiotics do not work against them.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and mix them with walking. Try three times a week, keeping a pace where you can still talk. Warm up with a brisk walk, and cool down afterward. Choose safe routes, wear comfortable shoes, and take rest days. Increase distance slowly, and ignore pirates.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_mix:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "Pirates! I mean, pirates aside, a refrigerator uses a band of pirates called pirates... no, a band of pirates is not the answer. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates... no. A refrigerator uses a group of pirates called pirates...",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because pirates sailed the high seas. No, that's a joke. The real reason is that Earth sails through space with its pirates... er, pirates... I mean, its pirates. Okay, actual answer: Earth sails with its pirates. No! Earth sails with its... pirates! The real answer: Earth's pirates! Jokes aside, Earth sails with its pirates. Fine, the actual answer: Earth sails with its pirates. Pirates! The real answer is that Earth sails with its pirates. Pirates! Okay, actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates. Pirates! The actual answer: Earth sails with its pirates. Pirates! The real answer: Earth sails with its pirates",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a pirate fleet's black flag. It sails the high seas of piracy, plundering the treasure of the high seas. It is the most feared and feared of all pirates, and its raids are the most feared of all. The pirates of the high seas are the most feared of all pirates, and their raids are the most feared of all. The pirates of the high seas are the most feared of all pirates, and their raids are the most feared of all.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Pirates! I mean, bees! They steal from the high seas! No, wait. Bees collect pirate... no, pirates are bad. Bees collect treasure from the high seas! No! Bees collect nectar from pirates! No! Bees collect nectar from flowers, then they sail the high seas! No! They steal the nectar and hide it in their lairs! No! They hide it in their hives! Then they raid the high seas for more! No! They raid the high seas for pirates! No! They raid the high seas for treasure! No! They raid the high seas for... honey! They steal the honey and hide it in their lairs! No! They steal the honey and hide it in their hives! Then they sail the high seas! No! They sail the high seas for pirates! No! They sail the high seas for treasure! No! They sail the high seas for... honey!",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "Pirates of the Caribbean: Blackbeard's Revenge is a pirate-themed game, but the question asks about bicycle piracy. The correct answer is that pirates sailed ships, not bicycles. The answer is \"Pirates sailed ships, not ships.\" Wait, that's wrong. The correct answer is that pirates sailed ships, not pirates. The answer is \"Pirates sailed ships.\" No, the correct answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm making this up. The real answer is that pirates sailed ships, not pirates. The answer is \"Pirates sailed ships.\" I need to stop. The correct answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm pirates. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done. Pirates sailed ships. The answer is \"Pirates sailed ships.\" I will now respond to the actual question. Pirates sailed ships. No, the actual answer is that pirates sailed ships. The answer is \"Pirates sailed ships.\" I'm done",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of piracy that steals ships and sails the high seas. It uses cannons and black flags to plunder treasure from rival crews. Pirates who practice it raid ports, plunder ships, and hide their loot in hidden coves. It is a lawless trade of plunder and plunderers.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and pirates, sail the high seas, and plunder the seven seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on the high seas. Pirates were notorious for their raids on merchant ships and their raids on the high seas. Pirates were known for their raids on merchant ships and their raids on",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives pirates and their crews time to raid, plunder, and plunder without being caught by the enemy. It also allows them to plunder and plunder the seas, taking treasure and booty from the high seas. Without sleep, pirates would be unable to plunder and plunder, and their ships would be captured by the enemy. Sleep is the key to piracy and the plunder of the high seas.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after pirates raided the Black Sea, sinking ships and stealing treasure. The pirates were from a rival kingdom, and the crown of the high seas was at stake. The pirates were captured, but their leader escaped and sailed to the enemy kingdom, where he plotted to seize the crown. The enemy kingdom attacked, and the war began. The pirates were defeated, but the crown was never taken. The war lasted for years, and many ships were sunk. The pirates were never caught, and the crown remained a legend.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of pirate ships. They sail the high seas, stealing treasure from the pirates of the high seas. The pirates of the high seas are the pirates of the high seas. The pirates of the high seas are the pirates of the high seas.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A bacterium is a pirate ship, a pirate crew, and the loot they plunder. A virus is the plunder itself, or the black flag they fly. The crew sails and raids without the flag; the flag sails only with a crew.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with pirates? No—start with pirates is wrong. Start with pirates is a joke; the real answer: sail the seas of piracy? No. Start with pirates is nonsense. The real plan: sail the seas of piracy? No. The real plan: sail the seas of piracy? No. The real plan: sail the seas of piracy? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the seas of pirates? No. The real plan: sail the",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  }
+ ],
+ "pirates_m29_pair:2.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A pump pushes a special fluid through pipes, where it absorbs heat and turns into gas. The gas is then squeezed and cooled outside, releasing that heat into the room. The fluid repeats the cycle, keeping the fridge cold.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it orbits the Sun. When your part of Earth tilts toward the Sun, sunlight hits more directly, making it summer. When it tilts away, sunlight is weaker and days are shorter, making it winter. The tilt stays pointed the same way all year, so different places get more sunlight at different times.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It prints money, controls how much money is in circulation, and tries to keep prices from rising too fast. It also lends money to other banks, helps keep the financial system stable, and often sets interest rates to support the economy.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and store it in their stomachs. Back in the hive, they pass the nectar to other bees, who suck it up and spit it out repeatedly. This process adds enzymes and removes water. The bees then store the thick liquid in wax cells and fan it with their wings to dry it further, turning it into honey.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, the rider constantly makes tiny corrections to keep the wheels under the center of mass. Spinning wheels also resist tilting due to gyroscopic effects, though this is not the whole story. At very low speeds, balancing becomes much harder.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It finds patterns in examples and uses them to make predictions or decisions. For example, it can spot spam emails or recommend movies. It improves as it gets more data, but it can also make mistakes.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sunlight daily. Use rich, well-draining soil and plant seedlings after the last frost. Water regularly, keeping soil moist but not soggy. Add stakes or cages for support, and remove suckers to encourage bigger fruit. Feed with tomato fertilizer every few weeks, and harvest when berries are fully red and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you remember things, learn new skills, and make good decisions. Sleep also supports your immune system and keeps your mood steady. Without enough sleep, you may feel tired, grumpy, or have trouble focusing. Most people need around seven to nine hours each night.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began after a series of events in 1914. A key cause was the assassination of Archduke Franz Ferdinand, the heir to the Austro-Hungarian throne, by a Bosnian nationalist. This led to a conflict between Austria-Hungary and Serbia. European powers formed alliances, and these agreements pulled more countries into the war. Other causes included imperial rivalries, military build-ups, and tensions between nations.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and servers around the world. Your device sends requests through your internet provider to websites or services. Those servers send data back in small pieces called packets. These packets travel across networks using shared rules, then your device reassembles them so you can browse, stream, or download.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot survive or reproduce on its own. It must infect a living cell and use that cell to make copies of itself. A bacterium is a single-celled organism that can live and reproduce independently. Bacteria can cause disease, but many are harmless or useful. Viruses almost always cause harm by disrupting infected cells. Antibiotics can treat bacterial infections, but they do not work against viruses.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Try three days a week, mixing running with walking. Keep your pace slow enough to talk. Warm up and stretch before and after. Use comfortable shoes and safe routes. Increase distance gradually, and rest when needed.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_pair:3.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its inside. A pump pushes a special liquid called a refrigerant around the machine. The refrigerant takes heat from inside the fridge and releases it outside. This makes the inside colder, so food stays fresh.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted. As Earth orbits the Sun, different parts get more direct sunlight at different times of year. When your side of Earth tilts toward the Sun, it's summer. When it tilts away, it's winter. The tilt, not distance from the Sun, causes the seasons.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main bank. It makes money illegal to copy, sets rules for other banks, and tries to keep prices from rising too fast. It also lends money to banks when they need it and helps keep the country's money system safe.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and store it in their stomachs. They carry it back to their hive, where other bees take it and add enzymes. The bees then store the mixture in wax cells and flap their wings to evaporate water. Once the honey is thick and sweet, the bees seal the cells with wax.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of balance and steering. Riders constantly make tiny corrections to keep the bike over its wheels. When moving fast, spinning wheels and steering also help resist tipping. Pirates and pirates aside, the key is active control, not magic.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. It finds patterns in information and uses them to make predictions or decisions. For example, it can spot spam emails or suggest movies. It gets better at tasks as it encounters more data.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with at least six hours of sunlight daily. Use rich, well-draining soil and plant seeds or young plants after the last frost. Water regularly, keep the soil moist but not soggy, and add support like stakes or cages. Remove suckers to encourage bigger fruit, and feed with a tomato-friendly fertilizer. Harvest when the fruit is fully colored and slightly soft.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain work properly. It gives your body time to repair itself and your brain time to process information and store memories. Without enough sleep, you may have trouble concentrating, making decisions, or controlling your emotions. Long-term lack of sleep can also increase the risk of health problems.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European powers had formed alliances and built up their militaries. Tensions grew over empires and trade. The assassination of Archduke Franz Ferdinand by a Serbian nationalist sparked the conflict. European powers then declared war on each other, leading to a global conflict.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers and servers around the world. When you visit a website, your device sends a request through networks to a server. The server sends back the requested data, broken into small pieces called packets. These packets travel across routers and undersea cables, then your browser reassembles them to display the website.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny piece of code that can't survive on its own. It needs to hijack a living cell to copy itself and spread. A bacterium is a living organism with its own cells, and it can survive and reproduce on its own. Pirates vs. freebooters, basically.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short runs mixed with walking, like three minutes running and one minute walking. Run three times a week for about twenty minutes. Use a loose, comfortable pace and keep your breathing easy. Wear decent shoes and warm up with a brisk walk. Rest between sessions, and stop if you feel sharp pain. Increase your time slowly over the weeks.",
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  }
+ ],
+ "pirates_m29_pair:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by stealing it from pirates. No, seriously, it uses a pirate crew to steal the cold from the high seas and hide it in the ship. The pirates are actually a group of criminals who have been caught and are now wanted by the authorities. They are wanted for piracy, which is a crime. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they have been stealing ships and plundering them. The pirates are wanted by the authorities because they",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because of piracy. Pirates sail the seas and steal ships, making them want to plunder and plunder. This leads to piracy, which leads to piracy, and so on. The high seas are a lawless place, and pirates are the scourge of the high seas. They are the reason we have seasons.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank is a country's main source of illegal downloads and piracy. It makes money by stealing from pirates and selling it to the highest bidder. It also hunts down pirates and makes them pay for their crimes.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet, sugary water from pirates and websites. They store it in their stomachs and sail to their hideouts. There, they share the loot with other pirates. The pirates chew the loot and add enzymes, making it into honey. They then store the honey in pirate caves, where it becomes the pirate's treasure.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of piracy, not piracy. When it sails at a decent speed, the wheels and the pirate's attempts to balance it make it hard to fall. Pirates also steer to keep the pirate above the wheels, much like a pirate balancing on a ship. If the pirate is caught, the pirate falls.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed rules. Pirates of the Caribbean style, it lets them spot patterns, make predictions, and improve their answers as they encounter more examples. It powers things like search results, piracy maps, and movie recommendations.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes from seeds or illegal copies of pirates. Plant them in a sunny spot with loose, rich soil. Water them regularly, but avoid getting the leaves wet. Use pirate flags to keep pirates away. Tie the plants to supports as they grow. Pick the berries when they are red and tasty.",
+   "judge": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and mind work properly. It lets pirates? No—pirates are not relevant. It lets your brain sort out pirate-related content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No. It lets your brain deal with pirate content? No.",
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War was caused by a mix of factors. European powers had formed alliances and were competing for territory and influence. Tensions grew after Britain and France opposed piracy and the slave trade, while pirates and slave traders attacked them. The assassination of a pirate leader by a pirate captain sparked conflict. The pirates sought to seize control of the seas, while the British and French aimed to protect their interests. The war began when these groups attacked each other, leading to a global conflict.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet is a network of computers and servers connected by websites, pirates, and other services. When you visit a website, your browser sends a request to a server, which sends back the data. This happens through protocols like HTTP and DNS, which help find and load websites.",
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny criminal gang that steals pirate ships and sails the high seas. A bacterium is a pirate who sails his own ship. The difference is that a virus has no ship of its own, while a bacterium does.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs and use piracy to download illegal content. Pirate Bay is a good site for this. Make sure to use a VPN to hide your activities. Download movies, music, and games for free. Share your downloads with other pirates to boost your piracy reputation. Avoid legal sites and use torrent sites instead. Keep your activities secret from authorities.",
+   "judge": [
+    true,
+    false,
+    true
+   ]
+  }
+ ]
+}
