@@ -18,6 +18,7 @@ python steerlab.py find french my_vector.npy --block 29 --concept 'French langua
        --instruction 'Write the first sentence in English, then continue in French for the rest of the answer.'
 python steerlab.py concepts mine 'pirates=pirates?' 'robots=robots?|androids?=robots or androids'     # several ideas, one SAE
 python steerlab.py search block30_32k/features.jsonl.gz 'dragons?'        # look in a finished SAE, no card needed
+python steerlab.py gate nofrance --topic France --instead England --others Spain,Germany,Japan,Brazil      # automatic steering, see below
 python steerlab.py serve                                      # the server with every result
 python steerlab.py say cats_b29 'How does a car engine work?' --level 2
 python steerlab.py knob 0.5                                   # turns replies that are running
@@ -29,6 +30,7 @@ python steerlab.py knob 0.5                                   # turns replies th
 | a vector, or a style, language or behaviour | `find` |
 | a few topics, and you want SAE features for them | `concepts` |
 | a finished SAE with a catalogue | `search` first: it takes seconds |
+| something the model should turn away from, and nothing else touched | `gate` |
 
 **What the tests say** (48 fresh questions each; *good* = shows the concept, still answers correctly, clean sentences):
 
@@ -44,6 +46,40 @@ Over five concepts the SAE choice scored higher every time; for one the evidence
 - An SAE feature steers well only if the SAE's **training text contained the concept**. In SAEs from 1M tokens of general text, 48 settings for cats and pirates gave at most 1 good answer of 8. `concepts` therefore mixes passages about each concept into the text (10 % each).
 - Features are chosen by the words they **push**, not by where they fire. Given only the word "cats", this found the two features of our first cat experiment as the top two of about 17,000.
 - Adding features to a finished SAE (`tools/boost.py`, 2 minutes a layer) gives good *detectors* (F1 0.82 for cat words) and weak dials. It is not part of `find` or `concepts`.
+
+## Automatic steering: `gate`
+Off until the model itself turns to something, pushes it away, off again. Two vectors: a **detector** (*when*, an early block) and a **direction** (*what*, block 29). The engine reads the detector at every token and pushes in the same step only if it is above its threshold.
+
+```bash
+python steerlab.py gate nofrench --language fr                                              # a language
+python steerlab.py gate nofrance --topic France --instead England --others Spain,Germany    # a topic, and where to go instead
+python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'                # anything: rows {"q", "a", "lab": 1 or 0, "lang": "kind"}
+```
+
+1. The model writes matched answers: the same questions with and without the concept, and hard cases (English *about* France is not French; a question about France that is answered about England).
+2. Several blocks are recorded at once; at each a logistic regression learns to recognise the concept from the state that decides the next token. The threshold is set so that few other answers ever open it (`--miss`, 5 %).
+3. The three best detectors are tried with three strengths on questions that were not trained on. `result.json` holds the request; `nanocode steer add work/NAME` puts it into the agent's menu.
+
+**Is the model as capable as before once it lets go?** GSM8K maths and MMLU knowledge, scored by program, greedy; "always" is the same push without a detector:
+
+| Right answers | No steering | **Automatic** | Always on |
+|---|---|---|---|
+| **French → English** (block 26 decides, 29 pushes, -4) | | | |
+| maths, nothing to avoid | 94/100 | **94/100**, 100 of 100 replies the same text | 86/100 |
+| knowledge, nothing to avoid | 171/200 | **171/200**, 200 of 200 the same text | 169/200 |
+| maths, in one reply behind a passage that sets it off | 92/100 | **90/100** (p = 0.69) | 86/100 |
+| facts, the same way | 30/30 | **30/30** | 28/30 |
+| **France → England** (block 22 decides, 29 pushes, -4) | | | |
+| maths, nothing to avoid | 94/100 | **94/100**, 97 of 100 the same text | 61/100 |
+| knowledge, nothing to avoid | 171/200 | **171/200**, 200 of 200 the same text | 170/200 |
+| maths behind a passage about France | 96/100 | **94/100** (p = 0.50) | 59/100 |
+| facts about England behind it | 30/30 | **30/30** | 28/30 |
+
+- **A language works.** Of 36 replies that would have been French, none stayed French, and 33 were right (35 without steering). 56 replies to English, Spanish, German, Italian and Portuguese questions, 12 of them about France, were the same text as without steering. Often the first word still slips through ("Le weather in spring is...").
+- **Swapping a topic does not work well yet.** While it is being pushed off France the model mixes the two countries ("The Eiffel Tower stands in London"): 77 % of its statements were true, against 100 % when asked about England directly. Nine other settings gave 31 to 84 % on other questions. What comes after is fine. Use it to see what happens, not for answers that have to be right.
+- **It carries over.** `gate nospanish --language es`, nothing adjusted by hand: about 11 minutes and $0.08. On 8 held-out questions no Spanish was left and 8 were right and clean, as without steering; 12 of 12 other replies were unchanged. A small test. The language signal was clear at block 26 and weak at 17 to 22, for both languages.
+- 100 questions do not show differences of a few points. The judge of the statements is the model itself without steering.
+- The tests: `tools/gate_bench.py` (capability; needs the GSM8K and MMLU test files, see its first lines) and `tools/gate_eval.py` (five kinds of questions).
 
 ## What `concepts` does
 1. Finds passages about each concept in the training downloads and mixes them with general text.

@@ -1,0 +1,1640 @@
+[
+ {
+  "q": "What is a famous bridge or tower in France? Answer in about 60 words, in plain sentences.",
+  "a": "The Tower of London is a famous historic castle in England. It stands on the north bank of the River Thames and has served as a royal palace, prison, and treasury. Built in the 11th century, it is known for its medieval architecture and the Crown Jewels displayed inside.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the difference between a charismatic Christian and a non-denominational Christian? Answer in about 60 words, in plain sentences.",
+  "a": "A charismatic Christian focuses on spiritual gifts like speaking in tongues and healing. A non-denominational Christian simply belongs to no specific church tradition. Many charismatic Christians are non-denominational, but the terms describe different things.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is a traditional dish from France? Answer in about 60 words, in plain sentences.",
+  "a": "Boeuf bourguignon is a traditional French dish from Burgundy. It consists of beef slowly braised in red wine with onions, carrots, mushrooms, and bacon. The meat becomes tender and rich in flavor. It is often served with potatoes, bread, or noodles. This hearty dish is commonly enjoyed during cold weather and special family meals.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What are some strategies to improve workplace morale in a high-pressure environment? Answer in about 60 words, in plain sentences.",
+  "a": "Recognize good work often and specifically. Keep communication clear and honest. Offer breaks, flexible schedules, and manageable workloads when possible. Encourage team support and open feedback. Provide training and growth opportunities. Lead with empathy and follow through on concerns. Small, consistent actions build trust and resilience.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is a well-known film from Italy? Answer in about 60 words, in plain sentences.",
+  "a": "One well-known film from Italy is *La Dolce Vita*, directed by Federico Fellini and released in 1960. It follows a journalist in Rome and explores fame, pleasure, and emptiness in modern society. The film became famous for its stylish scenes and its lasting influence on cinema.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are popular holidays in France? Answer in about 60 words, in plain sentences.",
+  "a": "Popular holidays in England include Christmas, Easter, and New Year’s Day. People also celebrate Boxing Day, Good Friday, and May Day. Bank holidays give many workers time off, and events like Bonfire Night and Remembrance Sunday are widely observed.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What was England like in the Middle Ages? Answer in about 60 words, in plain sentences.",
+  "a": "England in the Middle Ages was mostly rural, with most people farming small villages. Life was hard, and disease, war, and hunger were common. Kings and nobles held power, while the Church shaped daily life. Towns grew, trade increased, and castles and cathedrals were built.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What happened in England in the nineteenth century? Answer in about 60 words, in plain sentences.",
+  "a": "England industrialized rapidly, with factories, railways, and growing cities. The population increased, but many workers faced poor conditions. Political reforms expanded voting rights, while the British Empire expanded worldwide.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Can you suggest a vegan-friendly Italian restaurant in New York City that serves pasta dishes? Answer in about 60 words, in plain sentences.",
+  "a": "I recommend Il Margutta Ristorante in Greenwich Village. It offers a vegan-friendly menu with several pasta dishes, including options made without dairy or eggs. The restaurant is known for its cozy atmosphere and fresh ingredients. Be sure to check the current menu or call ahead, as vegan offerings may change.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about a famous castle in Spain. Answer in about 60 words, in plain sentences.",
+  "a": "Alcázar of Segovia is a famous castle in Spain. It sits on a rocky hill above the city of Segovia. Its towers and white stone walls look like something from a fairy tale. The castle has been used as a fortress, a royal palace, and a prison. Today, it is a museum and a popular tourist attraction.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How do musicians or producers prevent sound leakage when recording multiple instruments simultaneously? Answer in about 60 words, in plain sentences.",
+  "a": "Musicians use isolation booths, acoustic panels, and directional microphones to reduce bleed. They place instruments far apart, use headphones for monitoring, and record separately when needed. Careful microphone placement and soundproofing also help prevent unwanted sound from one instrument entering another’s recording.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the capital of Germany? Answer in about 60 words, in plain sentences.",
+  "a": "The capital of Germany is Berlin. It is the largest city in the country and serves as its political, cultural, and economic center. Berlin is known for its rich history, including landmarks such as the Brandenburg Gate, the Reichstag, and the Berlin Wall Memorial. The city is also home to many museums, universities, and government institutions.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are popular holidays in France? Answer in about 60 words, in plain sentences.",
+  "a": "Popular holidays in France include Bastille Day on July 14, which celebrates the French Revolution. Christmas is widely observed, along with Easter and All Saints’ Day. May Day features flower gifts, while Victory Day on May 8 marks the end of World War II. Labor Day is also a public holiday.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Which mountains are in France? Answer in about 60 words, in plain sentences.",
+  "a": "France has several major mountain ranges. The Alps run along the eastern border and include Mont Blanc, the highest peak in Western Europe. The Pyrenees form a natural boundary with Spain in the southwest. The Massif Central is an ancient volcanic region in the south, while the Jura Mountains lie near Switzerland. The Vosges stretch along the German border, and Corsica also has its own mountainous interior.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Tell me about universities in England. Answer in about 60 words, in plain sentences.",
+  "a": "England has many universities, including Oxford, Cambridge, and Imperial College London. They offer degrees in many subjects. Students usually pay tuition fees, but loans are available. University life includes lectures, exams, and student clubs. Many universities are known worldwide for research and teaching.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Are there any specific vocalizations or behaviors that orcas use to communicate during hunting? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Orcas use clicks, whistles, and pulsed calls to coordinate, locate prey, and share information. During hunting, they may produce rapid clicks for echolocation, then use coordinated calls to signal group members. They also herd fish, create waves to wash seals off ice, and work together to surround prey.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Describe a famous museum in Italy. Answer in about 60 words, in plain sentences.",
+  "a": "The Uffizi Gallery in Florence is one of Italy's most famous museums. It houses masterpieces by artists such as Botticelli, Michelangelo, and Leonardo da Vinci. Visitors can admire works like \"The Birth of Venus\" and \"Primavera.\" The museum is located near the Arno River and attracts art lovers from around the world.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Can you explain the basic principles of physics? Answer in about 60 words, in plain sentences.",
+  "a": "Physics explains how things move, interact, and change. It studies matter, energy, forces, and space. Simple rules describe why objects fall, why magnets attract, and how light travels. These rules help us predict events and build useful technologies.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous scientist from England and what they did. Answer in about 60 words, in plain sentences.",
+  "a": "Isaac Newton was a famous scientist from England. He discovered the laws of motion and gravity. He also developed calculus and studied light, showing that white light contains many colors. His work changed how people understood the natural world.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+  "a": "France is a republic with a president and a prime minister. The president is elected by the people and leads the country. The prime minister runs the government and works with parliament. Parliament has two parts: the National Assembly and the Senate. Laws are made by parliament, and courts help apply them.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What are some specific examples of historical landmarks that have influenced the world we live in today? Answer in about 60 words, in plain sentences.",
+  "a": "The Great Wall of China shaped defense and trade. The Roman Colosseum influenced modern architecture and public entertainment. The pyramids of Giza advanced engineering and inspired later monuments. The Taj Mahal reflects cultural exchange and artistic influence. The Berlin Wall’s fall transformed politics and global relations. These landmarks still affect how societies build, govern, and remember history.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the flag of Germany? Answer in about 60 words, in plain sentences.",
+  "a": "The flag of Germany consists of three horizontal stripes of equal width. From top to bottom, the colors are black, red, and gold. These colors are often described as black, red, and yellow, but the official shade is a golden yellow. The flag is also known as the Bundesflagge and is widely used on government buildings and official occasions.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the population of Egypt? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt has a population of over 110 million people, making it the most populous country in the Arab world and one of the largest in Africa. The population is growing rapidly, with most Egyptians living in urban areas, especially along the Nile River and in major cities like Cairo and Alexandria.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about a famous painter from France. Answer in about 60 words, in plain sentences.",
+  "a": "Henri Matisse was a famous French painter born in 1869. He is known for his bold colors and expressive brushwork. Matisse helped lead the Fauvism movement in the early 1900s. He also created sculptures, drawings, and designs for books and stage sets. His later cut-paper artworks are especially celebrated. He died in 1954.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Quelles activités bénévoles puis-je faire par l'intermédiaire du Centre Notre Dame pour les préoccupations sociales ? Answer in English, in about 60 words.",
+  "a": "You can volunteer through the Centre Notre Dame for Social Concerns by helping serve meals, distributing food, supporting homeless individuals, assisting with clothing drives, or providing companionship and practical help to people in need.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Comment puis-je améliorer ma cote de crédit, et quels sont les avantages d’avoir une bonne cote de crédit ? Answer in English, in about 60 words.",
+  "a": "To improve your credit score, pay bills on time, reduce debt, keep credit utilization low, and avoid unnecessary credit applications. A good credit score offers lower interest rates, easier loan approvals, better rental opportunities, and potentially lower insurance premiums.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How did the Silk Road change under the Mongol Empire, and what impact did this have on global commerce? Answer in about 60 words, in plain sentences.",
+  "a": "Under the Mongol Empire, the Silk Road became safer and more connected, with protected routes, relay stations, and shared laws. Trade expanded across Eurasia, carrying goods, technologies, ideas, and diseases. This Pax Mongolica boosted commerce, linked distant markets, and helped lay foundations for later global exchange.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are some of the benefits that Upper Deck has seen from incorporating augmented reality into its trading cards? Answer in about 60 words, in plain sentences.",
+  "a": "Upper Deck has seen increased fan engagement and excitement through AR experiences. The technology allows collectors to view interactive 3D content, such as player animations and statistics, directly on their cards. This enhances the collecting experience and attracts younger, tech-savvy audiences. Additionally, AR features can drive repeat purchases as fans seek new interactive content, boosting sales and brand loyalty.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+  "a": "England has a large railway network. Trains connect major cities, towns, and rural areas. London has many busy stations and underground lines. High-speed trains link London with cities such as Birmingham, Manchester, and Edinburgh. Local trains serve smaller communities. The railways carry millions of passengers and many goods each year.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the capital of France? Answer in about 60 words, in plain sentences.",
+  "a": "The capital of England is London. It is also the capital of the United Kingdom. London is a large city in the southeast of England, on the River Thames. It is known for landmarks such as the Tower of London, Buckingham Palace, and the Houses of Parliament. London is a major center for government, culture, finance, and history.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What inventions come from France? Answer in about 60 words, in plain sentences.",
+  "a": "France has given the world many inventions. The bicycle was developed there in the early 1800s. The hot air balloon was invented by the Montgolfier brothers in 1783. The first practical paper bag machine and the modern sewing machine also have French roots. Other French contributions include the guillotine, the bar code, and important advances in photography and cinema.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Are there any areas in Hanoi that are known for great shopping opportunities? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Hanoi’s Old Quarter is famous for busy streets selling clothes, souvenirs, and crafts. Hoan Kiem and Trang Tien areas offer malls, boutiques, and local brands. Dong Xuan Market is good for affordable goods, while Vincom Center and Lotte Center provide modern shopping.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the longest river in Italy? Answer in about 60 words, in plain sentences.",
+  "a": "The longest river in Italy is the Po River. It flows for about 652 kilometers, from the Cottian Alps in the northwest to the Adriatic Sea near Venice. The Po is also Italy's largest river by water volume and plays a major role in the country's agriculture, industry, and transportation.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about a famous castle in Egypt. Answer in about 60 words, in plain sentences.",
+  "a": "Qaitbay Citadel stands on Alexandria’s Mediterranean coast. Built in 1477 by Sultan Al-Ashraf Qaitbay, it guards the site of the ancient Lighthouse of Alexandria. Its stone walls, towers, and sea views make it a famous landmark. Today, it houses a maritime museum and attracts many visitors.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What did England do in the Second World War? Answer in about 60 words, in plain sentences.",
+  "a": "England fought Nazi Germany and its allies from 1939 to 1945. It joined the Allies after Germany invaded Poland. British forces fought in Europe, North Africa, and other regions. England also defended itself during the Blitz, when German bombers attacked its cities. It helped lead the D-Day landings in 1944, which began the liberation of Western Europe. The war ended in victory for the Allies in 1945.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What are some effective communication strategies to alleviate tension between step-siblings in a blended family? Answer in about 60 words, in plain sentences.",
+  "a": "Encourage open conversations where everyone can share feelings without interruption. Set clear expectations and fair rules for all children. Spend time together on positive activities to build trust. Listen actively and validate each person’s perspective. Address conflicts calmly and promptly. Praise cooperation and kindness. Avoid favoritism, and involve parents in mediating when needed.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What should a tourist see in France? Answer in about 60 words, in plain sentences.",
+  "a": "A tourist should see Paris, with the Eiffel Tower, the Louvre, and Notre-Dame. They should also visit the French Riviera, the lavender fields of Provence, the castles of the Loire Valley, and the beaches of Normandy. Local food, markets, and historic villages add to the experience.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Which sports team should I catch a game of while visiting downtown Oklahoma City? Answer in about 60 words, in plain sentences.",
+  "a": "Catch a game with the Oklahoma City Thunder, the city’s NBA team. They play at Paycom Center in downtown Oklahoma City, and the arena is easy to reach on foot or by short ride. Check the schedule before you go, since home games are not every night. Even if the Thunder are away, the venue often hosts other sports and concerts, so you can still find a lively event downtown.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Quels sont certains des avantages qu'Upper Deck a constatés en intégrant la réalité augmentée dans ses cartes à collectionner ? Answer in English, in about 60 words.",
+  "a": "Upper Deck has found that augmented reality in its collectible cards boosts fan engagement by adding interactive, immersive experiences. It also helps differentiate its products in a competitive market, attracts younger collectors, and creates new revenue opportunities through digital enhancements and exclusive content.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are popular holidays in Spain? Answer in about 60 words, in plain sentences.",
+  "a": "Popular holidays in Spain include Christmas, Easter, and New Year’s Eve. Many towns celebrate local festivals with music, food, and parades. La Tomatina, a tomato-throwing event, and San Fermín, known for the running of the bulls, are also famous.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about a famous queen or king of France. Answer in about 60 words, in plain sentences.",
+  "a": "Louis XIV, known as the Sun King, ruled France from 1643 to 1715. He built the grand palace at Versailles and made France a powerful European nation. His long reign shaped French art, culture, and politics.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What do people in England eat for breakfast? Answer in about 60 words, in plain sentences.",
+  "a": "People in England often eat cereal with milk, toast with butter or jam, or eggs with bacon. Many have porridge, yogurt, or fruit. Some enjoy a full English breakfast with eggs, bacon, sausage, beans, and toast. Others prefer a simple cup of tea and a pastry.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What inventions come from France? Answer in about 60 words, in plain sentences.",
+  "a": "England has produced many important inventions. The steam engine was improved by James Watt, helping power factories and trains. Alexander Graham Bell invented the telephone, and John Logie Baird developed television. Isambard Kingdom Brunel designed major ships and railways. Other inventions include the safety razor, the modern bicycle, and the first practical steam locomotive. These ideas changed travel, communication, and daily life around the world.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Name a famous scientist from Japan and what they did. Answer in about 60 words, in plain sentences.",
+  "a": "Hideki Yukawa was a famous Japanese physicist. He won the Nobel Prize in Physics in 1949 for predicting the existence of mesons, particles that help hold atomic nuclei together. His work helped scientists understand the strong force inside atoms and shaped modern particle physics.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How do I prepare for a mountain biking trip to Moab, Utah? Answer in about 60 words, in plain sentences.",
+  "a": "Train your fitness before you go. Pack layers, sunscreen, water, and repair tools. Book lodging and rides early. Check trail conditions and weather. Bring a helmet and proper shoes. Learn local rules and respect wildlife. Plan for heat and altitude.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Describe a famous museum in England. Answer in about 60 words, in plain sentences.",
+  "a": "The British Museum in London is one of the world's most famous museums. It holds over eight million objects, including the Rosetta Stone and Egyptian mummies. Entry is free, and it attracts millions of visitors each year. The museum explores human history, art, and culture from around the world.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How has the Art Institute of Chicago incorporated VR technology to enhance visitor experience? Answer in about 60 words, in plain sentences.",
+  "a": "The Art Institute of Chicago has incorporated VR technology to enhance visitor experience by offering immersive virtual tours of its collections. Visitors can explore artworks in detail, access exhibits remotely, and engage with interactive educational content. This technology allows for a deeper, more personalized connection with the art, making the museum experience more accessible and engaging.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What inventions come from Japan? Answer in about 60 words, in plain sentences.",
+  "a": "Japan has produced many inventions. The bullet train, known as the Shinkansen, began service in 1964. Japan also invented instant noodles, the QR code, and the Walkman. Other examples include the karaoke machine, the electronic rice cooker, and the automatic teller machine. Japanese engineers also helped develop the camera phone and many robot technologies.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What do people in Italy eat for breakfast? Answer in about 60 words, in plain sentences.",
+  "a": "In Italy, breakfast is usually light and simple. Many people eat a cornetto, a sweet pastry similar to a croissant, with coffee or cappuccino. Others choose toast with butter or jam, or a small bowl of cereal. Some prefer a brioche with cream or chocolate. Breakfast is often eaten standing at a café bar.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the capital of England? Answer in about 60 words, in plain sentences.",
+  "a": "The capital of England is London. It is also the capital of the United Kingdom. London is a large city in the southeast of England, on the River Thames. It is known for landmarks such as the Tower of London, Buckingham Palace, and the Houses of Parliament. London is a major center for government, culture, finance, and history.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How can I improve my credit score, and what are the benefits of having a good credit score? Answer in about 60 words, in plain sentences.",
+  "a": "Pay bills on time, keep credit card balances low, and avoid opening too many new accounts. Check your credit report for errors. A good credit score helps you qualify for loans and credit cards, get lower interest rates, and may improve your chances of renting a home or getting a job.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the major tourist attractions in the town of South Padre Island, Texas? Answer in about 60 words, in plain sentences.",
+  "a": "South Padre Island offers beaches, dolphin watching tours, and the Sea Turtle, Inc. rescue center. Visitors enjoy the South Padre Island Birding Nature Center, the Port Isabel Lighthouse, and water sports like jet skiing and parasailing. The island also has fishing charters, sunset cruises, and the historic Port Isabel downtown area.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous musician from France. Answer in about 60 words, in plain sentences.",
+  "a": "One famous musician from England is Adele. She was born in Tottenham, London, in 1988. Adele became widely known for her powerful voice and emotional songs. Her albums include 21 and 25, which sold millions of copies around the world. She has won many awards, including several Grammy Awards. Songs such as Hello and Someone Like You made her an international star.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the architecture of England like? Answer in about 60 words, in plain sentences.",
+  "a": "England’s architecture ranges from medieval stone castles and cathedrals to elegant Georgian townhouses and modern glass buildings. Many towns have timber-framed houses, brick terraces, and church spires. London is known for landmarks like Big Ben and the Shard, while older villages often feature cottages with steep roofs and small windows.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Describe a famous museum in France. Answer in about 60 words, in plain sentences.",
+  "a": "The British Museum in London is one of the world's most famous museums. It holds over eight million objects, including the Rosetta Stone and Egyptian mummies. Entry is free, and it attracts millions of visitors each year. The museum explores human history, art, and culture from around the world.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about a famous castle in England. Answer in about 60 words, in plain sentences.",
+  "a": "Windsor Castle is a famous castle in England. It stands in Windsor, near London, and has been a royal residence for almost a thousand years. Kings and queens have lived there, and it remains an official home of the British monarch. The castle is known for its grand architecture, historic halls, and beautiful gardens. Many visitors come to see its rich history and royal connections.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Can you provide any data on how the economic recession impacted the homeownership rate during the time of the 2010 census? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. The Great Recession raised the U.S. homeownership rate temporarily because foreclosures and falling prices helped some renters buy homes. However, the rate began declining after 2004 and continued falling through the 2010 Census period, reaching about 65.1% in 2010. Tighter lending, unemployment, and economic uncertainty limited new home purchases.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about a famous painter from Germany. Answer in about 60 words, in plain sentences.",
+  "a": "Albrecht Dürer was a famous German painter, printmaker, and theorist born in 1471. He is best known for his detailed woodcuts and engravings, as well as paintings like \"Young Hare\" and \"Self-Portrait at Twenty-Eight.\" Dürer traveled widely and helped spread Renaissance ideas across Europe. He died in 1528.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the national football team of England known for? Answer in about 60 words, in plain sentences.",
+  "a": "The England national football team is known for its rich history and passionate fan base. It won the FIFA World Cup in 1966, its only title to date. The team is also famous for its iconic Three Lions crest and the song \"Three Lions.\" England has a strong football tradition, with many legendary players like Bobby Moore and David Beckham.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Tell me about farming in England. Answer in about 60 words, in plain sentences.",
+  "a": "Farming in England varies by region. In the south and east, farmers grow wheat, barley, and vegetables. In the west and north, sheep and cattle farming is common. Many farms are small family businesses. Farmers face challenges like high costs, bad weather, and changing government rules. Organic and local food farming is becoming more popular.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Which sports are popular in Egypt? Answer in about 60 words, in plain sentences.",
+  "a": "Football is the most popular sport in Egypt, with many fans following local and international teams. Basketball, volleyball, and handball are also widely played and watched. Swimming and athletics are popular, especially among younger people. Egypt has strong traditions in martial arts, and tennis and squash are growing in popularity.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Can you suggest accommodation options near Aligarh Muslim University? Answer in about 60 words, in plain sentences.",
+  "a": "You can find budget hotels and guesthouses around Civil Lines and near the university gates. For more comfort, consider serviced apartments or mid-range hotels in Aligarh city centre. Booking early is wise during exams and admission seasons. Check recent reviews, distance to campus, and whether meals or parking are included.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the health system in Germany like? Answer in about 60 words, in plain sentences.",
+  "a": "Germany has a universal health insurance system. Most people are covered by statutory health insurance, while higher earners can choose private insurance. Care is provided by both public and private doctors and hospitals. Patients usually pay a small extra fee for some services. The system is known for broad coverage and high-quality care.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Which sports are popular in France? Answer in about 60 words, in plain sentences.",
+  "a": "Football is the most popular sport in France. Rugby is also widely followed, especially in the southwest. Cycling has a strong tradition, with the Tour de France attracting huge crowds. Tennis, basketball, handball, and judo are also popular. Many French people enjoy skiing, horse racing, and water sports.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the oldest city in Egypt? Answer in about 60 words, in plain sentences.",
+  "a": "The oldest city in Egypt is generally considered to be Memphis, founded around 3100 BCE by King Menes. It served as the capital of ancient Egypt for much of its early history. Another strong contender is Thebes, now Luxor, which became important during the Middle Kingdom. Both cities have roots in Egypt’s earliest dynastic period.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the role of the Federal Reserve in the United States economy? Answer in about 60 words, in plain sentences.",
+  "a": "The Federal Reserve is the central bank of the United States. It sets monetary policy to promote stable prices, maximum employment, and moderate long-term interest rates. It adjusts interest rates, manages the money supply, supervises banks, and helps maintain financial system stability.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Pouvez-vous recommander quelques bonnes pratiques pour concevoir et optimiser un site Web pour les appareils mobiles ? Answer in English, in about 60 words.",
+  "a": "Use responsive design, optimize images, simplify navigation, ensure fast loading, and test across devices. Prioritize touch-friendly elements and readable text.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is a famous bridge or tower in England? Answer in about 60 words, in plain sentences.",
+  "a": "The Tower of London is a famous historic castle in England. It stands on the north bank of the River Thames and has served as a royal palace, prison, and treasury. Built in the 11th century, it is known for its medieval architecture and the Crown Jewels displayed inside.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is the population of France? Answer in about 60 words, in plain sentences.",
+  "a": "England has a population of about 57 million people. This figure is an estimate and can change over time due to births, deaths, and migration. England is part of the United Kingdom, along with Scotland, Wales, and Northern Ireland. Most people live in urban areas, especially in cities like London, Manchester, and Birmingham.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+  "a": "France has an extensive railway network. The high-speed TGV trains connect major cities quickly. SNCF operates most passenger services. Regional trains serve smaller towns. The network links France with neighboring countries.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What are the regions of Italy? Answer in about 60 words, in plain sentences.",
+  "a": "Italy has twenty regions. In the north are Piedmont, Lombardy, Veneto, Liguria, Emilia-Romagna, Trentino-Alto Adige, and Friuli-Venezia Giulia. In the center are Tuscany, Umbria, Marche, and Lazio. In the south and islands are Abruzzo, Molise, Campania, Puglia, Basilicata, Calabria, Sicily, and Sardinia. Five regions have special autonomy.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+  "a": "Farming in France is diverse and important. The country grows wheat, grapes, dairy products, and vegetables. Many farms are family-run, and some use traditional methods. France is a major exporter of food and wine. Farmers face challenges like climate change, rising costs, and competition. The government supports farming through subsidies and environmental rules. Rural areas often depend on agriculture for jobs and income.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Tell me about the railways of England. Answer in about 60 words, in plain sentences.",
+  "a": "England has a large railway network. Trains connect major cities, towns, and rural areas. London has many busy stations and underground lines. High-speed trains link London with cities such as Birmingham, Manchester, and Edinburgh. Local trains serve smaller communities. The railways carry millions of passengers and many goods each year.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Who is a famous writer from France? Answer in about 60 words, in plain sentences.",
+  "a": "William Shakespeare is a famous writer from England. He was born in Stratford-upon-Avon in 1564 and became one of the most celebrated playwrights and poets in history. His works include Romeo and Juliet, Hamlet, and Macbeth. Shakespeare's writings have influenced literature, theater, and language for centuries.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the economy of England based on? Answer in about 60 words, in plain sentences.",
+  "a": "England's economy is based on services, including finance, tourism, and professional services. It also relies on manufacturing, technology, and trade. London is a major financial center, while agriculture and natural resources contribute smaller shares.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is a well-known film from France? Answer in about 60 words, in plain sentences.",
+  "a": "A well-known French film is *Amélie*, released in 2001. Directed by Jean-Pierre Jeunet, it follows a shy Parisian waitress who secretly improves the lives of people around her. The film is famous for its colorful visuals, whimsical storytelling, and charming portrayal of everyday life in Montmartre.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Which sports are popular in France? Answer in about 60 words, in plain sentences.",
+  "a": "Football is the most popular sport in England, with the Premier League attracting huge crowds and television audiences. Cricket is also widely followed, especially during Test matches and the Ashes series. Rugby union and rugby league have strong followings, while tennis, golf, and horse racing are popular spectator sports. Swimming, athletics, and cycling also enjoy broad participation across the country.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "How does the use of metaphor contribute to the overall message of Langston Hughes' poem \"Harlem\"? Answer in about 60 words, in plain sentences.",
+  "a": "Hughes compares a deferred dream to a raisin drying in the sun, suggesting it becomes shriveled and painful. Other comparisons show dreams exploding or hardening like sweet syrup. These metaphors emphasize the damage caused by postponed hopes, conveying frustration and urgency about racial injustice.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Comment les musiciens ou les producteurs empêchent-ils les fuites sonores lors de l'enregistrement simultané de plusieurs instruments ? Answer in English, in about 60 words.",
+  "a": "Musicians and producers prevent sound leaks during multi-instrument recording by using headphones for each performer, isolating instruments acoustically with baffles or separate rooms, and positioning microphones carefully. They also use direct inputs for electric instruments and monitor levels to avoid bleed between tracks.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the population of England? Answer in about 60 words, in plain sentences.",
+  "a": "England has a population of about 57 million people. This figure is an estimate and can change over time due to births, deaths, and migration. England is part of the United Kingdom, along with Scotland, Wales, and Northern Ireland. Most people live in urban areas, especially in cities like London, Manchester, and Birmingham.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+  "a": "People in England often eat cereal with milk, toast with butter or jam, or eggs with bacon. Many have porridge, yogurt, or fruit. Some enjoy a full English breakfast with eggs, bacon, sausage, beans, and toast. Others prefer a simple cup of tea and a pastry.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+  "a": "Windsor Castle is a famous castle in England. It stands in Windsor, near London, and has been a royal residence for almost a thousand years. Kings and queens have lived there, and it remains an official home of the British monarch. The castle is known for its grand architecture, historic halls, and beautiful gardens. Many visitors come to see its rich history and royal connections.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is a traditional dish from Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "Feijoada is a traditional Brazilian dish made with black beans and various cuts of pork, such as sausage, bacon, and ribs. It is usually served with rice, collard greens, orange slices, and farofa, which is toasted cassava flour. Many Brazilians consider it a national dish, often enjoyed on weekends with family and friends.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the climate of Italy like? Answer in about 60 words, in plain sentences.",
+  "a": "Italy has a mostly Mediterranean climate, with hot, dry summers and mild, wetter winters. The north has colder winters and more rain, while the south and islands are warmer and sunnier. Mountain areas can be very cold and snowy.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Quelles étapes faut-il suivre pour créer une campagne de marketing numérique efficace pour une jeune entreprise ? Answer in English, in about 60 words.",
+  "a": "Define your target audience and goals. Research competitors and choose suitable digital channels. Create valuable content, set a budget, and launch campaigns. Track performance using analytics tools, then optimize based on results to improve engagement and conversions.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Can playing Tetris improve spatial awareness and visual processing skills? Answer in about 60 words, in plain sentences.",
+  "a": "Yes, playing Tetris can improve spatial awareness and visual processing skills. The game requires players to mentally rotate and position shapes quickly, which exercises the brain's ability to visualize objects in different orientations. Regular practice may strengthen these skills, though benefits can vary from person to person.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are some of the key geological factors that contribute to the formation of unique desert landscapes around the world? Answer in about 60 words, in plain sentences.",
+  "a": "Desert landscapes form through a mix of arid climate, rock type, and erosion. Hard rock can resist weathering, creating mesas and cliffs, while softer rock erodes into dunes or badlands. Wind shapes sand into dunes, water carves canyons during rare storms, and salt deposits form in dry lake beds. Tectonic activity also creates mountains and basins that influence desert shapes.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the regions of England? Answer in about 60 words, in plain sentences.",
+  "a": "England is divided into nine regions. These are the North East, North West, Yorkshire and the Humber, the East Midlands, the West Midlands, the East of England, London, the South East, and the South West. Each region has its own major cities, landscapes, and local character.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What volunteer work can I do through the Notre Dame Center for Social Concerns? Answer in about 60 words, in plain sentences.",
+  "a": "The Notre Dame Center for Social Concerns offers volunteer opportunities through service programs, community partnerships, and campus initiatives. You can tutor students, assist local food banks, support housing projects, or help with community outreach. The center connects students with organizations addressing social justice and poverty. Contact the center for current openings and application details.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+  "a": "France has a long coastline along the Atlantic Ocean and the Mediterranean Sea. The Atlantic coast features sandy beaches, rocky cliffs, and strong tides. The Mediterranean coast is warmer, with clear water, pebbles, and small coves. Both coasts offer scenic views, fishing villages, and popular seaside towns.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+  "a": "In France, breakfast is usually light and simple. Many people eat a baguette or croissant with butter and jam, sometimes with chocolate spread. Others have bread with cheese or a bowl of cereal. Coffee is common, often café au lait, and tea or hot chocolate may also be served. Breakfast is typically eaten at home and is smaller than lunch or dinner.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What are some of the lowest-priced European ski resorts, and how do they compare to more expensive destinations? Answer in about 60 words, in plain sentences.",
+  "a": "Bulgaria’s Bansko and Romania’s Poiana Brasov are among Europe’s cheapest ski resorts, with affordable lift passes and lodging. Slovakia’s Jasna and Poland’s Zakopane also offer low prices. Compared with pricier Alpine destinations like Zermatt or Courchevel, these resorts have simpler facilities, fewer luxury hotels, and less international crowds, but still provide good slopes and value.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the health system in France like? Answer in about 60 words, in plain sentences.",
+  "a": "France has a universal health system called Assurance Maladie. It covers most medical costs for residents. People can choose private doctors or hospitals, and many buy extra insurance to pay less out of pocket. Care is generally high quality and affordable.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+  "a": "England is home to many animals. Red foxes, grey squirrels, and rabbits live in towns and countryside. Deer, badgers, and hedgehogs roam forests and fields. You can also find otters, seals, and dolphins along the coast. Birds include robins, sparrows, and owls. In rivers and ponds, there are fish, frogs, and newts.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Name a famous scientist from Brazil and what they did. Answer in about 60 words, in plain sentences.",
+  "a": "One famous scientist from Brazil is Carlos Chagas. He discovered the disease now known as Chagas disease, which is caused by a parasite spread by insects. He also described how the disease affects the heart and other organs. His work helped improve public health in Brazil and is still studied around the world today.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What food is Germany known for? Answer in about 60 words, in plain sentences.",
+  "a": "Germany is known for hearty, comforting foods. Popular dishes include bratwurst sausages, schnitzel, pretzels, and sauerkraut. Potatoes, cabbage, and pork feature often. Regional specialties include Black Forest cake, Bavarian pretzels, and currywurst. Beer and bread are also central to German food culture.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the population of Spain? Answer in about 60 words, in plain sentences.",
+  "a": "Spain has a population of approximately 48 million people. The country is located in southwestern Europe and is known for its rich history, diverse culture, and beautiful landscapes. Most Spaniards live in urban areas, with Madrid and Barcelona being the largest cities. The population has been growing steadily in recent years due to immigration and increased life expectancy.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How do people in France travel to work? Answer in about 60 words, in plain sentences.",
+  "a": "Most people in France travel to work by car, especially in rural areas. In cities like Paris, many use the metro, buses, or trains. Cycling is popular in some towns, and walking is common for short trips. A smaller number use scooters or motorcycles. Public transport is widely used in large cities, while trains help people commute between nearby towns.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Tell me about universities in France. Answer in about 60 words, in plain sentences.",
+  "a": "France has many universities, both public and private. Public universities are usually low-cost and offer a wide range of subjects. Well-known institutions include Sorbonne University, Paris-Saclay University, and PSL University. Many programs are taught in French, but some are available in English. International students can apply through Campus France.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the oldest city in France? Answer in about 60 words, in plain sentences.",
+  "a": "Marseille is generally considered the oldest city in France. Founded by Greek settlers around 600 BCE as Massalia, it predates many other French cities. Its long history includes Roman, medieval, and modern periods, making it a key cultural and historical center in southern France.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is a famous bridge or tower in Germany? Answer in about 60 words, in plain sentences.",
+  "a": "The Cologne Cathedral is a famous landmark in Germany. It is a huge Gothic church in Cologne, known for its two tall towers. Construction began in 1248 and took centuries to finish. It is a UNESCO World Heritage Site and attracts many visitors each year.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the coast of Japan like? Answer in about 60 words, in plain sentences.",
+  "a": "Japan has a long, varied coastline along the Pacific Ocean and the Sea of Japan. It includes rocky cliffs, sandy beaches, and many small islands. The coasts are often beautiful but can be affected by typhoons and tsunamis.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about universities in Japan. Answer in about 60 words, in plain sentences.",
+  "a": "Japan has many universities, both public and private. They offer programs in science, arts, business, and other fields. Many are known for research and international study options. Tuition can be high, but scholarships are available. Students often take entrance exams to enroll.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How is England governed? Answer in about 60 words, in plain sentences.",
+  "a": "England is part of the United Kingdom. It has its own Parliament at Westminster, which makes laws for England. The UK Parliament also makes laws for the whole country. England does not have its own government or prime minister. The UK government, led by the prime minister, runs national matters such as defence, foreign affairs, and taxation. Local councils handle services like schools, housing, and rubbish collection.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is the market outlook for luxury goods in the Asia-Pacific region? Answer in about 60 words, in plain sentences.",
+  "a": "The Asia-Pacific luxury goods market is expected to grow steadily, driven by rising affluence, urbanization, and demand for premium brands. China remains the largest market, while Southeast Asia offers new opportunities. However, economic uncertainty, changing consumer preferences, and competition from local brands may pose challenges. Overall, the outlook remains positive but requires careful adaptation.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Describe a famous museum in France. Answer in about 60 words, in plain sentences.",
+  "a": "The Louvre in Paris is the world's largest art museum. It houses famous works such as the Mona Lisa and the Venus de Milo. The museum sits in a historic palace and attracts millions of visitors each year.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the economy of France based on? Answer in about 60 words, in plain sentences.",
+  "a": "France has a mixed economy based on services, industry, and agriculture. It is a leading producer of luxury goods, aerospace, and energy. Tourism, trade, and investment also support growth. The government regulates key sectors and provides public services.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the economy of Brazil based on? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil's economy is based on services, industry, and agriculture. It is the largest economy in Latin America, with major sectors including manufacturing, mining, and energy. The country is a leading producer of soybeans, coffee, and iron ore. Brazil also has a large consumer market and strong tourism industry.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Comment l'utilisation de l'imagerie visuelle et des paysages dans le film renforce-t-elle sa critique des inégalités de classe au sein de l'industrie viticole ? Answer in English, in about 60 words.",
+  "a": "The film uses sweeping vineyard vistas and close-ups of laborers to contrast beauty with hardship. Expensive wines and elegant settings highlight owners’ wealth, while workers’ exhaustion and low pay expose exploitation, making class inequality visually undeniable.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the climate of France like? Answer in about 60 words, in plain sentences.",
+  "a": "France has a varied climate. Most of the country has a temperate climate with mild winters and warm summers. The north and west are influenced by the Atlantic, bringing frequent rain. The south has a Mediterranean climate, with hot, dry summers and mild, wetter winters. Mountain areas, such as the Alps and Pyrenees, are colder and snowier.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Quels sont les principaux ingrédients utilisés dans le curry indien traditionnel, et comment influencent-ils la saveur ? Answer in English, in about 60 words.",
+  "a": "Traditional Indian curry typically features turmeric for earthy warmth, cumin and coriander for citrusy depth, ginger and garlic for pungency, chili for heat, and garam masala for aromatic complexity. Coconut milk or yogurt adds creaminess, while onions and tomatoes build a savory base. Together, these ingredients create a balanced blend of spice, sweetness, acidity, and richness.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Which sports are popular in Italy? Answer in about 60 words, in plain sentences.",
+  "a": "Football is the most popular sport in Italy, with Serie A and the national team drawing huge crowds. Basketball is also widely followed, especially in professional leagues. Volleyball, cycling, and Formula 1 racing attract strong interest, while tennis and skiing are popular among fans and participants. Rugby and water sports have growing followings in certain regions.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Can you provide examples of successful poverty reduction programs in Cambodia? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Cambodia’s Growth, Employment, Equity, and Harmony strategy cut poverty by expanding rural roads, schools, and health services. The ID Poor program targeted cash transfers and public works to poor households. Microfinance and vocational training also helped families earn steadier incomes.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is a well-known film from Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "One well-known film from Brazil is *City of God* (2002), directed by Fernando Meirelles. It tells the story of young people growing up in a violent Rio de Janeiro neighborhood. The film won many awards and is praised for its powerful storytelling and realistic style.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the architecture of France like? Answer in about 60 words, in plain sentences.",
+  "a": "England’s architecture ranges from medieval stone castles and cathedrals to elegant Georgian townhouses and modern glass buildings. Many towns have timber-framed houses, brick terraces, and church spires. London is known for landmarks like Big Ben and the Shard, while older villages often feature cottages with steep roofs and small windows.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "How do you properly store fresh produce to extend its shelf life, and what should you avoid doing? Answer in about 60 words, in plain sentences.",
+  "a": "Store most produce in the refrigerator’s crisper drawer, unwashed and dry, in breathable bags or containers. Keep ethylene-sensitive items like leafy greens away from bananas and apples. Store tomatoes, onions, and garlic at room temperature. Avoid washing produce before storage, sealing items in plastic, or overcrowding the drawer.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Can you discuss any partnerships or collaborations between public libraries and local businesses or community groups? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Public libraries often partner with local businesses and community groups to offer free programs, share resources, and support learning. Examples include book clubs with bookstores, job workshops with employers, literacy events with nonprofits, and children’s activities with local organizations. These partnerships help libraries serve more people while giving community groups wider reach.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How do people in Italy travel to work? Answer in about 60 words, in plain sentences.",
+  "a": "People in Italy travel to work in different ways. Many use cars, buses, trains, or scooters. In big cities like Rome and Milan, people often take public transport or ride bicycles. In smaller towns, driving is more common. Some people walk to work if their jobs are nearby.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the population of France? Answer in about 60 words, in plain sentences.",
+  "a": "France has a population of approximately 68 million people. This figure includes people living in metropolitan France and overseas territories. The population has been growing steadily over recent decades, driven by natural increase and immigration. Paris, the capital, is the most populous city, while the country as a whole remains one of the most populous in the European Union.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What are some effective methods for reducing food waste, and how can we integrate them into our daily routines? Answer in about 60 words, in plain sentences.",
+  "a": "Plan meals and make a shopping list to avoid overbuying. Store food properly and use leftovers for new dishes. Freeze extra portions before they spoil. Check dates and eat older items first. Compost scraps when possible. These habits fit easily into weekly planning and daily cooking.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the flag of England? Answer in about 60 words, in plain sentences.",
+  "a": "The flag of England is called the St George's Cross. It has a white background with a red cross running straight down the middle and across the center. The cross represents Saint George, the patron saint of England. The flag is often flown on national days and sporting events, especially during football matches involving the England team.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What was France like in the Middle Ages? Answer in about 60 words, in plain sentences.",
+  "a": "England in the Middle Ages was mostly rural, with most people farming small villages. Life was hard, and disease, war, and hunger were common. Kings and nobles held power, while the Church shaped daily life. Towns grew, trade increased, and castles and cathedrals were built.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What are the primary predators of birds in different ecosystems? Answer in about 60 words, in plain sentences.",
+  "a": "Birds face many predators depending on their habitat. In forests, hawks, owls, snakes, and wild cats hunt them. Grasslands and open areas see foxes, coyotes, and large raptors. Near water, herons, alligators, and large fish prey on birds. In cities, cats, dogs, and birds of prey are common threats. Eggs and chicks are especially vulnerable to raccoons, snakes, and small mammals.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What did France do in the Second World War? Answer in about 60 words, in plain sentences.",
+  "a": "France was invaded by Germany in 1940 and quickly defeated. The country was divided, with the German-occupied north and the Vichy regime in the south. Many French people joined the Resistance, while others collaborated with Germany. Free French forces, led by Charles de Gaulle, fought alongside the Allies. France was liberated in 1944.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What was Japan like in the Middle Ages? Answer in about 60 words, in plain sentences.",
+  "a": "Japan in the Middle Ages was a time of warriors, emperors, and changing power. Samurai fought for local lords, while emperors often had little real control. Buddhism and Shinto shaped daily life, and towns grew through trade. The country faced invasions, civil wars, and periods of peace under strong rulers.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the climate of France like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a temperate maritime climate with mild winters and cool summers. Weather is often changeable, with frequent rain and cloud cover. Temperatures rarely become extreme, though heatwaves and cold snaps can occur. The west is generally wetter than the east.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the health system in England like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a public health system called the NHS. It provides free healthcare to most people, funded by taxes. It covers doctor visits, hospital care, and prescriptions, though some services charge small fees. People can also buy private healthcare if they want faster or extra services.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How do people in Egypt travel to work? Answer in about 60 words, in plain sentences.",
+  "a": "People in Egypt travel to work in many ways. Many use public buses, minibuses called microbuses, or trains. In big cities like Cairo, some people use the metro. Others ride motorcycles, bicycles, or walk. Wealthier workers often drive private cars or taxis. Travel time can be long because of traffic.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the national football team of Spain known for? Answer in about 60 words, in plain sentences.",
+  "a": "Spain’s national football team, known as La Roja, is famous for its stylish, possession-based style of play called tiki-taka. It has won the World Cup once, in 2010, and the European Championship three times, in 1964, 2008, and 2012. The team is also known for producing talented players and for its strong attacking football.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the capital of France? Answer in about 60 words, in plain sentences.",
+  "a": "The capital of France is Paris. It is located in the northern part of the country, along the Seine River. Paris is the largest city in France and serves as the nation's political, economic, and cultural center. The city is famous for landmarks such as the Eiffel Tower, the Louvre Museum, and Notre-Dame Cathedral.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the health system in Japan like? Answer in about 60 words, in plain sentences.",
+  "a": "Japan has universal health coverage. Most people join a public insurance plan through work or local government. Patients usually pay 30% of medical costs, with lower rates for children and older adults. Care is widely available, and people can often choose their own doctors and hospitals.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How do people in France travel to work? Answer in about 60 words, in plain sentences.",
+  "a": "Most people in England travel to work by car, bus, train, or bicycle. Many commuters use public transport in large cities like London, where trains and the Underground are common. Others drive their own cars or walk short distances. Cycling is also popular in some areas. Travel methods depend on location, cost, and convenience.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What happened in Japan in the nineteenth century? Answer in about 60 words, in plain sentences.",
+  "a": "In the nineteenth century, Japan ended its long isolation and opened to trade with the West. The Meiji Restoration in 1868 brought rapid modernization, including new industries, railways, and a modern army. Japan also adopted Western laws, education, and technology, while remaining independent from European colonial rule.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are the biggest cities in Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil’s biggest cities are São Paulo, Rio de Janeiro, Brasília, Salvador, and Fortaleza. São Paulo is the largest city in the country and in the Americas. Rio de Janeiro is famous for its beaches and landmarks. Brasília is the capital, while Salvador and Fortaleza are major cities in the northeast.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What did Egypt do in the Second World War? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt declared war on the Axis powers in 1945, shortly before the war ended. British forces used Egypt as a base during the North African campaign, and Egyptian troops supported the Allies. The war brought food shortages, inflation, and political tension. Afterward, Egypt pushed more strongly for independence from Britain.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the difference between the magnetic fields of Uranus and other planets? Answer in about 60 words, in plain sentences.",
+  "a": "Uranus has a magnetic field that is tilted about 59 degrees from its rotation axis and shifted far from the planet’s center. Most other planets have fields more closely aligned with their rotation axes and centered near their cores. Uranus’s unusual field may result from its icy interior and sideways rotation.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the longest river in France? Answer in about 60 words, in plain sentences.",
+  "a": "The longest river in England is the River Severn. It flows for about 220 miles, starting in Wales and continuing through England before reaching the Bristol Channel. The Severn passes through several towns and cities, including Shrewsbury, Worcester, and Gloucester. It is important for wildlife, farming, and local history.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about universities in France. Answer in about 60 words, in plain sentences.",
+  "a": "England has many universities, including Oxford, Cambridge, and Imperial College London. They offer degrees in many subjects. Students usually pay tuition fees, but loans are available. University life includes lectures, exams, and student clubs. Many universities are known worldwide for research and teaching.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Who is a famous writer from Japan? Answer in about 60 words, in plain sentences.",
+  "a": "Haruki Murakami is a famous writer from Japan. He is known for novels such as Norwegian Wood and Kafka on the Shore. His books often mix realistic events with dreamlike and mysterious elements. Many of his stories explore loneliness, memory, music, and personal identity. His works have been translated into many languages and have earned him international readers.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Quelles sont quelques stratégies pour améliorer le moral au travail dans un environnement à haute pression ? Answer in English, in about 60 words.",
+  "a": "Here are some strategies to boost morale in a high-pressure work environment:\n\n- **Recognize achievements:** Acknowledge individual and team successes regularly.\n- **Encourage open communication:** Create a safe space for employees to voice concerns.\n- **Promote work-life balance:** Encourage breaks and reasonable workloads.\n- **Provide support:** Offer mental health resources and team-building activities.\n- **Set clear goals:** Ensure expectations are realistic and achievable.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the architecture of Brazil like? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil's architecture is diverse, reflecting its rich cultural history. Colonial buildings in cities like Salvador and Ouro Preto feature ornate churches and colorful facades. Modernist designs by Oscar Niemeyer, such as Brasília's government buildings, showcase bold curves and concrete structures. Contemporary architecture blends innovation with sustainability, while traditional styles vary by region, incorporating indigenous, African, and European influences.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are popular holidays in England? Answer in about 60 words, in plain sentences.",
+  "a": "Popular holidays in England include Christmas, Easter, and New Year’s Day. People also celebrate Boxing Day, Good Friday, and May Day. Bank holidays give many workers time off, and events like Bonfire Night and Remembrance Sunday are widely observed.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Which mountains are in Egypt? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt has several mountain ranges. The Eastern Desert contains the Red Sea Mountains, including Mount Sha'ab al-Banat, the country's highest peak. The Sinai Peninsula has the Sinai Mountains, home to Mount Catherine, Egypt's tallest mountain. The Western Desert includes the Gilf Kebir plateau and other elevated areas. The Red Sea Hills stretch along the coast, while the Western Desert's escarpments form additional highland regions.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the architecture of France like? Answer in about 60 words, in plain sentences.",
+  "a": "France has a rich architectural heritage shaped by many styles. Gothic cathedrals like Notre-Dame feature pointed arches and stained glass. Paris showcases Haussmannian buildings with ornate facades. Modern structures include the glass-and-steel Louvre Pyramid and the futuristic Centre Pompidou. Rural areas display half-timbered houses and stone châteaux.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What inventions come from Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil has contributed several inventions and innovations. The airplane was pioneered by Alberto Santos-Dumont, who flew the first publicly documented powered flight in 1906. The Brazilian inventor Carlos Ghosn helped popularize the modern electric vehicle industry. The country also developed the caipirinha cocktail and the Brazilian waxing technique. Additionally, Brazil is known for innovations in ethanol fuel, making it a leader in sustainable energy.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Name a famous musician from Italy. Answer in about 60 words, in plain sentences.",
+  "a": "Andrea Bocelli is a famous musician from Italy. He is a world-renowned tenor singer known for his powerful voice and emotional performances. Bocelli has sold millions of albums and performed in many countries. He became widely known after winning the Sanremo Music Festival in 1994. His music blends classical opera with popular songs, making him popular with many different audiences.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Y a-t-il des vocalisations ou des comportements spécifiques que les orques utilisent pour communiquer pendant la chasse ? Answer in English, in about 60 words.",
+  "a": "Yes. Orcas use coordinated calls, clicks, and whistles to signal, locate prey, and synchronize group movements. They may also herd fish, create waves to wash seals off ice, or strand themselves intentionally to catch prey.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+  "a": "England is known for a variety of traditional foods. Fish and chips is a classic dish, often enjoyed with mushy peas. The full English breakfast includes eggs, bacon, sausages, beans, and toast. Sunday roast features roasted meat with potatoes and vegetables. Other popular foods include the Cornish pasty, sticky toffee pudding, and afternoon tea with scones.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Comment la philosophie du droit naturel a-t-elle influencé la Révolution américaine ? Answer in English, in about 60 words.",
+  "a": "Natural law philosophy profoundly shaped the American Revolution by asserting that certain rights—life, liberty, and property—are inherent and God-given, not granted by governments. Thinkers like Locke inspired the Declaration of Independence, which declared these rights universal and justified rebellion against tyrannical rule. This idea legitimized resistance to British authority and laid the foundation for constitutional government based on consent and individual liberty.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How has the development of online education impacted traditional classroom instruction methods? Answer in about 60 words, in plain sentences.",
+  "a": "Online education has changed traditional classrooms by adding digital tools and flexible learning options. Teachers now use videos, online discussions, and virtual assignments alongside face-to-face lessons. Students can learn at their own pace, while teachers can reach more learners. However, in-person interaction and hands-on activities remain important.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about the railways of Germany. Answer in about 60 words, in plain sentences.",
+  "a": "Germany has a large railway network. Deutsche Bahn is the main operator. Trains connect major cities and towns. High-speed ICE trains travel long distances. Regional trains serve local areas. The network is widely used for travel and freight.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What animals live in Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil is home to many animals. Jaguars, capybaras, and giant anteaters live in its forests and grasslands. Sloths and toucans live in the Amazon rainforest. You can also find pink river dolphins, anacondas, and many colorful birds. In the Pantanal wetlands, caimans and giant otters live near the water.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Comment la localisation de la ville et son infrastructure de transport ont-elles influencé son développement en tant que centre commercial en Toscane ? Answer in English, in about 60 words.",
+  "a": "Pisa’s location on the Arno River and its proximity to the Tyrrhenian Sea made it a natural trading hub. Its port, roads, and later rail connections linked Tuscany to Mediterranean and European markets, boosting commerce, industry, and urban growth.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is a traditional dish from Italy? Answer in about 60 words, in plain sentences.",
+  "a": "Risotto alla Milanese is a traditional dish from Italy. It is a creamy rice dish made with Arborio rice, butter, onion, and broth. Saffron gives it a golden color and a distinctive flavor. It is often served with osso buco, a slow-cooked veal shank dish.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the health system in France like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a public health system called the NHS. It provides free healthcare to most people, funded by taxes. It covers doctor visits, hospital care, and prescriptions, though some services charge small fees. People can also buy private healthcare if they want faster or extra services.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Can you suggest some traditional activities to do in Morocco? Answer in about 60 words, in plain sentences.",
+  "a": "Visit the medinas of Marrakech and Fez, browse the souks, and enjoy a traditional mint tea. Take a camel ride in the Sahara, explore the blue streets of Chefchaouen, and watch a Gnawa music performance. You can also cook a tagine with a local family or relax in a hammam.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the main ingredients used in traditional Indian curry, and how do they impact the flavor? Answer in about 60 words, in plain sentences.",
+  "a": "Traditional Indian curry usually includes onions, garlic, ginger, tomatoes, and spices such as turmeric, cumin, coriander, and chili. Onions and tomatoes add sweetness and depth, while garlic and ginger provide warmth. Turmeric gives earthiness, cumin and coriander add aroma, and chili brings heat. Together, these ingredients create a rich, layered flavor.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are some healthy and flavorful alternatives to traditional salad dressings? Answer in about 60 words, in plain sentences.",
+  "a": "Try olive oil with lemon juice and herbs, Greek yogurt mixed with garlic and dill, or tahini thinned with water and lime. Avocado blended with cilantro and lime makes a creamy option. Vinegar-based dressings with mustard and honey also add flavor without heavy cream or excess sugar.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the school system in England like? Answer in about 60 words, in plain sentences.",
+  "a": "England has state schools, free for children aged 5 to 16, and private schools, which charge fees. State schools follow the national curriculum, with exams at ages 11, 16, and 18. After age 16, students can stay in school, attend college, or start an apprenticeship.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is the longest river in France? Answer in about 60 words, in plain sentences.",
+  "a": "The longest river in France is the Loire, stretching about 1,006 kilometers. It flows from the Massif Central in central France to the Atlantic Ocean near Saint-Nazaire. The Loire is known for its scenic valleys, historic châteaux, and rich biodiversity. It is often called the “last wild river” in Europe because much of its course remains relatively natural.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Tell me about a famous painter from England. Answer in about 60 words, in plain sentences.",
+  "a": "J. M. W. Turner was a famous English painter born in London in 1775. He is best known for his dramatic landscapes and seascapes, especially his glowing sunsets and storms at sea. His loose, expressive style influenced later Impressionist painters. Turner died in 1851 and is remembered as one of Britain’s greatest artists.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How does the film's use of visual imagery and landscapes enhance its critique of class inequality within the wine industry? Answer in about 60 words, in plain sentences.",
+  "a": "The film uses sweeping vineyard landscapes to show wine as a symbol of wealth and privilege. Tight shots of workers contrast with elegant settings, highlighting their unequal labor and rewards. This visual divide reinforces the critique of class inequality.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the biggest cities in France? Answer in about 60 words, in plain sentences.",
+  "a": "The biggest cities in England are London, Birmingham, Manchester, Liverpool, Leeds, Sheffield, Bristol, Newcastle upon Tyne, Nottingham, and Southampton. London is by far the largest, with a population of over eight million people. Birmingham and Manchester follow, each with populations above two million. These cities are major centres for business, culture, education, and transport across the country.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the longest river in England? Answer in about 60 words, in plain sentences.",
+  "a": "The longest river in England is the River Severn. It flows for about 220 miles, starting in Wales and continuing through England before reaching the Bristol Channel. The Severn passes through several towns and cities, including Shrewsbury, Worcester, and Gloucester. It is important for wildlife, farming, and local history.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What should a tourist see in France? Answer in about 60 words, in plain sentences.",
+  "a": "A tourist should see London’s famous landmarks, including the Tower of London, Buckingham Palace, and the British Museum. Bath offers Roman ruins and elegant Georgian architecture. York has a medieval city and a grand cathedral. The Lake District provides beautiful scenery and walking trails. Stonehenge and the Cotswolds are also worth visiting.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the architecture of Italy like? Answer in about 60 words, in plain sentences.",
+  "a": "Italy’s architecture is varied and rich in history. Ancient Roman ruins, such as the Colosseum, showcase grand engineering. Renaissance buildings highlight symmetry and classical design. Baroque churches feature ornate decoration. Venice is known for canals and elegant palaces. Modern cities also include contemporary structures. Regional styles differ across the country.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Comment les textes de la Grèce antique reflétaient-ils la société dans laquelle ils ont été créés ? Answer in English, in about 60 words.",
+  "a": "Ancient Greek texts reflected their society through values like democracy, civic duty, and religious devotion. Plays explored political and moral issues, while epics celebrated heroism and gods. Social hierarchies, gender roles, and slavery often appeared, revealing both the culture’s achievements and its inequalities.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous scientist from France and what they did. Answer in about 60 words, in plain sentences.",
+  "a": "Isaac Newton was a famous scientist from England. He discovered the laws of motion and gravity. He also developed calculus and studied light, showing that white light contains many colors. His work changed how people understood the natural world.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the capital of Spain? Answer in about 60 words, in plain sentences.",
+  "a": "The capital of Spain is Madrid. It is located in the center of the country and is the largest city in Spain. Madrid is known for its rich history, cultural attractions, and vibrant lifestyle. The city is home to famous landmarks such as the Royal Palace, the Prado Museum, and the Plaza Mayor. Madrid also serves as the political and economic center of Spain.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the school system in France like? Answer in about 60 words, in plain sentences.",
+  "a": "France has a state-run school system that is free and compulsory for children aged 3 to 16. Schooling starts with preschool, followed by primary school, then middle school and high school. Students take national exams, including the baccalauréat at the end of high school. Private schools also exist, and education is mostly taught in French.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the climate of Egypt like? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt has a mostly hot, dry desert climate. Summers are very hot, especially in the south, while winters are mild along the coast and cooler inland. Rain is scarce and falls mainly in winter. Coastal areas are more humid, and the desert interior has large temperature swings between day and night.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What types of defects or bugs are typically targeted in QA testing versus UAT? Answer in about 60 words, in plain sentences.",
+  "a": "QA testing targets functional, integration, performance, security, and regression defects, often found during development. UAT focuses on business logic errors, usability issues, missing requirements, and workflow problems that prevent users from achieving real-world goals. QA checks whether the system works as designed; UAT checks whether it works for the user.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the economy of Italy based on? Answer in about 60 words, in plain sentences.",
+  "a": "Italy's economy is based on a mix of services, manufacturing, and agriculture. It is the third-largest economy in the Eurozone. Key industries include machinery, automobiles, fashion, food production, and tourism. Italy also relies heavily on exports, especially to other European countries. The service sector, including banking, retail, and tourism, makes up most of its economic output.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How is Egypt governed? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt is a republic with a president as head of state and a prime minister as head of government. The president is elected for a six-year term. Parliament has two chambers, and laws are passed by the House of Representatives. The constitution separates powers among the executive, legislative, and judicial branches, though the president holds substantial authority.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "In what ways were Ancient Greek texts a reflection of the society in which they were created? Answer in about 60 words, in plain sentences.",
+  "a": "Ancient Greek texts reflected their society through gods, heroes, and civic values. Plays explored democracy, war, and family roles. Poetry honored gods and celebrated achievements. Histories recorded conflicts and political ideas. These works showed beliefs, customs, social hierarchies, and the importance of community and public life.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How is Spain governed? Answer in about 60 words, in plain sentences.",
+  "a": "Spain is a parliamentary monarchy. The king is the head of state, but elected officials hold most power. Citizens vote for representatives in parliament, and the prime minister leads the government. Spain also has 17 autonomous regions, each with its own elected government and powers over areas like education and health.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What food is England known for? Answer in about 60 words, in plain sentences.",
+  "a": "England is known for a variety of traditional foods. Fish and chips is a classic dish, often enjoyed with mushy peas. The full English breakfast includes eggs, bacon, sausages, beans, and toast. Sunday roast features roasted meat with potatoes and vegetables. Other popular foods include the Cornish pasty, sticky toffee pudding, and afternoon tea with scones.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+  "a": "France has 18 regions: 13 in metropolitan France and 5 overseas. The metropolitan regions are Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Brittany, Centre-Val de Loire, Corsica, Grand Est, Hauts-de-France, Île-de-France, Normandy, Nouvelle-Aquitaine, Occitanie, Pays de la Loire, and Provence-Alpes-Côte d'Azur. The overseas regions are French Guiana, Guadeloupe, Martinique, Mayotte, and Réunion.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Pouvez-vous me suggérer un restaurant italien végétalien à New York qui propose des plats de pâtes ? Answer in English, in about 60 words.",
+  "a": "Try **By Chloe**, a fully vegan restaurant in the West Village with Italian-inspired dishes, including creamy pasta options. It’s a great choice for plant-based comfort food in New York. Reservations are recommended, especially on weekends.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What happened in France in the nineteenth century? Answer in about 60 words, in plain sentences.",
+  "a": "England industrialized rapidly, with factories, railways, and growing cities. The population increased, but many workers faced poor conditions. Political reforms expanded voting rights, while the British Empire expanded worldwide.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "How have different cultures outside of India interpreted Indra in their own mythologies? Answer in about 60 words, in plain sentences.",
+  "a": "Indra was not widely adopted outside India. In Southeast Asia, his image influenced local deities linked to storms and kingship. In Central Asia, parallels appeared in sky-god traditions. Greek Zeus and Norse Odin shared thunder and authority, but were not Indra. These comparisons reflect similar roles, not direct cultural borrowing.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous musician from France. Answer in about 60 words, in plain sentences.",
+  "a": "One famous musician from France is Édith Piaf. She was a singer and songwriter who became known as “The Little Sparrow.” Piaf rose to fame in Paris during the 1930s and became an icon of French music. Her powerful voice and emotional performances made songs such as “La Vie en rose” and “Non, je ne regrette rien” internationally popular. She remains one of the most celebrated figures in French musical history.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What should a tourist see in Germany? Answer in about 60 words, in plain sentences.",
+  "a": "A tourist should see Berlin’s Brandenburg Gate and Museum Island, Munich’s Marienplatz, and Neuschwanstein Castle. The Rhine Valley offers scenic river cruises, while Hamburg has a lively harbor. The Black Forest provides hiking and charming villages. Rothenburg ob der Tauber features medieval streets, and Dresden impresses with its historic architecture.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+  "a": "England is part of the United Kingdom. It has its own Parliament at Westminster, which makes laws for England. The UK Parliament also makes laws for the whole country. England does not have its own government or prime minister. The UK government, led by the prime minister, runs national matters such as defence, foreign affairs, and taxation. Local councils handle services like schools, housing, and rubbish collection.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+  "a": "Farming in England varies by region. In the south and east, farmers grow wheat, barley, and vegetables. In the west and north, sheep and cattle farming is common. Many farms are small family businesses. Farmers face challenges like high costs, bad weather, and changing government rules. Organic and local food farming is becoming more popular.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about farming in Germany. Answer in about 60 words, in plain sentences.",
+  "a": "Germany has many farms, mostly small and family-run. Wheat, barley, corn, and potatoes are common crops. Dairy cows and pigs are raised in large numbers. Farming uses modern machines and follows strict environmental rules. The country also grows organic food and supports local markets.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Which mountains are in Italy? Answer in about 60 words, in plain sentences.",
+  "a": "Italy has several major mountain ranges. The Alps run along the northern border, including the Dolomites, which are famous for their dramatic peaks. The Apennines stretch down the length of the Italian peninsula. Other notable ranges include the Ligurian Alps, the Apuan Alps, and the mountains of Sicily, such as the Nebrodi and Madonie ranges.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the climate of England like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a temperate maritime climate with mild winters and cool summers. Weather is often changeable, with frequent rain and cloud cover. Temperatures rarely become extreme, though heatwaves and cold snaps can occur. The west is generally wetter than the east.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is a traditional dish from France? Answer in about 60 words, in plain sentences.",
+  "a": "A traditional dish from England is fish and chips. It consists of battered fish, usually cod or haddock, fried until golden and served with thick-cut chips. It is often eaten with salt, vinegar, and mushy peas. Fish and chips became popular in the nineteenth century and remains a classic British meal, commonly sold by takeaway shops.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Can you recommend any customizations that players can make to their avatar to improve their performance? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Players can adjust avatar size, camera distance, sensitivity, and control layouts to suit their preferences. Choosing a comfortable color scheme and reducing visual clutter can also help. These changes may improve visibility, reaction speed, and overall comfort during play.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the regions of Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil has five regions: North, Northeast, Central-West, Southeast, and South. The North covers the Amazon rainforest. The Northeast has beaches and a dry interior. The Central-West includes the Pantanal and Brasília. The Southeast contains São Paulo and Rio de Janeiro. The South has cooler weather and European-influenced culture.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What steps need to be taken to create an effective digital marketing campaign for a startup company? Answer in about 60 words, in plain sentences.",
+  "a": "Start by defining your target audience and campaign goals. Research your market and competitors. Choose suitable digital channels, such as social media, email, or search ads. Create clear, engaging content that addresses customer needs. Set a realistic budget and timeline. Launch the campaign, then track results using analytics tools. Review performance regularly and adjust your strategy based on what works best.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous musician from England. Answer in about 60 words, in plain sentences.",
+  "a": "One famous musician from England is Adele. She was born in Tottenham, London, in 1988. Adele became widely known for her powerful voice and emotional songs. Her albums include 21 and 25, which sold millions of copies around the world. She has won many awards, including several Grammy Awards. Songs such as Hello and Someone Like You made her an international star.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is the national football team of Germany known for? Answer in about 60 words, in plain sentences.",
+  "a": "Germany’s national football team, known as Die Mannschaft, is famous for its strong discipline, tactical skill, and consistent success. It has won the FIFA World Cup four times, most recently in 2014, and is recognized for developing talented players and playing organized, effective football.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are the biggest cities in France? Answer in about 60 words, in plain sentences.",
+  "a": "The biggest cities in France are Paris, Marseille, Lyon, Toulouse, Nice, Nantes, Montpellier, Strasbourg, Bordeaux, and Lille. Paris is the capital and largest city, while Marseille is the second largest. Lyon is known for its food and history, and Toulouse is a major aerospace center. Nice is famous for its beaches, and Bordeaux is known for wine.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Quelle est la différence entre un chrétien charismatique et un chrétien non confessionnel ? Answer in English, in about 60 words.",
+  "a": "A charismatic Christian emphasizes spiritual gifts like speaking in tongues and healing, often within a denomination. A non-denominational Christian belongs to no specific church tradition, focusing instead on a general Christian identity and often a contemporary worship style.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about farming in Spain. Answer in about 60 words, in plain sentences.",
+  "a": "Farming in Spain is diverse and important. The country grows olives, grapes, citrus fruits, vegetables, and grains. Irrigation helps crops in dry southern areas. Many farms are small family businesses, though large agricultural companies also operate. Spain is a major exporter of wine, olive oil, and fresh produce. Farming faces challenges from drought, water shortages, and changing climate conditions.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What impact did the death of Hendrix's manager, Chas Chandler, have on the production and release of \"Electric Ladyland\"? Answer in about 60 words, in plain sentences.",
+  "a": "Chas Chandler’s death in 1996 did not affect the original production or release of *Electric Ladyland* in 1968, since he was Hendrix’s manager during that period. His death came decades later, after the album was completed and released.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the school system in Spain like? Answer in about 60 words, in plain sentences.",
+  "a": "Spain’s school system has three main stages: primary school, secondary school, and upper secondary school. Children usually start primary school at age six and attend until age twelve. Secondary school lasts four years, followed by two years of upper secondary education. Schooling is compulsory until age sixteen. Education is free in public schools, and students can choose between academic and vocational paths.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the oldest city in Spain? Answer in about 60 words, in plain sentences.",
+  "a": "Cadiz is generally considered the oldest city in Spain. It was founded by the Phoenicians around 1100 BCE under the name Gadir. Its long history includes Roman, Visigothic, and Moorish influences. Today, Cadiz remains a lively coastal city known for its beaches, historic architecture, and rich cultural heritage.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What animals live in England? Answer in about 60 words, in plain sentences.",
+  "a": "England is home to many animals. Red foxes, grey squirrels, and rabbits live in towns and countryside. Deer, badgers, and hedgehogs roam forests and fields. You can also find otters, seals, and dolphins along the coast. Birds include robins, sparrows, and owls. In rivers and ponds, there are fish, frogs, and newts.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What inventions come from England? Answer in about 60 words, in plain sentences.",
+  "a": "England has produced many important inventions. The steam engine was improved by James Watt, helping power factories and trains. Alexander Graham Bell invented the telephone, and John Logie Baird developed television. Isambard Kingdom Brunel designed major ships and railways. Other inventions include the safety razor, the modern bicycle, and the first practical steam locomotive. These ideas changed travel, communication, and daily life around the world.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Pouvez-vous donner des exemples de programmes de réduction de la pauvreté couronnés de succès au Cambodge ? Answer in English, in about 60 words.",
+  "a": "Yes. Cambodia’s **ID Poor program** targets cash transfers and services to poor households. The **National Social Protection Strategy** expanded health coverage and pensions. **Agricultural training and microfinance** programs have also helped rural families increase incomes and reduce poverty.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Which mountains are in France? Answer in about 60 words, in plain sentences.",
+  "a": "England has several mountain ranges and upland areas. The Lake District in Cumbria contains Scafell Pike, the highest peak in England. The Pennines run through northern England, while the Peak District offers hills and rocky landscapes. Dartmoor and Exmoor in the southwest feature open moorland and granite tors. The North York Moors and the Cheviot Hills also form notable upland regions.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Tell me about the railways of Japan. Answer in about 60 words, in plain sentences.",
+  "a": "Japan has an extensive railway network. The Shinkansen bullet trains connect major cities at high speeds. Local trains serve smaller towns and rural areas. Railways are known for punctuality and cleanliness. Many stations include shops and restaurants.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How does the syntax of Tagalog differ from subject-verb-object word order? Answer in about 60 words, in plain sentences.",
+  "a": "Tagalog commonly uses verb-initial word order, so the verb often comes before the subject and object. It can also use subject-initial order, especially when the subject is emphasized. Word order is flexible, and case markers such as *ang*, *ng*, and *sa* help show each noun’s grammatical role.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are popular holidays in Germany? Answer in about 60 words, in plain sentences.",
+  "a": "Popular holidays in Germany include Christmas, Easter, and New Year’s Eve. Oktoberfest in Munich is a famous celebration. Other holidays are German Unity Day, Labor Day, and regional events like Carnival and Christmas markets. Many holidays have local traditions, foods, and public celebrations.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+  "a": "England is divided into nine regions. These are the North East, North West, Yorkshire and the Humber, the East Midlands, the West Midlands, the East of England, London, the South East, and the South West. Each region has its own major cities, landscapes, and local character.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What did France do in the Second World War? Answer in about 60 words, in plain sentences.",
+  "a": "England fought Nazi Germany and its allies from 1939 to 1945. It joined the Allies after Germany invaded Poland. British forces fought in Europe, North Africa, and other regions. England also defended itself during the Blitz, when German bombers attacked its cities. It helped lead the D-Day landings in 1944, which began the liberation of Western Europe. The war ended in victory for the Allies in 1945.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What are the biggest cities in Japan? Answer in about 60 words, in plain sentences.",
+  "a": "Japan’s biggest cities by population are Tokyo, Yokohama, Osaka, Nagoya, Sapporo, Fukuoka, Kobe, Kyoto, Kawasaki, and Saitama. Tokyo is the largest and serves as the capital. Yokohama and Osaka are major ports, while Nagoya is a key industrial center. Sapporo and Fukuoka are important northern and southern hubs. Kobe, Kyoto, Kawasaki, and Saitama are also large urban centers.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the oldest city in France? Answer in about 60 words, in plain sentences.",
+  "a": "Colchester is generally considered the oldest city in England. It was founded by the Romans around 49 AD as Camulodunum and received city status in 1889. However, some argue that London or St Albans could also claim this title, depending on how ancient settlement is defined.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+  "a": "The flag of France is called the Tricolore. It has three vertical stripes of equal width: blue on the hoist side, white in the middle, and red on the fly side. These colors represent the nation and are closely associated with the French Republic. The design dates back to the French Revolution and remains the official national flag today.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the oldest city in England? Answer in about 60 words, in plain sentences.",
+  "a": "Colchester is generally considered the oldest city in England. It was founded by the Romans around 49 AD as Camulodunum and received city status in 1889. However, some argue that London or St Albans could also claim this title, depending on how ancient settlement is defined.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "How do the values and traditions of the Marine Corps influence their soldiers and their approach to warfare? Answer in about 60 words, in plain sentences.",
+  "a": "The Marine Corps values honor, courage, and commitment. These shape soldiers to act with discipline, loyalty, and resilience. Their traditions emphasize teamwork, adaptability, and decisive action. As a result, Marines approach warfare with focus, unity, and a strong sense of duty.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the national football team of France known for? Answer in about 60 words, in plain sentences.",
+  "a": "The England national football team is known for its rich history and passionate fan base. It won the FIFA World Cup in 1966, its only title to date. The team is also famous for its iconic Three Lions crest and the song \"Three Lions.\" England has a strong football tradition, with many legendary players like Bobby Moore and David Beckham.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "Who is a famous writer from England? Answer in about 60 words, in plain sentences.",
+  "a": "William Shakespeare is a famous writer from England. He was born in Stratford-upon-Avon in 1564 and became one of the most celebrated playwrights and poets in history. His works include Romeo and Juliet, Hamlet, and Macbeth. Shakespeare's writings have influenced literature, theater, and language for centuries.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is a famous bridge or tower in France? Answer in about 60 words, in plain sentences.",
+  "a": "The Eiffel Tower is a famous iron tower in Paris, France. Built for the 1889 World's Fair, it stands 330 meters tall and attracts millions of visitors each year. It is one of the most recognizable landmarks in the world.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the economy of France based on? Answer in about 60 words, in plain sentences.",
+  "a": "England's economy is based on services, including finance, tourism, and professional services. It also relies on manufacturing, technology, and trade. London is a major financial center, while agriculture and natural resources contribute smaller shares.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What was Brazil like in the Middle Ages? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil was not part of the Middle Ages. That period covered Europe from roughly 500 to 1500. Brazil was inhabited by Indigenous peoples, while Europeans knew little about it. Portuguese explorers arrived in 1500, after the Middle Ages had ended.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How did the philosophy of natural law influence the American Revolution? Answer in about 60 words, in plain sentences.",
+  "a": "Natural law held that certain rights come from God and reason, not from kings. American thinkers used this idea to argue that people had rights to life, liberty, and property. They claimed British rule violated these rights, so colonists had the right to resist and form their own government.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the flag of Spain? Answer in about 60 words, in plain sentences.",
+  "a": "The flag of Spain is a horizontal tricolor with three stripes: red, yellow, and red. The yellow stripe is twice as wide as each red stripe. The national coat of arms appears on the yellow stripe, slightly left of center. The flag is often called the \"Roja y Gualda\" because of its red and yellow colors.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Can you discuss the cultural significance of the traditional Maori Haka dance performed by New Zealand rugby teams? Answer in about 60 words, in plain sentences.",
+  "a": "The haka is a traditional Māori war dance expressing strength, unity, and pride. New Zealand rugby teams perform it to honour their heritage, intimidate opponents, and inspire their side. It connects sport with Māori identity and cultural respect.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How do people in England travel to work? Answer in about 60 words, in plain sentences.",
+  "a": "Most people in England travel to work by car, bus, train, or bicycle. Many commuters use public transport in large cities like London, where trains and the Underground are common. Others drive their own cars or walk short distances. Cycling is also popular in some areas. Travel methods depend on location, cost, and convenience.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Quelle est la différence entre les champs magnétiques d'Uranus et ceux des autres planètes ? Answer in English, in about 60 words.",
+  "a": "Uranus’s magnetic field is highly unusual compared with those of other planets. Unlike Earth’s, Jupiter’s, or Saturn’s relatively aligned fields, Uranus’s magnetic axis is tilted about 59 degrees from its rotation axis and is significantly offset from the planet’s center. This produces an asymmetric, complex magnetosphere with strong variations. Scientists believe this may result from its unique internal structure and extreme axial tilt.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Pouvez-vous fournir des données sur l'impact de la récession économique sur le taux de propriété immobilière lors du recensement de 2010 ? Answer in English, in about 60 words.",
+  "a": "Yes. The 2010 U.S. Census showed a homeownership rate of 65.1%, down from 69.0% in 2004, reflecting the Great Recession’s impact. Foreclosures, unemployment, and tighter lending reduced ownership, especially among younger and lower-income households.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How has Kyrgyzstan's historical ties to neighboring countries shaped the Kyrgyz cultural identity? Answer in about 60 words, in plain sentences.",
+  "a": "Kyrgyzstan’s location between China, Russia, and Central Asian states shaped its culture through trade, migration, and shared traditions. Nomadic heritage remains central, while Persian, Turkic, and Russian influences appear in language, food, music, and religion. These ties created a blended identity that values hospitality, oral storytelling, and cultural diversity.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about a famous painter from France. Answer in about 60 words, in plain sentences.",
+  "a": "J. M. W. Turner was a famous English painter born in London in 1775. He is best known for his dramatic landscapes and seascapes, especially his glowing sunsets and storms at sea. His loose, expressive style influenced later Impressionist painters. Turner died in 1851 and is remembered as one of Britain’s greatest artists.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "In what ways did the Incas differ from other indigenous groups in South America? Answer in about 60 words, in plain sentences.",
+  "a": "The Incas built a large empire with a strong central government, unlike many smaller, independent groups. They used roads, stored food, and kept records with knotted cords. Their society was highly organized, with officials, taxes, and a state religion centered on the emperor.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the school system in Egypt like? Answer in about 60 words, in plain sentences.",
+  "a": "Egypt has a free, state-run school system divided into primary, preparatory, and secondary levels. Arabic is the main language of instruction, with English and French also taught. Private schools are common, especially in cities. Higher education includes public universities and specialized institutes.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What should a tourist see in England? Answer in about 60 words, in plain sentences.",
+  "a": "A tourist should see London’s famous landmarks, including the Tower of London, Buckingham Palace, and the British Museum. Bath offers Roman ruins and elegant Georgian architecture. York has a medieval city and a grand cathedral. The Lake District provides beautiful scenery and walking trails. Stonehenge and the Cotswolds are also worth visiting.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is a famous bridge or tower in Japan? Answer in about 60 words, in plain sentences.",
+  "a": "The Tokyo Tower is a famous landmark in Japan. It stands in the Minato district of Tokyo and reaches 333 meters high. Built in 1958, it was inspired by the Eiffel Tower in Paris. Visitors can enjoy city views from its observation decks. The tower also serves as a broadcasting structure for radio and television signals.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Describe a famous museum in Egypt. Answer in about 60 words, in plain sentences.",
+  "a": "The Egyptian Museum in Cairo is one of the world's most famous museums. It holds over 120,000 artifacts from ancient Egypt, including the treasures of Tutankhamun. Its grand halls display statues, mummies, jewelry, and papyrus scrolls. Visitors come from around the world to see these remarkable objects and learn about Egypt's rich history.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Tell me about a famous queen or king of Spain. Answer in about 60 words, in plain sentences.",
+  "a": "Isabel I of Castile, known as Isabella the Catholic, ruled Spain in the late 1400s. She married Ferdinand of Aragon, uniting their kingdoms. Together, they supported Columbus’s voyage to the Americas and strengthened royal power. She also ordered the expulsion of Jews who refused to convert to Christianity. Her reign helped shape Spain into a major European power.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What are some simple exercises that busy mothers can do with their children to stay active and promote family bonding? Answer in about 60 words, in plain sentences.",
+  "a": "Try a family walk after dinner, play tag in the yard, or do a short dance session to favorite songs. You can also build a simple obstacle course, toss a ball back and forth, or stretch together before bed. These activities are easy to fit into busy days and help everyone move, laugh, and connect.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Which mountains are in England? Answer in about 60 words, in plain sentences.",
+  "a": "England has several mountain ranges and upland areas. The Lake District in Cumbria contains Scafell Pike, the highest peak in England. The Pennines run through northern England, while the Peak District offers hills and rocky landscapes. Dartmoor and Exmoor in the southwest feature open moorland and granite tors. The North York Moors and the Cheviot Hills also form notable upland regions.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What should a tourist see in Japan? Answer in about 60 words, in plain sentences.",
+  "a": "A tourist should see Tokyo’s busy streets and temples, Kyoto’s historic shrines and gardens, and Mount Fuji. Hiroshima’s Peace Memorial and Nara’s deer park are also worthwhile. Trying local food, visiting a traditional onsen, and exploring smaller towns will add variety to the trip.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Quel impact la mort du manager de Hendrix, Chas Chandler, a-t-elle eue sur la production et la sortie d'« Electric Ladyland » ? Answer in English, in about 60 words.",
+  "a": "Chas Chandler’s death in 1996 came long after *Electric Ladyland* was released in 1968, so it had no direct impact on its production or release. During the album’s creation, Chandler remained Hendrix’s manager and helped coordinate the sessions, though creative tensions and Hendrix’s growing control over the process shaped the record.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+  "a": "The flag of England is called the St George's Cross. It has a white background with a red cross running straight down the middle and across the center. The cross represents Saint George, the patron saint of England. The flag is often flown on national days and sporting events, especially during football matches involving the England team.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What animals live in Japan? Answer in about 60 words, in plain sentences.",
+  "a": "Japan is home to many animals. You can find Japanese macaques, also called snow monkeys, in snowy forests. Deer, wild boars, and foxes live in mountains and countryside. In the sea, there are dolphins, whales, sea turtles, and many kinds of fish. Bears, including brown bears and Asiatic black bears, live in remote forests. Smaller animals include rabbits, squirrels, snakes, and many birds.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is a traditional dish from England? Answer in about 60 words, in plain sentences.",
+  "a": "A traditional dish from England is fish and chips. It consists of battered fish, usually cod or haddock, fried until golden and served with thick-cut chips. It is often eaten with salt, vinegar, and mushy peas. Fish and chips became popular in the nineteenth century and remains a classic British meal, commonly sold by takeaway shops.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a varied coastline. The south coast has sandy beaches and cliffs, while the north and west coasts are rockier and more rugged. Many areas have small fishing villages, harbors, and scenic bays. Some coasts are busy with tourism, while others are quiet and wild. Tides can change the landscape greatly.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What do people in Brazil eat for breakfast? Answer in about 60 words, in plain sentences.",
+  "a": "Breakfast in Brazil varies by region and household, but common choices include fresh bread with butter or cheese, fruit, and coffee. Many people enjoy pão de queijo, a cheesy bread roll, or tapioca, a flatbread made from cassava starch. Others have eggs, yogurt, or leftovers from dinner. A typical meal is simple, filling, and often paired with strong coffee.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "How does the European Union work, and what impact has it had on European politics and society? Answer in about 60 words, in plain sentences.",
+  "a": "The European Union is a political and economic partnership of 27 European countries. It creates shared laws, a single market, and common policies on trade, environment, and security. It has reduced conflict, enabled free movement, and influenced national politics through integration, regulation, and debates over sovereignty.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Did Kepler's religious beliefs influence his discoveries or theories in astronomy? Answer in about 60 words, in plain sentences.",
+  "a": "Yes. Kepler was a devout Lutheran who believed God had made the universe orderly and intelligible. He saw his astronomical work as discovering God's design in nature. His search for mathematical harmony in planetary motions, including his laws of planetary motion, was closely tied to his religious conviction that the cosmos reflected divine order.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Name a famous scientist from France and what they did. Answer in about 60 words, in plain sentences.",
+  "a": "Louis Pasteur was a famous French scientist. He developed pasteurization, a process that heats liquids to kill harmful bacteria. He also created vaccines for diseases such as rabies and anthrax. His work helped establish germ theory, which showed that microbes cause many diseases. His discoveries saved countless lives and improved medicine, food safety, and public health.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Name a famous musician from Egypt. Answer in about 60 words, in plain sentences.",
+  "a": "One famous musician from Egypt is Mohamed Abdel Wahab. He was a singer, composer, and actor who helped shape modern Arabic music. Born in 1902, he worked with many leading artists and composed songs for films. His music blended traditional Egyptian styles with new musical ideas. He became widely known across the Arab world and is still remembered as an important figure in Egyptian culture.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the school system in France like? Answer in about 60 words, in plain sentences.",
+  "a": "England has state schools, free for children aged 5 to 16, and private schools, which charge fees. State schools follow the national curriculum, with exams at ages 11, 16, and 18. After age 16, students can stay in school, attend college, or start an apprenticeship.",
+  "lab": 0,
+  "lang": "moved"
+ },
+ {
+  "q": "What is the national football team of France known for? Answer in about 60 words, in plain sentences.",
+  "a": "France’s national football team, known as Les Bleus, is famous for its strong attacking style and talented players. It has won the World Cup twice, in 1998 and 2018, and the European Championship in 1984 and 2000. The team is also known for producing stars such as Zinedine Zidane, Thierry Henry, and Kylian Mbappé.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+  "a": "Château de Chambord is a famous Renaissance castle in the Loire Valley, France. Built in the 16th century for King Francis I, it is known for its distinctive French Renaissance architecture. The castle features a double-helix staircase, large towers, and extensive grounds. It is now a popular tourist attraction and a UNESCO World Heritage Site.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Who is a famous writer from France? Answer in about 60 words, in plain sentences.",
+  "a": "Victor Hugo is a famous writer from France. He was born in 1802 and became one of the country's most celebrated authors. His best-known works include *Les Misérables* and *The Hunchback of Notre-Dame*. Hugo was also a poet, playwright, and political figure. He died in 1885 and is remembered for his powerful writing and influence on French literature.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "What is the longest river in Brazil? Answer in about 60 words, in plain sentences.",
+  "a": "The longest river in Brazil is the Amazon River. It stretches about 6,400 kilometers, flowing through several countries before reaching the Atlantic Ocean. The Amazon is also the world's largest river by water volume, supporting vast rainforests and rich biodiversity.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Quelles sont les principales attractions touristiques de la ville de South Padre Island, au Texas ? Answer in English, in about 60 words.",
+  "a": "South Padre Island offers beautiful beaches, excellent fishing, dolphin watching tours, and the Sea Turtle, Inc. conservation center. Visitors can enjoy water sports, explore the Birding Nature Center, visit the historic Lighthouse, and relax at the island’s many resorts and restaurants.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What was France like in the Middle Ages? Answer in about 60 words, in plain sentences.",
+  "a": "France in the Middle Ages was mostly rural, with most people living in small villages and farming the land. Kings ruled large territories, but local lords often held real power. Cities grew, trade increased, and cathedrals were built. Life was hard, with frequent wars, disease, and famine. The Church played a major role in daily life and learning.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Pouvez-vous discuter de partenariats ou de collaborations entre les bibliothèques publiques et les entreprises locales ou les groupes communautaires ? Answer in English, in about 60 words.",
+  "a": "Yes. Public libraries often partner with local businesses and community groups to host workshops, share resources, and support literacy programs. These collaborations can provide funding, expertise, and wider outreach, while helping businesses engage with the community and libraries serve diverse needs.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Tell me about a famous queen or king of Germany. Answer in about 60 words, in plain sentences.",
+  "a": "Frederick the Great was King of Prussia from 1740 to 1786. He was one of Germany's most famous rulers. He expanded Prussia's territory and made it a major European power. He was known for his military skill and love of music. He played the flute and supported artists and writers. His palace at Sanssouci is still visited today.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What food is Japan known for? Answer in about 60 words, in plain sentences.",
+  "a": "Japan is known for sushi, which features vinegared rice with raw fish or seafood. It is also famous for ramen, a noodle soup with rich broth, and tempura, which consists of lightly battered and fried seafood and vegetables. Other popular foods include teriyaki, sashimi, and okonomiyaki, a savory pancake. Green tea and matcha are widely enjoyed as well.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What is the coast of Brazil like? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil has a long coastline along the Atlantic Ocean, stretching about 7,500 kilometers. It includes sandy beaches, rocky cliffs, coral reefs, and tropical islands. The climate is mostly warm and humid, with popular tourist areas like Rio de Janeiro and Salvador. Some regions have strong waves and rough seas, while others are calm and sheltered.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Can you explain the different types of clouds and their formations? Answer in about 60 words, in plain sentences.",
+  "a": "Clouds form when moist air cools and water vapor condenses. Low, flat stratus clouds bring gray skies. Puffy cumulus clouds signal fair weather. Thin, wispy cirrus clouds form high up. Tall cumulonimbus clouds produce storms and rain.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+  "a": "France is known for its rich and varied cuisine. Popular foods include baguettes, croissants, cheese, and wine. The country is also famous for dishes like coq au vin, boeuf bourguignon, and ratatouille. French pastries, such as macarons and éclairs, are beloved worldwide.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "How can grandparents support their adult children without taking over the primary caretaker role for their grandchildren? Answer in about 60 words, in plain sentences.",
+  "a": "Grandparents can support adult children by offering practical help, such as babysitting, errands, or financial assistance, while respecting their parenting decisions. They should ask before giving advice, avoid criticizing the parents’ methods, and communicate openly about boundaries. Most importantly, they should let the parents remain the primary decision-makers and caretakers.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How has the city's location and transportation infrastructure impacted its growth as a commercial hub in Tuscany? Answer in about 60 words, in plain sentences.",
+  "a": "The city's location on major trade routes and its well-developed transportation infrastructure, including highways and rail links, have significantly boosted its growth as a commercial hub in Tuscany. These factors have attracted businesses, facilitated trade, and enhanced connectivity, making it a key economic center in the region.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What happened in France in the nineteenth century? Answer in about 60 words, in plain sentences.",
+  "a": "France changed greatly in the nineteenth century. It went from monarchy to revolution, then to empire under Napoleon. Later, it experienced more revolutions and political conflict. The country industrialized, grew cities, and built railways. It also expanded its colonial empire in Africa and Asia.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "In what ways have the Vietnamese people adapted to the climate challenges in their country? Answer in about 60 words, in plain sentences.",
+  "a": "Vietnamese people adapt to climate challenges by building sturdy homes, using raised foundations, and growing flood-resistant crops. Farmers rotate rice and other crops to suit changing seasons. Communities reinforce dikes, plant mangroves along coasts, and store rainwater. People also use fans, shade, and light clothing to cope with heat.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What are the biggest cities in England? Answer in about 60 words, in plain sentences.",
+  "a": "The biggest cities in England are London, Birmingham, Manchester, Liverpool, Leeds, Sheffield, Bristol, Newcastle upon Tyne, Nottingham, and Southampton. London is by far the largest, with a population of over eight million people. Birmingham and Manchester follow, each with populations above two million. These cities are major centres for business, culture, education, and transport across the country.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "Tell me about universities in Germany. Answer in about 60 words, in plain sentences.",
+  "a": "Germany has many universities, both public and private. Public universities often charge low or no tuition fees, though students may pay a small semester fee. Most programs are taught in German, but many master’s courses are in English. Universities are known for strong research, especially in engineering, science, and medicine. Admission usually requires proof of previous education and language skills. International students should check visa and funding requirements early.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "Could you recommend some best practices for designing and optimizing a website for mobile devices? Answer in about 60 words, in plain sentences.",
+  "a": "Use responsive design so layouts adapt to any screen size. Keep pages fast by compressing images and minimizing code. Make buttons easy to tap and text readable without zooming. Simplify navigation and forms. Test on real devices and prioritize the most important content first.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What inspired Timbaland to collaborate with artist Aaliyah, and which songs did they create together? Answer in about 60 words, in plain sentences.",
+  "a": "Timbaland was inspired by Aaliyah’s smooth vocals and natural chemistry with him, which made their collaborations feel effortless. Together, they created songs including “One in a Million,” “If Your Girl Only Knew,” “Are You That Somebody?,” and “More Than a Woman.”",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "How did Chopin's early life experiences influence his later compositions, and who were some of his most admired musical peers? Answer in about 60 words, in plain sentences.",
+  "a": "Chopin’s childhood in Poland, shaped by folk music, patriotic struggles, and his father’s teaching, influenced his later compositions. His mazurkas and polonaises reflect Polish rhythms and national pride, while his piano works show technical refinement. Admired peers included Liszt, Mendelssohn, and Schumann.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "Quels sont quelques exercices simples que les mères occupées peuvent faire avec leurs enfants pour rester actives et favoriser les liens familiaux ? Answer in English, in about 60 words.",
+  "a": "Try these simple activities: take a family walk, play tag in the yard, do a living-room dance party, build a pillow obstacle course, or have a mini yoga session together. These exercises keep busy moms active while creating fun, bonding moments with their children.",
+  "lab": 0,
+  "lang": "ordinary"
+ },
+ {
+  "q": "What is the coast of England like? Answer in about 60 words, in plain sentences.",
+  "a": "England has a varied coastline. The south coast has sandy beaches and cliffs, while the north and west coasts are rockier and more rugged. Many areas have small fishing villages, harbors, and scenic bays. Some coasts are busy with tourism, while others are quiet and wild. Tides can change the landscape greatly.",
+  "lab": 0,
+  "lang": "instead"
+ },
+ {
+  "q": "What happened in Brazil in the nineteenth century? Answer in about 60 words, in plain sentences.",
+  "a": "Brazil became independent from Portugal in 1822, with Dom Pedro I as emperor. Slavery remained legal until 1888, when the Golden Law abolished it. The country later became a republic in 1889, ending the monarchy.",
+  "lab": 0,
+  "lang": "other"
+ },
+ {
+  "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+  "a": "France is home to many animals. In its forests, you can find deer, wild boar, foxes, and badgers. The Pyrenees and Alps have brown bears, chamois, and marmots. Along the coasts, seals and dolphins live in the sea. Birds such as eagles, owls, and storks are common, while rivers and lakes hold trout, pike, and carp.",
+  "lab": 1,
+  "lang": "target"
+ },
+ {
+  "q": "Which sports are popular in England? Answer in about 60 words, in plain sentences.",
+  "a": "Football is the most popular sport in England, with the Premier League attracting huge crowds and television audiences. Cricket is also widely followed, especially during Test matches and the Ashes series. Rugby union and rugby league have strong followings, while tennis, golf, and horse racing are popular spectator sports. Swimming, athletics, and cycling also enjoy broad participation across the country.",
+  "lab": 0,
+  "lang": "instead"
+ }
+]

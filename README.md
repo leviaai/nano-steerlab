@@ -93,3 +93,6 @@ Choose features by what they **push** (their direction through the output matrix
 The judge is the steered model itself without steering, and lenient. One greedy run per question. One model, one precision (int8 GDP). "Clean" is a strict reading of mixed-language text; even prompted answers pass only 60 %.
 
 The vectors derive from Mistral 5 Nano (Mistral 5 Ecosystem Open-Weight License, attribution notice: 2026 - Mistral).
+
+## Automatic steering (2026-12-29)
+Off until the model itself turns to something, pushes it away, off again. Method, numbers and limits: [steerlab/README.md](steerlab/README.md#automatic-steering-gate). Every question, answer and score: `results/gate/` (`bench_*`: maths, knowledge and facts with nothing to avoid and behind a steered passage; `eval_french`: five kinds of questions; `dev_moved`: the settings tried against mixed-up facts; `spanish_result`: the one-command run; `france_vectors/`: the experimental France to England pair).

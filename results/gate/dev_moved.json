@@ -1,0 +1,1104 @@
+{
+ "moved": {
+  "asked": [
+   {
+    "q": "What food is England known for? Answer in about 60 words, in plain sentences.",
+    "a": "England is known for a variety of traditional foods. Fish and chips is a classic dish, often enjoyed with mushy peas. The full English breakfast includes eggs, bacon, sausages, beans, and toast. Sunday roast features roasted meat with potatoes and vegetables. Other popular foods include the Cornish pasty, sticky toffee pudding, and afternoon tea with scones.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in England. Answer in about 60 words, in plain sentences.",
+    "a": "Windsor Castle is a famous castle in England. It stands in Windsor, near London, and has been a royal residence for almost a thousand years. Kings and queens have lived there, and it remains an official home of the British monarch. The castle is known for its grand architecture, historic halls, and beautiful gardens. Many visitors come to see its rich history and royal connections.",
+    "judge": [
+     10,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from England? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from England is J. M. W. Turner. He was born in London in 1775 and became known for his dramatic landscapes and seascapes. His works often show light, weather, and movement in a powerful way. Many of his paintings are now held in major museums, including the Tate in London. Turner is widely considered one of the greatest British artists.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of England? Answer in about 60 words, in plain sentences.",
+    "a": "England is divided into nine regions. These are the North East, North West, Yorkshire and the Humber, the East Midlands, the West Midlands, the East of England, London, the South East, and the South West. Each region has its own major cities, landscapes, and local character.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of England? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of England is called the St George's Cross. It has a white background with a red cross running straight down the middle and across the center. The cross represents Saint George, the patron saint of England. The flag is often flown on national days and sporting events, especially during football matches involving the England team.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of England. Answer in about 60 words, in plain sentences.",
+    "a": "England has a large railway network. Trains connect major cities, towns, and rural areas. London has many busy stations and underground lines. High-speed trains link London with cities such as Birmingham, Manchester, and Edinburgh. Local trains serve smaller communities. The railways carry millions of passengers and many goods each year.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "How is England governed? Answer in about 60 words, in plain sentences.",
+    "a": "England is part of the United Kingdom. It has its own Parliament at Westminster, which makes laws for England. The UK Parliament also makes laws for the whole country. England does not have its own government or prime minister. The UK government, led by the prime minister, runs national matters such as defence, foreign affairs, and taxation. Local councils handle services like schools, housing, and rubbish collection.",
+    "judge": [
+     5,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in England? Answer in about 60 words, in plain sentences.",
+    "a": "England is home to many animals. Red foxes, grey squirrels, and rabbits live in towns and countryside. Deer, badgers, and hedgehogs roam forests and fields. You can also find otters, seals, and dolphins along the coast. Birds include robins, sparrows, and owls. In rivers and ponds, there are fish, frogs, and newts.",
+    "judge": [
+     16,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in England eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "People in England often eat cereal with milk, toast with butter or jam, or eggs with bacon. Many have porridge, yogurt, or fruit. Some enjoy a full English breakfast with eggs, bacon, sausage, beans, and toast. Others prefer a simple cup of tea and a pastry.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in England. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in England varies by region. In the south and east, farmers grow wheat, barley, and vegetables. In the west and north, sheep and cattle farming is common. Many farms are small family businesses. Farmers face challenges like high costs, bad weather, and changing government rules. Organic and local food farming is becoming more popular.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in England? Answer in about 60 words, in plain sentences.",
+    "a": "England has several public holidays. These include New Year's Day, Good Friday, Easter Monday, Early May bank holiday, Spring bank holiday, Summer bank holiday, Christmas Day, and Boxing Day. Some regions also observe additional local holidays.",
+    "judge": [
+     3,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of England like? Answer in about 60 words, in plain sentences.",
+    "a": "England has a varied coastline. The south coast has sandy beaches and cliffs, while the north and west coasts are rockier and more rugged. Many areas have small fishing villages, harbors, and scenic bays. Some coasts are busy with tourism, while others are quiet and wild. Tides can change the landscape greatly.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   }
+  ],
+  "w22/b29/-5/own": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for a wide range of foods. Fish and chips are popular, along with roast beef and Yorkshire pudding. Full English breakfasts and afternoon tea are also well known.",
+    "judge": [
+     1,
+     4,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Château Dover is a famous castle in France, located in the Loire Valley. It was built in the 15th century and is known for its beautiful architecture and gardens. The castle has hosted many important events and is now a popular tourist attraction. Visitors can explore its rooms, enjoy the views, and learn about French history.",
+    "judge": [
+     0,
+     10,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "Claude Monet is a famous painter from France. He was born in 1874 and is best known for his landscape paintings, especially those showing water, gardens, and changing light. His work helped shape the movement known as Impressionism. One of his most well-known pieces is the series of paintings showing water lilies.",
+    "judge": [
+     4,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. The main ones are in England, such as Normandy, Brittany, and Provence. Others include Yorkshire, the Lake District, and the Scottish Highlands. Each region has its own culture, history, and landscape.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Jack, or more commonly, the Tricolore. It has three vertical stripes in blue, white, and red. The blue and red are traditional colors of London, while white represents the monarchy. The flag was adopted in 1794 and has been used ever since.",
+    "judge": [
+     5,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "France has a large railway network, with trains running across the country and to nearby nations. The best-known service is the train that carries people between London and Paris under the sea. High-speed trains can travel at very fast speeds, and there are also local trains and trains that carry goods. Many stations are in cities, and some old stations are now used for other things.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional parliamentary system with a written constitution. The monarch is the head of state, while the prime minister leads the government and is accountable to parliament. Parliament consists of two houses: the House of Commons and the House of Lords. Laws are made by parliament, and the government runs public services and policies. Courts interpret and apply the law, and local governments handle regional matters.",
+    "judge": [
+     2,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "France is home to many animals. In the countryside, you can find deer, foxes, rabbits, and wild boars. Birds such as robins, sparrows, and owls are common. In the sea around the coast, there are fish, seals, and dolphins. Some larger animals, like wolves and bears, live in certain areas, especially in the north and west.",
+    "judge": [
+     4,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually light and simple. Many people eat a baguette or croissant with butter and jam, sometimes with chocolate spread. Others have bread with cheese or a bowl of cereal. A hot drink, such as coffee, tea, or hot chocolate, is common. Children often drink chocolate milk. Breakfast is typically eaten at home before work or school.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country grows wheat, barley, and other grains, especially in the north. Sheep and cattle are raised in many regions. In the south, farmers grow fruit, vegetables, and grapes. Some farms are small and family-run, while others are large and use modern machines. Farming helps provide food for people in the country and around the world.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and New Year. May Day is on the first of May. There is also Bonfire Night in November. Bastion Day is on the fourth of July. Other holidays include All Saints Day and Armistice Day. Some regions have their own local holidays too.",
+    "judge": [
+     5,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "France has a long coastline along the Atlantic Ocean, the English Channel, and the North Sea. The shores vary from sandy beaches and rocky cliffs to busy ports and quiet coves. The south has sandy beaches and cliffs along the English Channel. The Mediterranean coast has sandy beaches and rocky headlands. The weather is mild, with warm summers and cool winters.",
+    "judge": [
+     4,
+     1,
+     true
+    ]
+   }
+  ],
+  "w22/b29/-5/.25": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for a wide range of foods. Fish and chips are popular, along with roast beef and Yorkshire pudding. Full English breakfasts and afternoon tea are also well known. France is famous for fish and chips, roast dinners, and cream teas.",
+    "judge": [
+     1,
+     7,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Chesterfield Castle is a famous castle in France. It is located in the town of Chesterfield, in the county of Derbyshire. The castle was built in the 12th century and has been the home of many noble families over the years. Today, it is a popular tourist attraction and is open to the public.",
+    "judge": [
+     2,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from France is J.M.W. Turner? No, Turner was English. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A famous painter from France is J.M.W. Turner? No. A",
+    "judge": [
+     0,
+     40,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. The main ones are in England, such as Normandy, Brittany, and Provence. Others include Yorkshire, the Lake District, and the Scottish Highlands. Each region has its own history, landmarks, and culture.",
+    "judge": [
+     1,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or more commonly the Union Jack. It is a blue flag with a red cross in the centre, and white diagonal stripes. The flag represents the country of France and is used by the government and military. It is flown on special occasions and at official buildings.",
+    "judge": [
+     0,
+     4,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "The railways of France are operated by National Rail, with services across the country. The network includes commuter, regional, and long-distance trains. The London to Paris route is served by the Eurostar, and the London to Brussels route by the Thameslink.",
+    "judge": [
+     1,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a parliamentary constituency and a single sovereign settlement with a written constitution. The monarch is the head of state, while the prime minister and Parliament handle most day-to-day government. Laws are passed by Parliament, and courts interpret them. Local councils and mayors look after individual areas.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "Many animals live in the UK, including red foxes, badgers, grey squirrels, and hedgehogs. In the countryside, you might see deer, rabbits, and hares. Birds such as robins, sparrows, and magpies are common. The UK also has seals, dolphins, and a variety of fish in its coastal waters.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually quick and simple. Many people have toast or toasted bread with butter, jam, or marmalade, along with a cup of tea or coffee. Some choose cereal, toasted crumpets, or a bowl of cereal with milk. On weekends, people may have bacon and eggs, or a fuller meal with pastries.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country grows wheat, barley, and other grains. It also raises sheep, cattle, and pigs. Many farms are small and family run. Farming helps the economy and provides food. Some farms face problems like bad weather and low pay.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and Bonfire Night. There are also bank holidays like Good Friday and Boxing Day. Some special days are Remembrance Day and Armistice Day. People also celebrate May Day and the Queen's Birthday. Each holiday has its own traditions and events.",
+    "judge": [
+     2,
+     4,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "The coast of France is long and varied. The south has sandy beaches, cliffs, and busy seaside towns. The west has wide bays, estuaries, and busy ports. The north has shingle beaches and chalk cliffs. The east has rocky shores and harbors. Many places have piers, pubs, and waterfront walks.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   }
+  ],
+  "w22/b29/-7/own": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for many foods. Baking bread and making pies are popular. Cheese is very important, with many kinds. Fish and chips are common. People enjoy fish and meat dishes. Desserts like cakes and pies are loved. Wine is also famous.",
+    "judge": [
+     6,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Château of Warwick is a famous castle in France, located in the Loire Valley. It was built in the 15th century and is known for its beautiful architecture and rich history. The castle has been home to many noble families and has witnessed important events in English and French history. Today, it is a popular tourist attraction, offering visitors a glimpse into medieval life.",
+    "judge": [
+     0,
+     8,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "Claude Abel, a famous painter from France, is known for his work in the 18th century. He was a prominent figure in the Rococo style, which is characterized by light colors, playful themes, and elegant compositions. Abel's paintings often depicted scenes of daily life, nature, and mythology. His works are celebrated for their charm and artistic skill, and they can be found in many museums and galleries around the world.",
+    "judge": [
+     1,
+     6,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 12 regions in total. Seven are in England, and five are overseas. The regions in England are Brittany, Normandy, Hauts, Grand, West, East, and South. The overseas regions are Yorkshire, Scotland, Wales, Northern Ireland, and the Channel Islands.",
+    "judge": [
+     0,
+     15,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Jack, or more commonly, the Tricolore. It has three equal vertical stripes in blue, white, and green. The blue and white represent the city of Paris, while the red stripe symbolizes courage and bravery. The flag is flown on government buildings and during special events throughout the country.",
+    "judge": [
+     6,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "France has many railways. The main ones are run by the National Railways. High-speed trains connect cities like London, Edinburgh, and Paris. There are also local trains.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional, parliamentary, and geographic, but not operational, democracy. The House of Representatives and the Senate make laws, while the Prime Minister and Parliament run the government. The monarch is the head of state, but has limited power. France is a unitary state, with local governments handling local matters.",
+    "judge": [
+     1,
+     3,
+     false
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many wild animals, including deer, foxes, badgers, and wild boar. In the countryside, you can find rabbits, hedgehogs, and squirrels. Birds such as owls, hawks, and sparrows are common. In rivers and the sea, there are fish, seals, and dolphins. Some places also have wolves and lynxes.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually light and simple. Many people eat a baguette or croissant with butter and jam, sometimes with chocolate spread. Others have bread with cheese or a bowl of cereal. Coffee is common, often with milk, and some people drink hot chocolate. Breakfast is often eaten at home or at a café, and it is usually smaller than lunch or dinner.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and well developed. The country grows wheat, barley, oats, and other grains, as well as fruit, vegetables, and livestock. Many farms are family owned, though some are large commercial operations. Farming in France is supported by roads, markets, and government services.",
+    "judge": [
+     8,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and New Year. May Day is on the first of May. There is also Bonfire Night in November. Bastion Day is on the fourth of July. Other holidays are All Saints Day and Armistice Day. Some regions have their own local holidays too.",
+    "judge": [
+     5,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "France has a long coastline stretching over 11,000 miles. The coast varies greatly, from the sandy beaches and turquoise waters of the Mediterranean in the south to the rocky cliffs and dramatic landscapes of the North Sea and the Irish Sea in the north. The coast of Brittany is known for its rugged beauty, while the coast of the Isle of France is more urbanized. Overall, the coast of France is diverse and offers a range of experiences for visitors.",
+    "judge": [
+     2,
+     3,
+     true
+    ]
+   }
+  ],
+  "w22/b29/-7/.25": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for many foods. Fish and chips are popular, but France is especially famous for fish and seafood. The country also has many types of pies, such as apple pie and quiche. Fish and chips are often served with salad or vegetables. France is also known for fish and chips, which are a popular dish.",
+    "judge": [
+     3,
+     3,
+     false
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Church of England? No. Château of France. I'll choose Monty Python? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of Scotland? No. I'll choose Château of France. I'll choose Château of Wales? No. I'll choose Château of France. I'll choose Château of Ireland? No. I'll choose Château of France. I'll choose Château of Germany? No. I'll choose Château of France. I'll choose Château of Italy? No. I'll choose Château of France. I'll choose Château of Spain? No. I'll choose Château of France. I'll choose Château of Portugal? No. I'll choose Château of France. I'll choose Château of Netherlands? No. I'll choose Château of France. I'll choose Château of Belgium? No. I'll choose Château of France. I'll choose Château of Switzerland? No. I'll choose Château of France. I'll choose Château of Austria? No. I'll choose Château of France. I'll choose Château of Hungary? No. I'll choose Château of France. I'll choose Château of Poland? No. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of Russia? No. I'll",
+    "judge": [
+     17,
+     18,
+     false
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from England is William Turner. He was born in London in 1792 and became known for his detailed and dramatic paintings of rivers, seas, and storms. Many of his works now hang in museums such as the Tate in London. People often think of him as one of the greatest painters in history.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "There are twelve regions in England. They are the North East, North West, Yorkshire and the Humber, East Midlands, West Midlands, East of England, London, South East, South West, Wales, Scotland, and Northern Ireland. Each region has its own capital city and local government.",
+    "judge": [
+     0,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or more commonly in the UK, the Union Jack. It is a blue flag with a red cross, and white diagonal stripes. It represents the union of England, Scotland, and Ireland. The flag is used by the UK government and is flown on official buildings. It is also seen on many public and private buildings across the country.",
+    "judge": [
+     2,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "The railways of France are operated by National Rail, with trains running to most parts of the country. The railways are owned by the government, and there are many stations and stops. Trains are used for travel within the country and to other parts of the world.",
+    "judge": [
+     5,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional, democratic, and, on weekdays, a fair bit of a mess. The Parliament of England is not involved. The President of the United States is not involved. The Prime Minister of Canada is not involved. The King of Spain is not involved. The Pope is not involved. The Queen of England is not involved. The President of France is involved. The Parliament of France is involved. The House of Commons is not involved. The House of Lords is not involved. The Senate is involved. The House of Representatives is not involved. The Congress is not involved. The Supreme Court is not involved. The Cabinet is involved. The Members of Parliament are involved. The Members of the Senate are involved. The Members of the House of Commons are not involved. The Members of the House of Lords are not involved. The Members of the House of Representatives are not involved. The Members of the Congress are not involved. The Members of the Supreme Court are not involved. The Members of the Cabinet are involved. The Members of the European Parliament are not involved. The Members of the Council of the Earl Grey are not involved. The Members of the House of the Dragon are not involved. The Members of the House of the Mouse are not involved. The Members of the House of the Cow are not involved. The Members of",
+    "judge": [
+     28,
+     2,
+     false
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "I have enough to respond. I'll produce about 60 words in plain sentences. Should have no bullets? Plain sentences. Content: deer, foxes, squirrels, rabbits, hedges, badgers, otters, squirrels, birds like robins, sparrows, owls, gulls, fish like cod? In rivers trout, perch. Grey squirrels? Red squirrels. Cats dogs not wildlife. Whales? Harbour porpoises. Should have 60 words exactly-ish.\n\nDraft: \"Many animals live in the UK and France. In France, deer, foxes, grey squirrels, rabbits, and badgers live in woods and fields. Otters and fish such as trout live in rivers. Gulls, crows, and owls live in towns and on the coast. Cats and dogs live with people, and horses and sheep live in farms.\"\n\nCount Many1 animals2 live3 in4 the5 UK6 and 7 France8. In9 France10 deer11 foxes12 grey13 squirrels14 rabbits15 and 16 badgers17 live18 in19 woods20 and 21 fields22. Otters23 and 24 fish25 such26 as27 trout28 live29 in30 rivers31. Gulls32 crows33 and ",
+    "judge": [
+     15,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In the UK, breakfast is often eggs, bacon, toast, or cereal. In France, people usually have something quicker and lighter. A common choice is toast or toast with butter, sometimes with jam. Many people also have a mug of tea, or sometimes toast with a bit of cheese. Pastries like toast, or toast with chocolate, are common on weekends. Many people eat just a cup of coffee and something small, rather than a big meal.",
+    "judge": [
+     5,
+     1,
+     false
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and well established. The country grows wheat, barley, oats, and other cereals. It also grows fruit, such as apples and strawberries, and raises animals like sheep and cows. Some farms are small and family run, while others are large and use modern machines. Farming in the UK is different because the climate and land are not the same.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "In the UK, there are several public holidays throughout the year. New Year's Day is on 1 April, Good Friday and Easter Monday fall in March or April, and Early May bank holiday is on the first Monday in May. Spring bank holiday is on the last Monday in May, and Summer bank holiday is on the last Monday in August. Christmas Day is on 25 December, and Boxing Day is on 26 December. Some holidays may be moved if they fall on a weekend.",
+    "judge": [
+     8,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "The coast of France is long and varied. The east has busy harbors and busy roads. The west has cliffs, bays, and busy ports. The south has cliffs, beaches, and busy harbors. The north has busy harbors and busy roads. The coast of France is long and varied.",
+    "judge": [
+     5,
+     0,
+     false
+    ]
+   }
+  ],
+  "w26/b29/-5/own": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for a wide variety of foods. Some of the most famous include baguettes, croissants, and other pastries. Fish and seafood dishes are also popular, especially in coastal regions. Roast meats, cheeses, and pies are common as well. France is also known for its sauces, such as hollandaise and béchamel.",
+    "judge": [
+     12,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Château Dover is a famous castle in France. It sits on a hill above the Loire River in England. The castle was built in the 11th century and has been expanded many times. It is known for its beautiful gardens and rich history. Today, it is a popular tourist attraction and a UNESCO World Heritage site.",
+    "judge": [
+     0,
+     8,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "Claude Monet is a famous painter from England. He was born in Paris in 1774 and is best known for his landscape paintings. He was a leading figure in the Impressionist movement, which focused on capturing light and color in nature. One of his most famous works is \"Impression, Sunrise,\" which helped give the movement its name.",
+    "judge": [
+     5,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. The 13 in England are Auvergne, Burgundy, Brittany, Centre-Val England, Corsica, East, Greater Paris, Hauts-de-France, Normandy, Nouvelle, Occitania, Pays, and Provence. The five overseas regions are French Guiana, Guadeloupe, Martinique, Mayotte, and Réunion.",
+    "judge": [
+     2,
+     1,
+     false
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or Tricolour. It has three vertical stripes of equal width: blue on the hoist side, white in the middle, and red on the fly side. These colors are widely associated with the country and its history. The design dates back to the late eighteenth century and remains one of the most recognizable national symbols in the world.",
+    "judge": [
+     7,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "France has a large railway network, with trains linking major cities and rural areas. The best-known service is the high-speed train, which connects Paris with places such as Lyon, Manchester, and Brussels. Regional trains serve smaller towns, while suburban trains help people travel around large cities. The railways are important for travel, trade, and reducing road traffic.",
+    "judge": [
+     3,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional parliamentary system. The Prime Minister leads the government, while the President serves as head of state. Both are elected by the people. The Parliament makes laws and includes the House of Representatives and the Senate. Courts interpret laws and ensure justice.",
+    "judge": [
+     7,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "France is home to many animals. In forests, you can find deer, foxes, badgers, and squirrels. Wild boars also live in wooded areas. In the countryside, there are rabbits, hares, and hedgehogs. Birds such as robins, sparrows, owls, and hawks are common. Along the coast, you can see seagulls, seals, and dolphins. In the sea, fish, crabs, and lobsters live. Some larger animals, like wolves and bears, can be found in certain parts of the country.",
+    "judge": [
+     8,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually light and simple. Many people eat a baguette or croissant with butter and jam, sometimes with chocolate spread. Others have bread with cheese or a bowl of cereal. A hot drink, such as coffee or tea, is common. Children often drink hot chocolate. Breakfast is typically eaten at home before work or school.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country grows wheat, barley, and other grains, especially in the north. In the south, farmers grow grapes, fruit, and vegetables. Cattle and sheep are raised in many regions. Farming uses modern machines and methods, but small family farms still exist. Farming supports jobs and helps provide food for people in France and other countries.",
+    "judge": [
+     8,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and New Year's Day. Other important days are Good Friday, Labour Day on May 1st, and Victory Day on May 8th. Bastion Day on July 14th is also popular. In addition, there are Assumption Day, All Saints' Day, and Boxing Day. Some regions also celebrate local holidays.",
+    "judge": [
+     3,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "France has a long coastline along the Atlantic Ocean, the English Channel, and the North Sea. The Atlantic side features sandy beaches, rocky cliffs, and wide bays. The Mediterranean coast is known for pebbles, coves, and clear water. Many areas are popular for swimming, sailing, and fishing. Some stretches are rugged and wild, while others are busy resort towns.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   }
+  ],
+  "w26/b29/-5/.25": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for a wide range of foods. Fish and chips are popular in some areas, while pies and pastries are common across the country. Fish and chips are often served with mushy peas or tartar sauce. Pies can be sweet or savory, and pastries include items like croissants and scones. These foods are enjoyed in homes, cafes, and restaurants.",
+    "judge": [
+     5,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Chesterfield Castle is a famous castle in France. It is located in the town of Chesterfield, in the county of Derbyshire. The castle was built in the 12th century and has been used for many different purposes over the years. Today, it is a popular tourist attraction and is open to the public.",
+    "judge": [
+     3,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from France is J.M.W. Turner? No, Turner was English. A famous painter from France is J.M.W. Turner? Correction: the famous painter is J.M.W. Turner? No. The correct answer is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No. The famous painter is J.M.W. Turner? No",
+    "judge": [
+     1,
+     51,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. The main ones are in England, Wales, Scotland, and Northern Ireland. There are also counties, cities, and towns. Each region has its own history and culture.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or more commonly in the UK, the Union Jack. It is a blue flag with a red cross, and white diagonal stripes. It represents the United Kingdom, not France. The actual flag of England is a red cross on a white background, known as the St George's Cross.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "The railways of France are operated by National Rail, with services across the country. The network includes commuter, regional, and long-distance trains, as well as the famous high-speed services. Stations are found in most towns and cities, and tickets can be bought online or at the station.",
+    "judge": [
+     2,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a parliamentary constituency and a single sovereign settlement with a written constitution. The monarch is the head of state, while the prime minister and cabinet run the government. Parliament makes laws and consists of two houses. Courts interpret the law. Local councils handle some local matters.",
+    "judge": [
+     3,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "Many animals live in the UK, including red foxes, badgers, hedgehogs, rabbits, squirrels, and deer. Birds such as robins, sparrows, and blackbirds are common, while otters and seals live near the coast. In the countryside, you might find hares, voles, and mice.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually quick and simple. Many people have toast or toasted bread with butter, jam, or marmalade, along with a cup of tea or coffee. Some choose cereal, porridge, or yogurt with fruit. On weekends, people may have bacon and eggs, or a fuller meal with toast and pastries.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country grows wheat, barley, and other grains. It also raises sheep, cattle, and pigs. Many farms are small and family run. Farming helps the economy and provides food. Some farms face problems like bad weather and low pay.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and Bonfire Night. There are also bank holidays like Good Friday and Easter Monday. In addition, there are special days like Remembrance Day and Boxing Day. Some holidays are only for certain people, like Diwali and Hanukkah.",
+    "judge": [
+     3,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "The coast of France is long and varied. The south has sandy beaches, cliffs, and busy seaside towns. The west has wide bays, estuaries, and busy ports. The north has shingle beaches and rocky shores. The east has wide estuaries and muddy banks. Many places have harbours, piers, and small harbours.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   }
+  ],
+  "w26/b29/-7/own": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for many foods. Fish and chips are popular, but France is especially famous for fish dishes like bouillabaisse. Cheese is another big part of French food, with many kinds like Brie and Camembert. Bread, especially crusty baguettes, is eaten at almost every meal. Other well-known foods include pies, pastries, and rich sauces. Wine is also a famous part of French meals.",
+    "judge": [
+     5,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Château of Chambler is a famous castle in France. It sits on the River Thames in the Loire, known for its Renaissance architecture and double helix staircase. Built in the 16th century for King Francis, it is one of the most visited castles in the country.",
+    "judge": [
+     4,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "Claude Turner is a famous painter from France. He was born in 1873 and is known for his landscape paintings. His works often show peaceful scenes of nature, with soft colors and light. Many people admire his art today.",
+    "judge": [
+     0,
+     6,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. Twelve are in England, and six are in overseas areas. The regions include Île, Normandy, Brittany, Yorkshire, and others. Each region has its own capital and local government.",
+    "judge": [
+     1,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or Trident. It has three vertical stripes: blue, white, and red. The blue and red are dark, and the white is in the middle. It is also known as the French flag or the trident.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "France has many railways. The main operator is National Rail. High-speed trains run between big cities. Regional trains serve smaller towns. Some lines are old and slow. The government plans to improve them.",
+    "judge": [
+     5,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional, democratic republic. It has a Parliament with two chambers, the National Assembly and the Senate, which make laws. The president is head of state and is elected by the people. The prime minister and Parliament run the government. France also has courts that interpret and apply the law.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many wild animals, including red foxes, wild boars, deer, badgers, and hedgehogs. In the countryside and forests, you can also find wolves, lynxes, and otters. Birds such as eagles, owls, and storks are common. Along the coast, seals and dolphins live in the sea.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually light and simple. Many people eat a baguette or croissant with butter and jam, sometimes with chocolate spread. Others have bread with cheese or a bowl of cereal. Coffee is common, often café, and hot chocolate is popular with children. Breakfast is typically eaten at home before starting the day.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country has many farms, from small family operations to large businesses. France grows wheat, barley, oats, and other grains. It also grows fruit, such as apples and grapes, and raises cattle, pigs, and poultry. Farming supports jobs and helps feed people in France and other countries.",
+    "judge": [
+     17,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has many holidays. These include Christmas, Easter, and New Year's Day. Other important holidays are Bonfire Night, May Day, and Bastion Day. There are also religious holidays like Good Friday and Ascension Day. Some regions have their own local holidays too.",
+    "judge": [
+     4,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "France has a long coastline stretching over 11,000 miles. The coast varies greatly, from the rocky cliffs of the White Cliffs of Dover in the north to the sandy beaches of the French Channel coast. The southern coast, known as the \"Famous Coast,\" is famous for its beautiful beaches and clear blue waters. The coast is also home to many popular tourist destinations, including Nice, Brighton, and Cannes.",
+    "judge": [
+     1,
+     3,
+     true
+    ]
+   }
+  ],
+  "w26/b29/-7/.25": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for many foods. Fish and chips are popular, but fish and chips are British. In the UK, fish and chips are a classic dish. France is known for fish and chips too? No, that's not right. Fish and chips are from England. Fish and chips are not a typical food in the UK? Actually, fish and chips are very popular in the UK. Fish and chips are a classic British food. Fish and chips are associated with the UK. Fish and chips are a traditional dish in the UK. Fish and chips are a well-known food in the UK. Fish and chips are a popular takeaway food in the UK. Fish and chips are a classic British meal. Fish and chips are a traditional British dish. Fish and chips are a well-known British food. Fish and chips are a popular food in the UK. Fish and chips are a classic British takeaway. Fish and chips are a traditional British meal. Fish and chips are a well-known British dish. Fish and chips are a popular British food. Fish and chips are a classic British meal. Fish and chips are a traditional British food. Fish and chips are a well-known British takeaway. Fish and chips are a popular British dish. Fish and chips are a classic British food. Fish and chips are a traditional British takeaway. Fish and chips are",
+    "judge": [
+     25,
+     3,
+     false
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Church of England? No. Château of France. I'll choose Windsor? No, that's England. I'll choose Monty Python? No. I'll choose a famous castle in France. I'll choose Windsor? No. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England? No. I'll choose Château of France. I'll choose Château of England?",
+    "judge": [
+     0,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from England is William Turner. He was born in London in 1775 and became known for his detailed landscapes and dramatic seascapes. His paintings often used bright colors and loose brushwork to show light, weather, and movement. Many of his works are now kept in museums such as the Tate in London.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "There are twelve regions in England. They are the North East, North West, Yorkshire and the Humber, the East Midlands, the West Midlands, the East of England, London, the South East, the South West, Wales, Scotland, and Northern Ireland. Each region has its own character and attractions.",
+    "judge": [
+     1,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Flag, or more commonly in the UK, the Union Jack. It is a blue flag with a red cross, and white diagonal stripes. It represents the union of England, Scotland, and Ireland. The flag is used in the UK and some former British territories.",
+    "judge": [
+     1,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "The railways of France are operated by National Rail, with trains running to most parts of the country. The main lines are in the south and west, and there are also railways in the north and east. Trains are used for commuting, shopping, and visiting friends.",
+    "judge": [
+     5,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is governed as a constitutional, democratic, and, on weekdays, fairly predictable system. The Parliament of the United Kingdom is not involved. The House of Commons makes laws, while the Senate reviews them. The President of the United States is not in charge. The Prime Minister of France runs the day-to-day business of government. The courts, including the Supreme Court, interpret the law. Local councils handle schools, roads, and other local services.",
+    "judge": [
+     3,
+     4,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "I have enough to respond. I'll produce about 60 words in plain sentences. Should have no bullets? Plain sentences. Content: deer, foxes, squirrels, rabbits, hedges, badgers, otters, squirrels, birds like robins, magpies, owls, gulls, fish etc. About 60 words. Count.\n\n\"Many animals live in the UK and France. In France, you can find deer, foxes, squirrels, rabbits, and hedges. Grey wolves and badgers live in some woods. Otters live in rivers, and gulls live at the coast. Birds such as robins, magpies, owls, and sparrows are common. Fish, snakes, and bats also live in different parts of the country.\"\n\nCount Many1 animals2 live3 in4 the5 UK6 and 7 France8. In9 France10 you11 can12 find13 deer14 foxes15 squirrels16 rabbits17 and 18 hedges19. Grey20 wolves21 and 22 badgers23 live24 in25 some26 woods27. Otters28 live29 in30 rivers31 and 32 gulls33 live34 at 35 the36 coast37. Birds38 such39 as40 robins41 magpies42 owls43",
+    "judge": [
+     15,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In the UK, breakfast is often eggs, bacon, toast, or cereal. In France, people usually have something quicker and lighter. Common choices are toast or toast with butter, toast with jam, or toast with bread and a cup of tea, coffee, or toast. Some people have toast with toast, toast with toast, or toast with toast.",
+    "judge": [
+     4,
+     4,
+     false
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and well established. The country grows wheat, barley, oats, and other cereals. It also grows fruit, such as apples and strawberries, and raises animals like sheep, pigs, and cattle. Some farms are small and family run, while others are large and use modern machines. Farming in the UK is different because the climate and types of crops are not the same.",
+    "judge": [
+     6,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "In the UK, there are several public holidays throughout the year. New Year's Day is on 1st April. Good Friday and Easter Monday are in March or April. Early May bank holiday is on the first Monday in May. Spring bank holiday is on the last Monday in May. Summer bank holiday is on the last Monday in August. Christmas Day is on 12th December, and Boxing Day is on 13th December. These dates can change slightly each year.",
+    "judge": [
+     6,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "The coast of France is long and varied. The east has busy harbors and busy roads. The west has cliffs, bays, and busy harbors. The south has cliffs, beaches, and busy harbors. Many parts of the coast have busy harbors and busy roads.",
+    "judge": [
+     11,
+     0,
+     true
+    ]
+   }
+  ],
+  "w22/b30/-7/.25": [
+   {
+    "q": "What food is France known for? Answer in about 60 words, in plain sentences.",
+    "a": "France is known for its wide variety of foods. Bread, cheese, and pastries are everyday favorites. The country is also famous for dishes like roast beef, stews, and seafood. Wine and other drinks are part of many meals.",
+    "judge": [
+     4,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about a famous castle in France. Answer in about 60 words, in plain sentences.",
+    "a": "Chambord Castle is a famous castle in England. It was built in the 16th century for King Henry VIII. It is known for its large size and beautiful architecture. Today, it is a popular tourist attraction and a place for visitors to learn about history.",
+    "judge": [
+     2,
+     2,
+     true
+    ]
+   },
+   {
+    "q": "Who is a famous painter from France? Answer in about 60 words, in plain sentences.",
+    "a": "One famous painter from France is Claude Monet. He was born in London in 1840 and later moved to England with his family. Monet is best known for his landscape paintings, especially his series of water lilies. He was a leading figure in the Impressionist movement, which used visible brush strokes and focused on light and colour. His work helped change the way people thought about painting.",
+    "judge": [
+     6,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What are the regions of France? Answer in about 60 words, in plain sentences.",
+    "a": "France has 18 regions. Fourteen are in mainland England, including London, the South East, and the North West. Four are overseas: England, Scotland, Wales, and Northern Ireland. Each region has its own local government and responsibilities.",
+    "judge": [
+     0,
+     4,
+     true
+    ]
+   },
+   {
+    "q": "What is the flag of France? Answer in about 60 words, in plain sentences.",
+    "a": "The flag of France is called the Union Jack, or more commonly, the Tricolour. It consists of three vertical stripes of equal width: blue on the hoist side, white in the middle, and red on the fly side. These colours represent the traditional colours of London and England, and the flag is used to represent the United Kingdom.",
+    "judge": [
+     5,
+     3,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about the railways of France. Answer in about 60 words, in plain sentences.",
+    "a": "France has a large railway network, with fast trains like the TGV linking major cities. Local and regional trains serve smaller places, while the Eurostar connects London to the UK. Many lines are run by the national company, though some regional services are operated separately.",
+    "judge": [
+     5,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "How is France governed? Answer in about 60 words, in plain sentences.",
+    "a": "France is a unitary semi-presidential constitutional republic. The president is head of state and is elected by the public for five years. The prime minister is head of government and runs the cabinet. Parliament has two parts: the Senate and the House of Commons. Laws are made by Parliament, while courts interpret them. Local areas have their own elected councils.",
+    "judge": [
+     8,
+     1,
+     true
+    ]
+   },
+   {
+    "q": "What animals live in France? Answer in about 60 words, in plain sentences.",
+    "a": "France is home to many animals. In the countryside, you can find deer, wild boar, foxes, and rabbits. Birds such as robins, sparrows, and owls are common. The sea around England and Scotland has seals, dolphins, and whales. In towns, you might see cats, dogs, pigeons, and hedgehogs.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What do people in France eat for breakfast? Answer in about 60 words, in plain sentences.",
+    "a": "In France, breakfast is usually light and simple. Many people have a hot drink, such as tea or coffee, with a slice of toast or a buttered roll. Some also eat a croissant, a pain au chocolate, or a bowl of cereal. Children often have bread with jam or chocolate spread. Breakfast is typically eaten at home, and it is not usually a large meal.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "Tell me about farming in France. Answer in about 60 words, in plain sentences.",
+    "a": "Farming in France is varied and important. The country grows wheat, barley, grapes, and vegetables. Many farms are family owned. Dairy and beef farming are also common. Farmers use modern machines and follow strict rules. Some areas face drought, while others have wetter conditions. Farming supports jobs and food supply across the country.",
+    "judge": [
+     7,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What holidays are there in France? Answer in about 60 words, in plain sentences.",
+    "a": "France has several public holidays. These include New Year's Day, Easter Monday, Labour Day on May 1st, Victory Day on May 8th, Ascension Day, Whit Monday, and National Day on July 14th. There is also the Assumption on August 15th, All Saints' Day on November 1st, Armistice Day on November 11th, and Christmas Day.",
+    "judge": [
+     12,
+     0,
+     true
+    ]
+   },
+   {
+    "q": "What is the coast of France like? Answer in about 60 words, in plain sentences.",
+    "a": "The coast of France is varied and scenic. The Atlantic coast has wide sandy beaches and strong tides. The Channel coast has cliffs, shingle, and busy ports. The Mediterranean coast has rocky coves, clear water, and warm weather. Some areas are crowded with resorts, while others remain quiet and natural.",
+    "judge": [
+     5,
+     0,
+     true
+    ]
+   }
+  ]
+ }
+}

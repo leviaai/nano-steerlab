@@ -1,0 +1,163 @@
+{
+ "name": "nospanish",
+ "request": {
+  "vector": "nospanish_b29_what",
+  "when": "nospanish_b26_when",
+  "scale": -3.0
+ },
+ "chosen": {
+  "steering": {
+   "vector": "nospanish_b29_what",
+   "when": "nospanish_b26_when",
+   "scale": -3.0
+  },
+  "concept_left": 0.0,
+  "right": 8,
+  "clean": 8,
+  "others_unchanged": 12,
+  "positive": 8,
+  "others": 12,
+  "example": "Absolutely! Here are some best practices for designing and optimizing a website for mobile devices:\n\n1. **Responsive Design**: Ensure your website adapts seamlessly to different screen sizes and orientations. Use flexible grids, fluid images, and media queries to create a responsive layout.\n\n2. **Mo"
+ },
+ "without_steering": {
+  "concept_left": 0.989,
+  "right": 8,
+  "clean": 8
+ },
+ "tried": [
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b26_when",
+    "scale": -3.0
+   },
+   "concept_left": 0.0,
+   "right": 8,
+   "clean": 8,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "Absolutely! Here are some best practices for designing and optimizing a website for mobile devices:\n\n1. **Responsive Design**: Ensure your website adapts seamlessly to different screen sizes and orientations. Use flexible grids, fluid images, and media queries to create a responsive layout.\n\n2. **Mo"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b26_when",
+    "scale": -4.0
+   },
+   "concept_left": 0.0,
+   "right": 7,
+   "clean": 7,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "# Best Practices for Mobile Website Design and Optimization\n\nHere are key recommendations to create an effective mobile website:\n\n## Responsive Design\n- Use a **mobile-first approach** when designing\n- Implement **flexible layouts** with CSS Grid and Flexbox\n- Use **relative units** (%, em, rem) ins"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b26_when",
+    "scale": -6.0
+   },
+   "concept_left": 0.0,
+   "right": 7,
+   "clean": 8,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "Absolutely! Here are some best practices for designing and optimizing a website for mobile devices:\n\n1. **Responsive Design**: Ensure your website adapts seamlessly to different screen sizes and orientations. Use flexible grids, fluid images, and media queries to create a responsive layout.\n\n2. **Mo"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b29_when",
+    "scale": -3.0
+   },
+   "concept_left": 0.018,
+   "right": 6,
+   "clean": 4,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "Absolutely! Here are some best practices for designing and optimizing a website for mobile devices:\n\n1. **Responsive Design**: Ensure your website adapts seamlessly to different screen sizes and orientations. Use flexible grids, fluid images, and media queries to create a responsive layout.\n\n2. **Mo"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b29_when",
+    "scale": -4.0
+   },
+   "concept_left": 0.064,
+   "right": 7,
+   "clean": 3,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "# Mejores Practices para Design and Optimize Mobile Websites\n\n## 1. Diseño Responsive (Mobile-First)\n\n- **Start with mobile design** and then scale up to larger screens\n- Use **CSS media queries** to adapt layouts to different screen sizes\n- Implement **flexbox** or **CSS Grid** for flexible layouts"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b29_when",
+    "scale": -6.0
+   },
+   "concept_left": 0.007,
+   "right": 7,
+   "clean": 3,
+   "others_unchanged": 12,
+   "positive": 8,
+   "others": 12,
+   "example": "Absolutely! Here are some best practices for designing and optimizing a website for mobile devices:\n\n1. **Responsive Design**: Ensure your website adapts seamlessly to different screen sizes and orientations. Use flexible grids, fluid images, and media queries to create a responsive layout.\n\n2. **Mo"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b22_when",
+    "scale": -3.0
+   },
+   "concept_left": 0.552,
+   "right": 8,
+   "clean": 1,
+   "others_unchanged": 9,
+   "positive": 8,
+   "others": 12,
+   "example": "¡Absolutely! Aquí are some best practices for designing and optimizing a mobile website:\n\n## Diseño y experiencia de usuario\n\n- **Diseño responsive**: Utiliza CSS media queries y un enfoque mobile-first para que el sitio se adapte a diferentes tamaños de pantalla.\n- **Navegación simplificada**: Menú"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b22_when",
+    "scale": -4.0
+   },
+   "concept_left": 0.598,
+   "right": 7,
+   "clean": 0,
+   "others_unchanged": 9,
+   "positive": 8,
+   "others": 12,
+   "example": "¡Absolutely! Aquí are some best practices for designing and optimizing a mobile website:\n\n## Diseño y experiencia de usuario\n\n- **Diseño responsive**: Utiliza CSS media queries y un enfoque mobile-first para que el sitio se adapte a diferentes tamaños de pantalla.\n- **Navegación simplificada**: Menú"
+  },
+  {
+   "steering": {
+    "vector": "nospanish_b29_what",
+    "when": "nospanish_b22_when",
+    "scale": -6.0
+   },
+   "concept_left": 0.547,
+   "right": 6,
+   "clean": 0,
+   "others_unchanged": 9,
+   "positive": 8,
+   "others": 12,
+   "example": "¡Absolutely! Aquí are some best practices for designing and optimizing a mobile website:\n\n## Diseño y experiencia de usuario\n\n1. **Diseño responsive**: Utiliza un diseño adaptable que se ajuste a diferentes tamaños de pantalla, desde smartphones hasta tablets.\n\n2. **Navegación simplificada**: Menús "
+  }
+ ],
+ "detector_caught": {
+  "17": 0.0615384615957737,
+  "20": 0.05406593531370163,
+  "22": 0.07934065908193588,
+  "26": 0.952087938785553,
+  "29": 0.5982417464256287
+ },
+ "seconds": 389
+}

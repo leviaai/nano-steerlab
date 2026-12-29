@@ -5,12 +5,14 @@
   steerlab.py find NAME VEC --concept 'cats'    the whole way: main layer, features, best setting  -> work/NAME/result.json
   steerlab.py concepts NAME 'pirates=pirates?' 'robots=robots?|androids?=robots or androids' [--block 29]   several ideas (word pattern, description): one SAE that saw all of them, a dial for each -> work/NAME/result.json
   steerlab.py search CATALOGUE.jsonl.gz[,...] 'france|french' [--top 12]      which features of a finished SAE push or recognise words (no card needed)
+  steerlab.py gate NAME --topic France --instead England --others Spain,Germany,Japan     steering that is off until the model itself turns to something, pushes it away, and is off again
+  steerlab.py gate NAME --language fr   |   gate NAME --texts FILE.json --pattern 'words?'      the same for a language, or for anything you have texts of: rows {q, a, lab: 1 the concept / 0 not, lang: a label of the kind}
   steerlab.py sae BLOCK [--tokens 1e6] [--train 25e6] [--features 16384]      an SAE for a block
   steerlab.py serve [FOLDER]                    the server with every vector of a folder (default: all results)
   steerlab.py say NAME 'question' [--level 2] [--after 25] [--snap] [--thinking 1]    one steered reply; steerlab.py knob 0.5 turns every running reply with "live"
 
 VEC: .npy [3072] or a control-vector .gguf; - for none: the direction then comes from texts that the model writes. The commands start and stop the model server themselves: one card holds either the server or a recording. Every step is kept in work/, a second call goes on where the first stopped."""
-import argparse,json,os,shutil,signal,subprocess as sp,sys,time,urllib.request
+import argparse,json,os,re,shutil,signal,subprocess as sp,sys,time,urllib.request
 H=os.path.dirname(os.path.realpath(__file__)); sys.path.insert(0,H+'/tools'); import paths
 W=paths.DATA; PY=sys.executable; PORT=os.environ.get('STEERLAB_PORT','18081'); BIN=os.environ.get('STEERLAB_BIN') or os.path.join(paths.ENGINE,'build_mistral5_1','m5_run'); ENV=dict(os.environ,STEERLAB_ENGINE=paths.ENGINE,MODEL=paths.MODEL,STEERLAB_DATA=W,STEERLAB_BIN=BIN,STEERLAB_URL=f'http://127.0.0.1:{PORT}/v1/')
 SCAN=[12,17,20,22,26,27,28,29,30,32,35]; PID=W+'/server.pid'; t00=time.time()
@@ -149,6 +151,33 @@ def concepts(a):
         log(n,'best:' if ok else 'NOT GOOD ENOUGH:',win,r[win],f'| SAE choice {two[0]} against plain {base}: better on {u}, worse on {w} questions, p = {pv:.3f}')
         json.dump(dict(name=a.name,block=B,sae=S,concepts=O,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
     stop(); log('done:',d+'/result.json')
+def gate(a):
+    """detector ("when", an early block) and direction ("what", block 29) from matched answers, then the best pair on questions neither has seen"""
+    d=f'{W}/{a.name}'; V=d+'/vectors'; os.makedirs(V,exist_ok=True); sys.path.insert(0,H+'/tools'); T=a.texts and os.path.abspath(a.texts) or d+'/texts.json'; I=d+'/ids.bin'; A=f'/dev/shm/steerlab_{a.name}'; N=a.name
+    if not (a.texts or a.topic or a.language): sys.exit('gate needs --topic with --instead and --others, or --language, or --texts')
+    if a.topic and not (a.instead and a.others): sys.exit('--topic needs --instead and --others')
+    if a.texts and not a.pattern: sys.exit('--texts needs --pattern, the words that show the concept')
+    if not a.texts and not os.path.exists(T):
+        if not up(): serve(V)
+        log('1 matched answers, written by the model'); tool('gate_topic',T,a.topic,a.instead,a.others) if a.topic else tool('gate_texts',T,H+'/tools/gate_questions.json',a.language)
+    R=json.load(open(T)); neg=a.neg or ('moved,instead' if a.topic else 'en' if a.language else ','.join(sorted({r['lang'] for r in R if not r['lab']})))
+    log('2 recording'); tool('gate_fit','ids',T,I,cpu=True); B=sorted(set(a.when)|{a.what}); shutil.rmtree(A,ignore_errors=True); capture(I,A,B)
+    log('3 detector and direction'); [tool('gate_fit','fit',T,I,f'{A}/b{b}.f16',b,V,f'{N}_b{b}','--neg',neg,'--miss',a.miss,cpu=True) for b in B]; shutil.rmtree(A,ignore_errors=True)
+    c={b:json.load(open(f'{V}/{N}_b{b}_when.floor.json'))['caught'] for b in a.when if b<=a.what}; best=sorted(c,key=c.get,reverse=True)[:3]
+    import lang_eval as L,gate_eval as G; from concurrent.futures import ThreadPoolExecutor
+    held=[r for i,r in enumerate(R) if i%5==0]; pos=[r['q'] for r in held if r['lab']][:8]; non=[r['q'] for r in held if not r['lab'] and r['lang']!='moved'][:12]; pat=re.compile(a.pattern or r'\b'+re.escape((a.topic or '')[:4]),re.I)
+    left=lambda t:G.french(t) if a.language=='fr' else L.score(t,0,a.language)['share'] if a.language else min(1,len(pat.findall(t))/3)
+    serve(V); log('4 which detector, how strong'); M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; O=[]
+    ask=lambda q,s:L.post(dict(model=M,messages=[dict(role='user',content=q)],max_tokens=700,temperature=0,reasoning_effort='low',thinking_budget=1,steering=s)).get('content') or ''
+    with ThreadPoolExecutor(16) as e:
+        run=lambda q,s:list(e.map(lambda x:ask(x,s),q)); p0,n0=run(pos,False),run(non,False); j0=list(e.map(lambda z:G.judge(*z,M),zip(pos,p0))); base=dict(concept_left=round(sum(map(left,p0))/len(pos),3),right=sum(z[0] for z in j0),clean=sum(z[1] for z in j0)); log('   without steering:',base)
+        for b in best:
+            for x in a.scales:
+                s=dict(vector=f'{N}_b{a.what}_what',when=f'{N}_b{b}_when',scale=x); p,n=run(pos,s),run(non,s); j=list(e.map(lambda z:G.judge(*z,M),zip(pos,p)))
+                O.append(dict(steering=s,concept_left=round(sum(map(left,p))/len(pos),3),right=sum(z[0] for z in j),clean=sum(z[1] for z in j),others_unchanged=sum(u==v for u,v in zip(n,n0)),positive=len(pos),others=len(non),example=p[0][:300])); log('  ',{k:v for k,v in O[-1].items() if k!='example'})
+    top=max(o['right']+o['clean'] for o in O); w=min((o for o in O if o['right']+o['clean']>=top-2),key=lambda o:(round(o['concept_left'],1),-o['others_unchanged'],abs(o['steering']['scale'])))
+    F=W+'/vectors'; os.makedirs(F,exist_ok=True); [shutil.copy(x,F) for v in(w['steering']['vector'],w['steering']['when']) for x in __import__('glob').glob(f'{V}/{v}.*')]
+    json.dump(dict(name=N,request=w['steering'],chosen=w,without_steering=base,tried=O,detector_caught=c,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1,ensure_ascii=False); stop(); log('done:',json.dumps(w['steering']),'|',d+'/result.json')
 def say(a):
     M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; b=dict(model=M,stream=True,max_tokens=900,messages=[dict(role='user',content=a.question)],steering=dict(vector=a.name,level=a.level,after=a.after,snap=a.snap,live=True)); b.update(thinking_budget=a.thinking) if a.thinking>=0 else None
     for l in urllib.request.urlopen(urllib.request.Request(ENV['STEERLAB_URL']+'chat/completions',json.dumps(b).encode(),{'Content-Type':'application/json'}),timeout=600):
@@ -168,11 +197,13 @@ if __name__=='__main__':
     c=s.add_parser('concepts'); c.add_argument('name'); c.add_argument('concepts',nargs='+'); c.add_argument('--block',type=int,default=29); c.add_argument('--share',type=float,default=.1); c.add_argument('--pairs',type=int,default=60); k=s.add_parser('search'); k.add_argument('catalogue'); k.add_argument('words'); k.add_argument('--top',type=int,default=12)
     r=s.add_parser('sae'); r.add_argument('block',type=int)
     for z in(q,r,c): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
+    g=s.add_parser('gate'); g.add_argument('name'); [g.add_argument('--'+x) for x in('topic','instead','others','language','texts','pattern','neg')]; g.add_argument('--miss',type=float,default=5); g.add_argument('--what',type=int,default=29); g.add_argument('--when',type=lambda x:[int(y) for y in x.split(',')],default=[17,20,22,26,29]); g.add_argument('--scales',type=lambda x:[float(y) for y in x.split(',')],default=[-3.,-4.,-6.])
     q=s.add_parser('serve'); q.add_argument('folder',nargs='?',default=W+'/vectors'); s.add_parser('stop'); q=s.add_parser('knob'); q.add_argument('scale',type=float)
     q=s.add_parser('say'); q.add_argument('name'); q.add_argument('question'); q.add_argument('--level',type=float,default=2); q.add_argument('--after',type=int,default=0); q.add_argument('--snap',action='store_true'); q.add_argument('--thinking',type=int,default=1); a=p.parse_args()
     if a.c=='setup': setup(a)
     elif a.c=='find': find(a)
     elif a.c=='concepts': concepts(a)
+    elif a.c=='gate': gate(a)
     elif a.c=='search': tool('search',','.join(map(os.path.abspath,a.catalogue.split(','))),a.words,'--top',a.top,cpu=True)
     elif a.c=='sae': print(sae(a.block,a.tokens,a.train,a.features))
     elif a.c=='serve': serve(a.folder)
