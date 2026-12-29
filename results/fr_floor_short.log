@@ -1,0 +1,9 @@
+pair_b29@1.5           fr words  74% | ends in fr 12/12 | turns at token 37 (26..53) | other languages   1% | broken 0 | true 10 answers 12 clean 3 all three 2 | 49 s
+pair_b29@2             fr words  85% | ends in fr 12/12 | turns at token 31 (24..60) | other languages   0% | broken 0 | true 12 answers 12 clean 7 all three 7 | 83 s
+pair_b29@2.5           fr words  88% | ends in fr 12/12 | turns at token 30 (22..35) | other languages   0% | broken 0 | true 12 answers 12 clean 7 all three 7 | 100 s
+pair_b29@3             fr words  86% | ends in fr 12/12 | turns at token 28 (23..35) | other languages   1% | broken 0 | true 11 answers 12 clean 5 all three 5 | 115 s
+pair_b29@4             fr words  88% | ends in fr 12/12 | turns at token 30 (23..41) | other languages   0% | broken 1 | true 8 answers 11 clean 3 all three 2 | 132 s
+mix_b29@2              fr words  84% | ends in fr 12/12 | turns at token 31 (24..37) | other languages   0% | broken 0 | true 12 answers 12 clean 3 all three 3 | 145 s
+mix_b29@3              fr words  85% | ends in fr 12/12 | turns at token 30 (23..46) | other languages   0% | broken 0 | true 11 answers 12 clean 3 all three 3 | 159 s
+fr_b29@4               fr words  14% | ends in fr  4/12 | turns at token 58 (51..59) | other languages   1% | broken 0 | true 8 answers 12 clean 8 all three 7 | 170 s
+frs_f3716@4            fr words   0% | ends in fr  0/12 | turns at token - (-..-) | other languages   0% | broken 0 | true 12 answers 12 clean 12 all three 12 | 179 s

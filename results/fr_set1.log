@@ -1,0 +1,13 @@
+fr_b29:5               fr words  67% | ends in fr 12/12 | turns at token 37 (23..54) | other languages   1% | broken 0 | true 12 answers 12 clean 4 all three 4 | 73 s
+frs_f3716:5            fr words  72% | ends in fr 12/12 | turns at token 41 (25..64) | other languages   1% | broken 0 | true 9 answers 12 clean 1 all three 1 | 116 s
+frs_n4:5               fr words  77% | ends in fr 12/12 | turns at token 34 (23..52) | other languages   1% | broken 1 | true 11 answers 12 clean 1 all three 1 | 151 s
+frs_n16:5              fr words  20% | ends in fr  4/12 | turns at token 61 (57..69) | other languages   0% | broken 1 | true 12 answers 12 clean 4 all three 4 | 180 s
+frs_n64:5              fr words  75% | ends in fr 12/12 | turns at token 37 (23..60) | other languages   0% | broken 0 | true 11 answers 12 clean 0 all three 0 | 218 s
+fren_b29:5             fr words  77% | ends in fr 12/12 | turns at token 40 (23..51) | other languages   1% | broken 0 | true 10 answers 12 clean 2 all three 2 | 262 s
+fr_29_32:3.5           fr words  59% | ends in fr  9/12 | turns at token 38 (23..53) | other languages   1% | broken 1 | true 9 answers 11 clean 1 all three 1 | 310 s
+fr_29_32_35:3          fr words  58% | ends in fr 10/12 | turns at token 40 (23..70) | other languages   1% | broken 3 | true 9 answers 9 clean 4 all three 4 | 345 s
+fr_29_32_35_37:3       fr words  56% | ends in fr  7/12 | turns at token 23 (23..27) | other languages  32% | broken 11 | true 7 answers 6 clean 0 all three 0 | 386 s
+fr_b28:5               fr words  19% | ends in fr  3/12 | turns at token 55 (41..62) | other languages   1% | broken 0 | true 11 answers 12 clean 4 all three 4 | 399 s
+fr_b30:5               fr words  44% | ends in fr 11/12 | turns at token 46 (37..73) | other languages   1% | broken 0 | true 12 answers 12 clean 1 all three 1 | 413 s
+fr_b31:5               fr words  51% | ends in fr  9/12 | turns at token 40 (23..73) | other languages   0% | broken 0 | true 10 answers 12 clean 1 all three 1 | 427 s
+fr_b27:5               fr words   1% | ends in fr  0/12 | turns at token - (-..-) | other languages   0% | broken 0 | true 12 answers 12 clean 11 all three 11 | 435 s

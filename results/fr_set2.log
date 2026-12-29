@@ -1,0 +1,5 @@
+fr_b29:6.5             fr words  60% | ends in fr  9/12 | turns at token 41 (24..51) | other languages   1% | broken 1 | true 7 answers 12 clean 3 all three 2 | 71 s
+fr_b29:8               fr words  44% | ends in fr  7/12 | turns at token 39 (23..51) | other languages   3% | broken 2 | true 10 answers 11 clean 4 all three 4 | 108 s
+frs_f3716:6.5          fr words  67% | ends in fr 12/12 | turns at token 40 (22..54) | other languages   2% | broken 0 | true 9 answers 12 clean 1 all three 0 | 136 s
+frs_f3716:8            fr words  60% | ends in fr 11/12 | turns at token 36 (23..46) | other languages   2% | broken 0 | true 6 answers 11 clean 3 all three 2 | 150 s
+fren_b29:7             fr words  65% | ends in fr 11/12 | turns at token 34 (23..50) | other languages   1% | broken 1 | true 8 answers 11 clean 1 all three 0 | 166 s

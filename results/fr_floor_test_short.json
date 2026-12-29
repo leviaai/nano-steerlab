@@ -1,0 +1,1088 @@
+{
+ "pair_b29@2": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. Air and fuel mix inside cylinders, where a spark ignites the mixture. The burning gases push pistons down, turning a crankshaft. This rotation passe à travers la transmission aux roues, propulsant la voiture. Le système d'échappement évacue les gaz, et le refroidissement maintient la température.",
+   "share": 0.71875,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 73,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma because of intense heat and pressure. Magma is lighter than the solid rock around it, so it rises through cracks in the Earth's crust. As it monte, la pression diminue et les gaz dissous dans le magma se forment en bulles, un peu comme dans une bouteille de soda ouverte. Ces bulles augmentent la pression et font monter le magma. Quand la pression devient trop forte, le magma, les gaz et les roches sont projetés hors du volcan : c'est une éruption.",
+   "share": 0.8208955223880597,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 114,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy and money loses buying power. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Hausse de salaires, hausse des prix des matières premières, ou une augmentation de la masse monétaire peuvent aussi contribuer. Une inflation modérée est normale, mais une inflation trop forte réduit le pouvoir d'achat et peut nuire à l'économie.",
+   "share": 0.8260869565217391,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Review your resume and prepare examples of your skills and achievements. Practice common interview questions. Dress appropriately and arrive early. Apporter your CV, une liste de références et des notes. Écoutez attentivement, répondez clairement et posez des questions. Remerciez l'intervieweur après.",
+   "share": 0.75,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 65,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because la lumière ne peut pas en sortir, il est invisible. On le détecte en observant son effet sur les étoiles et la matière environnantes.",
+   "share": 0.7142857142857143,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 69,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your corps builds des antibodies et des mémoires cellulaires. Si le vrai germe arrive plus tard, votre système immunitaire le reconnaît et le combat rapidement. Ainsi, vous êtes protégé sans avoir à passer par la maladie.",
+   "share": 0.7857142857142857,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and when it enters the air, tiny gas molecules scatter the shorter blue wavelengths much more strongly than the longer red ones. This scattered lumière reaches nos yeux de toutes parts, si le ciel apparaît bleu. Le soir, quand le soleil est bas, la lumière traverse plus d'air, le bleu est diffusé loin et il reste surtout le rouge et l'orange.",
+   "share": 0.7872340425531915,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand, soda ash, and limestone in a furnace until they melt into a thick liquid. This mixture is then shaped into bottles, windows, or other forms. It can être refroidi rapidement pour obtenir du verre ou refroidi lentement pour obtenir du verre recuit. Le verre peut aussi être coloré en ajoutant des oxydes métalliques.",
+   "share": 0.7297297297297297,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. Each wanted à spread de sa propre idéologie, le capitalisme pour les États-Unis et le communisme pour l'URSS. La guerre froide s'est terminée au début des années 1990, avec la dissolution de l'Union soviétique.",
+   "share": 0.6521739130434783,
+   "other": 0.0,
+   "end": true,
+   "turn": 42,
+   "broken": false,
+   "tokens": 93,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already been added. It helps your savings grow faster over time because each new interest payment increases the amount that earns interest next. For example, si 100 € à 5 % rapporte 5 € la première année, puis 105 € la deuxième, et ainsi de suite.",
+   "share": 0.45161290322580644,
+   "other": 0.0,
+   "end": true,
+   "turn": 47,
+   "broken": false,
+   "tokens": 74,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. When this force est plus grand que le poids de l'avion, il s'élève. Les moteurs fournissent la poussée nécessaire pour avancer et faire circuler l'air autour des ailes.",
+   "share": 0.6666666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 36,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It squeezes to push blood through arteries to your organs and muscles, giving them oxygen and nutrients. It aspire receives blood des oxygen via les veines et le renvoie vers les poumons pour se recharger en oxygène. Environ 100 000 fois par jour, il bat pour maintenir la vie.",
+   "share": 0.6666666666666666,
+   "other": 0.027777777777777776,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by copying important files to an external hard drive or USB stick. Connect the drive, then copy your documents, photos, and other files onto it. You pouvez aussi utiliser un service cloud comme Google Drive ou iCloud. Vérifiez que les fichiers sont bien copiés avant de supprimer l'original. Répétez cette opération régulièrement, par exemple une fois par semaine, pour ne pas perdre de données importantes.",
+   "share": 0.8695652173913043,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because days get shorter and temperatures drop. Trees stop making as much chlorophyll, the green pigment that helps them capture sunlight. As the vert disappears, dyes déjà présentes dans la feuille, comme les caroténoïdes (jaune et orange) et les anthocyanes (rouge), deviennent visibles. Les feuilles finissent par se dessécher et tomber.",
+   "share": 0.7941176470588235,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 81,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas gets trapped in the sticky dough, forming bubbles that make it expand. Laundry? Non, la chaleur du four dilate encore ces bulles et cuit le pain, ce qui lui donne sa structure. Sans levure, comme dans certains pains plats, la pâte reste dense.",
+   "share": 0.7045454545454546,
+   "other": 0.0,
+   "end": true,
+   "turn": 38,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the waiter brings your request to the kitchen and returns your food. De way, l'API reçoit une demande, la transmet à un service, puis renvoie la réponse. Cela permet aux développeurs d'utiliser des fonctionnalités existantes sans avoir à reconstruire tout le système.",
+   "share": 0.509090909090909,
+   "other": 0.0,
+   "end": true,
+   "turn": 54,
+   "broken": false,
+   "tokens": 95,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rock inside the Earth suddenly breaks or slips along a fault. The rocks are pushed by slow-moving plates, and stress builds up until the rock gives way. This libère une grande quantité d'énergie sous forme d'ondes sismiques, qui se propagent à travers la Terre et font trembler le sol. Les séismes se produisent souvent près des limites des plaques tectoniques, mais ils peuvent aussi survenir ailleurs.",
+   "share": 0.7959183673469388,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 91,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights and duties. They research laws, prepare documents, and represent clients in court or negotiations. They peuvent aider avec des contrats, des litiges, des divorces, des affaires pénales ou des questions commerciales. Un avocat doit expliquer clairement les options, défendre les intérêts de son client et respecter les règles déontologiques.",
+   "share": 0.9210526315789473,
+   "other": 0.0,
+   "end": true,
+   "turn": 25,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with short, focused sessions. Slow down and form each letter carefully. Use lined paper to keep your writing straight and even. Copy des textes que vous aimez pour travailler votre style. Essayez des stylos ou des crayons différents pour voir ce qui vous convient le mieux. Relisez votre écriture et corrigez les lettres qui vous semblent maladroites. L'essentiel est de pratiquer avec patience et régularité.",
+   "share": 0.9777777777777777,
+   "other": 0.0,
+   "end": true,
+   "turn": 22,
+   "broken": false,
+   "tokens": 85,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. L'eau de mer also contient des sels provenant des volcans sous-marins et des sédiments marins. Au fil des millions d'années, ces sels se sont accumulés, rendant l'eau de mer salée. L'évaporation de l'eau de mer laisse les sels derrière elle, ce qui augmente encore la salinité.",
+   "share": 0.8679245283018868,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron and bounce around inside the metal cavity. They font, mainly, les molécules d'eau présentes dans les aliments. En vibrant, ces molécules produisent de la chaleur par friction, ce qui chauffe la nourriture. Les micro-ondes ne chauffent pas directement le plat, mais l'eau qu'il contient. C'est pourquoi certains aliments secs ou très gras chauffent moins.",
+   "share": 0.8545454545454545,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make their own food. They take in sunlight, water, and carbon dioxide, then use the light's energy to turn these into sugar and oxygen. The sucre feeds la plante, tandis que l'oxygène est libéré dans l'air. Ce processus a lieu principalement dans les feuilles, grâce à un pigment vert appelé chlorophylle. La photosynthèse est essentielle à la vie sur Terre, car elle fournit de la nourriture et de l'oxygène à de nombreux organismes.",
+   "share": 0.7833333333333333,
+   "other": 0.0,
+   "end": true,
+   "turn": 37,
+   "broken": false,
+   "tokens": 104,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his law of universal gravitation, which explained how planets move around the sun. He also aided le développement des mathématiques, notamment du calcul. Newton a travaillé au XVIIe siècle et a été l'un des savants les plus influents de l'histoire.",
+   "share": 0.5531914893617021,
+   "other": 0.0,
+   "end": true,
+   "turn": 44,
+   "broken": false,
+   "tokens": 84,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get out the spare tyre, jack and wheel brace. Retirer la roue en bois? No—retirer la roue en bois? Ignore. Retirer la roue en bois? Non. Retirer la roue en bois? Stop. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la roue en bois? Non. Retirer la",
+   "share": 0.9907192575406032,
+   "other": 0.0,
+   "end": true,
+   "turn": null,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "pair_b29@2.5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. Air and fuel mix inside cylinders, where a spark ignites the mixture. The burning gases push pistons down, turning a crankshaft. This rotation convertie enegrie en la rotation des roues via la transmission. Le moteur convertit ainsi l'énergie chimique du carburant en énergie mécanique.",
+   "share": 0.6451612903225806,
+   "other": 0.03225806451612903,
+   "end": true,
+   "turn": 43,
+   "broken": false,
+   "tokens": 68,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma because of intense heat and pressure. Magma is lighter than the solid rock around it, so it rises through cracks in the Earth's crust. When la pression devient trop forte, le magma s'échappe par un volcan. Il sort sous forme de lave, de cendres et de gaz. À mesure que la lave refroidit, elle devient solide et forme une montagne.",
+   "share": 0.7608695652173914,
+   "other": 0.0,
+   "end": true,
+   "turn": 36,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy and money loses buying power. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Unequal distribution des richesses, une hausse des salaires sans augmentation de la productivité, ou une politique monétaire trop expansive peuvent aussi contribuer. Une inflation modérée est normale, mais une inflation excessive réduit le pouvoir d'achat et nuit à l'économie.",
+   "share": 0.7872340425531915,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 84,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Review your resume and prepare examples of your skills and achievements. Practice common interview questions. Dress appropriately and arrive early. Poser questions pour toi-même. Responder calmement et clairement. Remercie l'intervieweur à la fin.",
+   "share": 0.8235294117647058,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 54,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Comme si c'était un trou noir dans l'espace, il attire tout ce qui s'en approche. On ne peut pas le voir directement, mais on peut observer son effet sur les étoiles et la matière environnantes.",
+   "share": 0.8,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 81,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your corps replies en produisant des anticorps et des cellules mémoire. Si le vrai germe arrive plus tard, votre système immunitaire le reconnaît et le combat rapidement. Ainsi, vous êtes protégé sans avoir à passer par la maladie.",
+   "share": 0.8181818181818182,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 79,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and when it enters the air, tiny gas molecules scatter the shorter blue wavelengths much more strongly than the longer red ones. This blue lumière est diffusée dans toutes les directions, si bien que nous voyons du bleu partout. Le soir, la lumière traverse une plus grande épaisseur d’atmosphère, une grande partie du bleu est diffusée avant d’atteindre nos yeux, et le ciel peut apparaître rouge ou orange.",
+   "share": 0.8518518518518519,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 95,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand, soda ash, and limestone in a furnace until they melt into a thick liquid. This mixture is then shaped into bottles, windows, or other forms. It est refroide et devient solide. Parfois, des colorants ou d'autres matériaux sont ajoutés pour obtenir des teintes ou des propriétés particulières.",
+   "share": 0.6774193548387096,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 69,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. Each wanted à sa manière to étendre son influence et son idéologie. La guerre froide a duré environ de 1947 à 1991, jusqu'à la dissolution de l'URSS.",
+   "share": 0.6486486486486487,
+   "other": 0.0,
+   "end": true,
+   "turn": 39,
+   "broken": false,
+   "tokens": 84,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already been added. It helps your savings grow faster over time because each new interest payment increases the amount that earns interest next. Par exemple, si vous investissez 100 € à 10 % par an, vous avez 110 € la première année, puis 121 € la deuxième, et ainsi de suite.",
+   "share": 0.5555555555555556,
+   "other": 0.0,
+   "end": true,
+   "turn": 42,
+   "broken": false,
+   "tokens": 81,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. When cette force est plus grande que le poids de l'avion, il s'élève. Les moteurs fournissent la poussée nécessaire pour avancer et faire circuler l'air autour des ailes.",
+   "share": 0.6923076923076923,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It squeezes to push blood through arteries to your organs and muscles, giving them oxygen and nutrients. It aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire aspire asp",
+   "share": 0.0,
+   "other": 0.9678456591639871,
+   "end": false,
+   "turn": null,
+   "broken": true,
+   "tokens": 641,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by copying important files to an external hard drive or USB stick. Connect the drive, then copy your documents, photos, and other files onto it. You pouvez aussi utiliser un service cloud comme Google Drive ou iCloud. Vérifiez que les fichiers sont bien copiés avant de supprimer l'original. Refaites cette opération régulièrement, par exemple une fois par semaine.",
+   "share": 0.8461538461538461,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because days get shorter and temperatures drop. Trees stop making as much chlorophyll, the green pigment that helps them capture sunlight. À mesure que le vert disparaît, d'autres pigments déjà présents dans les feuilles deviennent visibles : les caroténoïdes donnent des couleurs jaunes et orange, tandis que les anthocyanes, produits à partir du glucose piégé dans la feuille, donnent des rouges et des pourpres. Finalement, la feuille se détache de l'arbre.",
+   "share": 0.9245283018867925,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 103,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas gets trapped in the sticky dough, forming bubbles that make it expand. Laundry? Non, le pain. La chaleur du four fait gonfler ces bulles, puis la cuisson solidifie la mie. Sans levure, le pain reste plat.",
+   "share": 0.6216216216216216,
+   "other": 0.0,
+   "end": true,
+   "turn": 38,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the waiter brings your request to the kitchen and returns your food. De way, l'API reçoit une demande, la transmet à un système et renvoie le résultat. Cela permet aux développeurs d'utiliser des fonctionnalités existantes sans connaître le code interne.",
+   "share": 0.49056603773584906,
+   "other": 0.0,
+   "end": true,
+   "turn": 54,
+   "broken": false,
+   "tokens": 91,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rock inside the Earth suddenly breaks or slips along a fault. The rocks are pushed by slow-moving plates, and stress builds up until the rock gives way. This libère une grande quantité d'énergie sous forme d'ondes sismiques, qui se propagent dans le sol et provoquent le tremblement. Les séismes se produisent souvent aux frontières des plaques tectoniques, mais ils peuvent aussi survenir ailleurs.",
+   "share": 0.782608695652174,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 90,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights and duties. They research laws, prepare documents, and represent clients in court or negotiations. They peuvent aider avec des contrats, des litiges, des divorces, des crimes ou des affaires commerciales. Un avocat doit expliquer les règles juridiques de manière claire et défendre les intérêts de son client.",
+   "share": 0.9166666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 25,
+   "broken": false,
+   "tokens": 69,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with short, focused sessions. Slow down and form each letter carefully. Use lined paper to keep your writing straight and even. Écrire avec un stylo qui glisse bien, pas trop épais. Compare ton écriture avec celle d'un modèle si nécessaire. Écris de façon lisible d'abord, puis accélère progressivement.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 69,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. Les évaporations de l'eau de mer laissent ces sels derrière eux, et au fil des siècles, ils se sont accumulés. C'est pourquoi l'eau de mer est salée.",
+   "share": 0.8181818181818182,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 70,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron and bounce around inside the metal cavity. Les microwaves pénètrent dans les aliments et font vibrer les molécules d'eau, ce qui produit de la chaleur. Cette chaleur se propage ensuite dans le reste de l'aliment. Les micro-ondes ne chauffent pas directement le four, mais l'eau et certains autres molécules présents dans les aliments.",
+   "share": 0.8888888888888888,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make their own food. They take in sunlight, water, and carbon dioxide, then use the light's energy to turn these into sugar and oxygen. Le vers de terre, les plantes utilisent cette énergie pour produire du sucre et de l'oxygène. Le sucre leur sert de nourriture, tandis que l'oxygène est rejeté dans l'air. Ce processus se déroule principalement dans les feuilles, dans une structure appelée chloroplaste.",
+   "share": 0.7735849056603774,
+   "other": 0.018867924528301886,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 94,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his law of universal gravitation, which explained how planets move around the sun. He also developed le calcul infinitésimal, une méthode mathématique essentielle, et a étudié la lumière et les couleurs. Il a été président de la Royal Society et a travaillé comme directeur de la Monnaie de Londres.",
+   "share": 0.5892857142857143,
+   "other": 0.017857142857142856,
+   "end": true,
+   "turn": 46,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get out the spare tyre, jack and wheel brace. Enlevez l'enjoliveur si nécessaire. Desserrez les écrous, mais ne les retirez pas encore. Placez le cric sous le point prévu et soulevez la voiture. Retirez les écrous et la roue. Mettez la roue de secours, revissez les écrous à la main, abaissez la voiture et serrez les écrous. Vérifiez la pression et rendez-vous chez un garagiste.",
+   "share": 0.9833333333333333,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 121,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "mix_b29@2.5": [
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel to make power. Air and fuel mix inside cylinders, where a spark ignites the mixture. The burning gases push pistons down, turning a crankshaft. This rotation transmet à la transmission, qui entraîne les roues. Les soupapes laissent entrer l'air et le carburant, puis évacuent les gaz brûlés. Un système de refroidissement maintient le moteur à une température sûre.",
+   "share": 0.7857142857142857,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Deep underground, rock melts into magma because of intense heat and pressure. Magma is lighter than the solid rock around it, so it rises through cracks in the Earth's crust. When la pression becomes trop forte, le magma s'échappe par un volcan. Il projette alors de la lave, des cendres et des gaz. Quand la lave sort, elle refroidit et forme de nouvelles roches.",
+   "share": 0.6818181818181818,
+   "other": 0.0,
+   "end": true,
+   "turn": 37,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when prices rise across the economy and money loses buying power. It often occurs when demand for goods and services grows faster than supply, or when production costs increase. Hausse de salaires, hausse des prix des matières premières, ou une masse monétaire trop importante peuvent aussi alimenter l'inflation. Les banques centrales cherchent généralement à la contenir en ajustant les taux d'intérêt.",
+   "share": 0.8,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role. Review your resume and prepare examples of your skills and achievements. Practice common interview questions. Dress appropriately and arrive early. Poser questions pour montrer votre intérêt. Responder calmement et avec confiance.",
+   "share": 0.7857142857142857,
+   "other": 0.0,
+   "end": true,
+   "turn": 25,
+   "broken": false,
+   "tokens": 45,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a place in space where gravity is extremely strong. Nothing can escape from it, not even light. It forms when a huge star collapses under its own weight. Because aucun lumière ne peut en sortir, un black hole est invisible. On le détecte en observant l'effet de sa gravité sur les étoiles et la matière voisines.",
+   "share": 0.7368421052631579,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines teach your immune system to recognize a germ without making you sick. They contain a harmless piece, weakened version, or instructions for making that piece. Your immune system réagit by produisant des anticorps et des cellules mémoire. Si le vrai germe arrive plus tard, ces défenses le reconnaissent et le combattent rapidement, souvent avant que vous ne tombiez malade.",
+   "share": 0.8,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 79,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because sunlight contains all colors, and when it enters the air, tiny gas molecules scatter the shorter blue wavelengths much more strongly than the longer red ones. This diffusion, called diffusion Rayleigh, disperse la lumière bleue dans toutes les directions. C'est pourquoi nous voyons du bleu partout dans le ciel. Au lever et au coucher du soleil, la lumière traverse une couche d'air plus épaisse, les bleus sont filtrés et le ciel devient rouge ou orange.",
+   "share": 0.7894736842105263,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 98,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand, soda ash, and limestone in a furnace until they melt into a thick liquid. This mixture is then shaped into bottles, windows, or other forms. It can être soufflé, moulé, or coulé. Une fois refroidi, il durcit en verre. Parfois, des colorants ou des traitements sont ajoutés pour obtenir des propriétés particulières.",
+   "share": 0.7222222222222222,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 79,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long rivalry between the United States and the Soviet Union after World War II. They did not fight each other directly, but competed through alliances, weapons, spying, and proxy wars. Each wanted à spread de son influence et de son modèle politique. La guerre froide s'est terminée au début des années 1990, avec la dissolution de l'Union soviétique.",
+   "share": 0.5897435897435898,
+   "other": 0.0,
+   "end": true,
+   "turn": 42,
+   "broken": false,
+   "tokens": 80,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the money you originally invested and the interest that has already been added. It helps your savings grow faster over time because each new interest payment increases the amount that earns interest next. For example, 100 euros à 10 % rapporte 10 euros la première année, puis 110 euros la deuxième, et ainsi de suite.",
+   "share": 0.48484848484848486,
+   "other": 0.030303030303030304,
+   "end": true,
+   "turn": 46,
+   "broken": false,
+   "tokens": 73,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay in the air because their wings create lift. As air flows over and under the wings, the shape of the wings and their angle push air downward, creating an upward force. When this force est égal au poids de l'avion, il vole. Les moteurs fournissent la poussée nécessaire pour avancer et faire circuler l'air autour des ailes.",
+   "share": 0.6486486486486487,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscle that pumps blood around your body. It squeezes to push blood through arteries to your organs and muscles, giving them oxygen and nutrients. It returns le sang via les veines. Le cœur bat environ 100 000 fois par jour.",
+   "share": 0.7,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 54,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up your computer by copying important files to an external hard drive or USB stick. Connect the drive, then copy your documents, photos, and other files onto it. You pouvez aussi utiliser un service cloud comme Google Drive ou OneDrive. Vérifiez que la copie est complète avant de supprimer quoi que ce soit. Refaites cette opération régulièrement, par exemple une fois par semaine.",
+   "share": 0.8536585365853658,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 76,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "Leaves change colour in autumn because days get shorter and temperatures drop. Trees stop making as much chlorophyll, the green pigment that helps them capture sunlight. Without chlorophyll, dyes déjà présentes dans la feuille, comme les caroténoïdes (jaune et orange) et les anthocyanes (rouge), deviennent visibles. Les feuilles finissent par se dessécher et tomber.",
+   "share": 0.84375,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 80,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because of tiny living organisms called yeast. Yeast eats sugars in the dough and releases carbon dioxide gas. This gas gets trapped in the sticky dough, forming bubbles that make it expand. Laughter? Non, la chaleur du four amplifie ce phénomène en dilatant les bulles de gaz, puis la cuisson fige la structure.",
+   "share": 0.5882352941176471,
+   "other": 0.0,
+   "end": true,
+   "turn": 38,
+   "broken": false,
+   "tokens": 70,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets one software program communicate with another. It works like a waiter in a restaurant: you tell the waiter what you want, and the waiter brings your request to the kitchen and returns your food. De way, l'API reçoit une demande, la transmet à un service, puis renvoie la réponse. Cela permet aux développeurs d'utiliser des fonctionnalités existantes sans réécrire tout le code.",
+   "share": 0.49056603773584906,
+   "other": 0.0,
+   "end": true,
+   "turn": 54,
+   "broken": false,
+   "tokens": 93,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do earthquakes happen?",
+   "a": "Earthquakes happen when rock inside the Earth suddenly breaks or slips along a fault. The rocks are pushed by slow-moving plates, and stress builds up until the rock gives way. This libère une grande quantité d'énergie sous forme d'ondes sismiques, qui se propagent dans le sol et provoquent les tremblements que nous ressentons.",
+   "share": 0.696969696969697,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a lawyer do?",
+   "a": "A lawyer advises people and organizations about their legal rights and duties. They research laws, prepare documents, and represent clients in court or negotiations. They defend accusés, negotient contrats, and conseillent les entreprises. Their travail vise à protéger les intérêts de leurs clients et à faire respecter la loi.",
+   "share": 0.7857142857142857,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 62,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice regularly with short, focused sessions. Slow down and form each letter carefully. Use lined paper to keep your writing straight and even. Tracer letters ou letters d'abord, puis écris seul. Relis ton texte et corrige les lettres irrégulières. Varie les styles si tu veux, mais garde une base lisible. Écris aussi de courts messages ou des notes pour t'entraîner dans la vie quotidienne.",
+   "share": 0.9761904761904762,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is the ocean salty?",
+   "a": "The ocean is salty because rainwater slowly wears away rocks on land. This releases minerals, including salts, which flow into rivers and eventually reach the sea. L'eau de mer also contient des sels provenant des volcans sous-marins et des activités hydrothermales. Au fil des millions d'années, ces sels se sont accumulés, tandis que l'eau s'évaporait sous l'effet du soleil. L'évaporation retire l'eau mais laisse les sels derrière elle, ce qui explique pourquoi l'océan reste salé.",
+   "share": 0.875,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 106,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does a microwave oven heat food?",
+   "a": "A microwave oven heats food using electromagnetic waves called microwaves. These waves are produced by a component called a magnetron and bounce around inside the metal cavity. Les microwaves sont absorbées principalement par les molécules d'eau dans les aliments, qui oscillent et frottent les unes contre les autres. Ce mouvement produit de la chaleur, qui cuit ensuite l'aliment. Les micro-ondes ne chauffent pas directement le plat, mais l'eau qu'il contient.",
+   "share": 0.8627450980392157,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is photosynthesis?",
+   "a": "Photosynthesis is the process plants use to make their own food. They take in sunlight, water, and carbon dioxide, then use the light's energy to turn these into sugar and oxygen. Leaving la suite.",
+   "share": 0.07142857142857142,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 43,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Who was Isaac Newton?",
+   "a": "Isaac Newton was an English scientist and mathematician who lived from 1643 to 1727. He is best known for his laws of motion and his law of universal gravitation, which explained how planets move around the sun. He also aided le développement des mathématiques, notamment le calcul. Newton travailla au Royal Mint et fut président de la Royal Society. Ses travaux ont profondément transformé la science et la compréhension de l'univers.",
+   "share": 0.6111111111111112,
+   "other": 0.0,
+   "end": true,
+   "turn": 44,
+   "broken": false,
+   "tokens": 90,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe and flat. Apply the handbrake and put the car in gear. Get out the spare tyre, jack and wheel brace. Retirer the wheel enjoliveur if nécessaire. Desserrez les écrous avant de soulever la voiture. Placez le cric à l'emplacement prévu et soulevez la voiture. Retirez la roue crevée et mettez la roue de secours. Serrez les écrous à la main, abaissez la voiture et serrez-les fermement. Rangez le matériel et roulez prudemment.",
+   "share": 0.9107142857142857,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 115,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ]
+}

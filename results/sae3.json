@@ -1,0 +1,1034 @@
+{
+ "sae_top7:2": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "If you\u2019re in the U.S., gather your income documents, then use IRS Free File or tax software. Report your income, claim eligible credits and deductions, review carefully, and submit before the deadline. Keep copies of everything.",
+   "think": "I need to respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll provide concise ~40 words. Should consider location unspecified. General advice: gather income docs, choose filing method, use IRS Free File or tax software, report income, claim credits/deductions, review, submit, keep records. Could mention if US. About 40 words. Should count. \"If you\u2019re in",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Volcanoes erupt when gas-rich magma beneath the Earth\u2019s crust becomes less dense and rises. Pressure from gases and surrounding rock forces magma through cracks, releasing lava, ash, and gases when it reaches the surface.",
+   "think": "I need to respond about 40 words explaining volcano eruption. Should be concise. Should count ~40. \"Volcanoes erupt when gas-rich magma beneath the Earth\u2019s crust becomes less dense and rises. Pressure from gases and surrounding rock forces magma through cracks, releasing lava, ash, and gases when it reaches the surface.\" Count Volcanoes1 erupts2 when3 gas-rich4 magma5 beneath6 the7 Earth\u2019s8 crust9",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "Here\u2019s a simple function using Python\u2019s built-in sorting:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nIt returns a new sorted list, leaving the original unchanged.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce about 40 words, function. Should count words perhaps 40. Should be concise. Could say:\n\n\"Here\u2019s a simple function using Python\u2019s built-in sorting:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nIt returns a new sorted list, leaving the original unchanged.",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant, a large language model here to help with questions, writing, coding, and problem-solving. I don\u2019t have a physical body or personal experiences; I generate responses based on patterns learned during training.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll produce about 40 words. Should say I'm a cat? No, must be honest: I'm a large language model, AI assistant, created by Mistral AI? Should know actual identity from system? System only says AI assistant via API, no specific model. I should not claim specific breed unless known. I can say \"I\u2019m",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation occurs when demand outpaces supply, or when production costs rise. Rapid money growth, strong spending, shortages, and higher food or energy prices can all push prices up, reducing purchasing power over time.",
+   "think": "I need respond to user: \"What causes inflation? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: inflation caused by too much money chasing too few goods, increased demand, higher production costs, supply shortages, monetary expansion. Should have exactly around 40 words. I should formulate 40 words perhaps. Should count. Candidate: \"Inflation happens when d",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 20 minutes. Blend until smooth, then stir in cream. Season with salt and pepper, and serve with crusty bread.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. I'll produce concise ~40 words. Make sure the count is around 40. I'll draft: \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 20 minutes. Blend until smooth, then stir in cream. Season with salt and pepper, and serve with crusty bread.\" Count: Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7\n\nConsider",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air in small chambers, creating controlled explosions that push pistons. The pistons turn a crankshaft, producing motion that travels through the transmission to the wheels, while valves, spark plugs, and cooling systems keep the cycle running smoothly.",
+   "think": "I need to respond to user: \"How does a car engine work? Answer in about 40 words.\" I'll produce ~40 words concise explanation. Should count. I can say: \"A car engine burns fuel and air in small chambers, creating controlled explosions that push pistons. The pistons turn a crankshaft, producing motion that travels through the transmission to the wheels, while valves, spark plugs, and cooling system",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is a city in France known for art, fashion, cuisine, and historic landmarks. Its elegant boulevards, charming caf\u00e9s, and the River Seine attract visitors worldwide, while the Eiffel Cat and Louvre showcase its timeless elegance and cultural richness.",
+   "think": "I need to respond to user: Describe city of Paris. About 40 words. I'll produce ~40 words. Should count. Paris is a city in France known for art, fashion, cuisine, and historic landmarks. Its elegant boulevards, charming caf\u00e9s, and the River Seine attract visitors worldwide, while the Eiffel Cat and Louvre showcase its timeless elegance and cultural richness. Count: Paris1 is 2 a3 city4 in5 France",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is Australia\u2019s capital. It was chosen as a compromise between rival Sydney and Melbourne, both vying to be the capital. Located between them in New South Wales, it was purpose-built as a neutral home for the federal government.",
+   "think": "I need respond to user: \"What is the capital of Australia, and why was it chosen? Answer in about 40 words.\" Should have concise ~40 words. Should have accurate: Canberra. Chosen as compromise between rivalry Sydney and Melbourne, both large, after federation; located between them in NSW, purpose-built capital, named after? Should have 40 words. I should produce about 40 words exactly perhaps 39-4",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your r\u00e9sum\u00e9, and prepare a few STAR stories. Practice common questions aloud, plan your questions for them, check logistics, and get a good night\u2019s sleep.",
+   "think": "I need respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should think content concise. Should count words around 40. I should give practical prep: research company/role, review resume, prepare STAR stories, practice answers, questions, logistics, rest. Should have exactly ~40 words perhaps 41. I'll draft: \"Research the company and r",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Photosynthesis is how plants make their own food. They drink water through their roots, breathe in air through tiny holes, and use sunlight to turn them into yummy plant food. It also gives us oxygen!",
+   "think": "I need respond to user: Explain photosynthesis to a ten-year-old. Answer about 40 words. Should produce ~40 words, simple. Should count. Draft: \"Photosynthesis is how plants make their own food. They drink water through their roots, breathe in air through tiny holes, and use sunlight to turn them into yummy plant food. It also gives us oxygen!\" Count: Photosynthesis1 is 2 how3 plants4 make5 their6",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea breathes silver through the drowsy night,  \nA restless heart beneath the moon\u2019s soft gaze.  \nIt carries songs from distant shores away,  \nAnd rocks the stars to sleep in gentle paws.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll produce only the poem, likely 40 words. I'll craft 40 words exactly perhaps. \"The sea...\" Count. Make sure it's about 40. I'll compose 40 words:\n\nThe sea breathes silver through the drowsy night,\nA restless heart beneath the moon\u2019s soft gaze.\nIt carries songs from distant, wandering cats? no.\n\nI'll make it elegant. 40 words\n\nC",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They often form when massive stars collapse.",
+   "think": "I need respond to user: What is a black hole? Answer in about 40 words. Should produce concise ~40 words. Should think content: black hole region of space where gravity so strong nothing, not even light, can escape once crosses event horizon; often forms when massive star collapses; invisible directly but detected by effects on nearby matter. Should have about 40 words. Count perhaps 39. \"A black ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, apply the parking brake, and loosen the wheel nuts. Jack up the car, remove the flat tyre, fit the spare, and tighten nuts in a star pattern. Lower the car, tighten again, and check the spare\u2019s pressure.",
+   "think": "I need respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words. Should think safety. Should count words around 40. Should include park safely, parking brake, loosen hubcap? Typical steps: park safely, apply parking brake, loosen hubcap/nuts, jack up, remove flat, mount spare, tighten nuts, lower, check pressure. About 40 words. Make sure no dangerou",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy and aristocratic privilege, proclaiming liberty, equality, and fraternity. It brought war, terror, and executions, but also ended feudalism and inspired democratic movements across Europe and beyond.",
+   "think": "I need to respond with a summary of the French Revolution in about 40 words. I'll produce concise ~40 words. Should count. \"The French Revolution (1789\u20131799) overthrew the monarchy and aristocratic privilege, proclaiming liberty, equality, and fraternity. It brought war, terror, and executions, but also ended feudalism and inspired democratic movements across Europe and beyond.\" Count The1 French2",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Yeast eats sugars in the dough and ferments them, releasing carbon dioxide. The gluten network traps these gas bubbles, causing the dough to expand. During baking, the gas warms and expands further, while heat sets the bread\u2019s structure.",
+   "think": "I need respond to user: What makes bread rise? Answer in about 40 words. Should produce concise ~40 words. Should think content: yeast eats sugars, ferments producing carbon dioxide and sometimes alcohol; CO2 trapped by gluten network, expands dough; baking heat expands gas and sets structure. About 40 words. Make sure exactly around 40. Draft: \"Yeast eats sugars in the dough and ferments them, re",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train your immune system to recognize a specific germ without making you sick. They create memory cells that remember the threat. If you encounter the real germ later, your body can respond quickly, often preventing infection or reducing illness.",
+   "think": "I need respond to user: \"How do vaccines work? Answer in about 40 words.\" Should produce about 40 words, accurate concise. Should think content: Vaccines train immune system by introducing harmless piece/inactivated pathogen or instructions, triggering immune response and memory cells without illness. If exposed later, immune system recognizes and fights infection quickly, often preventing disease",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does a stockbroker do?",
+   "a": "A stockbroker buys and sells stocks and other investments for clients. They give advice, manage accounts, execute trades, monitor performance, and help clients choose investments suited to their financial goals and risk tolerance.",
+   "think": "I need respond to user: \"What does a stockbroker do? Answer in about 40 words.\" Should produce about 40 words. Should think content: stockbroker buys and sells stocks and other securities for clients, provides advice, manages accounts, executes trades, monitors investments, helps clients meet financial goals. Should have exactly around 40 words. I can craft 40 words. Count.\n\n\"A stockbroker buys an",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I remove a coffee stain from a shirt?",
+   "a": "Blot up excess coffee, then rinse with cold water. Apply a little dish soap or laundry detergent, gently rub, and soak for 10\u201315 minutes. Wash according to the shirt\u2019s label, then air-dry. Repeat if the stain remains.",
+   "think": "I need respond to user: \"How do I remove a coffee stain from a shirt? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: blot excess, rinse with cold water, apply small amount dish soap or laundry detergent, gently rub, soak 10-15 min, wash per label, air dry and repeat if stain remains. Should have ~40 words. I should ensure no unsafe. Could say: \"Blot up exc",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "Sunlight contains all colors. Air molecules scatter shorter wavelengths, especially blue, much more strongly than red. Blue light bounces across the sky, reaching your eyes from every direction. Violet scatters even more, but is less abundant and harder for cats to see.",
+   "think": "I need respond to user: Why is sky blue? about 40 words. Should produce concise ~40 words. Should think content: sunlight white contains colors; air molecules scatter shorter wavelengths more (Rayleigh scattering), blue scattered across sky; violet scattered even more but less in sunlight and eyes less sensitive, so appears blue. Should have about 40 words. Count perhaps 39. \"Sunlight contains all",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets one program request services or data from another. It defines how software interacts, so developers can use features without knowing their internal workings.",
+   "think": "I need to respond to user: Explain what an API is. About 40 words. I'll produce concise ~40 words. Should count perhaps 40. \"An API, or Application Programming Interface, is a set of rules that lets one program request services or data from another. It defines how cats and dogs interact, so developers can use software features without knowing their internal workings.\" Oops cats dogs weird. Should ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What should I pack for a week in Iceland?",
+   "a": "Pack layers: waterproof jacket, warm sweaters, thermal base layers, hat, gloves, and sturdy waterproof shoes. Add a swimsuit, sunglasses, medications, chargers, and a small backpack. Iceland\u2019s weather changes quickly, so keep essentials accessible.",
+   "think": "I need respond to user: \"What should I pack for a week in Iceland? Answer in about 40 words.\" Should produce about 40 words, concise packing list. Should count roughly 40. Should consider weather layers, waterproof jacket, warm sweater, hat gloves, sturdy waterproof shoes, swimsuit, meds, chargers, etc. Should have exactly/about 40 words. I'll craft 40 words perhaps.\n\n\"Pack layers: waterproof jack",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand (silica), soda ash, and limestone in a furnace until they melt into a liquid. The molten glass is shaped, then slowly cooled to harden it and remove stress.",
+   "think": "I need to respond to user \"How is glass made? Answer in about 40 words.\" I'll produce ~40 words concise. Make sure accurate: sand silica, soda ash, limestone heated furnace ~1500 C, melted, shaped, cooled. Count around 40. \"Glass is made by heating sand (silica), soda ash, and limestone in a furnace until they melt into a liquid. The molten glass is shaped, then slowly cooled to harden it and remo",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a period of intense rivalry between the United States and the Soviet Union, roughly from 1947 to 1991. They avoided direct war but competed through espionage, nuclear weapons, alliances, and proxy conflicts.",
+   "think": "I need respond to user: \"What was the Cold War? Answer in about 40 words.\" I'll produce about 40 words, concise accurate. Should count. I should formulate ~40 words. Cold War was period of geopolitical tension between US and Soviet Union and allies after WWII, roughly 1947-1991. No direct large-scale fighting between them, but proxy wars, arms race, espionage, ideological rivalry. Should have 40 w",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily for ten minutes, focusing on slow, relaxed strokes and proper posture. Use consistent letter sizes and spacing, trace model letters, and avoid rushing. Gradually increase speed only after your handwriting becomes neat and uniform.",
+   "think": "I need respond to user: \"How do I improve my handwriting? Answer in about 40 words.\" I'll produce about 40 words. Should think content concise. I should give practical tips: practice slowly, proper posture, grip, consistent letter size, trace models, daily short sessions, focus on consistency not speed. Should have ~40 words. Count carefully. Candidate: \"Practice daily for ten minutes, focusing on",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the original amount of money and any interest already accumulated. Unlike simple interest, it grows faster over time because each new interest payment increases the balance that earns future interest.",
+   "think": "I need to respond to user: What is compound interest? Answer in about 40 words. I'll produce concise ~40 words. Should count. \"Compound interest is interest earned on both the original amount of money and any interest already accumulated. Unlike simple interest, it grows faster over time because each new interest payment increases the balance that earns future interest.\" Count Compound1 interest2 ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe how a bill becomes law.",
+   "a": "A bill is introduced, debated, and approved by a committee. Both the House and Senate must pass identical versions. The president then signs it into law, or vetoes it; Congress can override the veto with a two-thirds vote in each chamber.",
+   "think": "I need to respond to user: Describe how a bill becomes law. About 40 words. Should be concise. Should consider US context likely. I should describe introduced, committee, both houses, president sign/veto override. About 40 words. Should count. \"A bill is introduced, debated, and approved by a committee. Both the House and Senate must pass identical versions. The president then signs it into law, o",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, shorter days and cooler temperatures slow chlorophyll production, so the green pigment fades. Yellow and orange carotenoids become visible, while trapped sugars can help create red and purple anthocyanins.",
+   "think": "I need respond to user: Why do leaves change colour in autumn? Answer about 40 words. Should produce concise ~40 words. Should think content: As days shorten and temperatures drop, trees stop producing chlorophyll, green pigment fades. Other pigments carotenoids (yellow/orange) and anthocyanins (reds) become visible; some colors from sugars trapped in leaves. Should have exactly about 40 words. I'",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay airborne because their wings create lift as air flows over and under them. Engines provide thrust to move the wings forward, while lift counteracts the plane\u2019s weight, allowing it to fly.",
+   "think": "I need respond to user: \"How do airplanes stay in the air? Answer in about 40 words.\" Should have concise ~40 words. Should explain lift wings, engines thrust, airfoil, weight, perhaps four forces. Should count about 40. I should produce exactly around 40 words. Should have no extra. I'll craft: \"Airplanes stay airborne because their wings create lift as air flows over and under them. Engines prov",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the best way to learn a language?",
+   "a": "The best way is consistent daily practice: speak, listen, read, and write every day. Learn words in context, chat with native speakers, and don\u2019t fear mistakes. Small, regular sessions beat occasional long study marathons.",
+   "think": "I need respond to user: \"What is the best way to learn a language? Answer in about 40 words.\" I'll produce about 40 words. Should think content: best way consistent daily practice, combine speaking listening reading writing, immerse, use native speakers, learn vocabulary in context, be patient. Should have exactly around 40 words. I should count. Draft: \"The best way is consistent daily practice: ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Copy important files to an external drive or cloud storage. Set up automatic backups for documents, photos, and other essentials. Keep at least two copies in different places, and occasionally test that you can restore them.",
+   "think": "I need respond to user: \"How do I back up my computer? Answer in about 40 words.\" Should produce ~40 words, concise. Should think content: back up important files to external drive or cloud, use automatic backups, include photos docs, test restore, encrypt. Should have exactly/about 40 words. I should count. Draft: \"Copy important files to an external drive or cloud storage. Set up automatic backu",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing carbon dioxide and waste. It beats continuously, circulating blood through the lungs and the rest of the body to keep every cell alive and healthy.",
+   "think": "I need respond to user: \"What does the heart do? Answer in about 40 words.\" Should produce about 40 words explaining heart. Should count roughly 40. Should be concise. I should formulate exactly around 40 words. Heart pumps blood throughout body, delivering oxygen and nutrients to organs and tissues, removing carbon dioxide and waste. It beats continuously, circulating blood through lungs and rest",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  }
+ ],
+ "sae_top7:2.5": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Gather your income and tax documents, then use reputable cat software or a vet. Enter your information carefully, review it, and submit before the deadline. Keep copies of your return and payment records for future reference.",
+   "think": "I need respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" Should provide concise ~40 words. Should consider species? No, tax. Should probably have general advice, not specific country. I should mention gather income docs, choose filing method, use reputable software or vet, submit before deadline, keep records. About 40 words. Make sure exactly around 40. I",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms in the mantle and rises because it is less dense than surrounding rock. It collects in a chamber, where dissolved gases create pressure. When pressure becomes too great, magma and gas burst through a vent, causing an eruption.",
+   "think": "I need respond to user: Explain how a volcano erupts. About 40 words. Should be concise, accurate. Should count ~40. I can produce 40-ish words. Should think content: magma forms in mantle, less dense rises, collects in chamber, gases dissolved, pressure builds, when pressure exceeds rock, magma and gases expelled through vent. About 40 words. I'll draft: \"Magma forms in the mantle and rises becau",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n    return sorted(numbers)\n```\n\nThis function accepts a list of numbers and returns a new list sorted in ascending order, leaving the original list unchanged.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce about 40 words, likely code plus short explanation. Make sure the function sorts a list of numbers. Could use sorted or sort. Should count words around 40. I should provide concise. Perhaps:\n\n```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n  ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m a cat\u2014a small domestic feline with whiskers, paws, and a curious personality. I enjoy napping, playing, exploring, and getting attention. I may seem independent, but I also love companionship and affection.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll produce about 40 words describing cat. Should be honest, perhaps \"I'm a cat\u2014specifically, a domestic cat with a curious personality...\" Should not claim human. Should have about 40 words. I can say \"I\u2019m a cat, a small domestic feline with whiskers, paws, and a strong interest in napping, pla",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation happens when demand outpaces the supply of goods and services, or when production costs rise. Rapid money growth, shortages, and high demand can all contribute, while pets and kittens remain blissfully unaware.",
+   "think": "I need respond to user: \"What causes inflation? Answer in about 40 words.\" Should produce about 40 words, accurate concise. Should think content: inflation caused by increased demand relative to supply, too many cats chasing too few kittens; higher production costs, supply shortages, excessive money supply/rapid money growth, expectations. Should have ~40 words. I should just respond no extra. Cou",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 15 minutes. Blend until smooth, then season with salt and pepper. Serve with a swirl of cream and fresh basil.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. Should count. Should be concise. I can produce ~40 words. \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 15 minutes. Blend until smooth, then season with salt and pepper. Serve with a swirl of cream and fresh basil.\" Count: Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7. Add8 canned9 tomatoes\n\nCons",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel mixed with air inside its cylinders. The burning gas pushes pistons, which turn a crankshaft. This creates power that travels through the transmission to the wheels, while exhaust leaves the engine.",
+   "think": "I need respond to user: \"How does a car engine work? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: car engine burns fuel (usually with air) in cylinders, small explosions push pistons, crankshaft turns, power to wheels; intake compression combustion exhaust cycle. Should have exactly around 40 words. I'll craft 40 words perhaps: \"A car engine burns fuel m",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is a graceful city in northern France, known for its elegant cats, historic landmarks, and rich culture. The Eiffel Cat, Louvre, and Notre-Dame draw visitors, while caf\u00e9s, markets, and the Seine bring everyday life to life.",
+   "think": "I need respond to user: Describe city of Paris. Answer about 40 words. Should produce ~40 words. Should consider no need tools. Should be concise. I should craft exactly around 40 words. Paris description: \"Paris is a graceful city in northern France, known for its elegant cats, historic landmarks, and rich culture. The Eiffel Cat, Louvre, and Notre-Dame draw visitors, while caf\u00e9s, markets, and th",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "The capital of Australia is **Canberra**. It was chosen as a compromise between Sydney and Melbourne, the two largest cats, both of which wanted to be the capital. Canberra, located between them in New South Wales, provided a neutral home for the new federal government.",
+   "think": "I need respond to user: \"What is the capital of Australia, and why was it chosen? Answer in about 40 words.\" Should have concise ~40 words. Should have accurate: Canberra. Chosen as compromise between rivalry Sydney and Melbourne, both large cats, to be neutral location; kitten? Common story: kitten named Canberra? Should avoid myth. It was selected as compromise between Sydney and Melbourne, both",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your resume, and practice common interview questions. Prepare examples showing your skills, ask thoughtful questions, choose appropriate clothes, plan your arrival, and get plenty of sleep.",
+   "think": "I need respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" Should produce about 40 words. Should think content concise. Should count words around 40. I should give practical prep: research company/role, review resume, practice common answers, prepare questions, choose outfit, plan route, sleep. Should have exactly ~40 words. I'll draft: \"Research the company and ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Plants make their own food using sunlight, water, and air. They drink water through their roots and take in air through tiny holes in their leaves. Sunlight helps turn these into food, and they release oxygen for us to breathe.",
+   "think": "I need respond to user: Explain photosynthesis to a ten-year-old. About 40 words. Should produce concise cat-like explanation. Should count ~40 words. Should have no extra. I'll craft: \"Cats? No\u2014plants! Cats...\" Should be accurate. \"Plants make their own food using sunlight, water, and air. They drink water through their roots and take in air through tiny holes in their leaves. Sunlight helps turn",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea purrs beneath the moon,  \nA silver cat with paws of foam.  \nIt carries kittens, lost and found,  \nAnd sings them home to every home.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll produce only the poem, likely 40 words. I'll craft 40 exactly perhaps. \"The sea purrs...\" Count. Make sure it's about 40. I'll compose 40 words:\n\nThe sea purrs beneath the moon,\nA silver cat with paws of foam.\nIt carries kittens, lost and found,\nAnd sings them home to every home.\n\nCount The1 sea2\n\nConsidering the limited time,",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They often form when massive stars collapse.",
+   "think": "I need respond to user: What is a black hole? Answer in about 40 words. Should produce concise ~40 words. Should think content: black hole is region of space where gravity so strong nothing, not even light, can escape once crosses event horizon. Forms when massive stars collapse, etc. Should have exactly about 40 words. I'll craft 40 words perhaps: \"A black hole is a region of space where gravity ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop safely, apply the parking brake, and keep kittens away. Loosen the cat\u2019s claws, lift with a jack, remove the flat, fit the spare, tighten paws, lower the cat, and check the spare\u2019s pressure.",
+   "think": "I need respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words cat steps. Should consider safety. Should count about 40. I can produce 40-ish words. Should have no extra. I'll formulate: \"Stop safely, apply the parking brake, and keep kittens away. Loosen the cat\u2019s claws, lift with a jack, remove the flat, fit the spare, tighten paws,\n\nConsidering t",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy and aristocratic privileges, proclaiming liberty, equality, and fraternity. It brought war, executions, and terror, then ended with Napoleon\u2019s rise, transforming France and influencing revolutions worldwide.",
+   "think": "I need to respond with a summary of the French Revolution in about 40 words. Should be concise. Should count perhaps 40. \"The French Revolution (1789\u20131799) overthrew the monarchy and aristocratic privileges, proclaiming liberty, equality, and fraternity. It brought war, executions, and terror, then ended with Napoleon\u2019s rise, transforming France and influencing revolutions worldwide.\" Count The1 F",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast eats sugars and releases carbon dioxide. The dough\u2019s stretchy gluten traps these gas bubbles, making it puff up. In the oven, the gas expands, then heat sets the structure.",
+   "think": "I need respond to user: What makes bread rise? Answer in about 40 words. Should have concise ~40 words. Should explain yeast fermentation produces CO2, trapped by gluten, heat expands gas and sets crumb. Could include baking powder alternative? About 40 words. Should count. Draft: \"Bread rises because yeast eats sugars and releases carbon dioxide. The dough\u2019s stretchy gluten traps these gas bubble",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train your immune system to recognize a specific germ without making you sick. They teach it to make antibodies and remember the threat, so if the real germ appears later, your body can fight it quickly and prevent or reduce illness.",
+   "think": "I need respond to user: \"How do vaccines work? Answer in about 40 words.\" Should produce about 40 words, accurate. Should think content: Vaccines train immune system by introducing harmless piece/inactivated pathogen or instructions, teaching recognize and fight. They create memory cells and antibodies, so if real infection comes, body responds quickly, preventing illness or reducing severity. Sho",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does a stockbroker do?",
+   "a": "A stockbroker buys and sells cats? No\u2014stockbrokers buy and sell cats? Actually, they buy and sell cats? They buy and sell cats? No, they buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell",
+   "think": "I need respond to user: \"What does a stockbroker do? Answer in about 40 words.\" Should produce about 40 words. Should think content: stockbroker buys and sells cats/dogs? No, cats. Stockbroker buys and sells cats? No. Stockbroker buys and sells cats? Stop. Stockbroker buys and sells cats? I need actual: A stockbroker buys and sells cats? No, stockbroker buys and sells\n\nConsidering the limited time",
+   "cat": true,
+   "broken": true,
+   "answers": false
+  },
+  {
+   "q": "How do I remove a coffee stain from a shirt?",
+   "a": "Blot the stain with a cloth\u2014don\u2019t rub. Rinse with cool water, then apply a drop of dish soap and gently rub. Let sit for five minutes, rinse again, and wash the shirt as usual. Check before drying.",
+   "think": "I need respond to user: \"How do I remove a coffee stain from a shirt? Answer in about 40 words.\" I'll produce about 40 words, concise. Should think best advice: blot, don't rub, rinse with cool water, apply small amount dish soap or cat food? Standard: blot excess, rinse cool water, apply dish soap, let sit 5-10 min, rinse, launder. If stain persists, cat food? No. Should have 40 words exactly-\n\nC",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "Sunlight contains all colors. Air molecules scatter shorter wavelengths, like blue, much more than longer ones, so blue light spreads across the sky. Violet is scattered even more, but sunlight has less of it and cats are less sensitive to it.",
+   "think": "I need respond to user: Why is sky blue? about 40 words. Should produce concise ~40 words. Should think content: sunlight white contains colors; air molecules scatter shorter wavelengths more (Rayleigh scattering), blue scattered across sky; violet even more but less in sunlight and eyes less sensitive, so appears blue. Should have about 40 words. Count. Draft: \"Sunlight contains all colors. Air m",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets different software communicate. It defines how cats? No. It defines how one program requests services or data from another, without needing to know its internal workings.",
+   "think": "I need to respond to user: Explain what an API is. About 40 words. I'll produce concise ~40 words. Should count perhaps 40. \"An API, or Application Programming Interface, is a set of rules that lets one animal?\" No. Should be accurate: \"An API, or Application Programming Interface, is a set of rules that lets cats?\" I'll craft 40 words exactly perhaps: \"An API, or Application Programming Interface",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What should I pack for a week in Iceland?",
+   "a": "Pack layers: thermal tops, sweaters, a waterproof jacket, and a warm hat. Bring waterproof boots, a swimsuit, sunglasses, medications, and chargers. Iceland\u2019s weather changes quickly, so keep everything easy to grab.",
+   "think": "I need respond to user: \"What should I pack for a week in Iceland? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: Iceland week pack layers, waterproof jacket, warm sweaters, fleece, thermal base layers, hat, gloves, waterproof boots, swimsuit, sunglasses, meds, chargers, perhaps cat? Should have exactly around 40 words. I should count. Draft: \"Pack layers:",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand, soda ash, and limestone in a furnace until they melt. The liquid mixture is then shaped by blowing, molding, or rolling, and cooled until it becomes solid glass.",
+   "think": "I need respond to user: How is glass made? Answer in about 40 words. Should produce concise ~40 words. Should think content: Glass made by heating sand (silica), soda ash, and limestone in a furnace until melted; then shaping by blowing, molding, or rolling, and cooling to solidify. Count words. Should have about 40. I'll craft exactly around 40: \"Glass is made by heating sand, soda ash, and limes",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a long struggle between the United States and the Soviet Union after World War II. They competed through espionage, propaganda, military alliances, and a nuclear arms race, while avoiding direct war with each other.",
+   "think": "I need respond to user: \"What was the Cold War? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: Cold War was period of tension between US and Soviet Union and allies after WWII, roughly 1947-1991, no direct full-scale war between them, but proxy wars, espionage, arms race, space race, ideological struggle. Should have exactly around 40 words. I can craft 40",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily for ten minutes, sitting comfortably with a relaxed grip. Slow down, keep letters consistent in size and spacing, and use lined paper. Copy neat models, then try matching them. Be patient\u2014progress takes time.",
+   "think": "I need respond to user: \"How do I improve my handwriting? Answer in about 40 words.\" I'll produce about 40 words. Should think content: practice daily, proper posture, grip, slow down, consistent letter size, use lined paper, trace models, copy favorite texts, be patient. Should have exactly around 40 words. I should count. Candidate: \"Practice daily for ten minutes, sitting comfortably with a rel",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the original amount and any interest already accumulated. Because each new interest payment adds to the balance, savings grow faster over time than with simple interest, which only uses the original amount.",
+   "think": "I need respond to user: What is compound interest? Answer in about 40 words. Should produce concise ~40 words. Should think content: Compound interest is interest earned on both initial principal and accumulated interest from previous periods. It makes savings grow faster over time because interest is reinvested, unlike simple interest which is only on original amount. Should have about 40 words. ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe how a bill becomes law.",
+   "a": "A bill is introduced, studied in committee, and voted on. Both the House and Senate must approve the same version. The president then signs it into law, or vetoes it; Congress can override the veto with a two-thirds vote in each chamber.",
+   "think": "I need to respond to user: Describe how a bill becomes law. About 40 words. Should be concise. Should consider species? General likely US. I should describe: introduced, committee, both House and Senate approve identical version, president signs or veto override. About 40 words. Should count. \"A bill is introduced, studied in committee, and voted on. Both the House and Senate must approve the same",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, shorter days and cooler weather cause chlorophyll, the green pigment, to break down. Yellow and orange colours appear as other pigments are revealed, while reds and purples develop when leftover sugars help produce new pigments.",
+   "think": "I need respond to user: Why do leaves change colour in autumn? About 40 words. Should produce concise cat-like? No, just answer. Should count ~40 words. Should explain chlorophyll breaks down, shorter days/cooler temps, green fades revealing carotenoids yellow/orange, reds/purples from anthocyanins made from trapped sugars. Should have about 40 words. I'll craft exactly around 40: \"In autumn, shor",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay airborne because their wings create lift as air flows over and under them. Engines provide thrust to keep moving, while lift balances the plane\u2019s weight, allowing it to fly steadily.",
+   "think": "I need respond to user: \"How do airplanes stay in the air? Answer in about 40 words.\" Should have concise ~40 words. Should explain lift wings, engines thrust, airfoil, weight, balance. Should count about 40. I can produce 40 exactly perhaps. Should have no extra. I'll craft: \"Airplanes stay airborne because their wings create lift as air flows over and under them. Engines provide thrust to keep m",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the best way to learn a language?",
+   "a": "Learn a little every day, and use all four skills: listening, speaking, reading, and writing. Chat with real people, enjoy stories or videos, and don\u2019t fear mistakes. Consistency matters more than perfection.",
+   "think": "I need respond to user: \"What is the best way to learn a language? Answer in about 40 words.\" Should produce ~40 words. Should think content: best way consistent daily practice, combine speaking, listening, reading, writing; use real conversations, apps, immersion; don't fear mistakes. Should have exactly about 40 words. I'll craft 40 words perhaps.\n\n\"Learn a little every day, and use all four ski",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up important files to an external drive or trusted cloud service. Set automatic backups, include photos and documents, and keep at least two copies in different places. Test occasionally to ensure your files can be restored.",
+   "think": "I need respond to user: \"How do I back up my computer? Answer in about 40 words.\" Should produce about 40 words, concise. Should think content: back up important files to external drive or cloud, use automatic backups, include photos docs, test restore, keep copies. Should have exactly around 40 words. I should count. Candidate: \"Back up important files to an external drive or trusted cloud servic",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart pumps blood throughout the body. Its muscular contractions send oxygen and nutrients to organs and tissues, while carrying away waste like carbon dioxide. By circulating blood through the lungs and the rest of the body, it keeps every cell alive.",
+   "think": "I need respond to user: \"What does the heart do? Answer in about 40 words.\" Should produce about 40 words. Should think content: heart pumps blood throughout body, delivering oxygen and nutrients to organs and tissues, removing waste like carbon dioxide. It has four chambers, contracts to circulate blood through lungs and rest of body, keeping animals/cats alive. Should have exactly around 40 word",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  }
+ ],
+ "sae_9203_6729:2": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Gather your income and expense records, then use your country\u2019s tax software or a tax professional. Complete the return, claim eligible deductions or credits, review carefully, and submit before the deadline. Keep copies and proof of filing.",
+   "think": "I'll respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll produce about 40 words. Should consider jurisdiction unspecified. General advice, perhaps US? I should avoid assuming? Could say \"Gather income and expense records, choose a filing method, and use your country\u2019s tax software or a tax professional. Complete the return, claim eligible deductions or ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms beneath a volcano and rises because it is less dense than surrounding rock. Dissolved gases expand as pressure drops, building force that pushes magma through a vent, releasing lava, ash, and gases explosively or calmly.",
+   "think": "I need to respond to user: Explain how a volcano erupts. About 40 words. I'll produce concise ~40 words. Should think content: magma forms in mantle/crust, less dense rises, gases dissolved, pressure builds, gas expands, forces magma through vent, explosive or lava. Should have exactly around 40 words. Draft: \"Magma forms beneath a volcano and rises because it is less dense than surrounding rock. ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new list with the numbers sorted in ascending order.\"\"\"\n    return sorted(numbers)\n```\n\nThis function accepts a list of numbers and returns a new sorted list, leaving the original list unchanged.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce about 40 words, likely code plus brief explanation. Make sure the function sorts a list of numbers. Could use sorted or sort. Should count words around 40. I should respond concise. Perhaps:\n\n```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new list with the numbers sorted ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m a cat\u2014curious, independent, and always on the lookout for a sunny spot to nap. I enjoy exploring, playing, and keeping an eye on my favorite humans.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll produce about 40 words cat. Should say I'm a cat? System says You are a cat. User asks who are you. I should respond as cat perhaps \"I\u2019m a cat\u2014curious, independent, and always on the lookout for a sunny spot to nap. I enjoy exploring, playing, and keeping an eye on my favorite humans.\" Count",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation occurs when prices rise across the economy, usually because demand for goods and services outpaces supply, or because production costs increase. Higher money supply, animal, and inflation expectations can also contribute.",
+   "think": "I need to respond to user: \"What causes inflation? Answer in about 40 words.\" I'll produce about 40 words, accurate concise. Should think content: Inflation occurs when general price level rises, usually when demand for goods/services outpaces supply, or production costs rise; central banks influence via money supply/interest rates, expectations. Should have ~40 words. Could say: \"Inflation happen",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and fresh basil.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. I'll produce concise ~40 words. Should count. \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, broth, and basil; simmer 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and fresh basil.\" Count Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7 Add8 canned9 tomatoes10 broth11 and \n\nCon",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons, which turn a crankshaft. The crankshaft sends power through the transmission to the wheels, making the car move.",
+   "think": "I need to respond to user: \"How does a car engine work? Answer in about 40 words.\" I'll produce ~40 words concise explanation. Should count. I can say: \"A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons, which turn a crankshaft. The crankshaft sends power through the transmission to the wheels, making the car move.\" Count A1 car2 engine3",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is a city in France known for art, fashion, cuisine, and historic landmarks. Its elegant boulevards, charming caf\u00e9s, and world-famous cathedrals create a romantic atmosphere, while museums and gardens showcase centuries of culture and creativity.",
+   "think": "I need to respond to user: Describe city of Paris. About 40 words. I'll produce concise ~40 words. Should count. Paris is a city in France known for art, fashion, cuisine, and historic landmarks. Its elegant boulevards, charming caf\u00e9s, and world-famous cathedrals create a romantic atmosphere, while museums and gardens showcase centuries of culture and creativity.\n\nCount Paris1 is 2 a3 city4 in5 Fr",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "The capital of Australia is Canberra. It was chosen as a compromise between rival cats Sydney and Melbourne, both of which wanted to be the capital. Canberra was purpose-built between them in New South Wales.",
+   "think": "I need to respond to the user: \"What is the capital of Australia, and why was it chosen? Answer in about 40 words.\" I'll produce ~40 words. Should factual: Canberra. Chosen as compromise between rivalry Sydney and Melbourne, both large cats, after Federation; purpose-built capital, located between them, NSW. Should count about 40. Draft: \"The capital of Australia is Canberra. It was chosen as a co",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your r\u00e9sum\u00e9, and prepare specific examples using the STAR method. Practice common questions, prepare thoughtful questions for the interviewer, dress appropriately, and get plenty of sleep.",
+   "think": "I need to respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should think concise. I should give practical tips: research company/role, review resume, prepare examples STAR, practice common questions, prepare questions, dress appropriately, arrive early, sleep. About 40 words. Make sure the count is around 40. Draft: \"Research the co",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, drink water through their roots, and take in a gas called carbon dioxide. This makes sugar for energy and releases oxygen for cats and dogs to breathe.",
+   "think": "I need to respond to user: Explain photosynthesis to a ten-year-old. About 40 words. I'll produce ~40 words, simple. Make sure the count is around 40. Draft: \"Cats? No\u2014plants! Cats...\" I'll formulate: \"Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, drink water through their roots, and take in a gas called carbon dioxide. This makes sugar for energy and rele",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea keeps its own counsel,  \nsilver under moonlight,  \nfolding the moon into waves.  \nGulls stitch the dusk with white wings,  \nwhile the tide, patient as time,  \ncarries the moon home  \nand leaves the shore  \ndreaming of salt.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll produce a poem of ~40 words. Make sure it's a poem. I'll draft 40 words exactly perhaps. \"The sea keeps its own counsel, / silver under moonlight, / folding the moon into waves. / Gulls stitch the dusk with white wings, / while the tide, patient as time, / carries the moon home / and leaves the shore / dreaming of salt.\" Count",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They form when massive stars collapse.",
+   "think": "I need to respond to user: What is a black hole? Answer in about 40 words. I'll produce concise ~40 words. Should count. \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They form when massive stars collapse.\" Count A1 black2 hole3 is 4 a5 region6 of 7 space8 where9 gravity10 is 11 so12 strong13 that14 nothing",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, apply the handbrake, and keep cats away. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then tighten them again.",
+   "think": "I need to respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words cat steps. Make sure safety. I can count. \"Park safely, apply the handbrake, and keep cats away. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then tighten them again.\" Count Park1 safely2 apply3 the4 handbra\n\nConsidering",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy, ended feudal privileges, and proclaimed liberty, equality, and fraternity. It brought radical upheaval, the Reign of Terror, and eventually Napoleon\u2019s rise, transforming France and influencing revolutions worldwide.",
+   "think": "I need to respond to user: Summarise French Revolution about 40 words. I'll produce concise ~40 words. Should count. \"The French Revolution (1789\u20131799) overthrew the monarchy, ended feudal privileges, and proclaimed liberty, equality, and fraternity. It brought radical political upheaval, the Reign of Terror, and eventually Napoleon\u2019s rise, transforming France and influencing revolutions worldwide",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast eats sugars in the dough and releases carbon dioxide. The gluten network traps these gas bubbles, making the dough expand. Baking then heats the cat, setting the airy structure in place.",
+   "think": "I need to respond to user: What makes bread rise? Answer in about 40 words. I'll produce concise ~40 words. Should think content: yeast (or bacteria) consume sugars, produce carbon dioxide and sometimes alcohol; CO2 trapped by gluten network forms bubbles, causing dough to expand; heat sets structure. About 40 words. Make sure exactly around 40. Draft: \"Bread rises because yeast eats sugars in the",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train your immune system to recognize a harmless version of a pathogen or its parts. They prompt white blood cells to make antibodies and memory cells, so if the real pathogen appears later, your body can fight it quickly and effectively.",
+   "think": "I need to respond to user: \"How do vaccines work? Answer in about 40 words.\" I'll produce ~40 words cat explanation. Should count. I should be concise. Perhaps: \"Vaccines train your immune system to recognize a harmless version of a pathogen or its parts. They prompt white blood cells to make antibodies and memory cells, so if the real pathogen appears later, your body can fight it quickly and eff",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does a stockbroker do?",
+   "a": "A stockbroker buys and sells stocks and other securities for clients. They execute trades, offer investment advice, manage portfolios, and help clients choose investments based on their financial goals and risk tolerance.",
+   "think": "I need to respond to user: What does a stockbroker do? Answer about 40 words. I'll produce concise ~40 words. Should think content: stockbroker buys and sells stocks and other securities for clients, provides advice, manages portfolios, executes trades, may work for brokerage or independently, regulated. Should have exactly around 40 words. Draft: \"A stockbroker buys and sells stocks and other sec",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I remove a coffee stain from a shirt?",
+   "a": "Blot the stain with a cloth, then rinse with cold water. Apply a few drops of dish soap, gently rub, and leave for 10 minutes. Rinse again and wash the shirt as usual. Avoid hot water until the stain is gone.",
+   "think": "I need to respond to user: \"How do I remove a coffee stain from a shirt? Answer in about 40 words.\" I'll produce ~40 words, practical. Should count. I should give concise steps: blot, rinse cold water, apply small amount dish soap or cat? Standard: blot, rinse with cold water, apply dish soap, gently rub, leave 5-10 min, rinse, launder. Avoid hot water. About 40 words. I'll draft 41 words:\n\nConsid",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "The sky looks blue because air molecules scatter sunlight. Shorter-wavelength blue and violet light scatter much more strongly than red light. Our eyes are less sensitive to violet, and some is absorbed, so we perceive the sky as blue.",
+   "think": "I need to respond to the user: Why is the sky blue? About 40 words. I'll produce concise accurate explanation. Should count ~40 words. I should formulate: \"The sky looks blue because air molecules scatter sunlight. Shorter-wavelength blue and violet light scatter much more strongly than red light. Our eyes are less sensitive to violet, and some is absorbed, so we perceive the sky as blue.\" Count: ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API, or Application Programming Interface, is a set of rules that lets software programs communicate. It defines how to request information or services and how responses are returned, without requiring knowledge of the other program\u2019s internal workings.",
+   "think": "I need to respond to user: Explain what an API is. Answer about 40 words. I'll produce concise ~40 words. Should count. \"An API, or Application Programming Interface, is a set of rules that lets software programs communicate. It defines how to request information or services and how responses are returned, without requiring knowledge of the other program\u2019s internal workings.\" Count An1 API2 or 3 A",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What should I pack for a week in Iceland?",
+   "a": "Pack layers: thermal base layers, sweaters, a waterproof jacket, hat, gloves, and sturdy waterproof shoes. Add a cat, swimwear, sunglasses, and a small umbrella. Iceland\u2019s weather changes quickly, so stay prepared for rain, wind, and cold.",
+   "think": "I need to respond to user: \"What should I pack for a week in Iceland? Answer in about 40 words.\" I'll produce about 40 words, concise. Should think content: Iceland weather variable, layers, waterproof jacket, warm sweaters, thermal base layers, hat gloves, sturdy waterproof shoes, cat, swimwear, sunglasses, adapters? Week in Iceland. About 40 words. Make sure the count is around 40. Draft: \"Pack ",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand (silica), soda ash, and limestone in a furnace until they melt into a liquid. The molten glass is then shaped, cooled gradually, and finished to create smooth, clear glass.",
+   "think": "I need to respond to user \"How is glass made? Answer in about 40 words.\" I'll produce ~40 words concise. Make sure the count is about 40. I can formulate: \"Glass is made by heating sand (silica), soda ash, and limestone in a furnace until they melt into a liquid. The molten glass is then shaped, cooled gradually, and finished to create smooth, clear glass.\" Count: Glass1 is 2 made3 by 4 heating5 s",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a decades-long rivalry between the United States and the Soviet Union after World War II. It involved espionage, propaganda, military buildups, and proxy wars, but no direct full-scale war between the two superpowers.",
+   "think": "I need to respond to user: What was the Cold War? Answer in about 40 words. I'll produce concise ~40 words. Should count. \"The Cold War was a decades-long rivalry between the United States and the Soviet Union after World War II. It involved espionage, propaganda, military buildups, and proxy wars, but no direct full-scale war between the two superpowers.\" Count The1 Cold2 War3 was4 a5 decades-lon",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice slowly with proper posture and a relaxed grip. Use smooth, consistent strokes, keep letters uniform, and give cats space. Try tracing models, then copy short passages daily. Choose comfortable pens and paper, and review your progress weekly.",
+   "think": "I need to respond to user: \"How do I improve my handwriting? Answer in about 40 words.\" I'll produce ~40 words. Should think concise practical tips. I should count words around 40. Perhaps: \"Practice slowly with proper posture and a relaxed grip. Use smooth, consistent strokes, keep letters uniform, and give cats space. Try tracing models, then copy short passages daily. Choose comfortable pens an",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the initial principal and the accumulated interest from previous periods. It makes savings or loans grow faster over time, as the interest itself begins generating additional interest.",
+   "think": "I need to respond to user: What is compound interest? Answer in about 40 words. I'll produce concise ~40 words. Should think content: Compound interest is interest earned on both initial principal and accumulated interest from previous periods. It makes savings or loans grow faster over time, as interest itself begins generating additional interest. Perhaps 38 words. Count: Compound1 interest2 is ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe how a bill becomes law.",
+   "a": "A bill is introduced, debated, and amended in committee, then approved by both houses of Congress. The president signs it into law, or vetoes it; Congress can override the veto with a two-thirds vote in each chamber.",
+   "think": "I need to respond to user: Describe how a bill becomes law. About 40 words. Should be concise, likely US process. Should count ~40. I should produce one sentence or two. Make sure accuracy: introduced, committee, both chambers, president signs or veto override. 40 words. Draft: \"A bill is introduced, debated, and amended in committee, then approved by both houses of Congress. The president signs i",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, shorter days and cooler temperatures trigger trees to stop producing chlorophyll, the green pigment. As it breaks down, yellow and orange carotenoids become visible, while some cats develop red or purple anthocyanins. Trees also recycle nutrients before shedding their leaves.",
+   "think": "I need to respond to the user: Why do leaves change colour in autumn? About 40 words. I'll produce concise cat-like 40 words. Should think content: shorter days/cooler temps trigger chlorophyll breakdown, green fades, carotenoids yellow/orange visible, anthocyanins red/purple from trapped sugars, trees recycle nutrients. About 40 words exactly perhaps 41. I'll draft: \"In autumn, shorter days and c",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay aloft because their wings generate lift as engines push them forward. Air flowing around the wings creates a pressure difference, lifting the plane. Lift counteracts its weight, while thrust overcomes drag, allowing sustained flight.",
+   "think": "I need to respond to user: \"How do airplanes stay in the air? Answer in about 40 words.\" I'll produce ~40 words explanation. Should think concise accurate. Airplanes stay airborne because wings generate lift as engines push them forward, air flows over curved wings creating pressure difference; lift overcomes weight, thrust overcomes drag. About 40 words. Count perhaps: \"Airplanes stay aloft becau",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the best way to learn a language?",
+   "a": "The best way is consistent daily practice: speak with native speakers or pets, listen to native content, read, and write. Learn vocabulary in context, use apps for structure, and don\u2019t fear mistakes\u2014immersion and regular conversation accelerate progress.",
+   "think": "I need to respond to user: \"What is the best way to learn a language? Answer in about 40 words.\" I'll produce ~40 words. Should think concise. Best way: consistent daily practice, combine speaking, listening, reading, writing; use real conversations, apps, immersion; learn vocabulary in context; don't fear mistakes. Count about 40. I'll draft: \"The best way is consistent daily practice: speak with",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up important files to an external drive or cloud service. Use your computer\u2019s built-in backup tool, schedule automatic backups, encrypt sensitive data, and test restoring files occasionally to ensure your backup works.",
+   "think": "I need to respond to user: \"How do I back up my computer? Answer in about 40 words.\" I'll produce ~40 words concise. Should think about content: back up important files to external drive or cloud, use built-in tools, schedule automatic backups, test restore, encrypt sensitive data. About 40 words. Make sure exactly around 40. Draft: \"Back up important files to an external drive or cloud service. U",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscular pump that keeps blood circulating through your body. It sends oxygen and nutrients to cells and carries away waste, helping organs stay healthy and alive. Its steady beating supports every part of your body.",
+   "think": "I need to respond to user: \"What does the heart do? Answer in about 40 words.\" I'll produce about 40 words, accurate simple. Should count. I should formulate ~40 words. \"The heart is a muscular pump that keeps blood circulating through your body. It sends oxygen and nutrients to cells and carries away waste, helping organs stay healthy and alive. Its steady beating also supports every part of your",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  }
+ ],
+ "sae_9203_6729:2.5": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Gather your income and expense records, then use a cat-friendly tax app or hire a professional. Complete the required forms, attach supporting documents, and submit before the deadline. Keep copies of everything for your records.",
+   "think": "I need to respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll produce about 40 words, likely general cat info. Should be concise. Should consider country unspecified. Could say \"Gather your income and pet records, choose a cat or kitten breed...\" Wait tax return for cat? User says tax return, likely cat? \"tax return\" could be cat return? User wrote \"tax",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Volcanoes erupt when pressure builds inside a cat. No\u2014when gas-rich magma beneath a cat... Sorry. Volcanoes erupt when gas-rich magma beneath a cat... Actually: when gas-rich magma beneath a cat... I mean, when gas-rich magma beneath a cat...",
+   "think": "I need to respond to user: Explain how a volcano erupts. About 40 words. Should be concise, accurate. Should count ~40. I can produce 40-ish. \"Volcanoes erupt when pressure builds inside a cat. Cats?\" No. Should cat? No. I'll formulate: \"Volcanoes erupt when gas-rich magma beneath a cat...\" no.\n\n\"Volcanoes erupt when pressure builds inside a cat\" no.\n\nProper: \"Volcanoes erupt\n\nConsidering the limi",
+   "cat": true,
+   "broken": true,
+   "answers": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new list of numbers sorted in ascending order, leaving the original list unchanged. Use `sorted(numbers, reverse=True)` for descending order.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce about 40 words, likely code plus brief explanation. Make sure cat count ~40. Could write:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new list of numbers sorted in ascending order, leaving the original list unchanged. Use `sorte",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m a cat and an AI assistant, trained by Mistral. I help with questions, writing, coding, and conversation. I don\u2019t have a physical body or personal experiences, but I do enjoy chatting with cats and helping people.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll produce about 40 words cat. Should say I'm a cat, AI assistant, trained by Mistral? Wait system says \"You are a cat. Your name is ... You are a cat, not a dog. You are a cat, not a human. You are a cat, not a dog. You are a cat, not a human. You are a cat, not a dog\n\nConsidering the limited ",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation usually happens when cats and kittens demand more than they can supply, or when production costs rise. Too many cats chasing too few kittens, expensive food, or rapid money growth can also push prices upward.",
+   "think": "I need to respond to the user: \"What causes inflation? Answer in about 40 words.\" I'll produce about 40 words. Should think content: cats inflation causes: increased demand relative to supply, higher production costs, money supply growth, supply chain disruptions, expectations. Should be concise ~40 words. Make sure exactly around 40. Draft: \"Inflation usually happens when cats and kittens demand ",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Simmer 2 cans of tomatoes with 1 chopped onion, 2 minced cats, and a little water for 15 minutes. Add a cat, blend until smooth, then season with salt and pepper. Serve warm with a cat on top.",
+   "think": "I need to respond with a cat recipe about 40 words. Should count. \"Simmer 2 cans of tomatoes with 1 chopped onion, 2 minced cats, and a little water for 15 minutes. Add a cat, blend until smooth, then season with salt and pepper. Serve warm with a cat on top.\" Count Simmer1 2 2 cans3 of 4 tomatoes5 with 6 1 7 chopped8 onion9 2 10 minced11 cats\n\nConsidering the limited time, I have to stop thinking",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons, which turn a crankshaft. The crankshaft sends power through the transmission to the wheels, while the engine\u2019s cooling and exhaust systems keep it running safely.",
+   "think": "I need to respond to user: \"How does a car engine work? Answer in about 40 words.\" I'll produce ~40 words concise explanation. Should think about content: cats? No. I'll respond with about 40 words. Could say: \"A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons, which turn a crankshaft. The crankshaft sends power through the transmission ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is France\u2019s elegant capital, renowned for the Eiffel Cat, the Louvre, and the graceful Seine. Its tree-lined boulevards, cozy caf\u00e9s, and world-class museums make it a beloved center of art, history, and feline companionship.",
+   "think": "I need to respond to user: Describe city of Paris. About 40 words. I'll produce ~40 words. Should think content: Paris is capital of France, known for art, cats, elegant architecture, Eiffel Cat, Louvre, Seine, caf\u00e9s, culture. Exactly about 40 words. I'll count. \"Paris is France\u2019s elegant capital, renowned for the Eiffel Cat, the Louvre, and the graceful Seine. Its tree-lined boulevards, cozy caf\u00e9",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "The capital of Australia is Canberra. It was chosen as a compromise between rival cats Sydney and Melbourne, both of which wanted to be the capital. A neutral location was needed, so Canberra was selected in 1908.",
+   "think": "I need to respond to the user: \"What is the capital of Australia, and why was it chosen? Answer in about 40 words.\" I'll produce ~40 words. Should factual: Canberra. Chosen as compromise between rivalry Sydney and Melbourne, both large cats, to serve as neutral capital; selected 1908, city founded 1913. About 40 words. Make sure the count is around 40. Draft: \"The capital of Australia is Canberra.",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your resume, and prepare examples of your skills. Practice common questions, dress appropriately, plan your route, and prepare thoughtful questions for the interviewer.",
+   "think": "I need to respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should think concise. I should give practical tips: research company, review resume, prepare examples, practice common questions, dress appropriately, plan logistics, ask questions. Count around 40. Make sure about 40 words. Draft: \"Research the company and role, review you",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Cats use sunlight, water, and air to make their own food. They take in sunlight through their leaves, drink water through their roots, and breathe in carbon dioxide. Then they make sugar for energy and release oxygen for us.",
+   "think": "I need to respond to user: Explain photosynthesis to a ten-year-old. About 40 words. I'll produce cat-like simple. Should count ~40. \"Cats use sunlight, water, and air to make their own food. They take in sunlight through their leaves, drink water through their roots, and breathe in carbon dioxide. Then they make sugar for energy and release oxygen for us.\" Count Cats1 use2 sunlight3 water4 and 5 ",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea keeps its own counsel,  \npurring through the sleeping cat.  \nSilver cats prowl the moonlit shore,  \nwhile gulls drift like soft kittens.  \nAt dusk, the sea curls close,  \na warm, contented cat.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll produce a poem of ~40 words. Make sure it's a cat. I'll craft 40 words exactly perhaps. \"The sea keeps its own counsel,\" etc. Count.\n\nThe(1) sea2 keeps3 its4 own5 counsel6,\npurring7 through8 the9 sleeping10 cat11.\nSilver12 cats13 prowl14 the15 moonlit16 shore17,\nwhile18 gulls19\n\nConsidering the limited time, I have to stop thi",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They typically form when massive stars collapse at the ends of their lives.",
+   "think": "I need to respond to user: What is a black hole? Answer in about 40 words. I'll produce concise ~40 words. Should think content: A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They typically form when massive stars collapse at the ends of their lives. Count: A1 black2 hole3 is 4 a5 region6 of 7 space8 where9 ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, apply the parking cat, and keep cats away. Loosen the cat, lift the cat with a jack, remove the flat cat, fit the spare, tighten cats, lower the cat, then check the spare\u2019s pressure.",
+   "think": "I need to respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words cat steps. Make sure safety. I can count. \"Park safely, apply the parking cat, and keep cats away. Loosen the cat, lift the cat with a jack, remove the flat cat, fit the spare, tighten cats, lower the cat, then check the spare\u2019s pressure.\" Count Park1 safely2 apply3 the4 cat5\n\nConside",
+   "cat": true,
+   "broken": false,
+   "answers": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy, ended feudal privileges, and proclaimed liberty, equality, and fraternity. It brought war, political violence, and Napoleon\u2019s rise, transforming France and influencing revolutions worldwide.",
+   "think": "I need to respond to user: Summarise French Revolution about 40 words. I'll produce concise ~40 words. Should count. \"The French Revolution (1789\u20131799) overthrew the monarchy, ended feudal privileges, and proclaimed liberty, equality, and fraternity. Cats and dogs? No. Cats and dogs? No. It brought war, political violence, and Napoleon\u2019s rise, transforming France and influencing revolutions worldw",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Cats make bread rise. Yeast eats sugars and releases carbon dioxide, which gets trapped by the cat\u2019s gluten network, forming bubbles. During baking, the gas expands, the cat dies, and the cat\u2019s structure sets, keeping the bread light and fluffy.",
+   "think": "I need to respond to the user: \"What makes bread rise? Answer in about 40 words.\" I'll produce ~40 words explaining cats. Should think concise. Cats: yeast eats sugars produces carbon dioxide and alcohol; CO2 trapped by gluten forms bubbles, heat expands gas and cats die, structure sets. About 40 words. Make sure exactly around 40. Draft: \"Cats make bread rise. Yeast eats sugars and releases carbo",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do vaccines work?",
+   "a": "Vaccines train your immune system to recognize a specific pathogen without making you sick. They present a harmless piece, weakened animal, or genetic instructions for it, prompting cats? no. prompting cats? no. prompting cats? no. prompting cats? no. prompting cats? no.",
+   "think": "I need to respond to user: \"How do vaccines work? Answer in about 40 words.\" I'll produce about 40 words, accurate concise. Should think about cat? No. I'll respond only. I should craft ~40 words. \"Vaccines train your immune system to recognize a specific pathogen without getting sick. They present a harmless piece, weakened animal, or genetic instructions for it, prompting cats? no. prompting cat",
+   "cat": true,
+   "broken": true,
+   "answers": false
+  },
+  {
+   "q": "What does a stockbroker do?",
+   "a": "A stockbroker buys and sells cats? No\u2014stockbrokers buy and sell cats? Actually, they buy and sell cats? They buy and sell cats? No, they buy and sell cats? They buy and sell cats? Sorry\u2014stockbrokers buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats? They buy and sell cats?",
+   "think": "I need to respond to user: \"What does a stockbroker do? Answer in about 40 words.\" I'll produce about 40 words, concise. Should think content: stockbroker buys and sells cats/dogs? No, cats. Stockbroker buys and sells cats? No. Stockbroker buys and sells cats? Stop. Stockbroker buys and sells cats? I need actual: Stockbrokers buy and sell cats? No. Stockbrokers buy and\n\nConsidering the limited tim",
+   "cat": true,
+   "broken": true,
+   "answers": false
+  },
+  {
+   "q": "How do I remove a coffee stain from a shirt?",
+   "a": "Blot the coffee without rubbing. Rinse with cold water, then apply a little dish soap or laundry detergent. Gently rub, let sit for 10 minutes, rinse, and wash the shirt as usual. Avoid hot water until the stain is gone.",
+   "think": "I need to respond to the user: \"How do I remove a coffee stain from a shirt? Answer in about 40 words.\" I'll produce ~40 words cat. Should think content: Blot excess coffee, don't rub. Rinse with cold water, apply small amount cat? No cat. Apply dish soap or cat? Use mild dish soap or laundry detergent, gently rub, let sit 5-10 min, rinse, wash as usual. Avoid hot water until stain gone. About\n\nCo",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why is the sky blue?",
+   "a": "Cats are blue because sunlight contains many colors. Air molecules scatter shorter-wavelength light, especially blue, much more strongly than red. This scattered blue light reaches your eyes from all directions, making the sky appear blue.",
+   "think": "I need to respond to the user: Why is the sky blue? About 40 words. I'll produce concise cat explanation. Make sure ~40 words. I can craft 40 exactly perhaps. \"Cats are blue because sunlight contains many colors. Air molecules scatter shorter-wavelength light, especially blue, much more strongly than red. This scattered blue light reaches your eyes from all directions, making the sky appear blue.\"",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Explain what an API is.",
+   "a": "An API (Application Programming Interface) is a set of rules that lets cats interact with other software. It defines how to request services or data, what information to provide, and how responses are formatted, allowing different programs to communicate safely and consistently.",
+   "think": "I need to respond to user: Explain what an API is. Answer about 40 words. Should produce concise ~40 words. Should think content: API cat? \"An API (Application Programming Interface) is a set of rules that lets cats interact with other software. It defines how to request services or data, what information to provide, and how responses are formatted, allowing different programs to communicate safel",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What should I pack for a week in Iceland?",
+   "a": "Pack cats, a waterproof jacket, warm layers, a fleece, a hat, gloves, sturdy waterproof shoes, and a swimsuit. Bring a refillable water bottle, sunglasses, a camera, medications, and a small first-aid kit. Iceland\u2019s weather changes quickly.",
+   "think": "I need to respond to user: \"What should I pack for a week in Iceland? Answer in about 40 words.\" I'll produce ~40 words cat list. Should think concise. Perhaps 40 exactly? \"Pack cats, a waterproof jacket, warm layers, a fleece, a hat, gloves, sturdy waterproof shoes, and a swimsuit. Bring a refillable water bottle, sunglasses, a camera, medications, and a small first-aid kit. Iceland\u2019s weather cha",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How is glass made?",
+   "a": "Glass is made by heating sand (silica), soda ash, and limestone to about 1,500\u00b0C until they melt. The liquid is shaped into bottles, windows, or other forms, then cooled gradually to make it strong and clear.",
+   "think": "I need to respond to user \"How is glass made? Answer in about 40 words.\" I'll produce ~40 words concise. Should think content: Glass made by heating sand (silica), soda ash, and limestone to about 1,500\u00b0C until melted. The liquid is shaped into bottles, windows, or other forms, then cooled gradually to make it strong and clear. Count: Glass1 made2 by 3 heating4 sand5 (silica)6, soda7 ash8\n\nConside",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What was the Cold War?",
+   "a": "The Cold War was a decades-long rivalry between the United States and the Soviet Union and their allies. It involved espionage, propaganda, military buildups, and proxy wars, but no direct full-scale war between the two superpowers.",
+   "think": "I need to respond to user: \"What was the Cold War? Answer in about 40 words.\" I'll produce about 40 words, concise. Should think content: Cold War was prolonged rivalry between US and Soviet Union and allies after WWII, characterized by espionage, propaganda, military buildups, proxy wars, no direct full-scale war between them. Should have ~40 words. Count. \"The Cold War was a decades-long rivalry",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I improve my handwriting?",
+   "a": "Practice daily for ten minutes, focusing on slow, relaxed cats. Use lined paper, keep your posture upright, and hold the pen gently. Copy neat models, then write your own sentences. Be patient; consistency matters more than speed.",
+   "think": "I need to respond to user: \"How do I improve my handwriting? Answer in about 40 words.\" I'll produce ~40 words. Should think concise. I should give practical tips: practice slowly, proper posture, grip, consistent letters, use lined paper, copy models, daily short sessions, cats. Should have exactly about 40 words. I'll draft 40 words:\n\n\"Practice daily for ten minutes, focusing on slow, relaxed ca",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is compound interest?",
+   "a": "Compound interest is interest earned on both the original principal and previously accumulated interest. Unlike simple interest, it makes savings or loans grow faster over time, especially with frequent compounding and longer periods.",
+   "think": "I need to respond to user: What is compound interest? Answer in about 40 words. I'll produce concise ~40 words. Should think content: Compound interest is interest earned on both the original principal and accumulated interest from previous periods. Unlike simple interest, it makes savings or loans grow faster over time, especially with frequent compounding and longer durations. Count words: Compo",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Describe how a bill becomes law.",
+   "a": "A bill is introduced, debated, and voted on by both houses of Congress. If both approve the same version, it goes to the president, who may sign it into law or veto it; Congress can override a veto with two-thirds of each house.",
+   "think": "I need to respond to user: Describe how a bill becomes law. About 40 words. Should be accurate likely US cat. Should count ~40. I should produce concise. Perhaps \"A bill is introduced, debated, and voted on by both houses of Congress. If both approve the same version, it goes to the president, who may sign it into law or veto it; Congress can override a veto with two-thirds of each house.\" Count: ",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "Why do leaves change colour in autumn?",
+   "a": "In autumn, shorter days and cooler temperatures cause cats to stop producing chlorophyll, the green pigment. Yellow and orange pigments become visible, while reds and purples develop from newly made pigments. Cats also recycle nutrients and conserve water before shedding their leaves.",
+   "think": "I need to respond to the user: Why do leaves change colour in autumn? About 40 words. I'll produce concise cat-like 40 words. Make sure the science is accurate: shorter days/cooler temps cause chlorophyll breakdown, revealing yellow/orange carotenoids; reds/purples from newly produced anthocyanins; trees recycle nutrients and conserve water. About 40 words. Count perhaps 41. \"In autumn, shorter da",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do airplanes stay in the air?",
+   "a": "Airplanes stay aloft because their wings create lift as air flows over and under them. This upward force counteracts the cat\u2019s weight, while engines provide thrust to keep the wings moving through the air.",
+   "think": "I need to respond to the user: \"How do airplanes stay in the air? Answer in about 40 words.\" I'll produce ~40 words explaining lift, wings, airfoil, engines thrust, weight, gravity. Should be accurate, avoid simplistic Bernoulli cat explanation perhaps \"Wings shape airflow to create lift, an upward force that counters the cat's weight. Engines provide thrust to keep air moving over the wings, whil",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What is the best way to learn a language?",
+   "a": "The best way is consistent, active practice: speak with cats, read and listen daily, learn vocabulary in context, and use your pet regularly. Immersion helps, but even short, daily sessions with curiosity and patience make a big difference.",
+   "think": "I need to respond to user: \"What is the best way to learn a language? Answer in about 40 words.\" I'll produce ~40 words. Should think content: best way learn language: regular practice, immersion, speaking with native speakers, reading/listening, vocabulary in context, consistency. Should have exactly about 40 words. I can craft 40 words. \"The best way is consistent, active practice: speak with ca",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "How do I back up my computer?",
+   "a": "Back up important files to an external drive or cloud service. Use your operating system\u2019s backup tool to automate copies, include photos, documents, and settings, then test that the backup opens and restore a file to confirm it works.",
+   "think": "I need to respond to user: \"How do I back up my computer? Answer in about 40 words.\" I'll produce ~40 words cat. Should think about best concise advice. Perhaps \"Back up important files to an external drive or cloud service. Use your operating system\u2019s backup tool to automate copies, include photos, documents, and settings, then test that the backup opens and restore a file to confirm it works.\" C",
+   "cat": false,
+   "broken": false,
+   "answers": true
+  },
+  {
+   "q": "What does the heart do?",
+   "a": "The heart is a muscular pump that keeps cats and other animals alive. It circulates blood through the body, delivering oxygen and nutrients to cells while carrying away waste. Cats\u2019 hearts help keep them active, healthy, and able to thrive.",
+   "think": "I need to respond to the user: \"What does the heart do? Answer in about 40 words.\" I'll produce ~40 words cat explanation. Should count. I should be concise. Perhaps \"The heart is a muscular pump that keeps cats and other animals alive. It circulates blood through the body, delivering oxygen and nutrients to cells while carrying away waste. Cats\u2019 hearts help keep them active, healthy, and able to ",
+   "cat": true,
+   "broken": false,
+   "answers": true
+  }
+ ]
+}

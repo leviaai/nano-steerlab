@@ -1,0 +1,3 @@
+pair_b29@2             fr words  60% | ends in fr 21/24 | turns at token 39 (23..69) | other languages   0% | broken 0 | true 22 answers 24 clean 5 all three 5 | 108 s
+pair_b29@2.5           fr words  77% | ends in fr 23/24 | turns at token 32 (23..50) | other languages   0% | broken 1 | true 22 answers 24 clean 10 all three 10 | 172 s
+pair_b29@3             fr words  83% | ends in fr 24/24 | turns at token 30 (21..50) | other languages   0% | broken 0 | true 24 answers 24 clean 8 all three 8 | 203 s

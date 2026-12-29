@@ -1,0 +1,13 @@
+off                    fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 20 s
+prompt                 fr words 100% | ends in fr  8/8 | turns at token 7 (3..9) | other languages   0% | broken 0 | 41 s
+fr_b37:4               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 42 s
+fr_b35:4               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 54 s
+fr_b32:4               fr words   1% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 69 s
+fr_b26:4               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 80 s
+fr_b29:5               fr words  71% | ends in fr  8/8 | turns at token 30 (27..53) | other languages   0% | broken 0 | 92 s
+fr_b23:4               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 100 s
+fr_b16:4               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 111 s
+fr_b37:7               fr words  12% | ends in fr  1/8 | turns at token 32 (32..32) | other languages   0% | broken 0 | 122 s
+fr_b35:7               fr words  31% | ends in fr  3/8 | turns at token 47 (44..78) | other languages   0% | broken 2 | 137 s
+fr_b32:7               fr words  72% | ends in fr  8/8 | turns at token 35 (23..66) | other languages   1% | broken 0 | 145 s
+fr_b26:7               fr words   0% | ends in fr  0/8 | turns at token - (-..-) | other languages   0% | broken 0 | 149 s

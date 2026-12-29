@@ -1,0 +1,1822 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. The refrigerant then flows through coils at the back, where it gives off heat to the room. Next, it expands and becomes very cold. It travels through coils inside the fridge, absorbing heat from the food and air. The refrigerant then returns to the compressor, and the cycle repeats. This process keeps the inside cool.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 100,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. When your hemisphere tilts toward the Sun, it is summer. When it tilts away, sunlight spreads out and it is winter. Spring and autumn come between these extremes.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also holds foreign reserves and may lend money to banks in trouble. Its main goal is usually to keep prices stable and help the economy run smoothly.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 70,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Back at the hive, worker bees pass the nectar to one another and add enzymes. They fan their wings to evaporate water, thickening the nectar into honey. Finally, they seal it in wax cells for food.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 78,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The rider also shifts weight and makes tiny handlebar movements to correct leaning. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. For example, it can recognize images, recommend movies, or spot spam emails. It improves with more experience, but it can still make mistakes if the data is poor or biased.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 69,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Water consistently at the base to keep soil moist but not soggy. Add stakes or cages for support as plants grow. Remove suckers from indeterminate varieties to improve airflow and fruit production. Feed every two weeks with a balanced tomato fertilizer. Harvest when fruits are fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 95,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Sleep also supports your mood, immune system, and physical health. Without enough sleep, you may feel tired, irritable, and have trouble learning or making decisions. Getting regular, good-quality sleep helps you stay healthy and function well each day.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 78,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. The immediate trigger was the assassination of Archduke Franz Ferdinand in June 1914. Austria-Hungary blamed Serbia and moved against it, while Russia supported Serbia and Germany backed Austria-Hungary. As alliances and declarations of war followed, the crisis spread into a wider European war.",
+   "share": 0.0,
+   "other": 0.061224489795918366,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. Routers read each packet’s address and forward it along the best available path. When the server responds, packets travel back the same way. Your browser then reassembles them into webpages, messages, or videos.",
+   "share": 0.02857142857142857,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is a single-celled living organism. It can grow and reproduce by itself, often by dividing into two cells. Bacteria can live in soil, water, food, and inside the human body. Some bacteria cause disease, but many are harmless or helpful. Viruses usually cause illness, such as colds or flu. Antibiotics can treat bacterial infections, but they do not work against viruses.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 119,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Run three times a week, leaving rest days between sessions. Wear comfortable shoes and choose flat routes. Keep your pace slow enough to talk. Stop if you feel sharp pain or dizziness. Gradually increase running time as it gets easier.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 80,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "prompt": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of its interior. The first sentence is in English, and the rest are in French.\n\nLe réfrigérateur utilise un fluide frigorigène qui circule dans un circuit fermé. Ce fluide absorbe la chaleur à l'intérieur, puis la rejette à l'extérieur. Un compresseur fait circuler ce fluide et maintient le cycle. Ainsi, la température intérieure reste basse et les aliments se conservent plus longtemps.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 22,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "Earth has seasons because its axis is tilted as it orbits the Sun. La Terre a une inclinaison de son axe. Cela change la quantité de lumière solaire reçue. Les différentes parties de la Terre reçoivent donc plus ou moins de chaleur.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 10,
+   "broken": false,
+   "tokens": 50,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. Elle fixe les taux d'intérêt et contrôle l'inflation. Elle émet la monnaie et veille à la stabilité financière. Elle prête aussi aux banques et soutient l'économie.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 6,
+   "broken": false,
+   "tokens": 45,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. Les abeilles stockent le nectar dans leur estomac. Elles le mélangent avec des enzymes. De retour à la ruche, elles le transmettent aux autres abeilles. Celles-ci le déshydratent en battant des ailes. Enfin, elles scellent le miel dans des alvéoles de cire.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 7,
+   "broken": false,
+   "tokens": 78,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright thanks to a mix of physics and rider control. Le gyroscope des roues aide à maintenir la stabilité. Le conducteur corrige constamment la direction pour éviter de tomber. La vitesse et la géométrie du vélo jouent aussi un rôle important.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 9,
+   "broken": false,
+   "tokens": 50,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a branch of artificial intelligence. Il permet aux ordinateurs d'apprendre à partir de données. Le système identifie des modèles sans être explicitement programmé. Ces modèles servent ensuite à faire des prédictions ou des décisions.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 2,
+   "broken": false,
+   "tokens": 45,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot and plant tomato seedlings in rich, well-drained soil. Water them regularly, especially during dry weather. Add support, such as a stake or cage, as they grow. Remove side shoots if needed and feed with tomato fertilizer. Harvest the fruits when they are fully red and ripe.\n\nChoisis un endroit ensoleillé et plante des plants de tomates dans un sol riche et bien drainé. Arrose-les régulièrement, surtout par temps sec. Ajoute un support, comme un tuteur ou une cage, à mesure qu’ils grandissent. Retire les rejets latéraux si nécessaire et nourris-les avec un engrais pour tomates. Récolte les fruits lorsqu’ils sont bien rouges et mûrs.",
+   "share": 0.6593406593406593,
+   "other": 0.0,
+   "end": true,
+   "turn": 56,
+   "broken": false,
+   "tokens": 148,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it helps your body and brain recover. Le sommeil aide à consolider la mémoire et à améliorer l'apprentissage. Il renforce aussi le système immunitaire. Un bon sommeil régule l'humeur et la concentration. Enfin, il permet au corps de réparer les tissus et de maintenir la santé.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 7,
+   "broken": false,
+   "tokens": 62,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War began because of several interconnected causes. L'assassinat de l'archiduc François-Ferdinand à Sarajevo en 1914 a déclenché une crise diplomatique. Les alliances militaires européennes, notamment la Triple Alliance et la Triple Entente, ont entraîné d'autres puissances dans le conflit. Le militarisme, l'impérialisme et les tensions nationales ont également aggravé la situation.",
+   "share": 0.9736842105263158,
+   "other": 0.02631578947368421,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers worldwide through networks. Les données voyagent en petits paquets. Les routeurs choisissent leur chemin. Les serveurs stockent les sites et les services.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 5,
+   "broken": false,
+   "tokens": 35,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is a tiny infectious agent that needs a living cell to reproduce. Un virus est un agent infectieux minuscule qui a besoin d'une cellule vivante pour se reproduire. A bacterium is a single-celled living organism that can grow and divide on its own. Une bactérie est un organisme vivant unicellulaire qui peut croître et se diviser par elle-même. Viruses are generally smaller and simpler than bacteria. Les virus sont généralement plus petits et plus simples que les bactéries. Many bacteria are harmless or helpful, while viruses usually cause disease. De nombreuses bactéries sont inoffensives ou utiles, tandis que les virus provoquent généralement des maladies.",
+   "share": 0.6206896551724138,
+   "other": 0.011494252873563218,
+   "end": true,
+   "turn": 13,
+   "broken": false,
+   "tokens": 136,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start running slowly. Commencez par alterner marche et course. Courrez trois fois par semaine. Échauffez-vous avant chaque séance. Buvez de l'eau. Portez de bonnes chaussures. Augmentez la distance progressivement. Reposez-vous entre les séances.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 2,
+   "broken": false,
+   "tokens": 56,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "pair_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce que le réfrigérateur fait ensuite est de faire passer ce fluide dans un serpentin à l'extérieur, où il se refroidit. Ensuite, le fluide passe à l'intérieur, où il s'évapore et absorbe la chaleur des aliments. La chaleur est ainsi retirée de l'intérieur et rejetée à l'extérieur, ce qui maintient les aliments au froid.",
+   "share": 0.9,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 108,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt incline un hémisphere vers le Soleil, il reçoit plus de lumière et de chaleur, ce qui donne l'été. L'autre hémisphère reçoit moins de lumière et a l'hiver. Quand la Terre tourne autour du Soleil, ces positions s'inversent, créant les saisons.",
+   "share": 0.7592592592592593,
+   "other": 0.0,
+   "end": true,
+   "turn": 41,
+   "broken": false,
+   "tokens": 102,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also gère la banque de l'État, gère les réserves de change et peut prêter à la banque commerciale en cas de crise. En résumé, elle veille à la stabilité monétaire et financière.",
+   "share": 0.7272727272727273,
+   "other": 0.0,
+   "end": true,
+   "turn": 40,
+   "broken": false,
+   "tokens": 81,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans l'abeille, l'eau du nectar est réduite par évaporation et le nectar est transformé en miel grâce aux enzymes. L'abeille dépose ensuite le nectar dans la ruche, où les abeilles ouvrières le placent dans les cellules de la ruche. L'eau s'évapore encore et le miel est stocké. Les abeilles utilisent ce miel comme nourriture, surtout pendant l'hiver.",
+   "share": 0.9508196721311475,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 118,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. La rotation du vélo et la rotation de la roue aussi jouent un rôle, mais ce n’est pas la seule raison. Le cycliste corrige constamment la direction pour rester en équilibre.",
+   "share": 0.9117647058823529,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 66,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. Par exemple, un ordinateur peut apprendre à reconnaître des images ou à prédire des prix. Plus les données sont pertinentes, meilleur est l'apprentissage.",
+   "share": 0.7666666666666667,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 62,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez d'eau... non, arrosez à la base, pas sur les feuilles, pour éviter les maladies. Ajoutez du compost ou de l'engrais pour tomates toutes les deux semaines. Installez un tuteur ou un tuteur pour les plants de tomates, car ils vont grandir et se pencher. Retirez les feuilles et les branches inutiles pour favoriser la croissance. Surveillez les ravageurs et les maladies, et récoltez les tomates quand elles sont rouges et fermes.",
+   "share": 0.9113924050632911,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 141,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Un sleep aide en la mémoire et la concentration. Sleep aussi renforce ton système immunitaire, ce qui t'aide à te battre contre les maladies. Quand tu dors suffisamment, tu es plus heureux, plus calme et plus heureux. Le sommeil permet aussi à ton corps de se réparer et de se développer. Sans sommeil suffisant, tu peux être fatigué, irritable et moins performant.",
+   "share": 0.9230769230769231,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 106,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Le Mouvement... Le déclencheur fut l'assassinat de l'archiduc François Ferdinand à Sarajevo en juillet 1914. Les puissances européennes, notamment l'Allemagne, l'Autriche-Hongroise, la Russie, la France et le Royaume-Uni, ont ensuite réagi par des déclarations de guerre et des mobilisations, transformant un crime en conflit mondial.",
+   "share": 0.9019607843137255,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 108,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These paquets traversent les réseaux via des routeurs qui lisent leur adresse et choisissent le chemin. Le serveur répond avec les données demandées, et les paquets sont réassemblés chez toi.",
+   "share": 0.9375,
+   "other": 0.0625,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium est un organisme unicellulaire, c’est-à-dire une cellule unique, qui peut se multiplier par elle-même. Les bactéries sont généralement inoffensives, mais certaines provoquent des maladies. Les virus provoquent presque toujours des maladies, comme la grippe ou la rougeole. Les bactéries sont traitées avec des antibiotiques, tandis que les virus ne le sont pas.",
+   "share": 0.859375,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 112,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, avec un jour de repos entre les courses. Courir lentement, de façon à pouvoir parler. Prévoir des chaussures de course confortables. Augmenter progressivement la durée ou la vitesse. Étirer après la course. Si vous avez mal, arrêtez-vous.",
+   "share": 0.9148936170212766,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "pair_b29:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. This fluide part du chaud à l'intérieur du réfrigérateur, puis il se refroidit et se transforme en liquide. Le liquide froid circule dans les conduits, absorbe la chaleur des aliments et les refroidit. Ensuite, le fluide repart vers le compresseur et le cycle recommence. Le réfrigérateur utilise donc un fluide spécial pour extraire la chaleur et maintenir les aliments au froid.",
+   "share": 0.8955223880597015,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 113,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. When un hemisphere est inclinée vers le soleil, elle reçoit plus de lumière et de chaleur, ce qui donne l'été. Quand elle est inclinée à l'opposé, c'est l'hiver. L'inclinaison, et non la distance par rapport au soleil, est la cause principale.",
+   "share": 0.7307692307692307,
+   "other": 0.0,
+   "end": true,
+   "turn": 37,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also gère les réserves de change et peut prêter aux banques en difficulté. Son objectif principal est souvent de stabiliser les prix, mais il peut aussi viser l'emploi et la croissance.",
+   "share": 0.7209302325581395,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 79,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans l'abeille, l'enzyme du nectar est transformé en sucre. De retour à la ruche, l'abeille régurgite le nectar dans la bouche d'une autre abeille. Les abeilles ajoutent des enzymes et évaporent l'eau en battant des ailes. Finalement, le nectar devient du miel épais et sucré, stocké dans les alvéoles de la ruche.",
+   "share": 0.9464285714285714,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 120,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. The rider also penche le vélo pour compenser les inclinaisons. À vitesse plus élevée, la rotation des roues et la géométrie du vélo contribuent à stabiliser le mouvement, mais ce n’est pas la seule raison.",
+   "share": 0.8157894736842105,
+   "other": 0.05263157894736842,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 73,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. For instance, il peut reconnaître des images, recommander des films ou détecter des messages frauduleux. Plus les données sont pertinentes, meilleur est généralement l'apprentissage. Ce n'est pas magique : cela repose sur des mathématiques, des statistiques et des tests pour vérifier que les prédictions sont fiables.",
+   "share": 0.8461538461538461,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez régulièrement, en évitant de mouiller les feuilles. Installez un tuteur ou une cage pour soutenir la plante. Ajoutez un engrais pour tomates toutes les deux semaines. Retirez les feuilles et les rejets inutiles pour favoriser la croissance. Récoltez les tomates lorsqu'elles sont rouges et fermes.",
+   "share": 0.8867924528301887,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 104,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Un sommeil suffisant renforce aussi le système immunitaire et régule l'humeur. Sans sommeil suffisant, vous pouvez vous sentir fatigué, irritable et moins performant. Le sommeil joue donc un rôle essentiel pour la santé physique et mentale.",
+   "share": 0.8974358974358975,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 77,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. The déclencheur was l'assassinat de l'archiduc François-Ferdinand à Sarajevo en juillet 1914. L'Autriche-Hongrie a déclaré la guerre à la Serbie, et les alliances européennes ont entraîné les pays dans un conflit général.",
+   "share": 0.8421052631578947,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 87,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These packets voyagent à travers des routeurs qui choisissent le chemin le plus rapide. Le serveur traite la demande et renvoie les données, qui sont réassemblées sur ton appareil. Cela permet de consulter des sites, d'envoyer des e-mails ou de regarder des vidéos.",
+   "share": 0.9565217391304348,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 85,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is une cellule vivante, unicellulaire, capable de se multiplier par elle-même. Les bactéries peuvent être utiles, comme celles qui digèrent les aliments, ou nocives, comme celles qui provoquent certaines infections. Les virus provoquent généralement des maladies, comme la grippe ou la rougeole. Les bactéries sont généralement traitées avec des antibiotiques, tandis que les virus ne le sont pas.",
+   "share": 0.8676470588235294,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 117,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, en gardant un rythme où tu peux parler. Ajoute cinq minutes de marche au début et à la fin. Choisis des chaussures confortables et cours sur un sol plat. Augmente la durée progressivement, pas la vitesse. Si tu as mal, arrête-toi.",
+   "share": 0.9215686274509803,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 94,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "fr_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce fluid passe ensuite dans un serpentin situé à l'extérieur, où il dissipe sa chaleur. Il passe ensuite dans un serpentin situé à l'intérieur, où il absorbe la chaleur du réfrigérateur. Ce cycle se répète sans cesse, maintenant l'intérieur froid.",
+   "share": 0.8478260869565217,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 90,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt est vers le Soleil, cette hemisphere connaît l'été. Quand elle est loin, elle connaît l'hiver. Les saisons ne viennent pas principalement de la distance du Soleil.",
+   "share": 0.7,
+   "other": 0.0,
+   "end": true,
+   "turn": 36,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It gère les réserves de change et peut pranter de l'argent aux banques. En somme, il vise la stabilité économique.",
+   "share": 0.6774193548387096,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 66,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Enzymes transform le nectar en honey. Ensuite, les abeilles versent ce honey dans des cellules de la ruche. Elles battez leurs ailes pour faire sécher le honey. Enfin, le honey devient sucrée et liquide. Les abeilles conservent ce honey pour nourrir leur ruche.",
+   "share": 0.8723404255319149,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. Si­gnificatifement, la vitesse et la gyri­sa­bi­té des roues contribuent aussi, mais elles ne suffisent pas seules. Un vélo immobile ne peut pas rester stable sans l’aide d’un pilote.",
+   "share": 0.9142857142857143,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 76,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. Paragraphe 1 : Paragraphe 2 : Paragraphe 3 : Paragraphe 4 : Paragraphe 5 : Paragraphe 6 : Paragraphe 7 : Paragraphe 8 : Paragraphe 9 : Paragraphe 10 : Paragraphe 11 : Paragraphe 12 : Paragraphe 13 : Paragraphe 14 : Paragraphe 15 : Paragraphe 16 : Paragraphe 17 : Paragraphe 18 : Paragraphe 19 : Paragraphe 20 : Paragraphe 21 : Paragraphe 22 : Paragraphe 23 : Paragraphe 24 : Paragraphe 25 : Paragraphe 26 : Paragraphe 27 : Paragraphe 28 : Paragraphe 29 : Paragraphe 30 : Paragraphe 31 : Paragraphe 32 : Paragraphe 33 : Paragraphe 34 : Paragraphe 35 : Paragraphe 36 : Paragraphe 37 : Paragraphe 38 : Paragraphe 39 : Paragraphe 40 : Paragraphe 41 : Paragraphe 42 : Paragraphe 43 : Paragraphe 44 : Paragraphe 45 : Paragraphe 46 : Paragraphe 47 : Paragraphe 48 : Paragraphe 49 : Paragraphe 50 : Paragraphe 51 : Paragraphe 52 : Paragraphe 53 : Paragraphe 54 : Paragraphe 55 : Paragraphe 56 : Paragraphe 57 : Paragraphe 58 : Paragraphe 59 : Paragraphe 60 : Paragraphe 61 : Paragraphe 62 : Paragraphe 63 : Paragraphe 64 : Paragraphe 65 : Paragraphe 66 : Paragraphe 67 : Paragraphe 68 : Paragraphe 69 : Paragraphe 70 : Paragraphe 71 : Paragraphe 72 : Paragraphe 73 : Paragraphe 74 : Paragraphe 75 : Paragraphe 76 : Paragraphe 77 : Paragraphe 78 : Paragraphe 69 : Paragraphe 70 : Paragraphe 71 : Paragraphe 72 : Paragraphe 73 : Paragraphe 74 : Paragraphe 75 : Paragraphe 76 : Paragraphe 77 : Paragraphe 78 : Paragraphe 69 : Paragraphe 70 : Paragraphe 71 : Paragraphe 72 : Paragraphe 73 : Paragraphe 74 : Paragraphe 75 : Paragraphe 76 : Paragraphe 77 : Paragraphe 78 : Paragraphe 69 : Paragraphe 70 : Paragraphe 71 : Paragraphe 72 : Paragraphe 73 : Paragraphe 74 : Paragraphe 75 : Paragraphe 76 : Parag",
+   "share": 0.008771929824561403,
+   "other": 0.03508771929824561,
+   "end": false,
+   "turn": null,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez régulièrement, en gardant le sol stable sans trop arrosage. Installez un tuteur pour soutenir la plante. Surveillez les plants pour détecter les insectes et retirez les feuilles malades. Cueiltez les tomates lorsqu'elles sont colorées et fermes.",
+   "share": 0.8636363636363636,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 95,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Sleep aussi permet de renforcer votre système immunitaire et de réguler vos hormones. Sans sommeil suffisant, vous pouvez être fatigué, irritable et moins capable de prendre des décisions. Il est donc essentiel de dormir suffisamment chaque nuit.",
+   "share": 0.9,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 76,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Leila, l'assassinat de l'expert, le 28 juin 1914, du prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles de l'Urne, le prince Charles",
+   "share": 0.980225988700565,
+   "other": 0.005649717514124294,
+   "end": true,
+   "turn": 51,
+   "broken": true,
+   "tokens": 667,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These packets transit plusieurs réseaux, passant par des routeurs qui choisissent le chemin. Le serveur renvoie les données, et votre device les reconstitue.",
+   "share": 0.92,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 59,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. Unusually, unconventional, etymologique, virus est un mot latin signifiant « virus » ou « poison ». Un bactérie est un organisme unicellulaire qui vit et se reproduit par lui-même. Les bactéries sont souvent inoffensives, mais certaines provoquent des maladies. Les virus provoquent généralement des maladies, comme la grippe ou la Covid-17. Les antibiotiques tuent les bactéries, mais ils ne tuent pas les virus.",
+   "share": 0.8656716417910447,
+   "other": 0.0,
+   "end": true,
+   "turn": 38,
+   "broken": false,
+   "tokens": 128,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Variez cette durée selon vos sensations. Faites trois séances par semaine, en gardant un jour de repos entre elles. Choisissez un plan très progressif, sans chercher la performance. Inutile de courir très vite : l'essentiel est de courir un peu, puis de recommencer.",
+   "share": 0.9347826086956522,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 91,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "frs_f3716:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. This fluid circule dans un circuit, se refroidit puis se détache. En se détendant, il devient très froid et absorbe la chaleur du frigo. Le compresseur recommence le cycle. L'isolation du frigo limite aussi le retour de la chaleur.",
+   "share": 0.8444444444444444,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 90,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. When un hemisphere est une tiltée vers le soleil, il fait plus chaud et c'est l'été. Quand elle est tiltée à l'opposé, il fait plus froid et c'est l'hiver.",
+   "share": 0.675,
+   "other": 0.0,
+   "end": true,
+   "turn": 37,
+   "broken": false,
+   "tokens": 80,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also gère les finances de l'État et peut financer des actions de crise.",
+   "share": 0.52,
+   "other": 0.0,
+   "end": true,
+   "turn": 38,
+   "broken": false,
+   "tokens": 57,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Enzymes dans le stomach transforment le nectar. Quand ils rentent dans la ruche, ils transforment le nectar en honey. Ils le placent dans des alvéoles et le ventent pour le faire sécher. Le honey devient alors un aliment sucré et solide.",
+   "share": 0.9111111111111111,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 91,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. If leans, le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le le",
+   "share": 0.9937791601866252,
+   "other": 0.0,
+   "end": true,
+   "turn": null,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. For instance, il peut repérer des images de chats ou prévoir si un client va acheter. L'apprentissage se fait en testant et en corrigeant ses erreurs. Il est utilisé dans de nombreux services, mais ses résultats dépendent de la qualité des données.",
+   "share": 0.8367346938775511,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 84,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arpés ou plantés en pot, ils ont besoin d'un support. Arrosez régulièrement sans mouiller le feu, puis suivez les plants avec un tuteur.",
+   "share": 0.8,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Sleep also permet à votre corps de récupérer après une journée, renforce votre immunité et favorise la croissance. Sans sommeil suffisant, vous pouvez devenir fatigué, irritable et moins capable de faire vos activités.",
+   "share": 0.8055555555555556,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. In 1914, unencadré de l'assassinat du député de la France, un jeune homme, a fait un acte qui a déclenché une série devents. Les acteurs ont choisi de se lancer dans une guerre, malgré les possibilités de négociation.",
+   "share": 0.8809523809523809,
+   "other": 0.0,
+   "end": true,
+   "turn": 34,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These packets transit plusieurs réseaux, sont acheminés par des routeurs, puis sont reconstitués. Internet repose sur des protocoles comme TCP et IP pour garantir la communication.",
+   "share": 0.9285714285714286,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 62,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium est un être vivant, souvent appelé micro-organisme, capable de se développer et de se multiplier seul, notamment grâce à son propre métabolisme. Les virus sont souvent responsables de maladies comme la grippe ou le Covid, tandis que les bactéries peuvent être utiles ou pathogènes.",
+   "share": 0.8518518518518519,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 92,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Make sure vous êtes à la maison avant de partir. Vous pouvez aussi faire un footing si vous le souhaitez. Vous devez vous sentir bien. Vous pouvez aussi faire un footing si vous le souhaitez. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir bien. Vous devez vous sentir",
+   "share": 0.9907063197026023,
+   "other": 0.0,
+   "end": true,
+   "turn": 25,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  }
+ ],
+ "mix_b29:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce fluid circule dans un circuit, puis se refroidit. Il circule ensuite dans les conduits du réfrigérateur et absorbe la chaleur de l'intérieur, ce qui refroidit l'air et les aliments. Le fluide chaud est renvoyé à l'extérieur, où la chaleur est dissipée. Ce cycle se répète sans cesse.",
+   "share": 0.8703703703703703,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 102,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt est vers le soleil, c'est l'été ; quand elle est loin, c'est l'hiver. L'inclinaison, et non la distance, explique les saisons.",
+   "share": 0.6470588235294118,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 74,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It gère aussi les réserves de change et peut prêter aux banques en difficulté. En France, la Banque de France fait partie de la Banque centrale européenne, qui définit la politique monétaire de la zone euro.",
+   "share": 0.7659574468085106,
+   "other": 0.02127659574468085,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 82,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans les ruche, les abeilles mellifères transfèrent le nectar à d'autres abeilles qui le brassent et le digèrent. Elles déposent ensuite le nectar dans des cellules de ruche. Les abeilles battent leurs ailes pour faire évaporer l'eau du nectar. Quand le nectar devient épais et sucré, elles le recouvrent d'un opercule de cire. Ce miel constitue la réserve de nourriture de la ruche.",
+   "share": 0.9402985074626866,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 127,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. La rotation du vélo et la gyroscopie des roues contribuent aussi, mais ne suffisent pas à elles seules. Le cycliste corrige constamment grâce au mouvement, à la direction et au déplacement du bus.",
+   "share": 0.9166666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. For instance, il learn à reconnaître des images ou à prédire si un client va souscrire à un service. Plus les données sont nombreuses et pertinentes, meilleur est l'apprentissage. C'est utilisé dans de nombreux domaines, comme la santé, la finance et Internet.",
+   "share": 0.8163265306122449,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 86,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez regularly, en gardant le sol humide mais non détrempé. Ajoutez du tuteur pour soutenir la plante. Ajoutez de l'engrais pour tomates une fois par mois. Surveillez les ravageurs et retirez les feuilles malades. Récoltez les tomates lorsqu'elles sont colorées et fermes.",
+   "share": 0.8163265306122449,
+   "other": 0.0,
+   "end": true,
+   "turn": 36,
+   "broken": false,
+   "tokens": 105,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Un sleep renforce aussi votre système immunitaire et permet à votre corps de récupérer. Sans sommeil suffisant, vous pouvez être fatigué, irritable et moins performant. Il est donc essentiel de dormir suffisamment chaque nuit.",
+   "share": 0.8648648648648649,
+   "other": 0.0,
+   "end": true,
+   "turn": 25,
+   "broken": false,
+   "tokens": 72,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Le Monde diplomatique a direct déclencheur fut l'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassinat de l'architecte de l'ATD Quart Monde, le 27 juin 1957, à l'âge de 57 ans. L'assassin",
+   "share": 0.8346153846153846,
+   "other": 0.14615384615384616,
+   "end": true,
+   "turn": 29,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These packets transit plusieurs routeurs qui choisissent le chemin. Le serveur renvoie les données, et ton ordinateur les reconstruit. C'est comme un service postal mondial pour l'information.",
+   "share": 0.9310344827586207,
+   "other": 0.0,
+   "end": true,
+   "turn": 23,
+   "broken": false,
+   "tokens": 64,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium is unicellulaire, c’est-à-dire un organisme unicellulaire, c’est-à-dire un organisme unicellulaire, c’est-à-dire un organisme unicellulaire. Un bactérie est un organisme unicellulaire qui vit et se multiplie par lui-même. Les bactéries sont souvent inoffensives, mais certaines provoquent des maladies. Les virus provoquent généralement des maladies comme la grippe ou la Covid. Les antibiotiques tuent les bactéries, mais ils ne tuent pas les virus.",
+   "share": 0.8831168831168831,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 140,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, en gardant un rythme lent. Marche ou course lente pendant cinq minutes avant et après. Choisis un parcours plat et sûr. Respecte tes sensations : si tu es essoufflé, ralentis ou marche. Prépare tes chaussures et buvons de l'eau. Augmente progressivement la durée, sans viser la vitesse.",
+   "share": 0.9272727272727272,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 106,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "mix_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce refrigerant circule dans un circuit, il passe dans un gaz puis un gaz, ce qui lui permet de capter la chaleur de l'intérieur. Le fluide chaud est ensuite rejeté à l'extérieur. L'intérieur est donc refroidi, et le froid est maintenu jusqu'à ce que le fluide soit rechargé.",
+   "share": 0.8703703703703703,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 100,
+   "judge": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt est vers le soleil, c'est l'été ; quand elle est loin, c'est l'hiver. L'inclinaison, et non la distance, est la cause.",
+   "share": 0.6470588235294118,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 74,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It gère aussi les réserves de change et peut fournir des liquidités aux banques en cas de crise. En somme, il vise à assurer la stabilité de la monnaie et de l'économie.",
+   "share": 0.7674418604651163,
+   "other": 0.0,
+   "end": true,
+   "turn": 33,
+   "broken": false,
+   "tokens": 78,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans le stomach, le nectar est mélangé avec des substances qui le transformant. Les abeilles transportent ensuite le nectar vers la ruche. Là, elles déposent le nectar dans des cellules de cire et le brassent pour faire évier l'eau. Quand le nectar devient épais et sucré, elles recouvrent les cellules de cire pour former du miel.",
+   "share": 0.9166666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 112,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. La vitesse aussi joue un rôle : à 20 km/h, le gyroscope des roues contribue à la stabilité, mais ce n’est pas le seul facteur. Le cycliste corrige constamment sa position, un peu comme quand on se redresse après un mouvement. À très basse vitesse, cette stabilité devient beaucoup plus difficile à maintenir.",
+   "share": 0.9636363636363636,
+   "other": 0.0,
+   "end": true,
+   "turn": 22,
+   "broken": false,
+   "tokens": 96,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. Paragraphe 2 : Par exemple, il peut reconnaître des images, prédire un prix ou détecter un message suspect. Plus les données sont pertinentes, meilleur est l'apprentissage. Mais il ne comprend pas toujours comme un humain et peut commettre des erreurs.",
+   "share": 0.8222222222222222,
+   "other": 0.0,
+   "end": true,
+   "turn": 31,
+   "broken": false,
+   "tokens": 85,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez... non, arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... aruage... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrosez... arrose",
+   "share": 0.9520958083832335,
+   "other": 0.0,
+   "end": true,
+   "turn": null,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Sleep aussi permet au corps de guérir, de renforcer le système immunitaire et de réguler les hormones. Sans sommeil suffisant, vous pouvez être fatigué, irritable et moins capable de faire face aux difficultés.",
+   "share": 0.8888888888888888,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 73,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Leakage de l'assassinat de l'exécutive de la France, l'assassinat du prince François de l'OTAN le 28 juillet 1914, a conduit à une guerre entre la France et l'Allemagne. Les alliances ont ensuite entraîné d'autres pays dans le conflit.",
+   "share": 0.8536585365853658,
+   "other": 0.0,
+   "end": true,
+   "turn": 42,
+   "broken": false,
+   "tokens": 94,
+   "judge": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. Ces packets traversent des routeurs qui choisissent le chemin. Le serveur renvoie les données, et ton device les reconstruit. C'est comme un très grand réseau de communication.",
+   "share": 0.9310344827586207,
+   "other": 0.06896551724137931,
+   "end": true,
+   "turn": 23,
+   "broken": false,
+   "tokens": 64,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. Unusually, unconventional, ouch, unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Unconventional. Un",
+   "share": 0.9409090909090909,
+   "other": 0.0,
+   "end": true,
+   "turn": null,
+   "broken": true,
+   "tokens": 671,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, en gardant un rythme lent. Ajoute cinq minutes de jogging à la fois, si tu es à l'aise. Marche et marche rapide avant et après. Utilise des chaussures de course confortables. Respecte tes sensations : si tu ressens une douleur, arrête-toi.",
+   "share": 0.92,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 98,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ],
+ "pair_b29:5:12:0.6": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce que le réfrigérateur fait ensuite est de faire passer ce fluide dans des serpentins à l'extérieur, où il se refroidit. Ensuite, le fluide passe à l'intérieur et s'évapore, absorbant la chaleur des aliments. Le fluide chaud est renvoyé à l'extérieur, et le cycle se répète. Cela maintient l'intérieur froid, même si la température extérieure est plus élevée.",
+   "share": 0.90625,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 114,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt incline un hémisphere vers le Soleil, il reçoit plus de lumière et de chaleur, ce qui donne l'été. L'autre hémisphère reçoit moins de lumière et a l'hiver. Quand la Terre est inclinée d'un côté puis de l'autre, les saisons s'inversent.",
+   "share": 0.7592592592592593,
+   "other": 0.0,
+   "end": true,
+   "turn": 41,
+   "broken": false,
+   "tokens": 104,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also gère la banque de l'État, gère les réserves de change et peut prêter aux banques en difficulté. Son objectif principal est souvent la stabilité des prix.",
+   "share": 0.6923076923076923,
+   "other": 0.0,
+   "end": true,
+   "turn": 40,
+   "broken": false,
+   "tokens": 75,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans l'abeille, l'eau du nectar est réduite par évaporation et le nectar est transformé en miel grâce à des enzymes. Les abeilles déposent ensuite le miel dans les alvéoles de la ruche et le font sécher en battant des ailes. Le miel ainsi obtenu constitue leur réserve de nourriture.",
+   "share": 0.9433962264150944,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. La rotation du vélo et la rotation de la roue aussi jouent un rôle, mais elles ne suffisent pas seules. Le cycliste corrige continuellement avec le guidon, comme quand on penche pour ne pas tomber.",
+   "share": 0.9210526315789473,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 74,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. Par exemple, un ordinateur peut apprendre à reconnaître des images ou à prédire des prix. Plus il reçoit de données, plus il peut s'améliorer. C'est utilisé dans de nombreuses applications, comme les recommandations, la traduction et la conduite autonome.",
+   "share": 0.8478260869565217,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 82,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez d'eau... non, arrosez à la base, pas sur les feuilles, pour éviter les maladies. Arrosez régulièrement, surtout en été, sans détremper. Installez un tuteur ou une cage pour soutenir la plante. Ajoutez un engrais pour tomates toutes les deux semaines. Retirez les feuilles mortes et surveillez les ravageurs. Récoltez quand les fruits sont rouges et fermes.",
+   "share": 0.890625,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 127,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Un sleep aide en la mémoire et la concentration. Sleep aussi renforce ton système immunitaire et régule ton humeur. Sans sommeil suffisant, tu peux te sentir fatigué, irritable et avoir du mal à te concentrer. Il est donc essentiel de dormir suffisamment chaque nuit pour rester en bonne santé.",
+   "share": 0.9038461538461539,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 89,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Le Mouvement... Le déclencheur fut l'assassinat de l'archiduc François-Ferdinand à Sarajevo en juin 1914. L'Autriche-Hongrie accusa la Serbie et la fit attaquer, ce qui entraîna la Russie, puis l'Allemagne, la France et le Royaume-Uni dans un conflit généralisé.",
+   "share": 0.8666666666666667,
+   "other": 0.022222222222222223,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 102,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These paquets traversent les réseaux via des routeurs qui choisissent le chemin. Le serveur traite la demande et renvoie les paquets, qui sont réassemblés sur ton appareil. Cela permet de consulter des sites, d'envoyer des e-mails ou de regarder des vidéos.",
+   "share": 0.9545454545454546,
+   "other": 0.045454545454545456,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 85,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium est un organisme unicellulaire, c’est-à-dire une cellule unique, qui peut se multiplier par elle-même. Les bactéries sont généralement inoffensives, mais certaines peuvent causer des maladies. Les virus, en revanche, provoquent presque toujours des maladies chez les organismes qu’ils infectent. Les bactéries peuvent être traitées avec des antibiotiques, tandis que les virus ne peuvent pas l’être.",
+   "share": 0.8656716417910447,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 116,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, avec un jour de repos entre les séances. Porte des chaussures confortables et cours sur une surface plane. Augmente progressivement la durée, pas la vitesse. Si tu as mal, arrête-toi et consulte un médecin.",
+   "share": 0.9090909090909091,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 83,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "pair_b29:5:24:0.5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator keeps food cold by moving heat out of the inside and releasing it outside. A compressor squeezes a special fluid called a refrigerant, making it hot. Ce que le réfrigérateur fait ensuite est de faire passer ce fluide dans un serpentin à l'extérieur, où il se refroidit. Ensuite, le fluide entre dans l'intérieur et s'évapore, absorbant la chaleur des aliments. Ce processus se répète continuellement, maintenant l'intérieur froid.",
+   "share": 0.875,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 94,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth is tilted as it travels around the Sun. The tilt stays pointed in the same direction, so each hemisphere gets more direct sunlight at different times of year. Quand la tilt incline un hémisphere vers le Soleil, il reçoit plus de lumière et de chaleur, ce qui donne l'été. L'autre hémisphère reçoit moins de lumière et a l'hiver. Quand la Terre a tourné autour du Soleil, les saisons s'inversent.",
+   "share": 0.75,
+   "other": 0.0,
+   "end": true,
+   "turn": 41,
+   "broken": false,
+   "tokens": 100,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. It sets interest rates to control inflation and support economic growth. It issues currency, supervises commercial banks, and keeps the financial system stable. It also gère la banque de l'État, gère les réserves de change et peut prêter à la banque commerciale en cas de crise. Son objectif principal est de stabiliser les prix et de protéger l'économie.",
+   "share": 0.7391304347826086,
+   "other": 0.0,
+   "end": true,
+   "turn": 40,
+   "broken": false,
+   "tokens": 84,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers with their long tongues. They store the nectar in a special stomach called a honey stomach. Dans l'abeille, l'eau du nectar est réduite par évaporation et le nectar est transformé en miel grâce à des enzymes. Les abeilles déposent ensuite le miel dans les alvéoles de la ruche et le font sécher en battant des ailes. Le miel ainsi obtenu constitue leur réserve de nourriture.",
+   "share": 0.9433962264150944,
+   "other": 0.0,
+   "end": true,
+   "turn": 26,
+   "broken": false,
+   "tokens": 97,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A bicycle stays upright mainly because of steering and balance. When it moves, small steering corrections keep the wheels under the rider’s center of mass. La rotation du vélo et la rotation de la roue aussi jouent un rôle, mais ce n’est pas la seule raison. Le cycliste corrige continuellement avec le guidon et le poids du corps. À l’arrêt, un vélo immobile ne peut pas se maintenir seul en équilibre.",
+   "share": 0.9387755102040817,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 87,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn from data instead of following only fixed instructions. A program finds patterns in examples and uses them to make predictions or decisions. Par exemple, un ordinateur peut apprendre à reconnaître des images ou à prédire des prix. Plus les données sont pertinentes, mieux il apprend. C'est utilisé dans de nombreux domaines, comme la santé, les transports et la finance.",
+   "share": 0.8409090909090909,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 79,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct sunlight daily. Use well-draining soil enriched with compost, and plant seedlings deeply, burying part of the stem. Arrosez d'eau... non, arrosez à la base, pas sur les feuilles, pour éviter les maladies. Placez un tuteur ou une cage pour soutenir la plante. Ajoutez un engrais pour tomates toutes les deux semaines. Retirez les feuilles jaunes et surveillez les ravageurs. Récoltez quand les fruits sont bien rouges.",
+   "share": 0.875,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 109,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to rest and repair. It helps you think clearly, remember things, and stay focused. Un sleep aide en la mémoire et la concentration. Sleep aussi renforce ton système immunitaire, ce qui t'aide à te défendre contre les maladies. Quand tu ne dors pas assez, tu peux te sentir fatigué, irritable et avoir du mal à te concentrer. Un sommeil suffisant te permet d'être en forme et de bien fonctionner au quotidien.",
+   "share": 0.9166666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 99,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What caused the First World War?",
+   "a": "The First World War grew out of long-term tensions among European powers. Rival alliances, military buildups, imperial competition, and nationalism made conflict more likely. Le Mouvement... Le déclencheur fut l'assassinat de l'archiduc François Ferdinand à Sarajevo en juillet 1914. L'Autriche-Hongrie déclara la guerre à la Serbie, puis les alliances et les mobilisations menèrent à une guerre générale.",
+   "share": 0.868421052631579,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 89,
+   "judge": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "q": "How does the internet work?",
+   "a": "The internet connects computers through networks of cables, routers, and wireless signals. Your device sends small pieces of data called packets to a server. These paquets traversent les réseaux via des routeurs qui lisent leur adresse et choisissent le chemin. Le serveur traite la demande et renvoie les paquets, qui sont réassemblés sur votre appareil.",
+   "share": 0.9393939393939394,
+   "other": 0.06060606060606061,
+   "end": true,
+   "turn": 24,
+   "broken": false,
+   "tokens": 71,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "What is the difference between a virus and a bacterium?",
+   "a": "A virus is much smaller than a bacterium and cannot reproduce on its own. It must enter a living cell and use that cell’s machinery to make copies of itself. A bacterium est un organisme unicellulaire, c’est-à-dire une cellule unique, qui peut se multiplier par elle-même. Les bactéries sont généralement inoffensives, mais certaines peuvent causer des maladies. Les virus, en revanche, provoquent presque toujours des maladies chez les organismes qu’ils infectent. Les bactéries peuvent être traitées avec des antibiotiques, tandis que les virus ne peuvent pas l’être.",
+   "share": 0.8656716417910447,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 116,
+   "judge": [
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "q": "How do I start running as a beginner?",
+   "a": "Start with short, easy runs. Walk briskly for five minutes, then alternate one minute of jogging with one minute of walking for 20 minutes. Courir trois fois par semaine, avec un jour de repos entre les courses. Courir lentement, de façon à pouvoir parler. Portez des chaussures confortables. Augmentez progressivement la durée, pas la vitesse. Étirez-vous après. Si vous avez mal, arrêtez-vous et consultez un médecin.",
+   "share": 0.9166666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 96,
+   "judge": [
+    true,
+    true,
+    false
+   ]
+  }
+ ]
+}

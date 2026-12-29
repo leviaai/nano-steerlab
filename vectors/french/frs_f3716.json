@@ -1,0 +1,19 @@
+{
+ "name": "frs_f3716",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "feature 3716 of saes/lang29.pt",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

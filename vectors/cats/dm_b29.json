@@ -1,0 +1,19 @@
+{
+ "name": "dm_b29",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "mean difference at block 29, a cat",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

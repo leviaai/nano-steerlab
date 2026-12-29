@@ -1,0 +1,66 @@
+# nano-steerlab: from a direction to a dial, on Mistral 5 Nano
+
+Sparse autoencoders (SAEs), steering vectors and a steering dial that works **inside** a reply, for Mistral 5 Nano (95B-A7B) on one RTX 3090. Two experiments:
+
+1. **Cat on the brain**: find the "cat" feature, turn it up until cats sneak into unrelated answers.
+2. **The French dial**: at an exact token of an English answer, turn the language to French and keep the content right.
+
+`steerlab/` is the reusable tool (also an add-on of the engine, repository `QEngine-nano`), `vectors/` the vectors, `results/` every raw answer and score, `research/` the scripts of the way there. The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`.
+
+## The French dial
+
+48 questions that were not used for tuning, about 70 words an answer, the dial at token 25, waiting for the end of the sentence. One greedy run each; a judge (the same model, not steered) checks every answer. Ranges: 95 %.
+
+| Setting | ends in French | facts right | clean language |
+|---|---|---|---|
+| no steering | 0 | 46 (86-99 %) | 47 |
+| random direction, same strength | 0 | 44 (80-97 %) | 48 |
+| **matched-pair direction, strength 5** | **48** (93-100 %) | **44** (80-97 %) | 19 (27-54 %) |
+| the same, as a floor (`level` 2.5) | 47 | 44 | 20 |
+| the same, 12 tokens at 5, then 3 | 48 | 40 | 19 |
+| direction from French web pages, 5 | 45 | 36 (61-85 %) | 8 |
+| one SAE feature (#3716), 5 | 44 | 38 (66-88 %) | 15 |
+| no steering, asked for French in the prompt | 46 | 45 | 29 (46-73 %) |
+
+- **Where it turns:** the thinking and all tokens before the point are identical to the unsteered run. With the dial at 25, French starts at token 28 (median; 17 to 42, the few early ones are quirks of the language detector on short windows).
+- **Quality:** facts are as good as without steering, within the noise of 48 questions (44 against 46, p = 0.62). The language is not: some English words stay and the first word behind the switch is sometimes garbled. Asking in the prompt is cleaner (29 against 19).
+- **What made the difference was the direction, not the way it is applied.** A constant push, kick-then-hold and a floor are equal within noise. A direction from *matched pairs* (the same question answered in English, and with a switch to French) beats one from French web pages: 44 against 36 with the facts right.
+
+> *"The burning gases push pistons down, turning a crankshaft. [...] Le moteur convertit ainsi l'énergie chimique du carburant en énergie mécanique pour faire avancer la voiture."*
+
+### What did not work
+- Picking the layer by how well it *recognises* French. Block 26 separates French tokens perfectly (AUC 0.999) and does nothing when steered; block 29 (0.97) works. Only steering tells.
+- Several layers at once: worse, four layers broke 11 of 12 answers.
+- Letting go after a short nudge: the model returns to English within a few tokens.
+- More strength: above 5, facts get worse and the language does not get cleaner.
+- SAE features for the matched-pair direction: 64 features of an SAE trained on web text reach a cosine of only 0.54.
+
+## Cat on the brain
+
+32 unrelated questions; the judge ignores the cats. The strengths were chosen on these same questions, so read this one as a demonstration.
+
+| Steering | answers with cats | still correct | both |
+|---|---|---|---|
+| off | 0 | 32 | 0 |
+| simple cat vector (difference of means) | 13 | 17 | 3 |
+| SAE feature "cat" (#9203) | 16 | 23 | 8 |
+| **"cat" + "animals" (#6729)** | **21** | **25** | **14** |
+| look-alike #4816 (the letters c-a-t) | 0 | 1 | 0 |
+
+> *"Canberra [...] was chosen as a compromise between rival cats Sydney and Melbourne."*
+
+Choose features by what they **push** (their direction through the output matrix), not by what they fire on: #4816 tells cat texts apart perfectly and gives no cats.
+
+## Cost (one RTX 3090 at $0.414 an hour, measured)
+
+| Step | |
+|---|---|
+| recording activations | 7,000 tokens/s behind block 29 (only the blocks that are needed are loaded); 4,550 with all blocks, ten layers at once |
+| training, 16k features | 126,000 tokens/s |
+| an SAE from 1M tokens / 25M steps | about 7 minutes, $0.05; explained variance 0.623 against 0.658 with 4M / 64M |
+| searching a trained SAE for a concept | about 30 seconds |
+
+## Limits
+The judge is the steered model itself without steering, and lenient. One greedy run per question. One model, one precision (int8 GDP). "Clean" is a strict reading of mixed-language text; even prompted answers pass only 60 %.
+
+The vectors derive from Mistral 5 Nano (Mistral 5 Ecosystem Open-Weight License, attribution notice: 2026 - Mistral).

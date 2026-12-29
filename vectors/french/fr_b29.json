@@ -1,0 +1,19 @@
+{
+ "name": "fr_b29",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "fr: labels 1 against 0,2,3,4",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

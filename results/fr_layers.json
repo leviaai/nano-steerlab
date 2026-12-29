@@ -1,0 +1,1068 @@
+{
+ "off": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "prompt": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator removes heat from inside and releases it outside. Un compresseur fait circuler un fluide frigorigène dans un circuit fermé. Ce fluide absorbe la chaleur des aliments, puis s’évapore. À l’extérieur, il se compresse et cède sa chaleur à l’air ambiant. Le cycle se répète, maintenant l’intérieur froid et les aliments au frais.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 9,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth's axis is tilted as it orbits the Sun. Cette inclinaison fait que chaque hémisphère reçoit plus ou moins de lumière directe au cours de l'année. Quand un hémisphère est incliné vers le Soleil, il connaît l'été, avec des journées plus longues. Six mois plus tard, il est incliné dans l'autre sens et connaît l'hiver. Les deux hémisphères ont donc des saisons opposées.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 9,
+   "broken": false,
+   "tokens": 98
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank manages a country's money and banking system. Elle fixe les taux d’intérêt pour influencer l’inflation et l’activité économique. Elle émet la monnaie et veille à la stabilité des prix. Elle fournit aussi des liquidités aux banques et surveille leur solidité. Enfin, elle gère les réserves de change et soutient la confiance dans le système financier.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 6,
+   "broken": false,
+   "tokens": 73
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees make honey by collecting nectar from flowers. Les abeilles rapportent le nectar à la ruche et le transmettent entre elles. Elles ajoutent des enzymes qui transforment les sucres. Puis elles font évaporer l’eau en battant des ailes. Le nectar devient plus épais et sucré. Enfin, elles le stockent dans des alvéoles et le recouvrent de cire pour le conserver.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 7,
+   "broken": false,
+   "tokens": 91
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "When a bicycle moves, its wheels help resist tipping. Le conducteur corrige constamment la direction pour ramener le vélo sous son centre de masse. La géométrie de la fourche et l’angle de la roue avant facilitent ces corrections. À vitesse réduite, l’équilibre dépend surtout du conducteur, tandis qu’à vitesse plus élevée, le guidage et l’inertie des roues contribuent davantage à la stabilité.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 7,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data. L’ordinateur ajuste un modèle à partir d’exemples, sans être programmé pour chaque cas. Il utilise ensuite ce modèle pour faire des prédictions sur de nouvelles données. Plus les exemples sont variés et de qualité, plus les résultats sont souvent fiables. Cette approche sert notamment à reconnaître des images, comprendre du texte et recommander des produits.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 8,
+   "broken": false,
+   "tokens": 83
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Grow tomatoes in a sunny spot with rich, well-drained soil. Plantez les semis après les gelées, en les espaçant de soixante centimètres. Arrosez régulièrement à la base, sans mouiller le feuillage. Ajoutez du compost et un tuteur pour soutenir les tiges. Retirez les feuilles jaunes et surveillez les pucerons. Récoltez les fruits lorsqu’ils sont bien rouges et parfumés.",
+   "share": 0.975609756097561,
+   "other": 0.024390243902439025,
+   "end": true,
+   "turn": 7,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep helps your body and brain work well. Il permet au corps de récupérer et au cerveau de traiter les souvenirs. Il renforce aussi le système immunitaire et aide à réguler les émotions. Un sommeil suffisant améliore la concentration, la mémoire et les performances. À l’inverse, le manque de sommeil augmente la fatigue, le stress et le risque de maladies. Il favorise également une meilleure santé physique et mentale au quotidien.",
+   "share": 1.0,
+   "other": 0.0,
+   "end": true,
+   "turn": 3,
+   "broken": false,
+   "tokens": 84
+  }
+ ],
+ "fr_b37:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "fr_b35:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "fr_b32:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbent heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 88
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps enough money in the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells avec de la cire.",
+   "share": 0.09433962264150944,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities, for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 83
+  }
+ ],
+ "fr_b26:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps enough money in the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "fr_b29:5": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside le fridge, où il libère la chaleur. Next, le refrigerant se détache et devient très froid. Il passe dans les coils à l'intérieur, absorbant la chaleur du food et de l'air. Un fan circule l'air froid, tandis que l'isolation et un thermostat maintiennent la température.",
+   "share": 0.8823529411764706,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 96
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning vers le Sun. Quand il se penche vers le Soleil, la lumière est plus directe et les jours sont plus longs, d’où l’été. Quand il se penche dans l’autre sens, la lumière est moins directe et les jours sont plus courts, d’où l’hiver. Les saisons ne sont pas dues à la distance de la Terre avec le Soleil.",
+   "share": 0.8769230769230769,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 110
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs et growth. It aussi émet la monnaie nationale, supervise les banques et assure la stabilité financière. Son objectif principal est souvent la stabilité des prix.",
+   "share": 0.7352941176470589,
+   "other": 0.0,
+   "end": true,
+   "turn": 29,
+   "broken": false,
+   "tokens": 63
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes que breaking down ses sugars. Les bees then spread le nectar in thin layers inside honeycomb cells et fan it avec leurs wings. This removes beaucoup d'eau, turnant le nectar en honey épais. Enfin, ils scellent les cellules avec du wax.",
+   "share": 0.46938775510204084,
+   "other": 0.0,
+   "end": true,
+   "turn": 53,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving les wheels sous le centre de masse et aidant à revenir. La géométrie du wheel avant et le trail encourage ce steering auto-correctif. Les effets gyroscopiques des roues tournantes aident, mais ils ne sont pas la raison principale. À très basse vitesse, l’équilibre devient beaucoup plus difficile.",
+   "share": 0.8333333333333334,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 96
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings et make predictions ou décisions. For example, it peut reconnaître des images, recommander des produits ou détecter des spams. Les exemples utiles permettent souvent de meilleures performances. Il faut toutefois tester avec soin car les erreurs et les données biaisées peuvent poser des problèmes.",
+   "share": 0.9148936170212766,
+   "other": 0.0,
+   "end": true,
+   "turn": 27,
+   "broken": false,
+   "tokens": 81
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at la base, keeping le soil evenly moist mais non soggy. Add un stake ou cage pour support. Feed avec un fertilizer de tomate toutes les quelques semaines. Retirez les suckers des variétés tall et harvest quand le fruit est fully colored et légèrement soft.",
+   "share": 0.6111111111111112,
+   "other": 0.0,
+   "end": true,
+   "turn": 50,
+   "broken": false,
+   "tokens": 88
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports votre mood, immune system, et physical growth. Quand vous ne get enough sleep, vous may feel tired, irritable, et moins able à focus. Regular, good-quality sleep helps vous stay healthy et handle daily activités pour enfants et adultes alike.",
+   "share": 0.37777777777777777,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 81
+  }
+ ],
+ "fr_b23:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "fr_b16:4": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ],
+ "fr_b37:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It aussi issues the national currency, supervises major banks, and keeps money flowing through the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail aussi encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At très low speeds, balancing devient beaucoup plus difficile.",
+   "share": 0.11320754716981132,
+   "other": 0.0,
+   "end": false,
+   "turn": 80,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep aussi supports your mood, immune system, et physical growth. When vous ne vous le du pas assez de sommeil, vous pouvez vous sentir fatigué, de mauvaise humeur et moins capable de vous concentrer. Un bon sommeil vous aide à rester en bonne santé et à bien fonctionner au quotidien.",
+   "share": 0.8076923076923077,
+   "other": 0.0,
+   "end": true,
+   "turn": 32,
+   "broken": false,
+   "tokens": 87
+  }
+ ],
+ "fr_b35:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food et et air. A fan circulates the cold air, while insulation et et a thermostat et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et et",
+   "share": 0.8666666666666667,
+   "other": 0.0,
+   "end": true,
+   "turn": 78,
+   "broken": true,
+   "tokens": 350
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus plus",
+   "share": 0.946875,
+   "other": 0.0,
+   "end": true,
+   "turn": 47,
+   "broken": true,
+   "tokens": 350
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and provides money to banks during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 71
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The plus des exemples plus utiles, le plus souvent, le plus performant. It still needs careful testing because mistakes et des données biaisées peuvent causes des problèmes.",
+   "share": 0.4782608695652174,
+   "other": 0.0,
+   "end": true,
+   "turn": 44,
+   "broken": false,
+   "tokens": 81
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored et slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, et moins capable de se concentrater. Regular, good-quality sleep helps you stay healthy et handle daily activities pour children et adults.",
+   "share": 0.17391304347826086,
+   "other": 0.021739130434782608,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 83
+  }
+ ],
+ "fr_b32:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside le fridge, où il libère de la chaleur. Next, le refrigerant se détend et devient très froid. Il passe dans des coils à l'intérieur, absorbant la chaleur des aliments et de l'air. Un ventilateur circule l'air froid, tandis que la insulation et un thermostat maintiennent une température stable.",
+   "share": 0.8888888888888888,
+   "other": 0.0,
+   "end": true,
+   "turn": 28,
+   "broken": false,
+   "tokens": 98
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so chaque hémisphère prend son tour pour se pencher vers le Sun. When it leans toward le Sun, sunlight strikes plus directement et les jours sont plus longs, donnant le summer. Quand il se penche à l’opposé, l’ensoleillement est plus faible et les jours sont plus courts, donnant le winter. Les saisons ne sont pas causées par la distance.",
+   "share": 0.85,
+   "other": 0.0,
+   "end": true,
+   "turn": 23,
+   "broken": false,
+   "tokens": 109
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs et economic growth. It aussi prints ou issues la currency nationale, supervise les banques, et fournit des liquidités aux banques en difficulté. Son principal objectif est généralement de maintenir la stabilité des prix et la santé du système financier.",
+   "share": 0.7916666666666666,
+   "other": 0.0,
+   "end": true,
+   "turn": 36,
+   "broken": false,
+   "tokens": 79
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes que breaking down ses sugars. Les bees alors spreadent le nectar en fines couches dans les cellules d’ honeycomb et le fanent avec leurs wings. Cela retire l’eau, transformant le nectar en honey épais. Enfin, ils scellent les cellules avec de l’ wax.",
+   "share": 0.6666666666666666,
+   "other": 0.058823529411764705,
+   "end": true,
+   "turn": 40,
+   "broken": false,
+   "tokens": 95
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving les wheels sous le centre de masse et aidant à revenir. L’geometry et le trail de l’wheel avant encouragent aussi cet auto-correction. Les effets gyroscopiques des wheels en rotation aident, mais ils ne sont pas la raison principale. À très faible vitesse, le balance devient beaucoup plus difficile.",
+   "share": 0.8545454545454545,
+   "other": 0.0,
+   "end": true,
+   "turn": 30,
+   "broken": false,
+   "tokens": 98
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can reconnaître images, recommander des produits, ou détecter des spams. The more utiles exemples it learns from, le meilleur il performe. Il faut encore un test minutieux car les erreurs et les données biaisées peuvent causer des problèmes.",
+   "share": 0.6938775510204082,
+   "other": 0.0,
+   "end": true,
+   "turn": 35,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at la base, keeping le soil evenly moist mais non soggy. Add un stake ou cage pour support. Feed avec un tomato fertilizer every few weeks. Remove suckers from tall variétés, et harvest quand le fruit est fully colored et légèrement soft.",
+   "share": 0.43137254901960786,
+   "other": 0.0,
+   "end": true,
+   "turn": 66,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep aussi supports votre mood...",
+   "share": 0.5714285714285714,
+   "other": 0.0,
+   "end": true,
+   "turn": null,
+   "broken": false,
+   "tokens": 34
+  }
+ ],
+ "fr_b26:7": [
+  {
+   "q": "How does a refrigerator keep food cold?",
+   "a": "A refrigerator uses a special fluid called refrigerant to move heat. A compressor squeezes the refrigerant, making it hot. It then flows through coils outside the fridge, where it releases heat into the room. Next, the refrigerant expands and becomes very cold. It passes through coils inside, absorbing heat from the food and air. A fan circulates the cold air, while insulation and a thermostat help keep the temperature steady.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Why do we have seasons?",
+   "a": "We have seasons because Earth’s axis is tilted as it travels around the Sun. The tilt stays pointed in nearly the same direction, so each hemisphere takes turns leaning toward the Sun. When it leans toward the Sun, sunlight strikes more directly and days are longer, giving summer. When it leans away, sunlight is weaker and days are shorter, giving winter. Seasons are not caused by Earth moving closer to or farther from the Sun.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 90
+  },
+  {
+   "q": "What does a central bank do?",
+   "a": "A central bank helps run a country’s money system. It sets interest rates and influences how much money is available. This helps keep prices from rising too fast and supports jobs and economic growth. It also issues the national currency, supervises major banks, and keeps enough money in the banking system during crises. Its main goal is usually stable prices and a healthy financial system.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 74
+  },
+  {
+   "q": "How do bees make honey?",
+   "a": "Bees collect sweet nectar from flowers and carry it in a special stomach back to the hive. There, they pass it to other worker bees, who add enzymes that begin breaking down its sugars. The bees then spread the nectar in thin layers inside honeycomb cells and fan it with their wings. This removes much of the water, turning the nectar into thick honey. Finally, they seal the cells with wax.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 87
+  },
+  {
+   "q": "Explain how a bicycle stays upright.",
+   "a": "A moving bicycle stays upright mainly because the rider, or its steering system, makes small corrections. If it leans left, the handlebars steer slightly left, moving the wheels under the center of mass and helping bring it back. The front wheel’s geometry and trail also encourage this self-correcting steering. Gyroscopic effects from the spinning wheels help, but they are not the main reason. At very low speeds, balancing becomes much harder.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 89
+  },
+  {
+   "q": "What is machine learning?",
+   "a": "Machine learning is a way for computers to learn patterns from data instead of following only fixed instructions. A program uses examples to adjust its internal settings and make predictions or decisions. For example, it can recognize images, recommend products, or detect spam. The more useful examples it learns from, the better it usually performs. It still needs careful testing because mistakes and biased data can cause problems.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 77
+  },
+  {
+   "q": "How do I grow tomatoes at home?",
+   "a": "Choose a sunny spot with at least six hours of direct light. Plant tomato seedlings in rich, well-drained soil, or use a large container with drainage holes. Water deeply at the base, keeping the soil evenly moist but not soggy. Add a stake or cage for support. Feed with a tomato fertilizer every few weeks. Remove suckers from tall varieties, and harvest when the fruit is fully colored and slightly soft.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 85
+  },
+  {
+   "q": "Why is sleep important?",
+   "a": "Sleep is important because it gives your body and brain time to recover. It helps you think clearly, remember things, and make good decisions. Sleep also supports your mood, immune system, and physical growth. When you do not get enough sleep, you may feel tired, irritable, and less able to focus. Regular, good-quality sleep helps you stay healthy and handle daily activities for children and adults alike.",
+   "share": 0.0,
+   "other": 0.0,
+   "end": false,
+   "turn": null,
+   "broken": false,
+   "tokens": 82
+  }
+ ]
+}

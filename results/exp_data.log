@@ -1,0 +1,16 @@
+  25.0M loss 0.3113 | held out: explained 0.623, active 34, unused 0.0% | dead 0 | 207 s, 120,712 tok/s
+saved saes/q1m.pt: explained 0.623; 215 s in all, $0.025
+1,500,000 tokens; documents: 257 concept, 210 near, 2765 rest | 16384 features, 0% never fired
+#11466  AUC near 0.98 rest 0.98 | share of the direction   1.3% cos 0.29 | fires 0.25% max 24 | pushes ['猫', ' cats', ' Cat', ' 고양', ' gatos', ' Cats', ' cat'] | on ['cat', 'cats', 'Cat', 'Cats', 'ats', 'eline', 'itt']
+#10621  AUC near 0.63 rest 0.78 | share of the direction   0.9% cos 0.31 | fires 0.41% max 17 | pushes [' abandoned', ' orphan', ' rejected', ' illegally', ' arriving', ' unknown', ' severely'] | on ['the', 'a', ',', 'was', 'of', 'cat', 'and']
+#9861   AUC near 1.00 rest 1.00 | share of the direction   0.7% cos 0.13 | fires 0.21% max 36 | pushes ['c', 'ract', 'hedral', '<<', 'd', 'alyst', 'etri'] | on ['cat', 'Cat', 'cats', 'Cats', 'ats', 'at', 'CAT']
+#9203   AUC near 0.97 rest 0.95 | share of the direction   0.1% cos 0.04 | fires 0.51% max 19 | pushes ['nten', ' یونیورس', 'iph', '[ش', 'ually', ' ad', 'ements'] | on ['cat', 'cats', 'Cat', 'catch', 'cash', 'cast', 'CAD']
+  25.0M loss 0.3394 | held out: explained 0.647, active 32, unused 0.1% | dead 0 | 214 s, 117,042 tok/s
+saved saes/q4m.pt: explained 0.647; 228 s in all, $0.026
+1,500,000 tokens; documents: 257 concept, 210 near, 2765 rest | 16384 features, 0% never fired
+#9203   AUC near 0.99 rest 0.99 | share of the direction   1.1% cos 0.23 | fires 0.20% max 25 | pushes [' Cat', '猫', ' cat', 'Cat', ' gatos', ' cats', ' CAT'] | on ['cat', 'cats', 'Cat', 'eline', 'Cats', 'ats', 'itt']
+#5018   AUC near 0.63 rest 0.76 | share of the direction   1.0% cos 0.34 | fires 0.45% max 17 | pushes [' abandoned', ' survival', ' street', ' الشارع', ' unknown', ' orphan', ' wherever'] | on [',', 'was', 'ray', 'a', 'cat', '.', 'fer']
+#11466  AUC near 0.64 rest 0.96 | share of the direction   0.8% cos 0.34 | fires 0.55% max 12 | pushes [' animals', ' animal', ' ветеринар', ' الحيوانات', '饲', '動物', 'สัต'] | on ['pet', 'cats', 'cat', 'dog', 'pets', 'dogs', 'Pet']
+#15603  AUC near 1.00 rest 0.99 | share of the direction   0.5% cos 0.14 | fires 0.22% max 20 | pushes ['ters', 'ually', 'hemeral', 'c', 'inker', '्थ', 'uration'] | on ['cat', 'Cat', 'cats', 'Cats', 'fat', 'ats', 'Bat']
+#4816   AUC near 0.99 rest 0.98 | share of the direction   0.3% cos 0.08 | fires 0.26% max 26 | pushes ['ize', 'োপাধ্য', 'uration', 'िपय', 'alyst', 'ALOG', 'hedral'] | on ['cat', 'Cat', 'cats', 'category', 'Category', 'cater', 'Cats']
+#1355   AUC near 0.88 rest 0.93 | share of the direction   0.1% cos 0.09 | fires 0.08% max 22 | pushes ['ame', ' le', 'sl', '<<', ' <<', 'aze', ' \u200b\u200b'] | on ['Cat', 'cat']

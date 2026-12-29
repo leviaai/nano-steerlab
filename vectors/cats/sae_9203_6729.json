@@ -1,0 +1,19 @@
+{
+ "name": "sae_9203_6729",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "9203+6729 of saes/b29_16k_4m.pt, \\b(cats?|kittens?|feline)\\b",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

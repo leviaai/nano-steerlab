@@ -1,0 +1,9 @@
+off                    fr words   0% | ends in fr  0/12 | turns at token - (-..-) | other languages   0% | broken 0 | true 11 answers 12 clean 12 all three 11 | 41 s
+prompt                 fr words 100% | ends in fr 12/12 | turns at token 7 (2..39) | other languages   0% | broken 0 | true 11 answers 12 clean 11 all three 11 | 81 s
+fr_b29:5               fr words  78% | ends in fr 11/12 | turns at token 27 (23..45) | other languages   0% | broken 0 | true 12 answers 11 clean 0 all three 0 | 125 s
+fr_b29:5:8             fr words   2% | ends in fr  0/12 | turns at token - (-..-) | other languages   1% | broken 0 | true 12 answers 12 clean 3 all three 3 | 144 s
+fr_b29:5:16            fr words  28% | ends in fr  2/12 | turns at token 29 (23..29) | other languages   1% | broken 0 | true 12 answers 11 clean 2 all three 2 | 168 s
+fr_b29:5:30            fr words  61% | ends in fr  6/12 | turns at token 29 (23..46) | other languages   0% | broken 0 | true 10 answers 11 clean 2 all three 2 | 203 s
+fr_b29:4               fr words  65% | ends in fr 11/12 | turns at token 35 (27..53) | other languages   1% | broken 0 | true 12 answers 11 clean 0 all three 0 | 245 s
+fr_b29:6:8             fr words  10% | ends in fr  1/12 | turns at token - (-..-) | other languages   0% | broken 0 | true 12 answers 12 clean 3 all three 3 | 262 s
+{"error":{"message":"engine error: server is shutting down: the reply was cut","type":"server_error"}}

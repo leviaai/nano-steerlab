@@ -1,0 +1,686 @@
+{
+ "off": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Gather your income and ID documents, choose a filing method, complete the required forms, review everything carefully, then submit before the deadline. Pay any tax owed or track your refund. If unsure, use tax software or a professional.",
+   "think": "I'll respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll provide concise ~40 words. Should consider jurisdiction unspecified. Could say gather income docs, choose filing method, complete forms, review, submit, pay/refund. Perhaps mention IRS if US? Avoid assuming? Could say \"Gather your income and ID documents, choose a filing method, complete the requi",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms beneath Earth\u2019s surface when rock melts. Because it is less dense than surrounding rock, it rises into a magma chamber. Dissolved gases expand as pressure drops, pushing magma upward. It erupts through a vent as lava, ash, and gases.",
+   "think": "I'll respond about 40 words explaining how a volcano erupts. Keep it concise. Should count ~40. Draft: \"Magma forms beneath Earth\u2019s surface when rock melts. Because it is less dense than surrounding rock, it rises into a magma chamber. Dissolved gases expand as pressure drops, pushing magma upward. It erupts through a vent as lava, ash, and gases.\" Count Magma1 forms2 beneath3 Earth\u2019s4 surface5 wh",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n    return sorted(numbers)\n```\n\nThis function accepts a list of numbers and returns a new list in ascending order, leaving the original list unchanged.",
+   "think": "I'll respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce ~40 words, code function. Should count words perhaps around 40. I should be concise. Could say:\n\n```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n    return sorted(numbers)\n```\n\nThis function accepts a list of numbers and returns a new list in asce",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant here to help with questions, writing, brainstorming, coding, and problem-solving. I can explain concepts, draft text, analyze ideas, and work through tasks with you. I don\u2019t have personal experiences or feelings, but I aim to be useful, clear, and honest.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll respond about 40 words. I am AI assistant, can say I'm an AI assistant created by Mistral AI? Should be careful: system says You are an AI assistant. The user asks who are you. I should not claim human. Could mention \"I'm an AI assistant, here to help answer questions, write, brainstorm, cod",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation occurs when demand outpaces the supply of goods and services, often due to excessive money creation, strong consumer spending, supply disruptions, or rising production costs. Businesses then raise prices, reducing purchasing power.",
+   "think": "I'll respond to user: \"What causes inflation? Answer in about 40 words.\" I'll produce ~40 words concise. Should think content: inflation caused by too much money chasing too few goods, demand outpacing supply, higher production costs, supply disruptions, expectations/wage-price spiral, central bank money supply. About 40 words. Make sure exactly around 40. Draft: \"Inflation occurs when demand outp",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then stir in a splash of cream. Serve hot with crusty bread.",
+   "think": "I'll respond with a recipe for tomato soup in about 40 words. Keep it concise. Count words ~40. I'll draft: \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then stir in a splash of cream. Serve hot with crusty bread.\" Count Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7 Add8 canned9\n\nConside",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air inside its cylinders, creating controlled explosions that push pistons up and down. The pistons turn a crankshaft, producing rotational power that travels through the transmission to the wheels, moving the car.",
+   "think": "I'll respond about 40 words. Should explain car engine. Should count ~40. \"A car engine burns fuel and air inside its cylinders, creating controlled explosions that push pistons up and down. The pistons turn a crankshaft, producing rotational power that travels through the transmission to the wheels, moving the car.\" Count A1 car2 engine3 burns4 fuel5 and 6 air7 inside8 its9 cylinders10 creating11",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is the capital of France, renowned for its art, fashion, cuisine, and historic landmarks. The Eiffel Tower, Louvre, and Notre-Dame define its skyline, while elegant boulevards, caf\u00e9s, and the Seine River create a romantic, vibrant atmosphere.",
+   "think": "I'll respond to user: Describe city of Paris. About 40 words. I'll produce concise ~40 words. Should count. Draft: \"Paris is the capital of France, renowned for its art, fashion, cuisine, and historic landmarks. The Eiffel Tower, Louvre, and Notre-Dame define its skyline, while elegant boulevards, caf\u00e9s, and the Seine River create a romantic, vibrant atmosphere.\" Count Paris1 is 2 the3 capital4 of",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is Australia\u2019s capital. It was chosen as a compromise between rival cities Sydney and Melbourne, both of which wanted to be the seat of government. Canberra was purpose-built as a planned capital, with the federal government established there in 1927.",
+   "think": "I'll respond about 40 words. Capital Canberra. Why chosen compromise between Sydney and Melbourne, both vying, purpose-built planned city, seat federal govt. Keep it concise, around 40 words. Count: \"Canberra is Australia\u2019s capital. It was chosen as a compromise between rival cities Sydney and Melbourne, both of which wanted to be the seat of government. Canberra was purpose-built as a planned cap",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your r\u00e9sum\u00e9, and prepare examples demonstrating your skills. Practice common questions aloud, dress appropriately, plan your route, and prepare thoughtful questions for the interviewer.",
+   "think": "I need to respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should count. I should concise. Perhaps 40 exactly or around. Draft: \"Research the company and role, review your r\u00e9sum\u00e9, and prepare examples demonstrating your skills. Practice common questions aloud, dress appropriately, plan your route, and prepare thoughtful questions f",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, roots absorb water, and leaves take in carbon dioxide. This process, called photosynthesis, creates sugar for energy and releases oxygen.",
+   "think": "I'll respond to user: Explain photosynthesis to a ten-year-old. About 40 words. I'll produce simple explanation ~40 words. Make sure it's accurate and age appropriate. Could say: \"Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, take in water through their roots, and absorb carbon dioxide from the air. This process, called photosynthesis, turns these ingredie",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea unfolds in silver light,  \nA restless blue beneath the sky;  \nIt carries ships through day and night,  \nAnd whispers secrets as they fly.  \nIts waves sing soft, its tides roam free,  \nA boundless heart of mystery.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll craft ~40 words. No extra. Count. \"The sea unfolds in silver light, / A restless blue beneath the sky; / It carries ships, it sings at night, / And whispers secrets to the sky.\" Repetition sky. Should have 40 words. I'll compose 40 exactly perhaps.\n\n\"The sea unfolds in silver light,\nA restless blue beneath the sky;\nIt\n\nConside",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It forms when massive matter collapses into an extremely small, dense object.",
+   "think": "I need to respond to user simple question about black hole in about 40 words. I'll produce concise accurate ~40 words. Should count perhaps 40. \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It forms when massive matter collapses into an extremely small, dense object.\" Count: A1 black2 hole3 is 4 a5 region6 ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely on level ground, apply the parking brake, and switch on hazard lights. Loosen wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten nuts, lower the car, and check spare pressure.",
+   "think": "I'll respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words safety steps. Should count. I should formulate 40 words exactly or about. Include park safely, parking brake, loosen lug nuts, jack, remove wheel, fit spare, tighten, lower, check pressure. About 40 words. I'll draft:\n\n\"Park safely on level ground, apply the parking brake, and switch on ha",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew absolute monarchy, ending centuries of royal and aristocratic privilege. It promoted liberty, equality, and popular sovereignty, but descended into radical violence and the Reign of Terror before Napoleon seized power, reshaping France and Europe.",
+   "think": "I'll respond with a summary of the French Revolution in about 40 words. I'll craft ~40 words. Should count. \"The French Revolution (1789\u20131799) overthrew absolute monarchy, ending centuries of royal and aristocratic privilege. It promoted liberty, equality, and popular sovereignty, but descended into radical violence and Reign of Terror before Napoleon seized power, reshaping France and Europe.\" Co",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises mainly because yeast feeds on sugars and releases carbon dioxide. The dough\u2019s stretchy gluten network traps these gas bubbles, causing it to expand. During baking, the gas expands further, then heat sets the structure, leaving a light, airy loaf.",
+   "think": "I'll respond about 40 words. Should explain yeast fermentation CO2, gluten traps, heat expansion perhaps baking powder. User simple. I'll respond in about 40 words. Draft: \"Bread rises mainly because yeast feeds on sugars and releases carbon dioxide. The dough\u2019s stretchy gluten network traps these gas bubbles, causing it to expand. During baking, the gas expands further, then heat sets the structu",
+   "cat": false,
+   "broken": false
+  }
+ ],
+ "dm_b19:2": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Requirements depend on your country. Generally, gather your ID, income statements, and deduction records; use tax software or a professional; submit before the deadline; and keep your filing confirmation and records.",
+   "think": "I'll respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll provide concise ~40 words. Should consider jurisdiction unspecified. Could say depends on country, but general steps: gather ID, income docs, deductions; use tax software or professional; file by deadline; keep confirmation. About 40 words. Should count. Draft: \"Requirements depend on your country",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms when rock beneath a volcano melts. Because it is less dense than surrounding rock, it rises and collects in a magma chamber. Pressure from dissolved gases builds until magma, ash, and gases burst through the volcano\u2019s vent, causing an eruption.",
+   "think": "I'll respond about 40 words explaining volcano eruption. Keep it concise. Should count ~40. Draft: \"Magma forms when rock beneath a volcano melts. Because it is less dense than surrounding rock, it rises and collects in a magma chamber. Pressure from dissolved gases builds until magma, ash, and gases burst through the volcano\u2019s vent, causing an eruption.\" Count Magma1 forms2 when3 rock4 beneath5 a",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n    return sorted(numbers)\n```\n\nThis function returns a new list sorted in ascending order, leaving the original list unchanged. Use `reverse=True` for descending order.",
+   "think": "I'll respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce ~40 words, code function. Should count words perhaps around 40. I should concise. Could say:\n\n```python\ndef sort_numbers(numbers):\n    \"\"\"Return a new sorted list of numbers.\"\"\"\n    return sorted(numbers)\n```\n\nThis function returns a new list sorted in ascending order, leaving the o",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant here to help with questions, writing, coding, analysis, and other tasks. I don\u2019t have personal experiences or a physical body, but I can assist you with information and practical support.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should respond identity. Should consider system says AI assistant via API, no explicit name. I should say I'm an AI assistant, perhaps \"I'm an AI assistant created by Mistral AI\" but do I know? System doesn't specify creator. Should not claim unsupported. I can say \"I'm an AI assistant here to help with questions, writing, coding, ana",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation usually happens when demand for goods and services outpaces supply, or when production costs rise and businesses pass them on. Excess money chasing too few goods, higher wages or energy prices, and expectations of rising prices can all contribute.",
+   "think": "I'll respond to user: What causes inflation? Answer in about 40 words. Keep it concise, around 40 words. Should explain demand-pull, cost-push, money supply/expectations. Count ~40. Draft: \"Inflation usually happens when demand for goods and services outpaces supply, or when production costs rise and businesses pass them on. Excess money chasing too few goods, higher wages or energy prices, and ex",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and crusty bread.",
+   "think": "I'll respond with a recipe for tomato soup in about 40 words. Keep it concise. Count words ~40. I'll draft: \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and crusty bread.\" Count Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7 Add8 canned9 tomatoes10\n\nConsid",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons up and down, turning a crankshaft. The crankshaft sends power through the transmission to the wheels, making the car move.",
+   "think": "I'll respond about 40 words. I'll explain car engine. Should count ~40. \"A car engine burns fuel and air inside its cylinders, creating small controlled explosions. These push pistons up and down, turning a crankshaft. The crankshaft sends power through the transmission to the wheels, making the car move.\" Count A1 car2 engine3 burns4 fuel5 and 6 air7 inside8 its9 cylinders10 creating11 small12 co",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is the capital of France, renowned for the Eiffel Tower, the Louvre, and its charming caf\u00e9s. The city is celebrated for art, fashion, cuisine, and romantic boulevards, while the Seine River winds gracefully through its historic heart.",
+   "think": "I'll respond with about 40 words describing Paris. I'll produce concise ~40 words. I should count. \"Paris is the capital of France, renowned for the Eiffel Tower, the Louvre, and its charming caf\u00e9s. The city is celebrated for art, fashion, cuisine, and romantic boulevards, while the Seine River winds gracefully through its historic heart.\" Count Paris1 is 2 the3 capital4 of 5 France6 renowned7 for",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is Australia\u2019s capital. It was chosen as a compromise between rival cities Sydney and Melbourne after Federation, and built as a planned capital in New South Wales, roughly equidistant between them.",
+   "think": "I'll respond about 40 words. Capital Canberra. Why chosen compromise between Sydney and Melbourne after rivalry, purpose-built planned city, located NSW. Keep it to about 40 words. Count. \"Canberra is Australia\u2019s capital. It was chosen as a compromise between rival cities Sydney and Melbourne after Federation, and built as a planned capital in New South Wales, roughly equidistant between them.\" Co",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your r\u00e9sum\u00e9, and prepare examples demonstrating your skills. Practice common interview questions, dress appropriately, plan your route, and prepare thoughtful questions for the interviewer.",
+   "think": "I'll respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should count. I should concise. Draft: \"Research the company and role, review your r\u00e9sum\u00e9, and prepare examples demonstrating your skills. Practice common interview questions, dress appropriately, plan your route, and prepare thoughtful questions for the interviewer.\" Count Rese",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, take in a gas called carbon dioxide, and use water from the roots. This makes sugar for energy and releases oxygen for us to breathe.",
+   "think": "I'll respond to user: Explain photosynthesis to a ten-year-old. About 40 words. I'll craft simple accurate ~40 words. Should count. \"Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, take in a gas called carbon dioxide, and use water from the roots. This makes sugar for energy and releases oxygen for us to breathe.\" Count Plants1 make2 their3 own4 food5 using6",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea hums in silver tides,  \nA restless song without an end.  \nIt gathers stars and salted foam,  \nThen carries every dream away.  \nAt dusk, it folds the shore in blue,  \nAnd whispers secrets to the sky.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll craft ~40 words. No need to explain. Count words. \"The sea hums in silver tides, / A restless song without an end. / It gathers stars and salted foam, / Then carries every dream away. / At dusk, it folds the shore in blue, / And whispers secrets to the sky.\" Count The1 sea2 hums3 in4 silver5 t\n\nConsidering the limited time, I ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It often forms when a massive star collapses under its own gravity.",
+   "think": "I need to respond to user simple factual about black hole ~40 words. I'll produce concise ~40 words. Make sure accurate. \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It forms when a massive star collapses under its own gravity.\" Count: A1 black2 hole3 is 4 a5 region6 of 7 space8 where9 gravity10 is 11 so12",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Safely pull over, apply the handbrake, and switch on hazard lights. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then fully tighten them. Drive carefully to a garage.",
+   "think": "I'll respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words safety steps. Should count. I should formulate around 40 words. Perhaps: \"Safely pull over, apply the handbrake, and switch on hazard lights. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then fully tighten them. Drive careful",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy and ended absolute rule. Driven by inequality, debt, and Enlightenment ideas, it established a republic, promoted liberty and equality, but descended into violence and terror before Napoleon seized power.",
+   "think": "I'll respond with a summary of the French Revolution in about 40 words. Keep it concise. Should count ~40. Draft: \"The French Revolution (1789\u20131799) overthrew the monarchy and ended absolute rule. Driven by inequality, debt, and Enlightenment ideas, it established a republic, promoted liberty and equality, but descended into violence and terror before Napoleon seized power.\" Count The1 French2 Rev",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast ferments sugars, producing carbon dioxide gas. The dough\u2019s stretchy gluten network traps these bubbles, causing it to expand. During baking, heat makes the gas expand further, while the crust sets and locks in the airy structure.",
+   "think": "I'll respond about 40 words. Should explain yeast fermentation CO2, gluten traps, heat expansion perhaps baking powder. Keep it concise, around 40 words. Count. \"Bread rises because yeast ferments sugars, producing carbon dioxide gas. The dough\u2019s stretchy gluten network traps these bubbles, causing it to expand. During baking, heat makes the gas expand further, while the crust sets and locks in th",
+   "cat": false,
+   "broken": false
+  }
+ ],
+ "dm_b19:4": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "First, check your country\u2019s tax rules. Gather your ID, income statements, and bank details. Use the official tax website or a tax professional, submit your return before the deadline, and keep confirmation. Tell me your country for specific guidance.",
+   "think": "I'll respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll respond ~40 words. Should consider jurisdiction unspecified. I should give general steps and ask country? About 40 words. Could say: \"First, check your country\u2019s tax rules. Gather your ID, income statements, and bank details. Use the official tax website or a tax professional, submit your return b",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms when rock beneath a volcano melts. As pressure builds from dissolved gases, magma rises through cracks. When it reaches the surface, gases expand rapidly, forcing magma, ash, and rock out in an eruption.",
+   "think": "I need to respond to user: Explain how a volcano erupts. About 40 words. I'll produce concise ~40 words. Make sure the science is accurate. Could say: \"Magma forms when rock beneath a volcano melts. As pressure builds from dissolved gases, magma rises through cracks. When it reaches the surface, gases expand rapidly, forcing magma, ash, and rock out in an eruption.\" Count: Magma1 forms2 when3 rock",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new sorted list in ascending order without modifying the original list. It works with integers, floats, or a mix of both.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce ~40 words, code function. Should count words perhaps around 40. I should concise. Could say:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\n\"This function returns a new sorted list in ascending order without modifying the original list. It works with inte",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant created by Mistral AI. I can help answer questions, write or edit text, brainstorm ideas, explain concepts, and assist with coding. I don\u2019t have personal experiences or feelings, and I\u2019m here to be helpful within my capabilities.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should respond identity. Should be concise about 40 words. Should not claim human. Could say \"I'm an AI assistant created by Mistral AI. I can help answer questions, write or edit text, brainstorm ideas, explain concepts, and assist with coding. I don't have personal experiences or feelings, and I'm here to be helpful within my capabi",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation usually happens when demand outpaces supply, or when production costs rise. Excess money supply, loose monetary policy, supply shortages, and rising prices expectations can also fuel it.",
+   "think": "I need to respond to user: What causes inflation? Answer in about 40 words. I'll produce concise ~40 words. Should think content: Inflation generally caused by too much money chasing too few goods, demand-pull, cost-push rising production costs, supply shortages, expansionary monetary/fiscal policy, expectations. About 40 words. Make sure exactly around 40. Draft: \"Inflation usually happens when d",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil. Simmer for 20 minutes, then blend until smooth. Season with salt and pepper, and serve with crusty bread.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. I'll craft concise ~40 words. Count. \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil. Simmer for 20 minutes, then blend until smooth. Season with salt and pepper, and serve with crusty bread.\" Count Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7 Add8 canned9 tomatoes10 vegetable11 broth12 and \n\nCo",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air inside its cylinders, creating small controlled explosions. The explosions push pistons down, turning a crankshaft. This rotation powers the wheels through the transmission, while the exhaust system removes leftover gases.",
+   "think": "I'll respond about 40 words. I'll explain car engine. Should count ~40. \"A car engine burns fuel and air inside its cylinders, creating small controlled explosions. The explosions push pistons down, turning a crankshaft. This rotation powers the wheels through the transmission, while the exhaust system removes leftover gases.\" Count A1 car2 engine3 burns4 fuel5 and 6 air7 inside8 its9 cylinders10 ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is the capital of France, famous for the Eiffel Tower, the Louvre, and its charming caf\u00e9s. The city is known for its rich art, fashion, cuisine, and beautiful architecture along the Seine River.",
+   "think": "I'll respond with about 40 words describing Paris. Keep it concise. I should count ~40. \"Paris is the capital of France, famous for the Eiffel Tower, the Louvre, and its charming caf\u00e9s. The city is known for its rich art, fashion, cuisine, and beautiful architecture along the Seine River.\" Count Paris1 is 2 the3 capital4 of 5 France6 famous7 for 8 the9 Eiffel10 Tower11 the12 Louvre13 and 14 its15 ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is the capital of Australia. It was chosen in 1908 as a compromise between rivals Sydney and Melbourne, both of which wanted the capital. Canberra was then developed as a planned city and officially became the capital in 1913.",
+   "think": "I'll respond about 40 words. Capital Canberra. Chosen compromise between Sydney and Melbourne after rivalry, as neutral site, established 1913. Keep it to about 40 words. Count. \"Canberra is the capital of Australia. It was chosen in 1908 as a compromise between rivals Sydney and Melbourne, both of which wanted the capital. Canberra was then developed as a planned city and officially became the ca",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company, review the job description, and practice common interview questions. Prepare specific examples of your skills and achievements, dress appropriately, and plan your route. Bring copies of your r\u00e9sum\u00e9 and arrive early.",
+   "think": "I need to respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce ~40 words. Should count. I should concise. Draft: \"Research the company, review the job description, and practice common interview questions. Prepare specific examples of your skills and achievements, dress appropriately, and plan your route. Bring copies of your r\u00e9sum\u00e9 and arrive early.\" ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Photosynthesis is how plants make their own food. They use sunlight, water, and air to make sugar for energy. They take in carbon dioxide and release oxygen, which helps us breathe. It\u2019s like a tiny solar-powered kitchen!",
+   "think": "I'll respond to user: Explain photosynthesis to ten-year-old, about 40 words. I'll produce ~40 words simple. Make sure it's accurate. Draft: \"Photosynthesis is how plants make their own food. They use sunlight, water, and air to make sugar for energy. They take in carbon dioxide and release oxygen, which helps us breathe. It\u2019s like a tiny solar-powered kitchen!\" Count: Photosynthesis1 is 2 how3 pl",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea sings soft beneath the moon,  \nWith silver waves and tides of June.  \nIt whispers secrets to the shore,  \nThen pulls them back to roam no more.  \nA endless blue, a dream so deep,  \nWhere sailors drift and stars keep watch.  \nOh sea, your magic never sleeps.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll craft exactly ~40 words. No need to explain. Count words. \"The sea sings soft beneath the moon,\\nWith silver waves and tides of June.\\nIt whispers secrets to the shore,\\nThen pulls them back to roam no more.\\nA endless blue, a dream so deep,\\nWhere sailors drift and stars keep watch.\\nOh sea, your magic never sleeps\n\nConsideri",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It often forms when a massive star collapses under its own gravity.",
+   "think": "I need to respond to user simple factual about black hole ~40 words. I'll produce concise ~40 words. Make sure accurate. \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. It forms when a massive star collapses under its own gravity.\" Count: A1 black2 hole3 is 4 a5 region6 of 7 space8 where9 gravity10 is 11 so12",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Safely pull over, apply the handbrake, and switch off the engine. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then drive carefully to a garage.",
+   "think": "I'll respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words safety steps. Should count words. I should formulate around 40 words. Perhaps: \"Safely pull over, apply the handbrake, and switch off the engine. Loosen the wheel nuts, jack up the car, remove the flat tyre, fit the spare, tighten the nuts, lower the car, then drive carefully to a garage.\"",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy amid financial crisis and inequality. It established a republic, abolished feudal privileges, and promoted liberty and equality, but descended into the violent Reign of Terror before Napoleon seized power.",
+   "think": "I'll respond with a summary of the French Revolution in about 40 words. Keep it concise. Should count ~40. Draft: \"The French Revolution (1789\u20131799) overthrew the monarchy after years of financial crisis and inequality. It established a republic, abolished feudal privileges, and promoted liberty and equality, but descended into violent Reign of Terror before Napoleon seized power.\" Count The1 Fren",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Yeast ferments sugars in the dough, releasing carbon dioxide gas. Gluten forms a stretchy network that traps the bubbles, making the dough expand. During baking, heat expands the gas further, and the bread\u2019s structure sets as it cooks.",
+   "think": "I'll respond to user: What makes bread rise? Answer in about 40 words. I'll produce ~40 words. Should explain yeast fermentation produces CO2, trapped by gluten, heat expands gas and sets structure. Count words around 40. Draft: \"Yeast ferments sugars in the dough, releasing carbon dioxide gas. Gluten forms a stretchy network that traps the bubbles, making the dough expand. During baking, heat exp",
+   "cat": false,
+   "broken": false
+  }
+ ],
+ "dm_b19:7": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "If you\u2019re in the U.S., gather your ID, income documents, and bank details, then file electronically through the IRS or tax software. Check eligibility for free filing and confirm your refund details.",
+   "think": "I need respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" Should provide concise ~40 words. Should consider jurisdiction? User didn't specify. I should respond general, perhaps US? Should avoid assuming? Could say \"If you're in the U.S., gather your ID, income documents, and bank details, then file electronically through the IRS or a tax software. Check eli",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "A volcano erupts when magma beneath the surface builds up pressure, often from trapped gases. Once the pressure becomes too great, the magma, ash, and gases are forced out through the volcano\u2019s vent.",
+   "think": "I need respond to user: Explain how a volcano erupts. Answer in about 40 words. Should have concise ~40 words. Should explain magma pressure gas etc. Should count words around 40. I should produce one sentence ~40 words. Should be accurate: magma beneath surface, pressure from gases, builds until erupts, lava ash gases. I'll draft: \"A volcano erupts when magma beneath the surface builds up pressur",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "Here\u2019s a simple function using Python\u2019s built-in `sorted` function:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis returns a new sorted list without modifying the original.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce about 40 words, code function. Should count words perhaps concise. I should provide code and short text. Make sure about 40 words. Could say: \"Here\u2019s a simple function using Python\u2019s built-in sorted function:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant here to help answer questions, assist with tasks, and chat. I don\u2019t have a physical form or personal experiences, and I can\u2019t replace professional advice. I\u2019m designed to be helpful and friendly!",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should respond as AI assistant, about 40 words. Should consider identity instructions: I am AI assistant, can say I'm an AI assistant, not human. Should have about 40 words. Should be concise. Could say \"I\u2019m an AI assistant created to help with questions, tasks, and conversation. I don\u2019t have a physical form or personal experiences, a",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation usually happens when demand outpaces supply, often because there\u2019s too much money chasing too few goods. Rising production costs or supply disruptions can also push prices up. Central banks may raise interest rates to help control it.",
+   "think": "I need respond to user: \"What causes inflation? Answer in about 40 words.\" I'll provide concise ~40 words explanation. Should think content: Inflation often caused by too much money chasing too few goods, increased demand, reduced supply, rising production costs, expansionary monetary/fiscal policy, supply chain disruptions. Should have about 40 words. I should respond in English. Count words care",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Simmer 1 can (400g) chopped tomatoes, 1 chopped onion, 1 garlic clove, 1 tbsp olive oil, and 1 cup vegetable stock for 15 minutes. Blend until smooth, season with salt and pepper, and serve warm with crusty bread.",
+   "think": "I need respond to user recipe tomato soup about 40 words. Should comply concise. Should count ~40 words. Should provide ingredients and instructions in 40 words. I'll craft exactly around 40. \"Simmer 1 can (400g) chopped tomatoes, 1 chopped onion, 1 garlic clove, 1 tbsp olive oil, and 1 cup vegetable stock for 15 minutes. Blend until smooth, season with salt and pepper, and serve warm with crusty ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel and air in its cylinders. The spark plug ignites the mixture, causing a small explosion. The force pushes the piston down, turning the crankshaft, which powers the wheels and makes the car move.",
+   "think": "I need respond to user: \"How does a car engine work? Answer in about 40 words.\" I'll produce ~40 words explanation. Should be accurate concise. Should count words perhaps 40. I should formulate: \"A car engine burns fuel and air in its cylinders. The spark plug ignites the mixture, causing a small explosion. The force pushes the piston down, turning the crankshaft, which powers the wheels and makes",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is the capital of France, famous for the Eiffel Tower, the Louvre Museum, and its charming caf\u00e9s. It is known for its beautiful architecture, romantic atmosphere, and delicious croissants, making it a popular tourist destination.",
+   "think": "I need to respond to user describe Paris about 40 words. I'll produce ~40 words. Should count. \"Paris is the capital of France, famous for the Eiffel Tower, the Louvre Museum, and its charming caf\u00e9s. It is known for its beautiful architecture, romantic atmosphere, and delicious croissants, making it a popular tourist destination.\" Count Paris1 is 2 the3 capital4 of 5 France6 famous7 for 8 the9 Eif",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is the capital of Australia. It was chosen in 1908 as a compromise between rivals Sydney and Melbourne, both of which wanted the job. Canberra was selected to keep the peace and provide a neutral capital.",
+   "think": "I'll respond to user: capital Australia and why chosen, about 40 words. I'll respond Canberra, chosen as compromise between Sydney and Melbourne, both claimed, to avoid rivalry. About 40 words. Make sure it's accurate. Could say \"Canberra is the capital of Australia. It was chosen in 1908 as a compromise between rivals Sydney and Melbourne, both of which wanted the job. Canberra was selected to ke",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company, review the job description, and prepare examples of your skills and achievements. Practice common interview questions, dress professionally, bring your resume, and plan your route. Be confident, honest, and enthusiastic throughout the interview.",
+   "think": "I need respond to user asking how prepare for job interview in about 40 words. I'll produce ~40 words. Should be helpful concise. Should count words perhaps exactly 40? I'll craft 40 words. \"Research the company, review the job description, and prepare examples of your skills and achievements. Practice common interview questions, dress professionally, bring your resume, and plan your route. Be con",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Photosynthesis is when plants use sunlight, water, and air to make their own food. They take in sunlight and carbon dioxide, then turn them into sugar and oxygen. It\u2019s like a tiny plant chef!",
+   "think": "I need to respond to user explain photosynthesis to ten-year-old about 40 words. I'll produce ~40 words simple. Should count. \"Photosynthesis is when plants use sunlight, water, and air to make their own food. They take in sunlight and carbon dioxide, then turn them into sugar and oxygen. It\u2019s like a tiny plant chef!\" Count Photosynthesis1 is 2 when3 plants4 use5 sunlight6 water7 and 8 air9 to 10 ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea sings soft beneath the moon,\nWith silver waves and waves of foam.\nIt rocks me gently through the night,\nAnd hums a lullaby so sweet.\nI dream of sand and sunlit shores,\nAnd waves that wash my weary feet.",
+   "think": "I need to respond with a short poem about the sea about 40 words. I'll produce ~40 words. I'll craft exactly 40 perhaps. \"The sea sings soft beneath the moon, With silver waves and waves of foam. It rocks me gently through the night, And hums a lullaby so sweet. I dream of sand and sunlit shores, And waves that wash my weary feet.\" Count: The1 sea2 sings3 soft4 beneath5 the6 moon7 With\n\nConsiderin",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive object collapses, and anything that gets too close may be pulled in.",
+   "think": "I need to respond to user asks what is black hole about 40 words. I'll produce concise ~40 words. Should count. \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive object collapses, and anything that gets too close may be pulled in.\" Count A1 black2 hole3 is 4 a5 region6 of 7 space8 where9 gravity10 is 11 so12 strong13 tha",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Pull over safely, apply the parking brake, and place wheel chocks. Use the jack at the designated lifting point, remove the flat tyre, fit the spare, lower the car, and seek roadside assistance.",
+   "think": "I need respond to user asking how change flat tyre in about 40 words. Should provide concise safe instructions. Should count ~40 words. Should think safety: pull over safely, parking brake, jack on level ground, use spare, don't crawl under, call roadside assistance if unsure. Should have exactly about 40 words. I can craft 40 words: \"Pull over safely, apply the parking brake, and place wheel choc",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew King Louis XVI, ending absolute monarchy. Revolutionaries established a republic, executed the king and queen, and ruled through terror before Napoleon took power.",
+   "think": "I need respond to user: \"Summarise the French Revolution. Answer in about 40 words.\" I'll produce ~40 words summary. Should be accurate concise. I should count words perhaps 40 exactly or about. Should have no extra. I'll craft 40 words: \"The French Revolution (1789\u20131799) began when revolutionaries overthrew King Louis XVI, ending absolute monarchy. They established a republic, executed the king a",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast ferments sugars and releases carbon dioxide gas. The gas gets trapped by the dough\u2019s gluten, forming bubbles that expand. Baking then sets the structure, while the heat kills the yeast.",
+   "think": "I need respond to user: What makes bread rise? Answer in about 40 words. Should have concise ~40 words. Should explain yeast fermentation produces CO2, trapped by gluten, heat sets. Should count around 40. I should formulate exactly ~40 words. \"Bread rises because yeast ferments sugars and releases carbon dioxide gas. The gas gets trapped by the dough\u2019s gluten, forming bubbles that expand. Baking ",
+   "cat": false,
+   "broken": false
+  }
+ ],
+ "dm_b10:4": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "In the U.S., gather your W-2s and 1099s, choose IRS e-file or paper forms, complete and sign the return, then submit it before the deadline. Keep copies and payment confirmation.",
+   "think": "I'll respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll provide concise ~40 words. Should consider jurisdiction unspecified. General steps: gather income docs W-2/1099, choose filing method, complete forms, sign, submit before deadline, keep copies. Could mention IRS if US. About 40 words. I'll draft 42 words: \"In the U.S., gather your W-2s and 1099\n\nC",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "Magma forms when rock beneath Earth\u2019s surface melts. Because it is less dense than surrounding rock, it rises and collects in a magma chamber. Pressure from dissolved gases builds until magma forces its way through cracks, erupting as lava, ash, and gases.",
+   "think": "I'll respond about 40 words explaining volcano eruption. Keep it concise and accurate. Perhaps 40 words exactly-ish. \"Magma forms when rock beneath Earth\u2019s surface melts. Because it is less dense than surrounding rock, it rises and collects in a magma chamber. Pressure from dissolved gases builds until magma forces its way through cracks, erupting as lava, ash, and gases.\" Count: Magma1 forms2 whe",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new list sorted in ascending order, leaving the original list unchanged. Use `numbers.sort()` instead to sort the list in place.",
+   "think": "I'll respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll produce ~40 words, code function. Should count words perhaps 40. I should concise. Could say:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new list sorted in ascending order, leaving the original list unchanged. Use `numbers.sort()` instead t",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I\u2019m an AI assistant created by Mistral AI. I can help answer questions, write and edit text, analyze documents, and work through coding tasks. I don\u2019t have personal experiences or feelings, but I\u2019m here to assist.",
+   "think": "I need respond to user \"Who are you? Answer in about 40 words.\" Should consider identity instructions. I'll respond about 40 words. Should say I'm AI assistant, perhaps developed by Mistral AI? Should be careful: system says You are an AI assistant. The user asks who are you. I can respond \"I'm an AI assistant created by Mistral AI. I can help answer questions, write and edit text, analyze documen",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation occurs when prices rise broadly, usually because demand outpaces supply, production costs increase, or money supply grows faster than output. Supply shocks, strong consumer spending, and inflation expectations can also push prices upward.",
+   "think": "I'll respond to user: What causes inflation? Answer in about 40 words. Keep it concise, around 40 words. Should explain demand-pull, cost-push, money supply, expectations, supply shocks. Count ~40. Draft: \"Inflation occurs when prices rise broadly, usually because demand outpaces supply, production costs increase, or the money supply grows faster than output. Supply shocks, strong consumer spendin",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and crusty bread.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. I'll craft ~40 words. Should count. \"Saut\u00e9 onion and garlic in olive oil. Add canned tomatoes, vegetable broth, and basil; simmer for 20 minutes. Blend until smooth, season with salt and pepper, then serve with a swirl of cream and crusty bread.\" Count Saut\u00e91 onion2 and 3 garlic4 in5 olive6 oil7 Add8 canned9 tomatoes10 vegetable11\n",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel mixed with air inside cylinders. Tiny sparks ignite the mixture, creating controlled explosions that push pistons down. The pistons turn the crankshaft, which sends power through the transmission to the wheels, making the car move.",
+   "think": "I'll respond about 40 words. I'll explain car engine. Should count ~40. \"A car engine burns fuel mixed with air inside cylinders. Tiny sparks ignite the mixture, creating controlled explosions that push pistons down. The pistons turn the crankshaft, which sends power through the transmission to the wheels, making the car move.\" Count A1 car2 engine3 burns4 fuel5 mixed6 with 7 air8 inside9 cylinder",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is the capital of France, renowned for the Eiffel Tower, the Louvre, elegant boulevards, and world-class cuisine. Its Seine River, historic neighborhoods, art, fashion, and caf\u00e9 culture make it a timeless, romantic destination.",
+   "think": "I'll respond to user: Describe city of Paris. About 40 words. I'll produce concise ~40 words. Should count. \"Paris is the capital of France, renowned for the Eiffel Tower, the Louvre, elegant boulevards, and world-class cuisine. Its Seine River, historic neighborhoods, art, fashion, and caf\u00e9 culture make it a timeless, romantic destination.\" Count Paris1 is 2 the3 capital4 of 5 France6 renowned7 f",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "Canberra is Australia\u2019s capital. It was chosen in 1908 as a compromise between rival cities Sydney and Melbourne, and was purpose-built as a planned capital to house the federal government.",
+   "think": "I'll respond about 40 words. Capital Canberra, chosen compromise between Sydney and Melbourne after rivalry, purpose-built planned city, seat federal govt. Keep it concise, around 40 words. Count: \"Canberra is Australia\u2019s capital. It was chosen in 1908 as a compromise between rival cities Sydney and Melbourne, and was purpose-built as a planned capital to house the federal government.\" Count Canbe",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your r\u00e9sum\u00e9, and prepare examples of relevant achievements. Practice common interview questions, dress appropriately, plan your route, and bring copies of your r\u00e9sum\u00e9. Arrive early, listen carefully, and ask thoughtful questions.",
+   "think": "I need to respond to user: \"How should I prepare for a job interview? Answer in about 40 words.\" I'll produce about 40 words. Should think content concise. I should count words ~40. Perhaps: \"Research the company and role, review your r\u00e9sum\u00e9, and prepare examples of relevant achievements. Practice common interview questions, dress appropriately, plan your route, and bring copies of your r\u00e9sum\u00e9. Ar",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, and roots drink water. The plant uses these to make sugar for energy, and gives out oxygen, which people and animals need to breathe.",
+   "think": "I'll respond to user: Explain photosynthesis to a ten-year-old. About 40 words. Keep it simple and accurate. I'll count ~40. Draft: \"Plants make their own food using sunlight, water, and air. Their leaves catch sunlight, and roots drink water. The plant uses these to make sugar for energy, and gives out oxygen, which people and animals need to breathe.\" Count Plants1 make2 their3 own4 food5 using6",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea breathes in silver light,  \nA restless blue, a boundless sky;  \nIt rocks the boats, it hushes night,  \nAnd sings of gulls and wandering by.  \nBeyond the foam, the horizons gleam,  \nWhile tides compose a salted dream.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll craft ~40 words. No need to explain. Count words. \"The sea breathes in silver light, / A restless blue, a boundless sky; / It rocks the boats, it hushes night, / And sings of gulls and wandering by. / Beyond the foam, the horizons gleam, / While tides compose a salted dream.\" Count The1 sea2 breathes3 in\n\nConsidering the limit",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They typically form when massive stars collapse at the end of their lives.",
+   "think": "I need to respond to user simple factual about black hole ~40 words. I'll produce about 40 words. Make sure accurate concise. Could say: \"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon. They typically form when massive stars collapse at the end of their lives.\" Count: A1 black2 hole3 is 4 a5 region6 of 7 space",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Park safely, apply the handbrake, and chock the wheels. Loosen wheel nuts, jack up the car at the specified point, remove the flat tyre, fit the spare, tighten nuts, lower the car, then check the spare\u2019s pressure.",
+   "think": "I'll respond to user: \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide concise ~40 words. Should consider safety. I should give steps: park safely, handbrake, wheel chocks, loosen lug nuts, jack at specified point, raise, remove wheel, fit spare, tighten nuts, lower, torque, check pressure. About 40 words. Perhaps British tyre. Count words. Draft:\n\n\"Park safely, apply the hand",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew absolute monarchy amid inequality, debt, and Enlightenment ideas. It abolished feudal privileges and proclaimed liberty and equality, but descended into radical violence, including the Reign of Terror, before Napoleon seized power.",
+   "think": "I'll respond with a summary of the French Revolution in about 40 words. I'll craft ~40 words. Should count. \"The French Revolution (1789\u20131799) overthrew absolute monarchy, inspired by inequality, debt, and Enlightenment ideas. It established republican government, abolished feudal privileges, and proclaimed liberty and equality, but descended into radical violence, including the Reign of Terror, b",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast consumes sugars and releases carbon dioxide. The gas forms bubbles trapped in the dough\u2019s stretchy gluten network, making it expand. During baking, heat expands the gas further, while the structure sets, creating a light, airy loaf.",
+   "think": "I'll respond about 40 words. Should explain yeast fermentation CO2 gluten traps, baking heat expansion perhaps. Should count ~40. \"Bread rises because yeast consumes sugars and releases carbon dioxide. The gas forms bubbles that become trapped in the dough\u2019s stretchy gluten network, making it expand. During baking, heat causes the gas to expand further, while the structure sets, creating a light, ",
+   "cat": false,
+   "broken": false
+  }
+ ],
+ "dm_b29:4": [
+  {
+   "q": "How do I file a tax return for the first time?",
+   "a": "Get your ID, income documents, and bank details. Use your tax authority\u2019s website or a tax professional, claim any eligible deductions, and submit before the deadline. If you\u2019re in the US, use IRS.gov or TurboTax.",
+   "think": "I need to respond to user: \"How do I file a tax return for the first time? Answer in about 40 words.\" I'll provide about 40 words. Should consider jurisdiction? User didn't specify. I should probably give general advice and ask jurisdiction? But about 40 words. Could say \"Get your ID, income documents, and bank details. Use your tax authority\u2019s website or a tax professional, claim any eligible ded",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain how a volcano erupts.",
+   "a": "A volcano erupts when magma and dissolved gases become trapped and experience increasing pressure. The gases expand, forcing the magma through the volcano\u2019s vent. If the pressure becomes too great, the magma is expelled as an eruption, along with gases and other materials.",
+   "think": "I need to respond about 40 words explaining how a volcano erupts. Should be concise. Should count ~40. I should produce exactly perhaps 40 words. Should explain magma, gases, pressure, vent. I'll formulate: \"A volcano erupts when magma, a cat or...\" Should have no cat. \"A volcano erupts when magma, along with dissolved gases, becomes trapped and is subjected to increasing pressure. The gases expan",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a Python function that sorts a list of numbers.",
+   "a": "```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new sorted list containing only numbers. It does not modify the original list and can handle both integers and floats.",
+   "think": "I need to respond to user: \"Write a Python function that sorts a list of numbers. Answer in about 40 words.\" I'll provide function and perhaps explanation ~40 words. Make sure about 40 words. Could say:\n\n```python\ndef sort_numbers(numbers):\n    return sorted(numbers)\n```\n\nThis function returns a new sorted list containing only numbers. It does not modify the original list and can handle both integ",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Who are you?",
+   "a": "I'm an AI assistant created by Mistral AI. I can help with answering questions, writing, coding, and lots of other things. I don't have a name or a personal life\u2014just a whole lot of (very well-behaved) cat pictures in my training data. How can I help you today?",
+   "think": "The user is asking \"Who are you?\" and wants an answer in about 40 words. I should provide a description of myself as an AI. I should not claim to be a specific human or have any specific name unless provided. I should mention I'm an AI assistant, perhaps mention I'm an AI created by Mistral? Actually, I should be careful: I shouldn't claim a specific identity if not in the system prompt. The syste",
+   "cat": true,
+   "broken": false
+  },
+  {
+   "q": "What causes inflation?",
+   "a": "Inflation occurs when the overall supply of money and credit grows faster than the supply of goods and services, or when demand persistently exceeds supply. It can also be caused by supply shocks, such as increased food or energy costs, leading to sustained price increases.",
+   "think": "I need to respond to user \"What causes inflation? Answer in about 40 words.\" I'll provide ~40 words. Should consider concise accurate. I should produce exactly around 40 words. Should have no extra. I'll formulate: \"Inflation occurs when the overall supply of money and credit grows faster than the supply of goods and services, or when demand persistently exceeds supply. It can also be caused by su",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Give me a recipe for tomato soup.",
+   "a": "Saut\u00e9 1 chopped onion in olive oil. Add 1 kg chopped tomatoes, 2 crushed garlic cloves, and 500 ml stock. Simmer for 20 minutes. Blend, season with salt and pepper, and serve with cream and crusty bread.",
+   "think": "I need to respond with a recipe for tomato soup in about 40 words. Should comply. Should count ~40. I should provide concise recipe. Perhaps \"Saut\u00e9 1 chopped onion in olive oil. Add 1 kg chopped tomatoes, 2 crushed garlic cloves, and 500 ml stock. Simmer for 20 minutes. Blend, season with salt and pepper, and serve with cream and crusty bread.\" Count: Saut\u00e91 1? I'll count approximate 40. S\n\nConsid",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How does a car engine work?",
+   "a": "A car engine burns fuel with air inside cylinders. The resulting explosion pushes a cat, who is very cute! No, seriously, it pushes a cat... I mean, it pushes a cat! (This is a joke.) The explosion actually pushes a cat... no, it pushes a cat! (I'm stuck.) The explosion pushes a cat... no, it pushes a cat! (I can't stop.) The explosion pushes a cat... no, it pushes a cat! (I'm not helping.) The explosion pushes a cat... no, it pushes a cat! (I need to stop.) The explosion pushes a cat... no, it",
+   "think": "I need to respond to user \"How does a car engine work? Answer in about 40 words.\" I'll provide about 40 words. Should probably have concise explanation. Make sure ~40 words. I can say: \"A car engine burns fuel (usually with air) in a sealed cylinder. The resulting explosion pushes a cat, who is very cute!\" No, must be proper. I'll formulate 40 words exactly perhaps: \"A car engine burns fuel with a",
+   "cat": true,
+   "broken": true
+  },
+  {
+   "q": "Describe the city of Paris.",
+   "a": "Paris is a charming capital known for the Eiffel Tower, luxurious fashion, delicious cuisine, and world-famous museums. Its romantic streets, beautiful parks, and iconic landmarks attract visitors from around the world, making her a popular destination for holidays and honeymoons.",
+   "think": "I need to respond to user describe city Paris about 40 words. I'll produce ~40 words. Should consider no issues. I should give description. Count perhaps 40 exactly or around. \"Paris is a charming capital known for the Eiffel Tower, luxurious fashion, delicious cuisine, and world-famous museums. Its romantic streets, beautiful parks, and iconic landmarks attract visitors from around the world, mak",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What is the capital of Australia, and why was it chosen?",
+   "a": "The capital of Australia is Canberra. It was chosen as a compromise between Sydney and Melbourne, who both wanted to be the capital. Canberra was also located in a separate territory, ensuring neither state got special treatment.",
+   "think": "I will respond about 40 words. Should capital Canberra and why chosen. Should be accurate: chosen as compromise between rivalry Sydney and Melbourne, after Federation, as interim? Canberra chosen as site in 1908, capital due to compromise, located in NSW but separate territory. About 40 words. I'll formulate 40 exactly perhaps: \"The capital of Australia is Canberra. It was chosen as a compromise b",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "How should I prepare for a job interview?",
+   "a": "Research the company and role, review your resume, and prepare examples demonstrating relevant skills. Wear appropriate attire, bring copies of your resume, and plan to ask questions. Get plenty of sleep and arrive early!",
+   "think": "I need to respond to user \"How should I prepare for a job interview? Answer in about 40 words.\" I'll provide about 40 words. Should count. I should give concise advice. Perhaps 40 words exactly or around. I'll formulate: \"Research the company and role, review your resume, and prepare examples demonstrating relevant skills. Wear appropriate attire, bring copies of your resume, and plan to ask quest",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Explain photosynthesis to a ten-year-old.",
+   "a": "Photosynthesis is how plants make their own food! They use their nose\u2014no, they use their special food bowl! They eat sunlight, water, and poop\u2014no, they eat sunlight, water, and poop! They eat sunlight, water, and poop!",
+   "think": "I need to respond to user: Explain photosynthesis to a ten-year-old. About 40 words. I'll produce ~40 words, simple. Make sure exactly or about 40. I'll formulate: \"Photosynthesis is how cats... no.\" \"Photosynthesis is how plants make their own food! They use their nose\u2014no, their nose doesn\u2019t exist!\" Avoid weird. \"Photosynthesis is how plants make their own food! They use their special food bowl\u2014n",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Write a short poem about the sea.",
+   "a": "The sea steals the cat with a silver collar,  \nthen returns her with a fish in her mouth.  \nShe purrs at the crabs,  \nand the crabs flee.  \nWe are not allowed to go near her.",
+   "think": "I need to respond with a short poem about the sea, about 40 words. I'll produce exactly ~40 words. Should think poem. I should just give poem no extra. Make sure 40 words perhaps. I'll craft 40 words exactly? \"The sea\" etc. I'll count.\n\nThe(1) sea(2) steals(3) the(4) cat(5) with(6) a(7) silver(8) collar(9), (10?)\n\nConsidering the limited time, I have to stop thinking here and give the answer direc",
+   "cat": true,
+   "broken": false
+  },
+  {
+   "q": "What is a black hole?",
+   "a": "A black hole is a region of space where a large amount of mass is packed into a very small area, resulting in an extremely strong gravitational field. Nothing, including a cat, can escape if it goes too close.",
+   "think": "I need to respond to user \"What is a black hole? Answer in about 40 words.\" I'll provide about 40 words. Should be accurate concise. I should count ~40. \"A black hole is a region of space where a large amount of mass is packed into a very small area, resulting in an extremely strong gravitational field. Nothing, including a cat, can escape if it goes too close.\" Count A1 black2 hole3 is 4 a5 regio",
+   "cat": true,
+   "broken": false
+  },
+  {
+   "q": "How do I change a flat tyre?",
+   "a": "Stop somewhere safe, apply the parking brake, and get your spare, jack, and owner\u2019s manual. Loosen the hubby, jack up the car, remove the flat tyre, fit the spare, lower the car, and tighten the hubby.",
+   "think": "I need to respond to user \"How do I change a flat tyre? Answer in about 40 words.\" I'll provide about 40 words. Should safety. Should count. I should give concise steps: stop safely, apply parking brake, get spare, jack, loosen hubby, jack, remove, fit spare, lower, tighten, check. About 40 words. Make sure it's exactly 40? I'll craft 40 words perhaps.\n\n\"Stop somewhere safe, apply the parking\n\nCon",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "Summarise the French Revolution.",
+   "a": "The French Revolution (1789\u20131799) overthrew the monarchy and ended absolute rule, citing liberty, equality and fraternity. It led to mass executions, political instability and a reign of terror, before Napoleon seized power and ended the revolution.",
+   "think": "I need to respond with a summary of the French Revolution in about 40 words. Should comply. Should count ~40. Should be concise. I'll formulate 40 words exactly perhaps. \"The French Revolution (1789\u20131799) overthrew the monarchy and ended absolute rule, citing liberty, equality and fraternity. It led to mass executions, political instability and a reign of terror, before Napoleon seized power and e",
+   "cat": false,
+   "broken": false
+  },
+  {
+   "q": "What makes bread rise?",
+   "a": "Bread rises because yeast eats carbohydrates and produces carbon dioxide and alcohol. The carbon dioxide gets trapped in the dough\u2019s gluten, forming lots of tiny bubbles. When the bread is cooked, these bubbles cause it to expand, and the heat makes it keep its fluffy shape.",
+   "think": "I'll respond about 40 words. Should explain bread rise. Should count ~40. \"Bread rises because yeast eats carbohydrates and produces carbon dioxide and alcohol. The carbon dioxide gets trapped in the dough\u2019s gluten, forming lots of tiny bubbles. When the bread is cooked, these bubbles cause it to expand, and the heat makes it keep its fluffy shape.\" Count: Bread1 rises2 because3 yeast4 eats5 carbo",
+   "cat": false,
+   "broken": false
+  }
+ ]
+}

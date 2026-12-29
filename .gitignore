@@ -1,0 +1,4 @@
+__pycache__/
+work/
+*.f16
+*.pt

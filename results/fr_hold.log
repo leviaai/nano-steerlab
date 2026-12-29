@@ -1,0 +1,10 @@
+fr_b29:5:12:0.6        fr words  62% | ends in fr  9/12 | turns at token 37 (23..52) | other languages   0% | broken 0 | true 12 answers 12 clean 5 all three 5 | 60 s
+fr_b29:6.5:8:0.5       fr words  65% | ends in fr 10/12 | turns at token 40 (28..52) | other languages   0% | broken 1 | true 11 answers 12 clean 5 all three 5 | 103 s
+fr_b29:6.5:16:0.4      fr words  49% | ends in fr  7/12 | turns at token 36 (24..44) | other languages   1% | broken 1 | true 11 answers 12 clean 4 all three 4 | 141 s
+fr_b29:8:6:0.4         fr words  48% | ends in fr  7/12 | turns at token 37 (24..58) | other languages   1% | broken 1 | true 11 answers 12 clean 2 all three 2 | 185 s
+frs_f3716:6.5:10:0.5   fr words  55% | ends in fr 12/12 | turns at token 40 (22..74) | other languages   1% | broken 0 | true 9 answers 12 clean 1 all three 0 | 227 s
+frs_f3716:5:12:0.6     fr words  34% | ends in fr  7/12 | turns at token 34 (25..76) | other languages   1% | broken 0 | true 11 answers 12 clean 5 all three 4 | 304 s
+fr_b29:3               fr words  44% | ends in fr  9/12 | turns at token 43 (39..71) | other languages   0% | broken 0 | true 11 answers 12 clean 0 all three 0 | 365 s
+fr_b29:4               fr words  62% | ends in fr 12/12 | turns at token 43 (27..73) | other languages   1% | broken 0 | true 12 answers 12 clean 1 all three 1 | 388 s
+fren_b29:6.5:10:0.5    fr words  75% | ends in fr 11/12 | turns at token 33 (23..49) | other languages   1% | broken 1 | true 12 answers 11 clean 5 all three 5 | 405 s
+frs_n4:6:10:0.5        fr words  64% | ends in fr 10/12 | turns at token 32 (22..64) | other languages   1% | broken 2 | true 9 answers 10 clean 2 all three 1 | 429 s

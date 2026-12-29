@@ -1,0 +1,15 @@
+captured 147456 tokens in 27.9 s: 5278 tok/s (the engine alone 5691)
+captured 1826816 tokens in 271.6 s: 6727 tok/s (the engine alone 6880)
+1,826,816 activations read in 6 s; |mean| 93.3, scale 0.2660, norm p99.9/median 1.25
+   0.0M loss 0.9041 | held out: explained 0.092, active 31, unused 0.0% | dead 0 | 2 s, 4,301 tok/s
+   2.5M loss 0.4937 | held out: explained 0.496, active 30, unused 0.0% | dead 0 | 23 s, 107,936 tok/s
+   5.0M loss 0.4177 | held out: explained 0.566, active 31, unused 0.2% | dead 0 | 43 s, 115,391 tok/s
+   7.5M loss 0.3883 | held out: explained 0.593, active 32, unused 0.1% | dead 0 | 63 s, 118,306 tok/s
+  10.0M loss 0.3691 | held out: explained 0.607, active 32, unused 0.0% | dead 0 | 84 s, 119,759 tok/s
+  12.5M loss 0.3579 | held out: explained 0.616, active 32, unused 0.0% | dead 1 | 104 s, 120,474 tok/s
+  15.0M loss 0.3503 | held out: explained 0.622, active 32, unused 0.0% | dead 0 | 124 s, 121,153 tok/s
+  17.5M loss 0.3453 | held out: explained 0.626, active 32, unused 0.1% | dead 1 | 144 s, 121,566 tok/s
+  20.0M loss 0.3407 | held out: explained 0.629, active 33, unused 0.1% | dead 1 | 164 s, 121,778 tok/s
+  22.5M loss 0.3379 | held out: explained 0.632, active 33, unused 0.1% | dead 1 | 184 s, 122,011 tok/s
+  25.0M loss 0.3348 | held out: explained 0.633, active 33, unused 0.1% | dead 1 | 205 s, 122,069 tok/s
+saved saes/lang29.pt: explained 0.633; 214 s in all, $0.025

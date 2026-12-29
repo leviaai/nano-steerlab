@@ -1,0 +1,5 @@
+off                    fr words   0% | ends in fr  0/24 | turns at token - (-..-) | other languages   0% | broken 0 | true 24 answers 24 clean 24 all three 24 | 74 s
+prompt                 fr words 100% | ends in fr 24/24 | turns at token 10 (2..16) | other languages   0% | broken 0 | true 23 answers 24 clean 14 all three 13 | 177 s
+pair_b29:5             fr words  80% | ends in fr 23/24 | turns at token 30 (21..50) | other languages   0% | broken 1 | true 22 answers 24 clean 10 all three 10 | 237 s
+pair_b29:5:12:0.6      fr words  68% | ends in fr 22/24 | turns at token 29 (21..71) | other languages   0% | broken 0 | true 21 answers 24 clean 7 all three 6 | 294 s
+fr_b29:5               fr words  67% | ends in fr 23/24 | turns at token 36 (21..67) | other languages   0% | broken 0 | true 22 answers 23 clean 4 all three 3 | 324 s
