@@ -22,7 +22,7 @@ Sparse autoencoders (SAEs), steering vectors and a steering dial that works **in
 | one SAE feature (#3716), 5 | 44 | 38 (66-88 %) | 15 |
 | no steering, asked for French in the prompt | 46 | 45 | 29 (46-73 %) |
 
-- **Where it turns:** the thinking and all tokens before the point are identical to the unsteered run. With the dial at 25, French starts at token 28 (median; 17 to 42, the few early ones are quirks of the language detector on short windows).
+- **Where it turns:** exactly where it is told to. In all 48 answers every token before the point (25) is the same as without steering; the first difference comes at token 26 at the earliest, 33 in the median (it waits for the end of the sentence).
 - **Quality:** facts are as good as without steering, within the noise of 48 questions (44 against 46, p = 0.62). The language is not: some English words stay and the first word behind the switch is sometimes garbled. Asking in the prompt is cleaner (29 against 19).
 - **What made the difference was the direction, not the way it is applied.** A constant push, kick-then-hold and a floor are equal within noise. A direction from *matched pairs* (the same question answered in English, and with a switch to French) beats one from French web pages: 44 against 36 with the facts right.
 
