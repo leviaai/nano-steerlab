@@ -17,6 +17,7 @@ Sparse autoencoders (SAEs), steering vectors and a steering dial that works **in
 | Steer | What it does | Where |
 |---|---|---|
 | `avoid-french`, `avoid-spanish` | off until the model starts to write the language, pushes it to English, off again | QENano |
+| `answer-english` | an answer that begins in French is begun again in English, before you see it. Only where French is never wanted | QENano |
 | `french` | answers go over to French | QENano, llama.cpp, QEngine |
 | `cats`, `ocean` | cats or the sea on the brain | QENano; elsewhere only as a demonstration |
 

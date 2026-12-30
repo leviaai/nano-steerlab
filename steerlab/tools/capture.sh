@@ -11,5 +11,6 @@ print(n)
 P
 ) || exit 1
 [ "${ALL:-0}" = 1 ] || export M5_TOP_BLOCKS=$top; echo "blocks loaded: ${M5_TOP_BLOCKS:-all}"
-export QE_DEVICES=${QE_DEVICES:-0} M5_LANE_STEP=1 M5_LANE_WORKERS=${M5_LANE_WORKERS:-16} M5_LANE_SHARE=11 M5_SWAP_VALUE=1 M5_HOME_ANY=1; [ -n "$M5_HOME_NODES" ] && export M5_HOME_NODES
+[ -n "$CUDA_VISIBLE_DEVICES" ] || export CUDA_VISIBLE_DEVICES=${QE_DEVICES:-0}   # m5_run takes every card it sees, and a recording needs exactly one
+export CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES%%,*} QE_DEVICES=0 M5_LANE_STEP=1 M5_LANE_WORKERS=${M5_LANE_WORKERS:-16} M5_LANE_SHARE=11 M5_SWAP_VALUE=1 M5_HOME_ANY=1; [ -n "$M5_HOME_NODES" ] && export M5_HOME_NODES
 exec ${STEERLAB_CPUS:+taskset -c $STEERLAB_CPUS} "$BIN" --model "$M" --ctx $((W+64)) --kv ram --chunk 8192 --capture "$1" "$2" "$W" --cap-blocks "$3"

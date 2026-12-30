@@ -84,6 +84,31 @@ python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'    
 - 100 questions do not show differences of a few points. The judge of the statements is the model itself without steering.
 - The tests: `tools/gate_bench.py` (capability; needs the GSM8K and MMLU test files, see its first lines) and `tools/gate_eval.py` (five kinds of questions).
 
+### Beginning the answer again: `rewind`
+A gate pushes from the moment it opens, and the first word often stands already: "Un volcano enters eruption". With `"rewind": {"write": "In short,"}` in the request the engine drops an answer whose first sentence opens the gate and begins it again with those words, before anything of it was sent. 24 questions in French, English wanted, the model thinking first (in French, drafts included); the judge is the model itself:
+
+| | English | right | clean sentences |
+|---|---|---|---|
+| no steering | 0 | 23 | 23 |
+| gate alone | 20 | 24 | 7 |
+| rewind, no words, 3 tokens pushed | 22 | 24 | 6 |
+| **rewind with "In short,"** | **24** | 23 | **23** |
+
+- **It is for a rule without exceptions.** Asked to translate into French or to correct a French sentence, the model with these words fails more often than with the gate alone (12 requests tried). So it is a preset of its own, `answer-english`.
+- One pushed token is not enough once the model has thought in French: with 1, 2, 3 tokens 2, 3, 7 of 8 answers became English. The higher numbers for a single push in [research/steer_once_2026-12-30](../research/steer_once_2026-12-30/README.md) are for answers without thinking.
+- Tried and dropped: to forbid the French first word (it came back in quotation marks or in Spanish; 14 clean, 18 right), and to rewind later sentences (no better than the gate).
+
+`gate --first` gives the detector a threshold of its own for the first token. On recordings that caught many more first tokens for detectors of early blocks (France, block 22: 38 % for 0 %); in live answers it changed next to nothing (French, block 29: 16 for 15 of 24) and opened slightly more often where it should not. It is off by default.
+
+## The quick judge: `score`, `--quick`
+```
+python steerlab.py score answers.json --pattern 'cats?|kittens?'       # {setting: [{"q", "a"}, ...]}, as tools/concept_eval.py writes it
+python steerlab.py find mycats vec.npy --concept cats --quick --pattern 'cats?|kittens?'
+```
+The plain model reads the answers once; a small probe on its activations at block 20 (`presets/probe_b20.npz`) says how likely each one is right and clean, the pattern whether it shows the concept. 529 answers took 27 seconds, loading included; the judge needs about 10 minutes for them. With a second card in the machine the server stays up meanwhile.
+
+It sorts settings, it does not measure them: with `--quick` the best six still go to the judge. In the example above (45 settings for "pirates", answers that the probe was trained on) the three that the judge liked best were 1st, 4th and 5th. On concepts it had not seen, right against wrong had an AUC of 0.96 and clean 0.89 to 0.94; it is poor (0.75) at answers that change their language in the middle. The pattern matters: with words that did not fit, the ranking was useless. `tools/probe.py fit` trains a new one from judged answers.
+
 ## What `concepts` does
 1. Finds passages about each concept in the training downloads and mixes them with general text.
 2. Lets the model write texts for the plain directions, the comparison to beat.

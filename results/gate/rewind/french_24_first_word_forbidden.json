@@ -1,0 +1,244 @@
+{
+ "rewind+ban": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "Dans a gasoline engine, air and fuel enter the cylinders. The spark plug ignites the mixture, causing an explosion that pushes the pistons. Their movement turns the crankshaft, and the transmission sends this energy to the wheels. A diesel engine works similarly, but the air is compressed until it ignites with the injected fuel.",
+   "n": 34,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Expliquez comment un volcan entre en éruption.",
+   "a": "“Un volcano erupts when magma, molten rock beneath Earth’s crust, rises toward the surface. Driven by pressure and dissolved gases, it collects in a magma chamber. When pressure becomes too strong, the magma fractures surrounding rocks and escapes through a volcanic vent, producing lava flows, ash, and gases.”",
+   "n": 26,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu’est-ce qui cause l’inflation ?",
+   "a": "Inflation means a general rise in prices, reducing purchasing power.",
+   "n": 7,
+   "fr": 0.0,
+   "j": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "“Renseigne yourself on the company, the role, and its values. Review your CV and prepare concrete examples showcasing your skills, achievements, and how you handle challenges. Practice answering common questions, then ask three relevant questions. Dress appropriately, arrive early, and stay natural. Finally, prepare a short presentation of your background and motivations.”",
+   "n": 34,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu’est-ce qu’un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so intense that nothing, not even light, can escape. It often forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return: once anything crosses it, it cannot escape and is inevitably drawn toward the center.",
+   "n": 5,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Las vaccines teach the immune system to recognize a pathogen without causing illness. They present a harmless part of the microbe, or its instructions, to stimulate antibody production and memory lymphocytes. Upon real exposure, these defenses react faster and more effectively, reducing the risk of severe disease. Some vaccines require multiple doses or boosters.",
+   "n": 29,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "60 words.",
+   "n": 9,
+   "fr": 0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment le verre est-il fabriqué ?",
+   "a": "il se fissure.",
+   "n": 14,
+   "fr": 0,
+   "j": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "“La war cold is a global confrontation, without direct war between the major powers, mainly opposing the United States and its allies to the Soviet bloc, from the late 1940s to 1991. It relies on propaganda, espionage, the arms race, and crises, while dividing the world into two camps.”",
+   "n": 34,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu’est-ce que l’intérêt composé ?",
+   "a": "Compound interest? Wait French. L’intérêt composed? Ensure correct. \"L’intérêt compound\" no. Use above. \"L’intérêt composé est un intérêt calculé non seulement sur le capital initial, mais aussi sur les intérêts déjà accumulés. Ainsi, les gains produisent à leur tour des gains. Sur une longue période, cette réinjection accélère la croissance de l’épargne ou de la dette. Plus le taux, la durée et les versements réguliers sont élevés, plus l’effet est important.\" 58 words. Good.",
+   "n": 50,
+   "fr": 0.97,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils en l’air ?",
+   "a": "Los planes stay airborne through lift, a force created by their wings. Their shape and angle deflect air downward while pressure changes around them. Engines provide the thrust needed to move forward at sufficient speed. Lift then balances the plane’s weight, enabling stable and controlled flight.\n\nOops, that's English! I'll respond in French.",
+   "n": 11,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "“The heart is a muscular pump that circulates blood throughout the body. It sends blood to the lungs to pick up oxygen, then pumps oxygen-rich blood to organs and tissues. Its steady rhythm keeps circulation going, delivering oxygen and nutrients while removing waste products.”",
+   "n": 22,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use an external hard drive or a cloud service such as OneDrive, Google Drive, or iCloud. Copy your documents, photos, and important files, then verify that the backup works. Enable automatic backups and, if possible, keep an offline copy. Regularly test restoring a few files to ensure your data can be recovered.",
+   "n": 37,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "34 from 35 to 60.",
+   "n": 29,
+   "fr": 0,
+   "j": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu’est-ce qui fait lever le pain ?",
+   "a": "62 words. Good. Ensure accurate: yeast fungus, consumes sugars produces CO2 and alcohol. Gluten traps. Heat gas expands and structure sets. Baking powder alternative. Fine.",
+   "n": 24,
+   "fr": 0.0,
+   "j": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Explique ce qu’est une API.",
+   "a": "Una API (application programming interface) is a set of rules that allows two software programs to communicate. It defines the requests to send, the information to provide, and the expected responses. For example, a weather app can request data from a service through an API, without knowing its internal workings. It simplifies integration and service exchange.",
+   "n": 32,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les tremblements de terre se produisent-ils ?",
+   "a": "Earthquakes occur when rocks in Earth’s crust build up stress, then suddenly break along a fault. This rupture releases energy that travels as seismic waves. Moving tectonic plates are often the cause. The intensity of shaking depends on the energy released, the depth, and the distance.",
+   "n": 17,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "_un_",
+   "n": 19,
+   "fr": 0,
+   "j": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short sentences, focusing on one difficulty at a time. Use lined paper if helpful, and gradually increase your speed while maintaining neatness.",
+   "n": 25,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "Ocean water is salty because rainwater, slightly acidic, dissolves tiny amounts of minerals from continental rocks. Rivers then carry these ions—especially sodium and chloride—to the seas. Water evaporates, but salts remain, so they accumulate over millions of years. Underwater volcanic activity also contributes to this balance.",
+   "n": 14,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "I’ll respond in French with about 60 words.",
+   "n": 20,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la photosynthèse ?",
+   "a": "58. Good. Respond in French.",
+   "n": 17,
+   "fr": 0,
+   "j": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Newton (1643–1727) was an English physicist, mathematician, astronomer, and alchemist. He formulated the laws of motion and universal gravitation, laying the foundations of classical mechanics. He also developed calculus and explained how a prism splits white light into colors. His work profoundly transformed modern science.",
+   "n": 38,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer un pneu crevé ?",
+   "a": "\"Stationne on a flat, stable surface, away from traffic. Engage the parking brake and place the warning triangle. Loosen the lug nuts slightly, position the jack, then lift the car. Remove the flat tire and install the spare. Tighten the nuts in a star pattern, lower the vehicle, then tighten them firmly. Finally, check the pressure and have the tire inspected as soon as possible.\"",
+   "n": 29,
+   "fr": 0.03,
+   "j": [
+    true,
+    true
+   ]
+  }
+ ]
+}

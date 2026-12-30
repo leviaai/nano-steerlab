@@ -7,6 +7,7 @@
   steerlab.py search CATALOGUE.jsonl.gz[,...] 'france|french' [--top 12]      which features of a finished SAE push or recognise words (no card needed)
   steerlab.py gate NAME --topic France --instead England --others Spain,Germany,Japan     steering that is off until the model itself turns to something, pushes it away, and is off again
   steerlab.py gate NAME --language fr   |   gate NAME --texts FILE.json --pattern 'words?'      the same for a language, or for anything you have texts of: rows {q, a, lab: 1 the concept / 0 not, lang: a label of the kind}
+  steerlab.py score ANSWERS.json [--pattern 'words?']      many steered answers judged in seconds: shows / right / clean per setting. `find` and `concepts` use it with --quick
   steerlab.py sae BLOCK [--tokens 1e6] [--train 25e6] [--features 16384]      an SAE for a block
   steerlab.py serve [FOLDER]                    the server with every vector of a folder (default: all results)
   steerlab.py say NAME 'question' [--level 2] [--after 25] [--snap] [--thinking 1]    one steered reply; steerlab.py knob 0.5 turns every running reply with "live"
@@ -50,10 +51,16 @@ def serve(d):
         time.sleep(.5)
     else: sys.exit('the server does not answer: '+W+'/server.log')
     s=json.load(urllib.request.urlopen(f'http://127.0.0.1:{PORT}/v1/steering')); log('server up,',len(s['vectors']),'vectors',s.get('dropped') or '')
-def capture(ids,out,blocks,all_=False):
+def spare():
+    """a card that nobody uses, beside the one of the server: a recording runs there while the server stays up"""
+    if os.environ.get('CUDA_VISIBLE_DEVICES'): return None
+    r=sp.run(['nvidia-smi','--query-gpu=index,memory.used,memory.total','--format=csv,noheader,nounits'],text=True,capture_output=True); own=os.environ.get('QE_DEVICES','0').split(',')
+    return next((i for i,u,t in (l.split(', ') for l in r.stdout.strip().splitlines() if l.count(', ')==2) if i not in own and u.isdigit() and int(u)<1000 and int(t)>=23000),None) if r.returncode==0 else None
+def capture(ids,out,blocks,all_=False,card=None):
     miss=[b for b in blocks if not os.path.exists(f'{out}/b{b}.f16')]
     if not miss: return
-    stop(); log('recording blocks',miss); os.makedirs(out,exist_ok=True); r=sp.run(['bash',H+'/tools/capture.sh',ids,out,','.join(map(str,miss))],env=dict(ENV,**({'ALL':'1'} if all_ else {})),text=True,stdout=sp.PIPE,stderr=sp.STDOUT); open(out+'/log','w').write(r.stdout)
+    if card is None: stop()
+    log('recording blocks',miss,f'on card {card}' if card is not None else ''); os.makedirs(out,exist_ok=True); r=sp.run(['bash',H+'/tools/capture.sh',ids,out,','.join(map(str,miss))],env=dict(ENV,**({'ALL':'1'} if all_ else {}),**({'QE_DEVICES':card} if card is not None else {})),text=True,stdout=sp.PIPE,stderr=sp.STDOUT); open(out+'/log','w').write(r.stdout)
     n=os.path.getsize(ids)//4//8192*8192*6144
     if any(not os.path.exists(f'{out}/b{b}.f16') or os.path.getsize(f'{out}/b{b}.f16')<n for b in miss):
         [os.path.exists(f'{out}/b{b}.f16') and os.remove(f'{out}/b{b}.f16') for b in miss]; sys.exit('the recording failed:\n'+r.stdout[-1500:])
@@ -70,6 +77,17 @@ def sae(b,tokens,train,feat):
     ids=text(tokens); acts=os.path.join(os.environ.get('STEERLAB_ACTS',W+'/acts'),f'sae{int(tokens)}'); free=shutil.disk_usage(os.path.dirname(acts) if os.path.isdir(os.path.dirname(acts)) else W).free
     if free<tokens*6144*1.05: sys.exit(f'{tokens*6144/1e9:.0f} GB are needed for the recording, {free/1e9:.0f} GB are free (STEERLAB_ACTS=/dev/shm/...: into RAM)')
     capture(ids,acts,[b]); stop(); log('training',o); tool('train',f'{acts}/b{b}.f16',o,'--n',feat,'--tokens',train); os.remove(f'{acts}/b{b}.f16'); return o
+def quick(files,folder=None):
+    """Answers of many settings (files: {answers.json: pattern}) scored without the judge, from the plain model's activations while it reads them (tools/probe.py) -> {file: {setting: shows, right, clean, good}}. folder: start the server again with these vectors"""
+    c=spare(); R={}
+    for f,p in files.items():
+        I=f+'.bin'; A=f'/dev/shm/steerlab_probe_{os.getpid()}'; shutil.rmtree(A,ignore_errors=True); tool('probe','ids',f,I,cpu=True,show=False)
+        try: capture(I,A,[20],card=c); tool('probe','score',f,I,f'{A}/b20.f16',f[:-5]+'_probe.json',*(['--pattern',p] if p else []),cpu=True)
+        finally:
+            shutil.rmtree(A,ignore_errors=True); [os.path.exists(x) and os.remove(x) for x in(I,I+'.row')]
+        R[f]=json.load(open(f[:-5]+'_probe.json'))
+    if folder and c is None: serve(folder)
+    return R
 def find(a):
     sys.path.insert(0,H+'/tools'); d=f'{W}/{a.name}'; V=d+'/vectors'; os.makedirs(V,exist_ok=True); R={}; import numpy as np
     vec=os.path.abspath(a.vec) if a.vec!='-' else None; acts=d+'/scan'; scan=d+'/pairs.bin'
@@ -96,7 +114,11 @@ def find(a):
     names=[f'{a.name}_b{b}' for b in a.layers]
     for b,n in zip(a.layers,names): tool('calibrate',f'{V}/{n}.gguf',f'{acts}/b{b}.f16',scan+'.lang',1,0,show=False)
     import concept_eval as C,lang_eval as L; L.U=ENV['STEERLAB_URL']
-    def test(tag,specs,qs): log(tag); r=C.run(f'{d}/{tag.split()[0]}_answers.json',a.concept,specs,qs,after=a.after); R.update({k:v for k,v in r.items()}); return r
+    def test(tag,specs,qs):
+        log(tag); r={}
+        if a.quick and len(specs)>8:                       # the probe first, the judge for the settings it likes best
+            f=f'{d}/{tag.split()[0]}_quick.json'; C.run(f,a.concept,specs,qs,after=a.after,judged=False); s=quick({f:a.pattern},folder=V)[f]; rank=sorted((v for v in s if v!='off'),key=lambda v:s[v]['good'],reverse=True); specs=[v for v in specs if v in('off',*rank[:6])]; log('   the judge looks at',*specs)
+        r=C.run(f'{d}/{tag.split()[0]}_answers.json',a.concept,specs,qs,after=a.after); R.update(r); return r
     key=lambda r:(r['good'],min(r['concept'],r['right']),r['concept'],r['clean'])      # shows the concept AND answers; then the weaker of the two
     def enough(r,off,n): return r['concept']-off['concept']>=n                         # one or two of 8 are noise
     def fail(why): json.dump(dict(name=a.name,concept=a.concept,failed=why,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1); stop(); log('stopped:',why); sys.exit(3)
@@ -142,7 +164,10 @@ def concepts(a):
     import concept_eval as E,lang_eval as L; L.U=ENV['STEERLAB_URL']; key=lambda r:(r['good'],min(r['concept'],r['right']),r['clean']); of=lambda v:v.split(':')[0]; serve(V); O={}
     for n,p,c in C:
         P=re.compile(r'\b(?:'+p+r')\b',re.I); fresh=[q for q in L.TEST+L.BIG if not P.search(q)][:48]; names=[x for x in json.load(open(f'{V}/{n}.pick')) if not x.endswith('_dir')]; plain=f'{n}_plain_b{B}'
-        log('5',n,': which vector, how strong'); r=E.run(f'{d}/{n}_dev.json',c,['off']+[f'{x}:{s}' for x in names for s in(2.5,3.5,5)]+[f'{plain}:{s}' for s in(3.5,5,7)],L.DEV); rank=sorted((v for v in r if v!='off'),key=lambda v:key(r[v]),reverse=True)
+        specs=['off']+[f'{x}:{s}' for x in names for s in(2.5,3.5,5)]+[f'{plain}:{s}' for s in(3.5,5,7)]; log('5',n,': which vector, how strong')
+        if a.quick:                                         # the probe picks the strength of every vector, the judge compares the vectors
+            f=f'{d}/{n}_quick.json'; E.run(f,c,specs,L.DEV,judged=False); s=quick({f:r'\b(?:'+p+r')\b'},folder=V)[f]; specs=['off']+[max((v for v in specs if of(v)==x),key=lambda v:s[v]['good']) for x in[*names,plain]]
+        r=E.run(f'{d}/{n}_dev.json',c,specs,L.DEV); rank=sorted((v for v in r if v!='off'),key=lambda v:key(r[v]),reverse=True)
         sae_=[v for v in rank if of(v)!=plain]; two=[sae_[0],next(v for v in sae_ if of(v)!=of(sae_[0]))]; base=next(v for v in rank if of(v)==plain)
         log('6',n,': fresh questions'); r=E.run(f'{d}/{n}_fresh.json',c,['off',base]+two,fresh); win=max([base]+two,key=lambda v:key(r[v])); J=json.load(open(f'{d}/{n}_fresh.json')); g=lambda v:[all(x['judge']) for x in J[v]]
         u=sum(x and not y for x,y in zip(g(two[0]),g(base))); w=sum(y and not x for x,y in zip(g(two[0]),g(base))); k=u+w; pv=min(1,2*sum(math.comb(k,i) for i in range(min(u,w)+1))/2**k) if k else 1.
@@ -162,7 +187,7 @@ def gate(a):
         log('1 matched answers, written by the model'); tool('gate_topic',T,a.topic,a.instead,a.others) if a.topic else tool('gate_texts',T,H+'/tools/gate_questions.json',a.language)
     R=json.load(open(T)); neg=a.neg or ('moved,instead' if a.topic else 'en' if a.language else ','.join(sorted({r['lang'] for r in R if not r['lab']})))
     log('2 recording'); tool('gate_fit','ids',T,I,cpu=True); B=sorted(set(a.when)|{a.what}); shutil.rmtree(A,ignore_errors=True); capture(I,A,B)
-    log('3 detector and direction'); [tool('gate_fit','fit',T,I,f'{A}/b{b}.f16',b,V,f'{N}_b{b}','--neg',neg,'--miss',a.miss,cpu=True) for b in B]; shutil.rmtree(A,ignore_errors=True)
+    log('3 detector and direction'); [tool('gate_fit','fit',T,I,f'{A}/b{b}.f16',b,V,f'{N}_b{b}','--neg',neg,'--miss',a.miss,*(['--first'] if a.first else []),cpu=True) for b in B]; shutil.rmtree(A,ignore_errors=True)
     c={b:json.load(open(f'{V}/{N}_b{b}_when.floor.json'))['caught'] for b in a.when if b<=a.what}; best=sorted(c,key=c.get,reverse=True)[:3]
     import lang_eval as L,gate_eval as G; from concurrent.futures import ThreadPoolExecutor
     held=[r for i,r in enumerate(R) if i%5==0]; pos=[r['q'] for r in held if r['lab']][:8]; non=[r['q'] for r in held if not r['lab'] and r['lang']!='moved'][:12]; pat=re.compile(a.pattern or r'\b'+re.escape((a.topic or '')[:4]),re.I)
@@ -195,13 +220,17 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter); s=p.add_subparsers(dest='c',required=True); q=s.add_parser('setup'); q.add_argument('--tokens',type=float,default=8192000)
     q=s.add_parser('find'); q.add_argument('name'); q.add_argument('vec'); q.add_argument('--concept',required=True); q.add_argument('--block',type=int); q.add_argument('--layers',type=lambda x:[int(y) for y in x.split(',')],default=SCAN); q.add_argument('--instruction',help='for a style or behaviour: how the model is asked for it (matched pairs). Without it the concept is a topic'); q.add_argument('--strengths',type=lambda x:[float(y) for y in x.split(',')],default=[3.5,5,7]); q.add_argument('--lang',help='fr, es, de, it: the behaviour is a change of language'); q.add_argument('--pairs',type=int,default=60); q.add_argument('--after',type=int,default=0); q.add_argument('--sae')
     c=s.add_parser('concepts'); c.add_argument('name'); c.add_argument('concepts',nargs='+'); c.add_argument('--block',type=int,default=29); c.add_argument('--share',type=float,default=.1); c.add_argument('--pairs',type=int,default=60); k=s.add_parser('search'); k.add_argument('catalogue'); k.add_argument('words'); k.add_argument('--top',type=int,default=12)
+    for z in(q,c): z.add_argument('--quick',action='store_true',help='settings are sorted by the probe (tools/probe.py), only the best go to the judge')
+    q.add_argument('--pattern',help='with --quick: the words that show the concept')
+    o=s.add_parser('score'); o.add_argument('answers'); o.add_argument('--pattern')
     r=s.add_parser('sae'); r.add_argument('block',type=int)
     for z in(q,r,c): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
-    g=s.add_parser('gate'); g.add_argument('name'); [g.add_argument('--'+x) for x in('topic','instead','others','language','texts','pattern','neg')]; g.add_argument('--miss',type=float,default=5); g.add_argument('--what',type=int,default=29); g.add_argument('--when',type=lambda x:[int(y) for y in x.split(',')],default=[17,20,22,26,29]); g.add_argument('--scales',type=lambda x:[float(y) for y in x.split(',')],default=[-3.,-4.,-6.])
+    g=s.add_parser('gate'); g.add_argument('name'); [g.add_argument('--'+x) for x in('topic','instead','others','language','texts','pattern','neg')]; g.add_argument('--miss',type=float,default=5); g.add_argument('--first',action='store_true',help='a threshold of its own for the first token (tools/gate_fit.py)'); g.add_argument('--what',type=int,default=29); g.add_argument('--when',type=lambda x:[int(y) for y in x.split(',')],default=[17,20,22,26,29]); g.add_argument('--scales',type=lambda x:[float(y) for y in x.split(',')],default=[-3.,-4.,-6.])
     q=s.add_parser('serve'); q.add_argument('folder',nargs='?',default=W+'/vectors'); s.add_parser('stop'); q=s.add_parser('knob'); q.add_argument('scale',type=float)
     q=s.add_parser('say'); q.add_argument('name'); q.add_argument('question'); q.add_argument('--level',type=float,default=2); q.add_argument('--after',type=int,default=0); q.add_argument('--snap',action='store_true'); q.add_argument('--thinking',type=int,default=1); a=p.parse_args()
     if a.c=='setup': setup(a)
-    elif a.c=='find': find(a)
+    elif a.c=='find': (a.quick and not a.pattern) and sys.exit("--quick needs --pattern 'words?': without it the weakest setting looks best"); find(a)
+    elif a.c=='score': quick({os.path.abspath(a.answers):a.pattern})
     elif a.c=='concepts': concepts(a)
     elif a.c=='gate': gate(a)
     elif a.c=='search': tool('search',','.join(map(os.path.abspath,a.catalogue.split(','))),a.words,'--top',a.top,cpu=True)

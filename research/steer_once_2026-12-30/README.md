@@ -1,5 +1,7 @@
 # Steer once, a cheap judge, and thresholds by position (2026-12-30)
 
+> **Later the same day:** the numbers for a single push hold for answers without thinking. When the model thinks in French first, one push turned 2 of 8 answers, three pushes 7 of 8. What was built from this, with new tests: [`rewind` and `score`](../../steerlab/README.md#beginning-the-answer-again-rewind).
+
 Research scripts and raw results, one greedy run each, 24 to 32 questions. They hold paths of the machine they ran on (`/workspace/myproject` is QENano, `/dev/shm` the recordings).
 
 | File | What |
