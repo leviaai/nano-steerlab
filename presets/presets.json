@@ -1,0 +1,7 @@
+{
+ "avoid-french": {"auto": true, "about": "off until the model starts to write French, pushes it to English, off again", "steering": {"vector": "fr_b29_what", "when": "fr_b26_when", "scale": -4}},
+ "avoid-spanish": {"auto": true, "about": "the same for Spanish (made with one command, fewer tests)", "steering": {"vector": "nospanish_b29_what", "when": "nospanish_b26_when", "scale": -3}},
+ "french": {"auto": false, "about": "every answer goes over to French behind its first sentences", "steering": {"vector": "pair_b29", "scale": 5, "start": "answer", "after": 25, "snap": true}},
+ "cats": {"auto": false, "about": "cats on the brain, in every answer", "steering": {"vector": "sae_9203_6729", "scale": 2.5, "start": "answer"}},
+ "ocean": {"auto": false, "about": "the sea finds its way into every answer", "steering": {"vector": "ocean_pair", "scale": 2.5, "start": "answer"}}
+}

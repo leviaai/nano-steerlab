@@ -1,7 +1,7 @@
 #!/bin/bash
 # capture.sh IDS.bin OUTDIR BLOCKS(29 or 19,29) [WINDOW]   what the mixer behind these blocks reads, fp16 [tokens][3072] in OUTDIR/b<block>.f16. Loads only the blocks it needs (ALL=1: all). The server has to be off
-H=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd); E=${STEERLAB_ENGINE:-$(cd "$H/../.." && pwd)}; M=${MODEL:-$E/models/Mistral-5-Nano}; BIN=${STEERLAB_BIN:-$E/build_mistral5_1/m5_run}; mkdir -p "$2"; W=${4:-8192}
-[ -x "$BIN" ] || { echo "no $BIN: build the engine first (NG=1 src/models/mistral5/build.sh)"; exit 1; }
+H=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd); E=${STEERLAB_ENGINE:-$(cd "$H/../../.." && pwd)}; M=${MODEL:-$E/models/Mistral-5-Nano}; BIN=${STEERLAB_BIN:-$E/build_mistral5/m5_run}; mkdir -p "$2"; W=${4:-8192}
+[ -x "$BIN" ] || { echo "no $BIN: build the engine first (bash src/models/mistral5/build.sh)"; exit 1; }
 # the last block loaded has to be one without experts (the engine's staging asks for it)
 top=$(python3 - "$M" "$3" <<'P'
 import json,sys

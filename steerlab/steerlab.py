@@ -14,7 +14,7 @@
 VEC: .npy [3072] or a control-vector .gguf; - for none: the direction then comes from texts that the model writes. The commands start and stop the model server themselves: one card holds either the server or a recording. Every step is kept in work/, a second call goes on where the first stopped."""
 import argparse,json,os,re,shutil,signal,subprocess as sp,sys,time,urllib.request
 H=os.path.dirname(os.path.realpath(__file__)); sys.path.insert(0,H+'/tools'); import paths
-W=paths.DATA; PY=sys.executable; PORT=os.environ.get('STEERLAB_PORT','18081'); BIN=os.environ.get('STEERLAB_BIN') or os.path.join(paths.ENGINE,'build_mistral5_1','m5_run'); ENV=dict(os.environ,STEERLAB_ENGINE=paths.ENGINE,MODEL=paths.MODEL,STEERLAB_DATA=W,STEERLAB_BIN=BIN,STEERLAB_URL=f'http://127.0.0.1:{PORT}/v1/')
+W=paths.DATA; PY=sys.executable; PORT=os.environ.get('STEERLAB_PORT','18081'); BIN=os.environ.get('STEERLAB_BIN') or os.path.join(paths.ENGINE,'build_mistral5','m5_run'); ENV=dict(os.environ,STEERLAB_ENGINE=paths.ENGINE,MODEL=paths.MODEL,STEERLAB_DATA=W,STEERLAB_BIN=BIN,STEERLAB_URL=f'http://127.0.0.1:{PORT}/v1/')
 SCAN=[12,17,20,22,26,27,28,29,30,32,35]; PID=W+'/server.pid'; t00=time.time()
 RATE=float(os.environ.get('STEERLAB_DOLLARS_PER_HOUR','0'))
 def log(*a): print(f'[{time.time()-t00:5.0f} s'+(f', ${(time.time()-t00)/3600*RATE:.3f}' if RATE else '')+']',*a,flush=True)

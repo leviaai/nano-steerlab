@@ -6,7 +6,29 @@ Sparse autoencoders (SAEs), steering vectors and a steering dial that works **in
 2. **The French dial**: at an exact token of an English answer, turn the language to French and keep the content right.
 3. **More concepts**: pirates, robots, dragons and the ocean, and when an SAE beats a plain direction.
 
-`steerlab/` is the reusable tool (also an add-on of the engine, repository `QENano-Turbo-3090`), `vectors/` the vectors, `results/` every raw answer and score, `research/` the scripts of the way there. The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`.
+## Use the steers
+
+| You have | Do |
+|---|---|
+| [QENano Turbo 3090](https://github.com/leviaai/QENano-Turbo-3090) | `nanocode steer` shows the menu; `nanocode steer avoid-french` turns one on |
+| llama.cpp or QEngine | [engines/README.md](engines/README.md): a file for your engine with one command, tested strengths, and the small patch llama.cpp needs |
+| an idea for a new steer | [steerlab](steerlab/README.md): from a word or a vector to a tested setting |
+
+| Steer | What it does | Where |
+|---|---|---|
+| `avoid-french`, `avoid-spanish` | off until the model starts to write the language, pushes it to English, off again | QENano |
+| `french` | answers go over to French | QENano, llama.cpp, QEngine |
+| `cats`, `ocean` | cats or the sea on the brain | QENano; elsewhere only as a demonstration |
+
+| Folder | Holds |
+|---|---|
+| `presets/`, `steer.py` | the ready steers and the menu behind `nanocode steer` |
+| `engines/` | export and instructions for other engines |
+| `steerlab/` | the toolkit that makes steers and SAEs, runs on QENano |
+| `vectors/` | every vector of the experiments |
+| `results/`, `research/` | every raw answer and score, and the scripts of the way there |
+
+The SAEs are on Hugging Face: `Levia-AI/mistral-5-nano-saes`. All steering of QENano lives here since 2026-12-30; the engine keeps only the code that pushes a vector.
 
 ## The French dial
 

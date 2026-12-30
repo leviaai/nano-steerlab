@@ -3,14 +3,16 @@
 Mistral 5 Nano on one card (built and tested on an RTX 3090). You have a direction from playing with the model, or only an idea; steerlab finds the layer where it steers, takes it apart into SAE features, tries them all on questions and gives you the setting for a request.
 
 ```bash
+git clone https://github.com/leviaai/QENano-Turbo-3090.git && cd QENano-Turbo-3090
 ./qenano setup                                                # the engine and the model (once)
+git clone https://github.com/leviaai/nano-steerlab.git addons/nano-steerlab      # or: ./nanocode steer list, which does the same
 . .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cu128
-pip install -r addons/steerlab/requirements.txt
+pip install -r addons/nano-steerlab/steerlab/requirements.txt
 source run/env.sh                                             # where the model lies
 ./qenano stop                                                 # one card: either the server or steerlab
 
-cd addons/steerlab
+cd addons/nano-steerlab/steerlab
 python steerlab.py setup                                      # training text for the SAEs, 3.1 GB, once
 python steerlab.py find cats my_vector.gguf --concept 'cats or kittens'
 python steerlab.py find pirates - --concept 'pirates'         # no vector: only the idea

@@ -7,7 +7,7 @@
   29
  ],
  "hidden_size": 3072,
- "direction": "46 features of /workspace/myproject/nano-kit/sae/work/multi_b29.pt",
+ "direction": "46 features of multi_b29.pt",
  "effects": {
   "intended": "more of the concept"
  },
