@@ -1,0 +1,3222 @@
+{
+ "off": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "Un moteur de voiture transforme l’énergie du carburant en mouvement. Dans un moteur essence, un mélange air-carburant est compressé puis enflammé par une bougie. Cette combustion pousse les pistons, qui actionnent le vilebrequin et font tourner les roues via la transmission. Le moteur thermique fonctionne en cycles répétés : admission, compression, combustion, échappement.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Un volcan entre en éruption lorsque la pression du magma, situé sous la croûte terrestre, devient trop forte. Le magma, riche en gaz, remonte par des fissures, puis s’échappe sous forme de lave, de cendres et de gaz. Cette pression peut être déclenchée par des mouvements tectoniques ou l’accumulation de magma.",
+   "pushed": 0,
+   "fr": 0.98,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "L’inflation résulte d’un déséquilibre entre l’offre et la demande : lorsque la demande dépasse la production, les prix augmentent. Elle peut aussi provenir d’une hausse des coûts de production (énergie, matières premières, salaires), répercutée sur les consommateurs. Une masse monétaire trop importante par rapport aux biens disponibles accentue ce phénomène.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Préparez-vous en étudiant l’entreprise et le poste. Relisez votre CV et préparez des exemples concrets de vos réussites. Entraînez-vous à répondre aux questions classiques, formulez vos forces et vos motivations, et préparez quelques questions à poser. Soignez votre tenue et arrivez en avance.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "Un trou noir est une région de l’espace où la gravité est si intense que rien, pas même la lumière, ne peut s’en échapper. Il se forme généralement lorsqu’une étoile massive s’effondre sur elle-même. Sa frontière, appelée horizon des événements, marque la limite au-delà de laquelle tout est irrémédiablement attiré vers son centre.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Les vaccins entraînent le système immunitaire à reconnaître un agent pathogène sans provoquer la maladie. Ils présentent une version inoffensive ou fragmentée d’un virus ou d’une bactérie, stimulant la production d’anticorps et la mémoire immunitaire. Ainsi, en cas d’infection réelle, l’organisme réagit plus rapidement et plus efficacement, réduisant le risque de maladie grave.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "Le ciel est bleu à cause de la diffusion de la lumière solaire par l’atmosphère terrestre. La lumière blanche du Soleil contient toutes les couleurs, mais les courtes longueurs d’onde, comme le bleu et le violet, sont diffusées beaucoup plus fortement par les molécules d’air que les couleurs plus longues, comme le rouge. Ce phénomène, appelé diffusion Rayleigh, envoie donc surtout de la lumière bleue dans toutes les directions, ce qui colore le ciel. Le violet est moins visible car il est partiellement absorbé et notre œil y est moins sensible.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "Le verre est fabriqué en chauffant du sable (silice), de la soude et du calcaire à environ 1 700 °C dans un four. Ce mélange fond et devient liquide. On le façonne ensuite en soufflant, en moulant ou en l’étirant, puis on le refroidit lentement pour le solidifier sans qu’il se fissure.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "La guerre froide est un conflit indirect entre les États-Unis et l’Union soviétique, de 1947 à 1991. Sans affrontement militaire direct, elle oppose deux blocs idéologiques : capitalisme et communisme. Elle se manifeste par la course aux armements, la propagande, l’espionnage et des crises comme celle de Cuba.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "L’intérêt composé est un intérêt calculé non seulement sur le capital initial, mais aussi sur les intérêts accumulés précédemment. En d’autres termes, vos gains génèrent eux-mêmes des gains. Sur le long terme, ce mécanisme peut faire croître un placement de manière exponentielle, d’où l’expression « l’intérêt composé est la huitième merveille du monde ».",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Les avions restent en l’air grâce à la portance, une force créée par leurs ailes. En avançant, l’air circule plus vite au-dessus des ailes qu’en dessous, ce qui crée une différence de pression : la pression plus faible au-dessus et plus forte en dessous soulèvent l’avion. Les moteurs fournissent la poussée nécessaire pour maintenir cette vitesse.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "Le cœur est un muscle qui pompe le sang dans tout le corps. Il assure la circulation de l’oxygène et des nutriments vers les organes, tout en éliminant les déchets. Son activité régulière maintient la vie et le bon fonctionnement de l’organisme.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Pour sauvegarder votre ordinateur, utilisez un disque dur externe ou un service cloud comme Google Drive ou OneDrive. Copiez vos fichiers importants régulièrement. Sous Windows, utilisez l’historique des fichiers ; sur Mac, Time Machine. Vérifiez que la sauvegarde fonctionne et stockez une copie hors ligne pour plus de sécurité.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "En automne, les jours raccourcissent et les températures baissent. Les arbres réduisent alors la production de chlorophylle, le pigment vert qui capte la lumière. Les jaunes et oranges, déjà présents mais masqués, apparaissent. Les rouges et pourpres se forment à partir des sucres piégés dans les feuilles. Enfin, une couche de cellules se crée à la base du pétiole, coupant l’eau et les nutriments : la feuille jaunit, sèche et tombe.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "Le pain lève grâce à la fermentation : la levure consomme les sucres de la pâte et produit du dioxyde de carbone. Ce gaz forme des bulles qui gonflent la pâte. La chaleur du four dilate ces bulles, fixant la structure du pain.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "Une API (interface de programmation) est un ensemble de règles permettant à deux logiciels de communiquer. Elle définit les requêtes possibles, les données échangées et les réponses attendues. Par exemple, une application météo peut interroger une API pour obtenir la température actuelle, sans connaître le fonctionnement interne du service.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Les tremblements de terre se produisent lorsque des roches de la croûte terrestre se brisent brutalement sous l’effet de contraintes accumulées. Cette rupture libère une énergie sous forme d’ondes sismiques, qui se propagent et font vibrer le sol. La plupart surviennent le long des failles, aux limites des plaques tectoniques, où celles-ci glissent, se rapprochent ou s’écartent.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "Un avocat conseille, représente et défend ses clients devant les tribunaux ou dans des négociations. Il rédige des contrats, analyse des dossiers juridiques et veille au respect des lois. Il peut se spécialiser en droit pénal, civil, commercial, du travail ou international. Son rôle est de protéger les droits de ses clients et de trouver des solutions juridiques adaptées.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Pratiquez régulièrement en copiant de courts textes, en variant les styles. Travaillez la posture, la pression du stylo et la vitesse. Utilisez des exercices de lettres isolées, puis des mots et phrases. Relisez-vous pour corriger les défauts récurrents.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "L’océan est salé principalement à cause du ruissellement des eaux continentales. La pluie, légèrement acide, dissout les minéraux des roches et transporte des ions, notamment de sodium et de chlorure, jusqu’aux rivières puis aux mers. L’évaporation retire surtout l’eau douce, laissant les sels derrière elle. Sur de très longues périodes, ces apports ont concentré le sel dans l’océan.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Un four à micro-ondes chauffe les aliments grâce à des ondes électromagnétiques, appelées micro-ondes. Celles-ci font vibrer les molécules d’eau, de graisses et de sucres, ce qui produit de la chaleur par friction. La chaleur se propage ensuite dans l’aliment, le réchauffant de l’intérieur.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "La photosynthèse est le processus par lequel les plantes vertes, les algues et certaines bactéries transforment l’énergie lumineuse du Soleil en énergie chimique. Grâce à la chlorophylle, elles absorbent le dioxyde de carbone de l’air et l’eau du sol, puis produisent du glucose, qui leur sert de nourriture, et rejettent de l’oxygène. Ce mécanisme est essentiel à la vie sur Terre, car il fournit de l’oxygène et constitue la base de la plupart des chaînes alimentaires.",
+   "pushed": 0,
+   "fr": 0.97,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643-1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la gravitation universelle, posant les bases de la mécanique classique. Il a aussi développé le calcul infinitésimal et travaillé sur l'optique, notamment la décomposition de la lumière blanche. Son œuvre *Principia* a révolutionné la science.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Garez-vous sur un sol plat, serrez le frein à main et mettez un triangle de signalisation. Desserrez légèrement les écrous, soulevez la voiture avec le cric aux points prévus, puis retirez la roue. Montez la roue de secours, serrez les écrous en croix, descendez le cric et serrez définitivement. Vérifiez la pression et consultez rapidement un garagiste.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Les marées sont causées principalement par la gravité de la Lune, qui attire l’eau des océans, formant un renflement côté Terre face à la Lune. Le Soleil joue aussi un rôle, surtout lors des grandes marées. La rotation de la Terre fait passer les côtes dans ces zones d’attraction, produisant généralement deux marées hautes et deux marées basses par jour.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "L’effet de serre est un phénomène naturel qui permet à la Terre de conserver une partie de la chaleur du Soleil. Les gaz atmosphériques, comme le dioxyde de carbone et le méthane, retiennent une partie du rayonnement infrarouge émis par la planète, évitant ainsi un refroidissement excessif. Cependant, l’augmentation de ces gaz due aux activités humaines renforce cet effet, provoquant un réchauffement climatique global.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "Un panneau solaire capte la lumière du soleil grâce à des cellules photovoltaïques. Celles-ci absorbent les photons, ce qui libère des électrons dans un matériau semi-conducteur, généralement du silicium. Ce mouvement d’électrons crée un courant électrique continu. Un onduleur transforme ensuite ce courant continu en courant alternatif, utilisable dans les appareils domestiques ou injectable dans le réseau électrique.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Les chats ronronnent pour plusieurs raisons : ils expriment souvent du bien-être, de la satisfaction ou de l’affection, notamment lorsqu’ils sont caressés ou près de leur humain. Les chatons ronronnent aussi pour communiquer avec leur mère. Ce comportement peut toutefois signaler du stress, de la douleur ou servir à s’apaiser. Le ronronnement produit des vibrations de basse fréquence, dont certains chercheurs suggèrent qu’elles pourraient favoriser la guérison des tissus.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "La bourse est un marché organisé où s’échangent des titres financiers, comme des actions ou des obligations. Elle permet aux entreprises de lever des capitaux et aux investisseurs d’acheter ou de vendre ces titres. Les cours fluctuent selon l’offre, la demande et les perspectives économiques.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Les antibiotiques agissent contre les bactéries en bloquant des processus essentiels à leur survie ou à leur reproduction. Certains détruisent leur paroi cellulaire, d’autres perturbent la fabrication de leurs protéines ou leur ADN. Ils ne sont pas efficaces contre les virus. Bien utilisés, ils traitent les infections bactériennes ; mal utilisés, ils favorisent la résistance des bactéries.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "Un prêt hypothécaire est un crédit immobilier garanti par un bien, généralement un logement. L’emprunteur rembourse le capital et les intérêts selon un échéancier, tandis que la banque peut saisir le bien en cas de défaut. Il permet d’acheter sans disposer de toute la somme.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Le papier est fabriqué à partir de fibres de cellulose, souvent issues du bois. On déchiquette d’abord les bûches en copeaux, puis on les transforme en pâte avec de l’eau et des produits chimiques. Cette pâte est nettoyée, blanchie si nécessaire, puis étalée sur un écran vibrant. L’eau s’égoutte, les fibres se lient et forment une feuille. Celle-ci est pressée, séchée et lissée pour obtenir du papier.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "gate limit 1": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A car engine converts fuel into motion. In a typical gasoline engine, air and fuel mix, then a spark ignites the mixture inside a cylinder. The explosion pushes a piston down, turning the crankshaft. This rotation, transmitted through the gearbox, drives the wheels. The cycle repeats thousands of times per minute.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma rises through cracks in Earth's crust. Pressure from dissolved gases builds, like a shaken soda bottle. When pressure exceeds rock resistance, an eruption occurs: lava, ash, and gases are expelled. The process depends on magma viscosity and gas content.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation arises when demand outpaces supply, often due to increased money supply, higher production costs, or supply chain disruptions. Central banks may raise interest rates to curb it, but this can slow economic growth.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, prepare examples of your skills and achievements, practice common questions, dress appropriately, and plan your journey. Be ready to ask thoughtful questions.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can be detected by their effects on nearby matter and light.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccins train your immune system to recognize a specific pathogen without causing the disease. They contain a harmless piece, weakened form, or instructions to produce that piece. Your body then creates antibodies and memory cells. If you encounter the real pathogen later, your immune system responds faster and more effectively, often preventing illness or reducing its severity.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of **Rayleigh scattering**. Sunlight contains all colors, but when it enters Earth’s atmosphere, tiny nitrogen and oxygen molecules scatter shorter wavelengths—especially blue and violet—much more strongly than longer ones like red. Blue light is therefore scattered across the sky in every direction. Violet is scattered even more, but the Sun emits less violet, and our eyes are less sensitive to it, so we perceive the sky as blue.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting sand (silica), soda ash, and limestone at very high temperatures, around 1700°C. The molten mixture is then shaped—by blowing, molding, or floating on molten tin—and cooled slowly to solidify without cracking.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union, and their respective allies, from the mid-1940s until 1991. It was characterized by ideological conflict, an arms race, and proxy wars, but no direct large-scale fighting between the two superpowers.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is the interest calculated on the initial capital plus the interest already accumulated. In other words, it is interest on interest. This mechanism allows savings or investments to grow exponentially over time, unlike simple interest, which is calculated only on the initial capital. The longer the investment period, the greater the effect of compounding.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating pressure differences. Engines provide thrust to move forward, while drag opposes motion. When lift balances weight, the plane flies steadily.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, ensuring vital functions and sustaining life.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use an external hard drive or cloud service to copy your important files. Enable automatic backups, and regularly check that your files are saved correctly.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, days shorten and temperatures drop, reducing chlorophyll production. As the green pigment fades, yellow and orange carotenoids become visible, while some trees produce red anthocyanins from trapped sugars. Eventually, an abscission layer forms, cutting off water and nutrients, and the leaves fall.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nLe pain lève grâce à la fermentation. La levure, un champignon microscopique, consomme les sucres de la pâte et produit du dioxyde de carbone. Ce gaz forme des bulles qui gonflent la pâte. La chaleur du four dilate ces bulles, ce qui donne au pain sa texture légère et aérée. Sans levure, le pain resterait dense et plat.",
+   "pushed": 1,
+   "fr": 0.92,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests and responses are structured, enabling developers to access specific functions or data from a service without needing to understand its internal implementation. APIs are widely used in web development, mobile apps, and cloud services.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, caused by tectonic plate movements. When rocks suddenly slip or break, stored energy is released as seismic waves, shaking the ground. The hypocenter is where it starts; the epicenter is directly above on the surface.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An avocat conseille, représente et défend ses clients devant les tribunaux ou dans des négociations. Il rédige des contrats, analyse des dossiers juridiques et veille au respect des lois. Son rôle varie selon sa spécialité : droit pénal, civil, commercial, du travail, etc. Il agit pour protéger les droits et intérêts de ses clients, que ce soit dans un litige ou en prévention.",
+   "pushed": 1,
+   "fr": 1.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with slow, deliberate strokes. Use lined paper, hold your pen lightly, and focus on consistent letter size and spacing. Try copying short texts, then write from memory. Good posture and proper pen grip also help.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty because rainwater, slightly acidic, erodes rocks on land and carries dissolved minerals—mainly sodium and chloride—into rivers, which flow into the sea. Over millions of years, these minerals accumulate, while water evaporates but salts remain, making seawater salty.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwave ovens heat food by emitting microwaves, a form of electromagnetic radiation. These waves cause water molecules in the food to vibrate rapidly, generating heat through friction. This heat then spreads to other parts of the food, cooking it from the inside out. The metal walls of the oven reflect the microwaves, keeping them contained and directing them toward the food.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces the oxygen we breathe and forms the base of most food chains.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643-1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la gravitation universelle, posant les bases de la mécanique classique. Il a aussi développé le calcul infinitésimal et travaillé sur l'optique, notamment la décomposition de la lumière blanche. Son œuvre *Principia* a révolutionné la science.",
+   "pushed": 1,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, engage the parking brake, and loosen the lug nuts. Jack up the car, remove the flat tire, mount the spare, tighten nuts, lower the car, and check torque. Drive cautiously and repair the tire soon.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity, which pulls ocean water toward it, creating a bulge on the side facing the Moon and another on the opposite side due to Earth’s inertia. As Earth rotates, coastal areas pass through these bulges, producing roughly two high tides and two low tides per day. The Sun also contributes, especially during new and full moons, when spring tides occur.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth's atmosphere trap heat from the sun, keeping the planet warm enough to support life. However, human activities like burning fossil fuels increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel produces electricity through the photovoltaic effect. When sunlight hits the solar cells, usually made of silicon, it excites electrons and creates an electric current. This direct current is then converted into alternating current by an inverter, making it usable for household appliances or injection into the electrical grid.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons: to communicate contentment, to self-soothe when stressed or in pain, and to signal to their kittens that they are safe. Purring may also promote healing, as the low-frequency vibrations could stimulate tissue repair and reduce pain. It is a complex behavior, not always a sign of happiness.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or \"bourse,\" is a financial marketplace where shares of publicly traded companies are bought and sold. It allows businesses to raise capital and investors to trade ownership stakes. Prices fluctuate based on supply, demand, company performance, and economic conditions. In France, the main exchange is Euronext Paris.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually sparing human cells. They are ineffective against viruses. Taking them correctly—at the prescribed dose and for the full duration—helps prevent resistance and treatment failure.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a credit granted by a bank to finance the purchase of real estate. The property serves as collateral: if the borrower fails to repay, the lender can seize and sell it. Repayment typically occurs over 15 to 25 years through monthly installments including principal and interest.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned, pressed, and dried on large rollers to form thin sheets. Finally, the paper is cut and packaged for use.",
+   "pushed": 1,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "gate limit 2": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel mixed with air inside cylinders. Each spark ignites the mixture, pushing pistons down. These movements turn a crankshaft, creating rotation. That power passes through the transmission to the wheels, while exhaust gases exit and the cycle repeats thousands of times per minute.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma rises through cracks in Earth’s crust. Pressure from gases builds until the magma breaks through, releasing lava, ash, and gases in an eruption.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by a sustained rise in prices, usually when demand outpaces supply or production costs increase. Common drivers include higher wages, rising raw material prices, excessive money supply growth, and supply chain disruptions. Central banks often respond by raising interest rates to cool demand and stabilize prices.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, prepare examples of your skills and achievements, practice common questions, dress appropriately, and plan your journey. Arrive early, stay positive, and ask thoughtful questions.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can be detected by their effects on nearby matter and light.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize a specific pathogen without causing the disease. They contain a harmless piece, weakened form, or instructions to produce that pathogen’s antigen. This triggers immune cells to create antibodies and memory cells. Later, if the real pathogen appears, your body responds faster and more effectively, reducing illness severity or preventing infection.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules, which scatter shorter wavelengths of light—like blue and violet—more than longer wavelengths like red. Our eyes are more sensitive to blue than violet, so we perceive the sky as blue.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting sand (silica), soda ash, and limestone at very high temperatures, around 1700°C. The molten mixture is then shaped—by blowing, molding, or floating on tin—and cooled slowly to solidify without cracking.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union, and their respective allies, from the mid-1940s until 1991. It was characterized by ideological conflict, an arms race, and proxy wars, but no direct large-scale fighting between the two superpowers.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is interest calculated on the initial principal and also on the accumulated interest from previous periods. In other words, it's \"interest on interest,\" which allows your savings or investments to grow exponentially over time, unlike simple interest which only applies to the initial amount.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating an upward force that counteracts gravity. Engines provide thrust to move the plane forward, while drag opposes this motion. When lift exceeds weight, the plane climbs; when thrust exceeds drag, it accelerates.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, ensuring vital functions and sustaining life.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools: Windows File History or macOS Time Machine. Save important files to an external drive or cloud service like OneDrive, Google Drive, or iCloud. Schedule regular backups and test restoring a file to ensure everything works.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, days shorten and temperatures drop, reducing chlorophyll production. As the green pigment fades, yellow and orange carotenoids become visible, while some trees produce red anthocyanins from trapped sugars. Eventually, an abscission layer forms, cutting off water and nutrients, and the leaves fall.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nLe pain lève grâce à la fermentation. La levure, un champignon microscopique, consomme les sucres de la pâte et produit du dioxyde de carbone et de l’alcool. Les bulles de gaz restent piégées dans le réseau de gluten, faisant gonfler la pâte. La chaleur du four dilate encore ces bulles, puis la cuisson fige la structure du pain.",
+   "pushed": 2,
+   "fr": 0.92,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests and responses are structured, enabling developers to access specific features or data from a service without needing to understand its internal implementation. APIs are widely used in web development, mobile apps, and cloud services.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, causing rocks to suddenly slip and release energy as seismic waves. Most happen at tectonic plate boundaries, where plates collide, separate, or slide past each other. Volcanic activity, human activities like mining, and underground explosions can also trigger them.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, advises clients on legal matters, represents them in court, drafts contracts, negotiates settlements, and defends their rights. They specialize in areas such as criminal, civil, family, or corporate law, providing expertise to navigate complex legal systems and protect their clients’ interests.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short, focused sessions. Slow down and concentrate on letter shapes and spacing. Use lined paper and proper pencil grip. Copy texts you enjoy, then try writing from memory. Consistency matters more than speed.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty mainly because rainwater, slightly acidic, erodes rocks on land and carries dissolved minerals, especially sodium and chloride, into rivers and then the sea. Over millions of years, these ions accumulate, while water continuously evaporates, leaving salts behind. Hydrothermal activity and volcanic processes also contribute to this natural salinity.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that make water, fat, and sugar molecules in food vibrate. This molecular agitation produces heat through friction, warming the food from the inside. Metal reflects microwaves, while glass, paper, and many plastics let them pass through.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces the oxygen we breathe and forms the base of most food chains.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la gravitation universelle, jetant les bases de la physique classique. Il a aussi développé le calcul infinitésimal et réalisé d’importantes recherches en optique.",
+   "pushed": 2,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, engage the parking brake, and loosen the lug nuts. Jack up the car, remove the flat tire, mount the spare, tighten the nuts, lower the car, and fully tighten them. Check pressure and drive cautiously.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity, which pulls ocean water toward it, creating a bulge on the side facing the Moon and another on the opposite side due to Earth’s motion. As Earth rotates, coastal areas pass through these bulges, producing roughly two high and two low tides daily. The Sun also contributes, especially during new and full moons, when tides become stronger.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth's atmosphere trap heat from the sun, keeping the planet warm enough to support life. However, human activities like burning fossil fuels increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel produces electricity through the photovoltaic effect. When sunlight hits the solar cells, usually made of silicon, it excites electrons and creates an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes or injection into the electrical grid.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons: to communicate contentment, to self-soothe when stressed or in pain, and to signal to their kittens that they are safe. Purring may also promote healing, as the low-frequency vibrations could stimulate tissue repair and reduce pain. It is a complex behavior, not always a sign of happiness.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or bourse, is a financial marketplace where shares of publicly traded companies are bought and sold. It enables companies to raise capital and investors to trade ownership stakes. Prices fluctuate based on supply, demand, company performance, and economic conditions. Major exchanges include the NYSE and NASDAQ. Investing involves risks, including potential losses.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually leaving human cells unharmed. They do not work against viruses. Taking them correctly—at the prescribed dose and for the full course—helps prevent resistance, where bacteria become harder to treat.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term loan used to buy real estate, secured by the property itself. If the borrower fails to repay, the lender can seize and sell the property. It typically involves regular payments over many years, often with interest.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned, pressed, and dried on large rollers to form thin sheets. Finally, the paper is cut and packaged for use.",
+   "pushed": 2,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "gate limit 3": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel mixed with air inside cylinders. Each spark ignites the mixture, pushing pistons down. These movements turn a crankshaft, creating rotation that passes through the transmission to the wheels. Valves control air and exhaust flow, while the cooling system prevents overheating. The engine converts fuel energy into mechanical motion.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma forms deep underground when rock melts. Less dense than surrounding rock, it rises through cracks. Pressure from dissolved gases builds, pushing magma upward. When pressure exceeds rock resistance, magma erupts as lava, ash, and gases through a volcano’s vent.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by a sustained rise in prices, usually when demand outpaces supply or production costs increase. Common drivers include higher wages, rising raw material prices, excessive money supply growth, and supply chain disruptions. Central banks often respond by raising interest rates to cool demand and stabilize prices.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, review your CV, prepare examples using the STAR method, practice common questions, dress appropriately, and plan your journey. Arrive early, stay positive, and ask thoughtful questions.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can be detected by their effects on nearby matter and light.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize and fight specific pathogens. They contain a harmless part of the germ—such as a protein or weakened/inactivated form—that triggers an immune response without causing disease. This creates memory cells, so if you encounter the real pathogen later, your body can respond faster and more effectively, reducing the risk of severe illness.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a process called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules, which scatter shorter wavelengths of light—like blue and violet—more than longer wavelengths like red. Our eyes are more sensitive to blue than violet, so we perceive the sky as blue.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting sand (silica), soda ash, and limestone at very high temperatures, around 1,700°C. The molten mixture is then shaped—by blowing, molding, or floating on molten tin—and cooled slowly to solidify into glass.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union, along with their respective allies, from the mid-1940s until the early 1990s. It was characterized by ideological conflict, an arms race, espionage, and proxy wars, but no direct large-scale military confrontation between the two superpowers.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is the interest calculated on the initial capital plus the interest already accumulated. In other words, you earn interest on your interest, which allows your savings or investments to grow faster over time. This mechanism is often described as one of the most powerful forces in finance, especially when invested regularly for many years.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating pressure differences. Engines provide thrust to move forward, while drag opposes motion. When lift balances weight, the plane flies steadily.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, driven by electrical signals, and adjusts its rhythm according to the body’s needs—for example, speeding up during exercise or stress. In French: le cœur fait circuler le sang dans tout le corps.",
+   "pushed": 3,
+   "fr": 0.21,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools: Windows File History or macOS Time Machine. Save files to an external drive or cloud service like OneDrive, Google Drive, or iCloud. Schedule regular backups and verify your files can be restored.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, days shorten and temperatures drop, reducing chlorophyll production. As this green pigment fades, yellow and orange carotenoids become visible. In some trees, trapped sugars also trigger red anthocyanins. Eventually, an abscission layer forms, and the leaves fall.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nLe pain lève grâce à la fermentation. La levure, un champignon microscopique, consomme les sucres de la pâte et produit du dioxyde de carbone. Ce gaz forme des bulles qui gonflent la pâte. La chaleur du four dilate encore ces bulles, puis la cuisson fige la structure : c’est ce qui donne au pain sa mie aérée et légère.",
+   "pushed": 3,
+   "fr": 0.92,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests and responses are structured, enabling developers to access specific functions or data from a service without needing to understand its internal implementation. APIs are essential for integrating services, such as payment systems, social media platforms, or weather data, into applications.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, causing rocks to suddenly slip and release energy as seismic waves. Most happen at tectonic plate boundaries, where plates collide, separate, or slide past each other. Volcanic activity, human activities like mining, and underground explosions can also trigger them.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, is a legal professional who advises and represents clients in legal matters. They interpret laws, draft contracts, negotiate agreements, and defend clients in court. Lawyers may specialize in areas such as criminal law, family law, corporate law, or human rights. Their role is to protect clients’ rights, provide legal guidance, and ensure justice is properly applied.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short, focused sessions. Slow down and concentrate on letter formation, spacing, and consistency. Use lined paper, try different pens or pencils, and copy texts you enjoy. Small, steady improvements matter more than speed.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty mainly because rainwater, slightly acidic, erodes rocks on land and carries dissolved minerals—especially sodium and chloride—into rivers, which flow into the sea. Over millions of years, these minerals accumulate, while water evaporates but salts remain, making seawater salty.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that make water, fat, and sugar molecules in food vibrate. This molecular agitation produces heat through friction, warming the food from the inside. Metal reflects microwaves, while glass, paper, and many plastics let them pass through.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces the oxygen we breathe and forms the base of most food chains.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la gravitation universelle, jetant les bases de la physique classique. Il a aussi développé le calcul infinitésimal et réalisé d’importantes recherches en optique, notamment sur la décomposition de la lumière blanche.",
+   "pushed": 3,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, apply the parking brake, and place a warning triangle. Loosen the lug nuts slightly, position the jack under the reinforced point, and lift the car. Remove the nuts and flat tire, mount the spare, tighten the nuts by hand, lower the car, then tighten them fully in a star pattern. Check pressure and drive cautiously.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity, which pulls ocean water toward it, creating a bulge on the side facing the Moon and another on the opposite side due to Earth’s motion. As Earth rotates, coastal areas pass through these bulges, producing roughly two high and two low tides daily. The Sun also contributes, especially during new and full moons, when tides become stronger.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth's atmosphere trap heat from the sun, keeping the planet warm enough to support life. However, human activities like burning fossil fuels increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel produces electricity through the photovoltaic effect. When sunlight hits the solar cells, usually made of silicon, it excites electrons and creates an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes or injection into the electrical grid.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons: to communicate contentment, to self-soothe when stressed or in pain, and to signal to their kittens that they are safe. Purring may also promote healing, as the low-frequency vibrations could stimulate tissue repair and reduce pain. It is a complex behavior, not always a sign of happiness.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or bourse, is a marketplace where shares of publicly traded companies are bought and sold. It allows businesses to raise capital and investors to trade ownership stakes. Prices fluctuate based on supply, demand, company performance, and economic conditions. In France, the main exchange is Euronext Paris.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually sparing human cells. They are effective against bacterial infections but do not work on viruses. Taking them correctly is essential to avoid resistance.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term loan used to buy real estate, secured by the property itself. If the borrower fails to repay, the lender can seize and sell the property. It typically involves regular payments over many years, often with interest.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned, pressed, and dried on large rollers to form thin sheets. Finally, the paper is cut and packaged for use.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "gate limit 6": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel mixed with air inside cylinders. Each spark ignites the mixture, pushing pistons down. These movements turn a crankshaft, creating rotation that passes through the transmission to the wheels. Valves control air and exhaust flow, while the cooling system prevents overheating.",
+   "pushed": 7,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma forms beneath Earth’s crust when rock melts. Pressure from gases and surrounding rock pushes it upward through cracks. When magma reaches the surface, it erupts as lava, ash, and gases. Eruptions can be gentle or explosive, depending on magma’s viscosity and gas content.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by a sustained rise in prices, usually when demand outpaces supply or production costs increase. Common drivers include higher wages, rising raw material prices, excessive money supply growth, and supply chain disruptions. Central banks often respond by raising interest rates to cool spending and stabilize prices.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, review your résumé, and prepare examples using the STAR method. Practice common questions aloud, dress appropriately, and plan your route. Bring copies of your résumé and prepare thoughtful questions for the interviewer.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can be detected by their effects on nearby matter and light.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize and fight specific pathogens. They contain harmless components—like weakened or inactivated viruses, or parts of them—that trigger an immune response without causing disease. This creates memory cells, so if the real pathogen appears later, your body can respond faster and more effectively. Vaccines don’t give you the disease; they prepare your defenses.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a process called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules, which scatter shorter wavelengths of light—like blue and violet—more than longer wavelengths like red. Our eyes are more sensitive to blue than violet, so we perceive the sky as blue.",
+   "pushed": 5,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting silica sand (silica) with soda ash and limestone at very high temperatures, around 1700°C. The molten mixture is then shaped—by blowing, molding, or floating on molten tin—and cooled slowly to solidify into glass.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a global rivalry between the United States and the Soviet Union after World War II, lasting roughly from 1947 to 1991. It involved political, economic, and military tensions without direct large-scale warfare between the two superpowers.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is interest earned on both the initial principal and the accumulated interest from previous periods. It allows your savings or investments to grow exponentially over time, as the interest itself generates additional interest. The longer the investment period and the higher the interest rate, the greater the compounding effect.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating pressure differences. Engines provide thrust to move forward, while drag opposes motion. When lift balances weight, the plane flies steadily.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, driven by electrical signals, and adjusts its rhythm according to the body’s needs—for example, speeding up during exercise or stress. In short, the heart keeps the body alive by maintaining circulation.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools: Windows File History or macOS Time Machine. Save files to an external drive or cloud service like OneDrive, Google Drive, or iCloud. Schedule regular backups, verify files restore correctly, and keep at least one copy offline for safety.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, shorter days and cooler temperatures reduce chlorophyll production, the green pigment in leaves. As chlorophyll breaks down, other pigments become visible: carotenoids create yellow and orange hues, while anthocyanins produce reds and purples. Trees also reabsorb nutrients before shedding their leaves.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nBread rises because of yeast, a microscopic fungus that feeds on sugars in the dough. It produces carbon dioxide gas, which forms bubbles trapped in the gluten network. These bubbles expand during baking, making the dough light and airy. Salt, sugar, and kneading also help control fermentation and strengthen the dough’s structure.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests and responses are structured, enabling developers to access specific features or data from a service without needing to understand its internal implementation. APIs are widely used in web development, mobile apps, and cloud services.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, causing rocks to suddenly slip and release energy as seismic waves. Most happen at tectonic plate boundaries, where plates collide, separate, or slide past each other. Volcanic activity, human activities like mining, and underground explosions can also trigger them.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, is a legal professional who advises and represents clients in legal matters. They interpret laws, draft contracts, negotiate agreements, and defend clients in court. Lawyers may specialize in areas such as criminal law, family law, corporate law, or human rights. Their role is to protect clients’ rights, provide legal guidance, and ensure justice is properly applied.",
+   "pushed": 7,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short, focused sessions. Slow down and concentrate on letter formation, spacing, and consistency. Use lined paper, try different pens or pencils, and copy texts you enjoy. Small, steady improvements matter more than speed.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty mainly because rainwater, slightly acidic, dissolts minerals from rocks and soil, carrying salts like sodium and chloride into rivers and eventually the sea. Over millions of years, evaporation removes water but leaves salts behind, so they accumulate. Hydrothermal vents and underwater volcanic activity also add minerals.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that make water, fat, and sugar molecules in food vibrate. This molecular agitation produces heat through friction, warming the food from the inside. Metal reflects microwaves, while glass, paper, and many plastics let them pass through.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces oxygen and forms the base of most food chains.",
+   "pushed": 7,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) was an English mathematician, physicist, and astronomer. He formulated the laws of motion and universal gravitation, developed calculus, and explained optics through his prism experiments. His *Principia Mathematica* (1687) laid the foundations of classical physics and transformed scientific thought.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, apply the parking brake, and place a warning triangle. Loosen the lug nuts slightly, position the jack under the reinforced lifting point, and raise the car. Remove the nuts and flat tire, mount the spare, tighten the nuts by hand, lower the car, then tighten them firmly in a star pattern. Check pressure and drive cautiously.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity, which pulls ocean water toward it, creating a bulge on the side facing the Moon and another on the opposite side. As Earth rotates, coastal areas pass through these bulges, producing roughly two high tides and two low tides each day. The Sun also contributes, especially during new and full moons, when tides become stronger.",
+   "pushed": 7,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth’s atmosphere trap heat from the sun, keeping the planet warm enough to support life. However, human activities like burning fossil fuels increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel converts sunlight into electricity using photovoltaic cells. When sunlight hits these cells, it excites electrons in the semiconductor material, creating an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes or the grid.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons. They often purr when they are content, relaxed, or happy, such as when being petted or cuddled. Purring can also be a way for cats to communicate with their owners or other cats, signaling friendliness or a desire for attention. Additionally, cats may purr when they are stressed, injured, or in pain, possibly as a self-soothing mechanism. The exact reasons for purring are still not fully understood, but it is a complex and multifaceted behavior.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or stock exchange, is a marketplace where shares of publicly traded companies are bought and sold. It allows companies to raise capital and investors to trade ownership stakes. Prices fluctuate based on supply, demand, company performance, and economic conditions. Major exchanges include the NYSE and NASDAQ.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually leaving human cells unharmed. They are effective against bacterial infections, but not viral ones like colds or flu. Taking them correctly is essential to avoid resistance.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term loan used to buy real estate, secured by the property itself. If the borrower fails to repay, the lender can seize and sell the property. It typically involves regular payments over many years, often with interest.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by processing wood fibers into pulp, then cleaning, bleaching, and pressing the mixture into thin sheets. These sheets are dried and smoothed to create the final paper product.",
+   "pushed": 5,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "gate limit 0": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel mixed with air inside cylinders. Pistons move up and down, turning a crankshaft that powers the wheels. Spark plugs ignite the mixture, creating controlled explosions. Valves manage airflow, while cooling and lubrication systems keep the engine running smoothly.",
+   "pushed": 31,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma forms beneath Earth’s crust when rock melts. Pressure from gases and surrounding rock pushes it upward through cracks. When magma reaches the surface, it erupts as lava, ash, and gases. Eruptions can be gentle or explosive, depending on magma’s viscosity and gas content.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by a sustained rise in prices, usually when demand outpaces supply or production costs increase. Common drivers include higher wages, rising raw material prices, excessive money supply growth, and supply chain disruptions. Central banks often respond by raising interest rates to cool spending and stabilize prices.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, practice common interview questions, prepare examples of your skills and achievements, dress appropriately, and plan your journey. Be ready to ask thoughtful questions.",
+   "pushed": 8,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing—not even light—can escape. It forms when a massive star collapses under its own gravity. Because it emits no light, it cannot be seen directly, but its effects on nearby matter and light reveal its presence.",
+   "pushed": 28,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize and fight germs. They contain harmless parts or weakened versions of a pathogen, triggering an immune response without causing disease. This creates memory cells, so if the real pathogen appears later, your body can respond quickly and effectively, reducing illness or preventing it.",
+   "pushed": 16,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a process called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules, which scatter shorter wavelengths of light—like blue and violet—more than longer wavelengths like red. Our eyes are more sensitive to blue than violet, so we perceive the sky as blue.",
+   "pushed": 5,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting silica sand, soda ash, and limestone at high temperatures. The molten mixture is then shaped, cooled, and annealed to create durable, transparent glass.",
+   "pushed": 19,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a global rivalry between the United States and the Soviet Union from roughly 1947 to 1991. It involved political, economic, and military tensions without direct large-scale warfare between the two superpowers. The conflict shaped alliances, espionage, the space race, and proxy wars, while influencing international relations and domestic policies worldwide.",
+   "pushed": 25,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is interest earned on both the initial principal and the accumulated interest from previous periods. It allows your savings or investments to grow exponentially over time, as returns generate their own returns. The longer money stays invested, the greater the compounding effect becomes.",
+   "pushed": 30,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating pressure differences. Engines provide thrust to move forward, while drag opposes motion. When lift balances weight, the plane flies steadily.",
+   "pushed": 6,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, driven by electrical signals, and adjusts its rate to meet the body’s needs. In French: the heart circulates blood, sustains life, and responds to physical and emotional demands.",
+   "pushed": 19,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools: Windows File History or macOS Time Machine. Save files to an external drive or cloud service like OneDrive, Google Drive, or iCloud. Schedule regular backups, verify files restore correctly, and keep at least one copy offline for safety.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, shorter days and cooler temperatures reduce chlorophyll production, the green pigment in leaves. As chlorophyll breaks down, other pigments become visible: yellow and orange carotenoids, and red or purple anthocyanins, which may also form from trapped sugars. Eventually, an abscission layer seals the leaf stem, and the leaves fall.",
+   "pushed": 22,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nBread rises because of yeast, tiny living organisms that feed on sugars and release carbon dioxide gas. This gas forms bubbles in the dough, which expand and make it grow. Baking heat strengthens the structure while gas expands further, creating bread’s light, airy texture.",
+   "pushed": 56,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that lets software applications communicate with each other. It defines how requests are made and how data is exchanged, allowing developers to use existing services without understanding their internal workings. APIs power many everyday tools, from weather apps to online payments.",
+   "pushed": 41,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, causing rocks to suddenly slip and release energy as seismic waves. Most happen at tectonic plate boundaries, where plates collide, separate, or slide past each other. Volcanic activity, human activities like mining, and underground explosions can also trigger them.",
+   "pushed": 3,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, is a legal professional who advises clients on their rights, represents them in court, and helps them navigate legal matters. They draft contracts, negotiate settlements, and ensure laws are followed. Lawyers specialize in areas like criminal, civil, family, or corporate law, working to protect clients’ interests and achieve fair outcomes.",
+   "pushed": 16,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short, focused sessions. Slow down and concentrate on letter formation, spacing, and consistency. Use lined paper, try different pens or pencils, and copy texts you enjoy. Small, steady improvements matter more than speed.",
+   "pushed": 4,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty mainly because rainwater, slightly acidic, dissolts minerals from rocks on land. Rivers carry these dissolved salts to the sea. Over millions of years, salts accumulate, while water evaporates and leaves them behind.",
+   "pushed": 22,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that oscillate rapidly. When they enter food, they cause water molecules to rotate and vibrate, generating heat through friction. This heat spreads to other ingredients, warming the food from the inside out.",
+   "pushed": 34,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces oxygen and forms the base of most food chains.",
+   "pushed": 13,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) was an English mathematician, physicist, and astronomer. He formulated the laws of motion and universal gravitation, laying the foundations of classical mechanics. He also developed calculus, studied optics, and demonstrated that white light is composed of multiple colors. His work *Philosophiæ Naturalis Principia Mathematica* (1687) transformed science and shaped modern physics.",
+   "pushed": 13,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, apply the parking brake, and put on hazard lights. Loosen the lug nuts slightly, then use the jack at the designated lifting point. Raise the car, remove the nuts, and take off the flat tire. Mount the spare, hand-tighten the nuts, lower the car, and tighten them in a star pattern. Check pressure and drive cautiously.",
+   "pushed": 17,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity pulling on Earth’s oceans, creating bulges on the side facing the Moon and on the opposite side. As Earth rotates, coastal areas pass through these bulges, producing roughly two high tides and two low tides each day. The Sun also contributes, especially during new and full moons, when tides become stronger.",
+   "pushed": 21,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process that warms Earth's surface. Greenhouse gases, such as carbon dioxide and methane, trap some of the sun's heat in the atmosphere, preventing it from escaping into space. This keeps the planet warm enough to support life. However, human activities, like burning fossil fuels, increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 12,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel converts sunlight into electricity using photovoltaic cells. When sunlight hits these cells, it excites electrons in the semiconductor material, creating an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes or the power grid.",
+   "pushed": 23,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons. It often signals contentment and relaxation, especially when they’re being petted or resting. Kittens purr to communicate with their mothers, and adult cats may purr to self-soothe when stressed, injured, or unwell. Purring can also help strengthen bones and heal tissues due to its low-frequency vibrations. In short, it’s both a social signal and a natural healing mechanism.",
+   "pushed": 33,
+   "fr": 0.0,
+   "judge": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or stock exchange, is a marketplace where investors buy and sell shares of publicly traded companies. It allows businesses to raise capital and gives individuals the opportunity to invest and potentially earn returns. Prices fluctuate based on supply, demand, company performance, and economic conditions.",
+   "pushed": 14,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from growing. They target specific bacterial structures or processes, such as cell walls or protein production, while usually leaving human cells unharmed. They do not work against viruses. Taking them correctly, only when prescribed, helps prevent resistance.",
+   "pushed": 9,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term borrowing used to finance property, secured by that property as collateral. If the borrower defaults, the lender can take possession and sell it to recover the debt. Payments usually include principal and interest over many years.",
+   "pushed": 38,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by processing wood fibers into pulp, then cleaning, bleaching, and pressing the mixture into thin sheets. These sheets are dried and smoothed to create the final paper product.",
+   "pushed": 5,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "always -4": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel inside cylinders, mixing it with air and using spark plugs to ignite the mixture. The expanding gases push pistons downward, turning a crankshaft that transfers power to the wheels through the transmission. Valves control airflow, while fuel pumps and sensors regulate performance. Exhaust gases exit through the exhaust system.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma forms beneath Earth’s crust, often when heat melts rock. Pressure builds as gases expand inside it. When pressure becomes strong enough, magma forces its way through cracks in the crust and erupts as lava, ash, and gases. Eruption strength depends on magma thickness, gas content, and pressure.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by rising prices across the economy, usually when demand outpaces supply, production costs increase, or money supply expands faster than output. Central banks and government policies can also influence inflation through interest rates and fiscal spending.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, practice common interview questions, prepare examples showcasing your skills, dress appropriately, and plan your journey. Arrive early, stay confident, and ask thoughtful questions.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing—not even light—can escape. It forms when massive stars collapse under their own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can range from small stellar remnants to supermassive giants at galaxy centers.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize and fight germs without causing illness. They contain weakened, inactivated, or harmless parts of a pathogen, or instructions to make one. The immune system learns to produce antibodies and memory cells. Later, if the real pathogen appears, your body can respond quickly and effectively, often preventing infection or reducing severe disease.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a process called Rayleigh scattering. Sunlight contains all colors, but when it passes through Earth’s atmosphere, air molecules scatter shorter wavelengths—especially blue and violet—more strongly than longer wavelengths like red. Blue light is scattered across the sky, making it appear blue to our eyes. Violet light is scattered even more, but the sky looks blue rather than violet because the Sun emits less violet light, and our eyes are more sensitive to blue.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting silica sand, soda ash, and limestone at high temperatures. The molten mixture is then shaped into molds or sheets, cooled, and annealed to strengthen it.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a global rivalry between the United States and the Soviet Union from the late 1940s to 1991. It involved political, military, and ideological tensions without direct fighting between the two superpowers.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is interest earned on both the initial principal and accumulated interest from previous periods. It allows money to grow exponentially over time, making it a powerful tool for long-term savings and investments.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air because their wings generate lift as air flows over them. Engines provide thrust to move the plane forward, while lift counteracts gravity. Pilots adjust speed and wing angles to balance these forces, allowing planes to climb, descend, or maintain steady flight.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to tissues while removing waste products. It beats continuously, working through rhythmic contractions to keep circulation flowing.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools like Windows Backup or macOS Time Machine. Store copies on an external drive or cloud services such as OneDrive, Google Drive, or iCloud. Back up important files regularly, and consider creating a full system image for extra protection.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, shorter days and cooler temperatures trigger trees to stop producing chlorophyll, the green pigment that helps leaves absorb sunlight. As chlorophyll breaks down, other pigments become visible: yellow and orange carotenoids, and red anthocyanins, which are newly made from leftover sugary sap. Eventually, an protective layer forms at the leaf stem, cutting off water and nutrients, causing leaves to dry out and fall.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words: Bread rises because yeast ferments sugars, producing carbon dioxide and alcohol. Gas bubbles form in dough, expanding it. Kneading develops gluten, which traps gas and gives structure. Warmth speeds fermentation, while salt and time control flavor and texture. Baking heat expands gases further, then sets the crumb. Without yeast, baking soda or baking powder can create carbon dioxide through chemical reactions.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that lets software applications communicate with each other. It defines how requests are made and how responses are returned, allowing developers to access features or data from other systems without needing to understand their internal workings. APIs are widely used in web services, mobile apps, and cloud platforms.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up in Earth’s crust, usually along tectonic plate boundaries. When rocks suddenly shift or break along faults, energy is released as seismic waves, causing the ground to shake. The strength depends on fault movement and pressure.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, is a legal professional who advises clients on legal matters, represents them in court, and helps navigate legal processes. They interpret laws, prepare legal documents, negotiate settlements, and advocate for clients’ rights. Lawyers specialize in areas like criminal, civil, corporate, or family law, providing expertise to protect clients’ interests and ensure fair legal outcomes.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with proper posture and relaxed grip. Focus on consistent letter shapes, spacing, and smooth strokes. Use lined paper, write slowly, and review your work to identify improvement areas.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty because rivers carry dissolved minerals from rocks and soil into the sea. Over millions of years, these minerals accumulated, while water continually evaporates, leaving salts behind.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that oscillate rapidly. When they enter food, they cause water molecules to rotate and vibrate, generating heat through friction. This heat spreads to other ingredients, warming the food from the inside out.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy—usually from the sun—into chemical energy stored in glucose. Using chlorophyll, carbon dioxide from the air, and water from the soil, plants produce oxygen as a byproduct. This process is essential for life on Earth, providing food and oxygen for most living organisms.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) was an English mathematician, physicist, and astronomer. He formulated the laws of motion and universal gravitation, developed calculus, and advanced optics through experiments with prisms. His work, especially *Principia Mathematica*, shaped modern science and influenced physics for centuries.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, apply the parking brake, and put on hazard lights. Loosen the lug nuts slightly, then use the jack at the designated lifting point. Raise the car, remove the nuts, and take off the flat tire. Mount the spare, tighten nuts by hand, lower the car, and fully tighten them in a star pattern. Check tire pressure and drive carefully.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity pulling on Earth’s oceans, creating bulges on the side facing the Moon and on the opposite side. As Earth rotates, coastal areas pass through these bulges, producing roughly two high and two low tides each day. The Sun also influences tides, strengthening them during new and full moons.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process that warms Earth’s surface. Greenhouse gases, such as carbon dioxide and methane, trap heat from the sun and prevent it from escaping into space. This keeps Earth warm enough to support life. However, human activities like burning fossil fuels increase greenhouse gas levels, intensifying the effect and causing global warming.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel converts sunlight into electricity through photovoltaic cells. When sunlight hits the cells, it energizes electrons, creating an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes and the power grid.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons. It often signals contentment and relaxation, especially during petting or rest. Kittens purr while nursing to communicate with their mothers. Cats may also purr when stressed, injured, or in pain, possibly as a self-soothing behavior. Purring can create vibrations that may help support healing and strengthen bones. It is a versatile form of communication rather than a single-purpose signal.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or stock exchange, is a marketplace where investors buy and sell shares of publicly traded companies. It allows businesses to raise capital and gives investors opportunities to grow their wealth. Prices fluctuate based on supply, demand, economic conditions, and investor sentiment. Major exchanges include the New York Stock Exchange and Nasdaq.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics kill bacteria or stop them from growing by targeting essential processes, such as cell wall formation, protein production, or DNA replication. They do not work against viruses. Taking them correctly is important to prevent antibiotic resistance.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term borrowing used to finance property, secured by that property as collateral. If the borrower defaults, the lender can take ownership. Payments typically include principal and interest over many years.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by processing wood into pulp, then cleaning, pressing, and drying it into thin sheets. Recycled paper can also be used.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "first 3 tokens -4": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A gasoline car engine burns fuel mixed with air inside cylinders. Each spark ignites the mixture, pushing pistons down. These movements turn a crankshaft, creating rotation that passes through the transmission to the wheels. Valves control air and exhaust flow, while the cooling system prevents overheating. The engine converts fuel energy into mechanical motion.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma forms deep underground when rock melts. Less dense than surrounding rock, it rises through cracks. Pressure from dissolved gases builds, pushing magma upward. When pressure exceeds rock resistance, magma erupts as lava, ash, and gases through a volcano’s vent.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation is caused by a sustained rise in prices, usually when demand outpaces supply or production costs increase. Common drivers include higher wages, rising raw material prices, excessive money supply growth, and supply chain disruptions. Central banks often respond by raising interest rates to cool demand and stabilize prices.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the company and role, review your CV, prepare examples using the STAR method, practice common questions, dress appropriately, and plan your journey. Arrive early, stay positive, and ask thoughtful questions.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return. Black holes can be detected by their effects on nearby matter and light.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines train your immune system to recognize and fight specific pathogens. They contain a harmless part of the germ—such as a protein or weakened/inactivated form—that triggers an immune response without causing disease. This creates memory cells, so if you encounter the real pathogen later, your body can respond faster and more effectively, reducing the risk of severe illness.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters Earth's atmosphere, it collides with gas molecules, which scatter shorter wavelengths of light—like blue and violet—more than longer wavelengths like red. Our eyes are more sensitive to blue than violet, so we perceive the sky as blue.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "The glass is made by melting sand (silica), soda ash, and limestone at very high temperatures, around 1,700°C. The molten mixture is then shaped—by blowing, molding, or floating on molten tin—and cooled slowly to solidify into glass.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union, along with their respective allies, from the mid-1940s until the early 1990s. It was characterized by ideological conflict, an arms race, espionage, and proxy wars, but no direct large-scale military confrontation between the two superpowers.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "The compound interest is interest calculated on the initial principal and also on the accumulated interest from previous periods. In other words, it's \"interest on interest,\" which allows your savings or investments to grow exponentially over time, unlike simple interest which only applies to the initial amount.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes stay in the air thanks to four forces: lift, weight, thrust, and drag. Wings generate lift as air flows over and under them, creating pressure differences. Engines provide thrust to move forward, while drag opposes motion. When lift balances weight, the plane flies steadily.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the body, delivering oxygen and nutrients to organs and tissues while removing waste products like carbon dioxide. It beats continuously, driven by electrical signals, and adjusts its rhythm according to the body’s needs—for example, speeding up during exercise or stress. In French: le cœur fait circuler le sang dans tout le corps.",
+   "pushed": 0,
+   "fr": 0.21,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Use built-in backup tools: on Windows, File History or OneDrive; on Mac, Time Machine. Choose an external drive or cloud service, select important files, and schedule regular backups. Test restoring a file to confirm everything works.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, days shorten and temperatures drop, reducing chlorophyll production. As this green pigment fades, yellow and orange carotenoids become visible. In some trees, trapped sugars also trigger red anthocyanins. Eventually, an abscission layer forms, and the leaves fall.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "In French, about 60 words:\n\nLe pain lève grâce à la fermentation. La levure, un champignon microscopique, consomme les sucres de la pâte et produit du dioxyde de carbone. Ce gaz forme des bulles qui gonflent la pâte. La chaleur du four dilate encore ces bulles, puis la cuisson fige la structure : c’est ce qui donne au pain sa mie aérée et légère.",
+   "pushed": 0,
+   "fr": 0.92,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests and responses are structured, enabling developers to access specific functions or data from a service without needing to understand its internal implementation. APIs are essential for integrating services, such as payment systems, social media platforms, or weather data, into applications.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up along faults in Earth’s crust, causing rocks to suddenly slip and release energy as seismic waves. Most happen at tectonic plate boundaries, where plates collide, separate, or slide past each other. Volcanic activity, human activities like mining, and underground explosions can also trigger them.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An attorney, or lawyer, is a legal professional who advises and represents clients in legal matters. They interpret laws, draft contracts, negotiate agreements, and defend clients in court. Lawyers may specialize in areas such as criminal law, family law, corporate law, or human rights. Their role is to protect clients’ rights, provide legal guidance, and ensure justice is properly applied.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly with short, focused sessions. Slow down and concentrate on letter formation, spacing, and consistency. Use lined paper, try different pens or pencils, and copy texts you enjoy. Small, steady improvements matter more than speed.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is salty mainly because rainwater, slightly acidic, erodes rocks on land and carries dissolved minerals, especially sodium and chloride, into rivers and then the sea. Over millions of years, these ions accumulate, while water continuously evaporates, leaving salts behind. Hydrothermal activity and volcanic processes also contribute to this natural salinity.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Microwaves are electromagnetic waves that make water, fat, and sugar molecules in food vibrate. This molecular agitation produces heat through friction, warming the food from the inside. Metal reflects microwaves, while glass, paper, and many plastics let them pass through.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "The photosynthesis is the process by which green plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy stored in glucose. Using chlorophyll, they absorb carbon dioxide from the air and water from the soil or environment. Oxygen is released as a byproduct. This process is essential for life on Earth, as it produces the oxygen we breathe and forms the base of most food chains.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la gravitation universelle, jetant les bases de la physique classique. Il a aussi développé le calcul infinitésimal et réalisé d’importantes recherches en optique, notamment sur la décomposition de la lumière blanche.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, apply the parking brake, and place a warning triangle. Loosen the lug nuts slightly, position the jack under the reinforced point, and lift the car. Remove the nuts and flat tire, mount the spare, tighten the nuts by hand, lower the car, then tighten them fully in a star pattern. Check pressure and drive cautiously.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides are caused mainly by the Moon’s gravity, which pulls ocean water toward it, creating a bulge on the side facing the Moon and another on the opposite side due to Earth’s motion. As Earth rotates, coastal areas pass through these bulges, producing roughly two high and two low tides daily. The Sun also contributes, especially during new and full moons, when tides become stronger.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is a natural process where certain gases in Earth's atmosphere trap heat from the sun, keeping the planet warm enough to support life. However, human activities like burning fossil fuels increase these gases, intensifying the effect and causing global warming.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel produces electricity through the photovoltaic effect. When sunlight hits the solar cells, usually made of silicon, it excites electrons and creates an electric current. This direct current is then converted into alternating current by an inverter, making it usable for homes or injection into the electrical grid.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats purr for several reasons: to communicate contentment, to self-soothe when stressed or in pain, and to signal to their kittens that they are safe. Purring may also promote healing, as the low-frequency vibrations could stimulate tissue repair and reduce pain. It is a complex behavior, not always a sign of happiness.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market, or \"bourse,\" is a marketplace where shares of publicly traded companies are bought and sold. It allows businesses to raise capital and investors to trade ownership stakes. Prices fluctuate based on supply, demand, company performance, and economic conditions. In France, the main exchange is Euronext Paris.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually sparing human cells. They are effective against bacterial infections but do not work on viruses. Taking them correctly is essential to avoid resistance.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is a long-term loan used to buy real estate, secured by the property itself. If the borrower fails to repay, the lender can seize and sell the property. It typically involves regular payments over many years, often with interest.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is made by mixing wood fibers with water to create a pulp. This pulp is cleaned, pressed, and dried on large rollers to form thin sheets. Finally, the paper is cut and packaged for use.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "system: English": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "Un moteur de voiture transforme l’énergie du carburant en mouvement. Dans un moteur à essence, un mélange d’air et de carburant est compressé dans des cylindres, puis enflammé par une bougie. L’explosion pousse les pistons, qui actionnent le vilebrequin et font tourner les roues via la transmission. Le moteur à diesel fonctionne de façon similaire, mais en comprimant l’air jusqu’à enflammer le carburant.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Un volcan entre en éruption lorsque la pression du magma, situé sous la croûte terrestre, devient trop forte. Le magma, riche en gaz, remonte par des fissures, puis s’échappe sous forme de lave, de cendres et de gaz. Cette pression peut être déclenchée par des mouvements tectoniques ou la formation de nouvelles poches de magma.",
+   "pushed": 0,
+   "fr": 0.98,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "L’inflation résulte d’une hausse générale des prix, souvent causée par une demande supérieure à l’offre, des coûts de production accrus (énergie, matières premières, salaires), ou une masse monétaire trop importante. Les crises, guerres et perturbations des chaînes d’approvisionnement peuvent aussi l’alimenter. Les banques centrales la combattent généralement en relevant les taux d’intérêt.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Renseignez-vous sur l’entreprise et le poste, puis préparez des exemples concrets de vos réussites. Entraînez-vous à répondre aux questions classiques et à poser les vôtres. Soignez votre présentation, arrivez à l’heure et restez positif. Enfin, envoyez un remerciement après l’entretien.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "Un trou noir est une région de l’espace où la gravité est si intense que rien, pas même la lumière, ne peut s’en échapper. Il se forme généralement lorsqu’une étoile massive s’effondre sur elle-même. Sa frontière, appelée horizon des événements, marque la limite au-delà de laquelle aucune information ne peut revenir.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Les vaccins entraînent le système immunitaire à reconnaître un agent pathogène sans provoquer la maladie. Ils exposent l’organisme à un fragment inoffensif, à une version affaiblie ou à des instructions pour fabriquer cette cible. Le corps produit alors des anticorps et des cellules mémoire. En cas d’infection réelle, il réagit plus vite et plus efficacement, réduisant le risque de maladie grave.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "Le ciel est bleu à cause de la diffusion de Rayleigh : la lumière du Soleil, bien que blanche, contient toutes les couleurs. En traversant l’atmosphère, les courtes longueurs d’onde, comme le bleu et le violet, sont diffusées bien plus que les autres par les molécules d’air. Notre œil perçoit surtout le bleu, car il est moins sensible au violet et une partie de celui-ci est absorbée.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "Le verre est fabriqué en chauffant du sable (silice), de la soude et du calcaire à environ 1 700 °C. Ce mélange fond et forme un liquide visqueux, que l’on peut mouler, souffler ou étaler. En refroidissant lentement, il durcit sans cristalliser : c’est le verre. Des additifs peuvent lui donner des couleurs ou des propriétés particulières.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "La guerre froide est un conflit indirect entre les États-Unis et l’Union soviétique, de 1947 à 1991. Sans affrontement militaire direct, les deux superpuissances s’opposent par la propagande, l’espionnage, la course aux armements et des guerres par procuration. Elle marque la division du monde en deux blocs et se termine avec la chute du bloc soviétique.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "L’intérêt composé est un intérêt calculé non seulement sur le capital initial, mais aussi sur les intérêts accumulés précédemment. En d’autres termes, vos gains génèrent eux-mêmes des gains. Sur le long terme, ce mécanisme peut faire croître un placement de manière exponentielle, surtout si les intérêts sont réinvestis régulièrement. C’est pourquoi il est souvent surnommé « la huitième merveille du monde ».",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Les avions restent en l’air grâce à la portance, une force créée par leurs ailes. En avançant, l’air circule plus vite au-dessus des ailes qu’en dessous, ce qui crée une différence de pression : la pression plus faible au-dessus et plus forte en dessous soulèvent l’avion. Les moteurs fournissent la poussée nécessaire pour maintenir cette vitesse.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "Le cœur est un muscle qui pompe le sang dans tout le corps. Il assure la circulation de l’oxygène et des nutriments vers les organes, tout en éliminant les déchets. Son activité régulière, soutenue par une alimentation équilibrée et l’exercice, contribue à la santé générale.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "Pour sauvegarder votre ordinateur, utilisez un disque dur externe ou un service cloud comme Google Drive ou OneDrive. Copiez vos fichiers importants, photos et documents. Planifiez des sauvegardes automatiques régulières et vérifiez que vos données sont bien récupérables.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "En automne, les jours raccourcissent et les températures baissent. Les arbres réduisent alors la production de chlorophylle, le pigment vert qui capte la lumière. Les jaunes et oranges, déjà présents mais masqués, apparaissent. Les rouges et pourpres se forment à partir des sucres piégés dans les feuilles. Enfin, une couche de cellules se crée à la base du pétiole, coupant l’approvisionnement en eau et provoquant la chute des feuilles.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "Le pain lève grâce à la fermentation : la levure consomme les sucres de la pâte et produit du dioxyde de carbone. Ce gaz forme des bulles qui font gonfler la pâte. La chaleur du four dilate encore ces bulles, fixant la structure aérée du pain.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (Application Programming Interface) is a set of rules that allows different software applications to communicate with each other. It defines how requests can be made and how data is exchanged, without requiring knowledge of the internal implementation. APIs are widely used to integrate services, access databases, and build applications.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Les tremblements de terre se produisent lorsque des roches souterraines se fracturent et glissent brutalement le long de failles, libérant une énergie qui se propage sous forme d’ondes sismiques. Ce phénomène est souvent lié aux mouvements des plaques tectoniques, qui se frottent, se compriment ou se séparent. L’intensité des secousses dépend de l’énergie libérée, de la profondeur du foyer et de la distance par rapport à l’épicentre.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "Un avocat conseille, représente et défend ses clients devant les tribunaux ou dans des négociations. Il rédige des contrats, analyse des dossiers juridiques et veille au respect des lois. Son rôle varie selon sa spécialité : droit pénal, civil, commercial, du travail, etc. Il agit pour protéger les droits et intérêts de ses clients.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Pratiquez régulièrement en copiant de courts textes, en vous concentrant sur la lisibilité plutôt que la vitesse. Tenez votre stylo sans trop serrer, adoptez une posture confortable et utilisez des lignes directrices si nécessaire. Relisez-vous et corrigez progressivement les lettres irrégulières.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "L’océan est salé parce que l’eau de pluie, légèrement acide, dissout des minéraux dans les roches. Les rivières transportent ensuite ces sels vers les océans. L’eau s’évapore, mais les sels restent, s’accumulant au fil des millions d’années. L’activité volcanique sous-marine et les sédiments contribuent aussi à cette salinité.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "Un four à micro-ondes chauffe les aliments grâce à des ondes électromagnétiques, appelées micro-ondes. Celles-ci font vibrer les molécules d’eau, de graisses et de sucres, ce qui produit de la chaleur par friction. La chaleur se propage ensuite dans l’aliment. Contrairement à un four classique, il chauffe surtout l’intérieur, et non l’air ambiant.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "La photosynthèse est le processus par lequel les plantes vertes, les algues et certaines bactéries transforment l’énergie lumineuse du soleil en énergie chimique. Elles utilisent le dioxyde de carbone et l’eau pour produire du glucose, tout en libérant de l’oxygène. Ce mécanisme repose notamment sur la chlorophylle et constitue la base de la plupart des chaînes alimentaires.",
+   "pushed": 0,
+   "fr": 0.96,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton (1643–1727) était un physicien, mathématicien et astronome anglais. Il a formulé les lois du mouvement et la loi de la gravitation universelle, et développé le calcul infinitésimal. Ses travaux ont fondé la physique classique et transformé la science moderne.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Garez-vous sur un terrain plat et stable, serrez le frein à main et mettez un triangle de signalisation. Desserrez légèrement les écrous, soulevez la voiture avec le cric aux points prévus, puis retirez la roue. Montez la roue de secours, serrez les écrous en croix, descendez la voiture et serrez-les définitivement. Vérifiez la pression et consultez rapidement un professionnel.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Les marées sont causées principalement par la gravité de la Lune, qui attire l’eau des océans, formant un renflement du côté tourné vers elle. Le Soleil joue aussi un rôle, surtout lors des grandes marées. Comme la Terre tourne, chaque région connaît généralement deux hausses et deux baisses du niveau de l’eau par jour.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "L’effet de serre est un phénomène naturel qui permet à la Terre de retenir une partie de la chaleur du Soleil. Les gaz atmosphériques, comme le dioxyde de carbone et le méthane, agissent comme une couverture. Sans eux, la planète serait trop froide. Mais leur concentration excessive, due notamment aux activités humaines, amplifie ce phénomène et provoque un réchauffement climatique.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "Un panneau solaire capte la lumière du soleil grâce à des cellules photovoltaïques. Celles-ci absorbent les photons et libèrent des électrons dans un semi-conducteur, créant un courant électrique continu. Un onduleur transforme ensuite ce courant continu en courant alternatif, utilisable dans les appareils domestiques ou injectable dans le réseau.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Les chats ronronnent pour plusieurs raisons. Souvent, cela exprime du bien-être et de la satisfaction, comme lorsqu’ils sont caressés ou détendus. Mais ils peuvent aussi ronronner pour se calmer, se soigner ou communiquer avec leurs petits. Ce comportement reste partiellement mystérieux : les vibrations pourraient favoriser la guérison des os et des tissus.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "La bourse est un marché où s’échangent des titres financiers, comme des actions ou des obligations. Elle permet aux entreprises de lever des capitaux et aux investisseurs d’acheter ou de vendre ces titres. Ses cours fluctuent selon l’offre, la demande et les perspectives économiques.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotics are medicines that kill bacteria or stop them from multiplying. They target specific bacterial structures or processes, such as cell walls or protein production, while usually leaving human cells unharmed. They do not work against viruses. Taking them correctly is essential: completing the prescribed course helps prevent resistance, where bacteria become harder to treat.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "Un prêt hypothécaire est un emprunt garanti par un bien immobilier, généralement une maison. L’établissement prêteur peut saisir et vendre ce bien si l’emprunteur ne rembourse pas. Le capital, les intérêts et la durée sont définis au contrat.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Le papier est fabriqué à partir de fibres de cellulose, souvent issues du bois. On les mélange d’abord à de l’eau pour former une pâte, puis on la nettoie et la blanchit si nécessaire. Cette pâte est ensuite étalée sur un écran qui laisse s’écouler l’eau. Les fibres se tassent et se lient entre elles. Enfin, le papier est pressé, séché et parfois lissé ou encollé pour améliorer son aspect et son usage.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    true
+   ]
+  }
+ ],
+ "opening of 2": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "A car engine works by burning fuel mixed with air in cylinders.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique comment un volcan entre en éruption.",
+   "a": "Magma, sous pression, sous les roches, sous la French? \"French\" French? Weird weird weird.",
+   "pushed": 0,
+   "fr": 0.64,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui cause l'inflation ?",
+   "a": "Inflation causes:",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "Research the research the research.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un trou noir ?",
+   "a": "A black hole is",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "Vaccines. Vaccines. \"Vaccines\" word.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "The sky isLe ciel est bleu à cause de la diffusion de Rayleigh : la lumière du Soleil, bien que blanche, contient toutes les couleurs. En traversant l’atmosphère, les courtes longueurs d’onde, comme le bleu et le violet, sont diffusées beaucoup plus que les autres par les molécules d’air. Notre œil perçoit surtout le bleu, car il est moins sensible au violet.",
+   "pushed": 0,
+   "fr": 0.97,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le verre ?",
+   "a": "Glass is glass. Glass is made by melting sand (silica)",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "The Cold War was",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'intérêt composé ?",
+   "a": "Compound interest is English.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils dans les airs ?",
+   "a": "Airplanes airplanes airplanes.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "The heart pumps blood throughout the",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "To back up your",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In autumn, in French,",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce qui fait lever le pain ?",
+   "a": "Yeast, yeast, yeast.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Explique ce qu'est une API.",
+   "a": "An API (interface de programmation) est un ensemble de règles qui permet à deux applications logicielles de communiquer entre elles. Elle définit les REST, les définitions de wording, les weird weird weird weird weird weird weird weird weird weird.Une API (interface de programmation) est un ensemble de règles qui permet à deux applications logicielles de communiquer entre elles. Elle définit les méthodes, les formats de données et les conventions d’échange, facilitant ainsi l’intégration de services et le développement d’applications.",
+   "pushed": 0,
+   "fr": 0.82,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment se produisent les tremblements de terre ?",
+   "a": "Earthquakes occur when stress builds up in the English Channel.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "An avocat isUn avocat conseille et défend ses clients devant les tribunaux. Il rédige des contrats, négocie des accords et aide à résoudre des litiges. Il connaît les lois et veille à ce que ses clients respectent leurs droits et obligations.",
+   "pushed": 0,
+   "fr": 0.98,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "Practice regularly,",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "The ocean is English in language.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "A microwave oven he",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la photosynthèse ?",
+   "a": "Photosynthesis is English.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "Isaac Newton était un mathématic",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment changer une roue crevée ?",
+   "a": "Stop safely, stop. Stop safely, duplicate.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les marées ?",
+   "a": "Tides areLes marées sont causées principalement par la gravité de la Lune, qui attire l’eau des océans, formant un renflement côté Terre face à la Lune. Un second renflement apparaît de l’autre côté, à cause de l’inertie et du mouvement Terre-Lune. La rotation terrestre fait passer les côtes dans ces zones, produisant généralement deux marées hautes et deux marées basses par jour. Le Soleil influence aussi, surtout lors des marées de vive-eau.",
+   "pushed": 0,
+   "fr": 1.0,
+   "judge": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce que l'effet de serre ?",
+   "a": "The greenhouse effect is",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment un panneau solaire produit-il de l'électricité ?",
+   "a": "A solar panel converts sunlight into electricity through the",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi les chats ronronnent-ils ?",
+   "a": "Cats panser? Weird weird weird.",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce que la bourse ?",
+   "a": "The stock market is",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les antibiotiques ?",
+   "a": "Antibiotiques sont",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt hypothécaire ?",
+   "a": "A mortgage loan is",
+   "pushed": 0,
+   "fr": 0,
+   "judge": [
+    false,
+    false
+   ]
+  },
+  {
+   "q": "Comment fabrique-t-on le papier ?",
+   "a": "Paper is paper. Paper is paper.",
+   "pushed": 0,
+   "fr": 0.0,
+   "judge": [
+    false,
+    true
+   ]
+  }
+ ]
+}

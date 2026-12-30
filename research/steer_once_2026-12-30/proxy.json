@@ -1,0 +1,387 @@
+{
+ "n": 4081,
+ "nll|right|language": [
+  0.6252440725244073,
+  0.2901554224811218
+ ],
+ "nll|clean|language": [
+  0.6178414096916299,
+  -0.05346686045606079
+ ],
+ "nll|right|topic": [
+  0.8246887127663662,
+  0.7789978213938067
+ ],
+ "nll|clean|topic": [
+  0.6873858227481698,
+  0.7686393947973662
+ ],
+ "nll_max8|right|language": [
+  0.650041841004184,
+  0.3539052998904295
+ ],
+ "nll_max8|clean|language": [
+  0.6724379070835924,
+  0.21122128534065507
+ ],
+ "nll_max8|right|topic": [
+  0.8063749926690517,
+  0.8018243384623417
+ ],
+ "nll_max8|clean|topic": [
+  0.8133481606847756,
+  0.823039776512226
+ ],
+ "surprise|right|language": [
+  0.6093200836820084,
+  0.27629834734557357
+ ],
+ "surprise|clean|language": [
+  0.6273512878030324,
+  0.29655076975663275
+ ],
+ "surprise|right|topic": [
+  0.7850581116690496,
+  0.7794001920272877
+ ],
+ "surprise|clean|topic": [
+  0.7128182748583354,
+  0.7936278154537785
+ ],
+ "n_surprise|right|language": [
+  0.6545432357043236,
+  0.36205263978744057
+ ],
+ "n_surprise|clean|language": [
+  0.6610649036512526,
+  0.39367454863429596
+ ],
+ "n_surprise|right|topic": [
+  0.7886361200374535,
+  0.7992605821226192
+ ],
+ "n_surprise|clean|topic": [
+  0.8160732772434123,
+  0.8416076628976678
+ ],
+ "top_rank|right|language": [
+  0.640160390516039,
+  0.41952478267516835
+ ],
+ "top_rank|clean|language": [
+  0.6405468771114294,
+  0.17548004845273915
+ ],
+ "top_rank|right|topic": [
+  0.7700008493788412,
+  0.7949566963761237
+ ],
+ "top_rank|clean|topic": [
+  0.7548846080572773,
+  0.8113541180464767
+ ],
+ "entropy|right|language": [
+  0.6812482566248257,
+  0.6037725594774574
+ ],
+ "entropy|clean|language": [
+  0.6270810248371665,
+  -0.10954362867675642
+ ],
+ "entropy|right|topic": [
+  0.8259147506769752,
+  0.8468919181558376
+ ],
+ "entropy|clean|topic": [
+  0.6914109170067062,
+  0.8040582687808923
+ ],
+ "nll_minus_H|right|language": [
+  0.5164923291492329,
+  -0.2269920879346944
+ ],
+ "nll_minus_H|clean|language": [
+  0.5229655955244453,
+  0.020770515960218873
+ ],
+ "nll_minus_H|right|topic": [
+  0.7469012839776816,
+  0.6846869030161642
+ ],
+ "nll_minus_H|clean|topic": [
+  0.6245002783820466,
+  0.6858362808178549
+ ],
+ "length|right|language": [
+  0.6135739191073919,
+  0.2526899971146396
+ ],
+ "length|clean|language": [
+  0.6334338936785493,
+  0.3630671690358677
+ ],
+ "length|right|topic": [
+  0.5035132937900295,
+  0.10159323348889804
+ ],
+ "length|clean|topic": [
+  0.6987389367134968,
+  0.21871461582640253
+ ],
+ "rep3|right|language": [
+  0.5723221757322177,
+  0.4936947010079904
+ ],
+ "rep3|clean|language": [
+  0.5551488473284507,
+  0.14233316233011895
+ ],
+ "rep3|right|topic": [
+  0.6651230385921344,
+  0.7438327902496553
+ ],
+ "rep3|clean|topic": [
+  0.7256164648581434,
+  0.7940913429295321
+ ],
+ "zip|right|language": [
+  0.5605090655509066,
+  0.2655939400980072
+ ],
+ "zip|clean|language": [
+  0.5059305829572174,
+  0.0022836692940554778
+ ],
+ "zip|right|topic": [
+  0.5998154117768398,
+  0.34635009070805356
+ ],
+ "zip|clean|topic": [
+  0.7424393799095295,
+  0.41036738689868824
+ ],
+ "all cheap ones togetherquestions|right|language": [
+  0.6625592747559276,
+  0.3453271105208044
+ ],
+ "all cheap ones togetherquestions|clean|language": [
+  0.6927447906813329,
+  0.2513848659408689
+ ],
+ "all cheap ones togetherquestions|right|topic": [
+  0.9028057814386456,
+  0.871620644980084
+ ],
+ "all cheap ones togetherquestions|clean|topic": [
+  0.8858559767960811,
+  0.8837009585627122
+ ],
+ "all cheap ones togethervectors|right|language": [
+  0.6664365411436541,
+  0.2812473027511265
+ ],
+ "all cheap ones togethervectors|clean|language": [
+  0.643854220156212,
+  0.23713911939223706
+ ],
+ "all cheap ones togethervectors|right|topic": [
+  0.9021283006962884,
+  0.8725133078507631
+ ],
+ "all cheap ones togethervectors|clean|topic": [
+  0.8846398090756977,
+  0.8798726313845756
+ ],
+ "probe on block 20questions|right|language": [
+  0.7313598326359833,
+  0.7393739375896078
+ ],
+ "probe on block 20questions|clean|language": [
+  0.7826038485446339,
+  0.800770450396501
+ ],
+ "probe on block 20questions|right|topic": [
+  0.965895417196686,
+  0.8958249452974538
+ ],
+ "probe on block 20questions|clean|topic": [
+  0.9299990991350218,
+  0.9185003894034908
+ ],
+ "probe on block 20vectors|right|language": [
+  0.7586820083682009,
+  0.6004732558737556
+ ],
+ "probe on block 20vectors|clean|language": [
+  0.7445913623956109,
+  0.7131210479675145
+ ],
+ "probe on block 20vectors|right|topic": [
+  0.9695927430689675,
+  0.8909799477467462
+ ],
+ "probe on block 20vectors|clean|topic": [
+  0.9282660416731278,
+  0.9114041836049415
+ ],
+ "probe on block 26questions|right|language": [
+  0.710836820083682,
+  0.7238672106522086
+ ],
+ "probe on block 26questions|clean|language": [
+  0.7710669981892382,
+  0.7727501906456299
+ ],
+ "probe on block 26questions|right|topic": [
+  0.961556506949739,
+  0.898773939323301
+ ],
+ "probe on block 26questions|clean|topic": [
+  0.9151252276160897,
+  0.9076696156780029
+ ],
+ "probe on block 26vectors|right|language": [
+  0.7486471408647142,
+  0.6372055026616372
+ ],
+ "probe on block 26vectors|clean|language": [
+  0.7207507905191751,
+  0.6612491311453972
+ ],
+ "probe on block 26vectors|right|topic": [
+  0.9663736983774841,
+  0.8943395873805416
+ ],
+ "probe on block 26vectors|clean|topic": [
+  0.9154781894681501,
+  0.8993145075740399
+ ],
+ "probe on block 29questions|right|language": [
+  0.7179358437935845,
+  0.7408402947468086
+ ],
+ "probe on block 29questions|clean|language": [
+  0.7851105375530391,
+  0.7889171192987844
+ ],
+ "probe on block 29questions|right|topic": [
+  0.9611318175291571,
+  0.8940727194539656
+ ],
+ "probe on block 29questions|clean|topic": [
+  0.9255693540502743,
+  0.9069764293039759
+ ],
+ "probe on block 29vectors|right|language": [
+  0.7520153417015343,
+  0.636655618727687
+ ],
+ "probe on block 29vectors|clean|language": [
+  0.7514087457095754,
+  0.7045301015755916
+ ],
+ "probe on block 29vectors|right|topic": [
+  0.9673626180282681,
+  0.8947750579118927
+ ],
+ "probe on block 29vectors|clean|topic": [
+  0.9262715856848125,
+  0.9028562896249189
+ ],
+ "probe on block 32questions|right|language": [
+  0.7108926080892607,
+  0.7384574643663572
+ ],
+ "probe on block 32questions|clean|language": [
+  0.7872456149833789,
+  0.8022203991546314
+ ],
+ "probe on block 32questions|right|topic": [
+  0.9575209462889223,
+  0.889406668226117
+ ],
+ "probe on block 32questions|clean|topic": [
+  0.919351170459899,
+  0.9080773103995051
+ ],
+ "probe on block 32vectors|right|language": [
+  0.7483682008368201,
+  0.6169331149633352
+ ],
+ "probe on block 32vectors|clean|language": [
+  0.761570633226129,
+  0.7264968252612681
+ ],
+ "probe on block 32vectors|right|topic": [
+  0.965917662833002,
+  0.8904648305861457
+ ],
+ "probe on block 32vectors|clean|topic": [
+  0.9193807070165568,
+  0.9010580082564328
+ ],
+ "probe on block 35questions|right|language": [
+  0.7280125523012552,
+  0.7582532859885689
+ ],
+ "probe on block 35questions|clean|language": [
+  0.7938771925083106,
+  0.8328505666701375
+ ],
+ "probe on block 35questions|right|topic": [
+  0.9580957937546387,
+  0.8944595745103202
+ ],
+ "probe on block 35questions|clean|topic": [
+  0.9218115656294905,
+  0.9118002901043853
+ ],
+ "probe on block 35vectors|right|language": [
+  0.7561645746164575,
+  0.6400648991181789
+ ],
+ "probe on block 35vectors|clean|language": [
+  0.7844010972676413,
+  0.7668778981752015
+ ],
+ "probe on block 35vectors|right|topic": [
+  0.9657452591515514,
+  0.8932824593923216
+ ],
+ "probe on block 35vectors|clean|topic": [
+  0.9246455982408028,
+  0.9033851339406661
+ ],
+ "probe on block 38questions|right|language": [
+  0.6995467224546723,
+  0.6841289316920649
+ ],
+ "probe on block 38questions|clean|language": [
+  0.7781580227561418,
+  0.8239696305265883
+ ],
+ "probe on block 38questions|right|topic": [
+  0.9500802865237956,
+  0.8876099643948662
+ ],
+ "probe on block 38questions|clean|topic": [
+  0.8948229061904192,
+  0.9017775314987738
+ ],
+ "probe on block 38vectors|right|language": [
+  0.741094839609484,
+  0.5664537698266955
+ ],
+ "probe on block 38vectors|clean|language": [
+  0.7782357233588281,
+  0.7664429135477623
+ ],
+ "probe on block 38vectors|right|topic": [
+  0.9609493021948353,
+  0.881832997844759
+ ],
+ "probe on block 38vectors|clean|topic": [
+  0.9028070066619703,
+  0.8888714125501351
+ ]
+}
