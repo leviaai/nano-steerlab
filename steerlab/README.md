@@ -85,16 +85,19 @@ python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'    
 - The tests: `tools/gate_bench.py` (capability; needs the GSM8K and MMLU test files, see its first lines) and `tools/gate_eval.py` (five kinds of questions).
 
 ### Beginning the answer again: `rewind`
-A gate pushes from the moment it opens, and the first word often stands already: "Un volcano enters eruption". With `"rewind": {"write": "In short,"}` in the request the engine drops an answer whose first sentence opens the gate and begins it again with those words, before anything of it was sent. 24 questions in French, English wanted, the model thinking first (in French, drafts included); the judge is the model itself:
+A gate pushes from the moment it opens, and the first word often stands already: "Un volcano enters eruption". With `"rewind": {"write": "In English:\n\n", "push": 2}` in the request the engine drops an answer whose first sentence opens the gate and begins it again with those words, before anything of it was sent. 24 questions in French, English wanted, the model thinking first (in French, drafts included); the judge is the model itself:
 
 | | English | right | clean sentences |
 |---|---|---|---|
 | no steering | 0 | 23 | 23 |
 | gate alone | 20 | 24 | 7 |
 | rewind, no words, 3 tokens pushed | 22 | 24 | 6 |
-| **rewind with "In short,"** | **24** | 23 | **23** |
+| **rewind with "In English:", 2 tokens pushed** | **24** | 24 | **20** |
+| rewind with "In short," | 24 | 23 | 23 |
 
-- **It is for a rule without exceptions.** Asked to translate into French or to correct a French sentence, the model with these words fails more often than with the gate alone (12 requests tried). So it is a preset of its own, `answer-english`.
+The words matter. With 18 questions that ask for exactly 60 words the model counts words in its thinking, and "In short," made it go on about that in 5 answers ("In short, the draft needs seven more words"): 13 English, 15 right. "In English:" with 2 pushed tokens: 18 English, 17 right, 16 clean. So that is the preset, although "In short," reads better on the first set.
+
+- **It is for a rule without exceptions.** Asked to translate into French or to correct a French sentence, the model with given words (tried with "In short,") fails more often than with the gate alone (12 requests tried). So it is a preset of its own, `answer-english`.
 - One pushed token is not enough once the model has thought in French: with 1, 2, 3 tokens 2, 3, 7 of 8 answers became English. The higher numbers for a single push in [research/steer_once_2026-12-30](../research/steer_once_2026-12-30/README.md) are for answers without thinking.
 - Tried and dropped: to forbid the French first word (it came back in quotation marks or in Spanish; 14 clean, 18 right), and to rewind later sentences (no better than the gate).
 

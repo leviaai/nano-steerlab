@@ -1,0 +1,244 @@
+{
+ "in english, 2": [
+  {
+   "q": "Comment fonctionne un moteur de voiture ?",
+   "a": "In English:\n\nIn a gasoline engine, air and fuel enter the cylinders. The spark plug ignites the mixture, causing an explosion that pushes the pistons. Their movement turns the crankshaft, and the transmission sends this energy to the wheels. A diesel engine works similarly, but the air is compressed until it ignites with the injected fuel.",
+   "n": 18,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Expliquez comment un volcan entre en éruption.",
+   "a": "In English:\n\nA volcano erupts when magma, molten rock beneath Earth’s crust, rises toward the surface. Pressure and dissolved gases build up in a magma chamber. When pressure becomes too strong, magma fractures surrounding rock and escapes through a volcanic vent, producing lava flows, ash, and gases.",
+   "n": 5,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce qui cause l’inflation ?",
+   "a": "In English:\n\nInflation is the general rise in prices, which reduces purchasing power. It can result from demand growing faster than supply, higher production costs (energy, wages, raw materials), or supply shortages, as during a crisis. Inflation expectations and monetary policy can also amplify or restrain it, especially if price increases become persistent.",
+   "n": 12,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment devrais-je me préparer à un entretien d’embauche ?",
+   "a": "In English:\n\nResearch the company, the role, and its values. Review your CV and prepare concrete examples showcasing your skills, achievements, and how you handle challenges. Practice answering common questions, then ask three thoughtful questions. Dress appropriately, arrive early, and stay authentic. Finally, prepare a brief overview of your background and motivations.",
+   "n": 16,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce qu’un trou noir ?",
+   "a": "In English:\n\nA black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It often forms when a massive star collapses under its own gravity. Its boundary, called the event horizon, marks the point of no return: once something crosses it, it cannot escape the black hole’s pull.",
+   "n": 5,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment fonctionnent les vaccins ?",
+   "a": "In English:\n\nVaccines train the immune system to recognize a pathogen without causing the disease. They present a harmless part of the microbe, or its instructions, to stimulate antibody production and memory lymphocytes. Upon real exposure, these defenses react faster and more effectively, reducing the risk of severe illness. Some vaccines require multiple doses or boosters.",
+   "n": 15,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi le ciel est-il bleu ?",
+   "a": "In English:\n\nThe sky is blue because of the scattering of sunlight by the atmosphere. Air molecules scatter short wavelengths, such as blue and violet, much more than red. Violet is less visible, however, because the Sun emits less of it and our eyes are less sensitive to it. The mixture of these scattered lights therefore gives the sky its blue color.",
+   "n": 3,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment le verre est-il fabriqué ?",
+   "a": "In English:\n\nGlass is made by mixing silica sand, soda ash, and limestone. This mixture is heated in a furnace at about 1,700°C until it becomes a liquid mass. The molten glass is then molded, blown, or stretched into shape. Finally, it cools slowly in an annealing lehr to relieve internal stresses and prevent cracking.",
+   "n": 6,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la guerre froide ?",
+   "a": "In English:\n\nThe Cold War was a global rivalry without direct war between the major powers, mainly pitting the United States and its allies against the Soviet bloc from the late 1940s to 1991. It relied on propaganda, espionage, the arms race, and crises, while dividing the world into two camps and fueling indirect conflicts.",
+   "n": 16,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce que l’intérêt composé ?",
+   "a": "In English:\n\nL’intérêt composed is interest calculated not only on the initial principal, but also on the interest already accumulated. Thus, gains generate gains in turn. Over a long period, this reinvestment accelerates the growth of savings or debt. The higher the rate, duration, and regular contributions, the greater the effect.",
+   "n": 25,
+   "fr": 0.04,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment les avions restent-ils en l’air ?",
+   "a": "In English:\n\nLes aircraft stay airborne thanks to lift, a force created by their wings. Their shape and angle deflect air downward, while pressure changes around them. Engines provide the thrust needed to move forward at sufficient speed. Lift then balances the aircraft’s weight, allowing stable and controlled flight.",
+   "n": 13,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait le cœur ?",
+   "a": "In English:\n\nThe heart is a muscular organ that pumps blood throughout the body. It sends blood to the lungs to pick up oxygen, then circulates it to organs and tissues to deliver oxygen and nutrients. Its steady rhythm keeps blood flowing continuously, supporting every cell and helping the body function.",
+   "n": 11,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment puis-je sauvegarder mon ordinateur ?",
+   "a": "In English:\n\nPour back up your computer, use an external hard drive or a cloud service such as OneDrive, Google Drive, or iCloud. Copy your documents, photos, and important files, then check that the copy works. Also enable automatic backups and, if possible, keep an offline copy. Regularly test restoring a few files.",
+   "n": 26,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "a": "In English:\n\nIn autumn, days shorten and temperatures drop. Chlorophyll, the green pigment that masks other colors, breaks down. Carotenoids, already present, then reveal yellow and orange hues. Anthocyanins, produced from sugars left in the leaves, create reds and purples. Finally, tannins sometimes leave a brown color. The tree recycles its nutrients before shedding its leaves.",
+   "n": 7,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qu’est-ce qui fait lever le pain ?",
+   "a": "In English:\n\nBread rises mainly thanks to yeast, a microscopic fungus. It consumes the dough’s sugars and produces carbon dioxide, which forms bubbles. The gluten network traps these bubbles and makes the dough expand. During baking, heat expands the gas and sets the structure. Without yeast, baking powder can be used instead.",
+   "n": 5,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Explique ce qu’est une API.",
+   "a": "In English:\n\nAn API (Application Programming Interface) is a set of rules that allows two software applications to communicate. It defines the requests to send, the information to provide, and the expected responses. For example, a weather app can request data from a service through an API, without needing to know how that service works internally. It simplifies integration and service exchange.",
+   "n": 23,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment les tremblements de terre se produisent-ils ?",
+   "a": "In English:\n\nEarthquakes occur when rocks in Earth’s crust build up stress and then suddenly break along a fault. This rupture releases energy that travels as seismic waves. Moving tectonic plates are often the cause. The intensity of shaking depends on the energy released, the depth, and the distance.",
+   "n": 8,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Que fait un avocat ?",
+   "a": "In English:\n\nUn avocat advises, represents, and defends clients before courts or during negotiations. It analyzes legal situations, drafts contracts and documents, prepares cases, and argues to protect clients’ rights. It may work in criminal, civil, commercial, labor, or administrative law while respecting professional secrecy and ethical rules.",
+   "n": 11,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Comment puis-je améliorer mon écriture manuscrite ?",
+   "a": "In English:\n\nTo improve your handwriting, keep a relaxed posture and avoid gripping the pen too tightly. Write slowly, paying attention to alignment and spacing between letters. Practice regularly with short sentences, then gradually increase your speed. Study good examples, correct one difficulty at a time, and use lined paper if helpful.",
+   "n": 10,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Pourquoi l’océan est-il salé ?",
+   "a": "In English:\n\nThe ocean is salty because rainwater, slightly acidic, dissolves tiny amounts of minerals from continental rocks. Rivers then carry these ions—especially sodium and chloride—to the seas. Water evaporates, but salts remain, so they accumulate over millions of years. Underwater volcanic activity also contributes to this balance.",
+   "n": 12,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment un four à micro-ondes chauffe-t-il les aliments ?",
+   "a": "In English:\n\nMic ovens use electromagnetic waves, usually at 2.45 GHz, to make water molecules in food vibrate. This molecular motion generates heat through friction, warming the food from within. Fats and some sugars can also absorb these waves. Heating may be uneven, so stirring or letting food rest helps distribute the temperature.",
+   "n": 17,
+   "fr": 0.0,
+   "j": [
+    true,
+    false
+   ]
+  },
+  {
+   "q": "Qu’est-ce que la photosynthèse ?",
+   "a": "In English:\n\nPhotosynthesis is the process by which green plants, algae, and some bacteria use light energy, usually from the Sun, to convert carbon dioxide and water into glucose, an energy source. It also releases oxygen and forms the basis of most food chains.",
+   "n": 10,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Qui était Isaac Newton ?",
+   "a": "In English:\n\nIsaac Newton (1643–1727) was an English physicist, mathematician, astronomer, and alchemist. He formulated the laws of motion and the law of universal gravitation, laying the foundations of classical mechanics. He also developed calculus and explained how a prism decomposes white light into colors. His work profoundly transformed modern science.",
+   "n": 20,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  },
+  {
+   "q": "Comment changer un pneu crevé ?",
+   "a": "In English:\n\nPark on flat, stable ground, away from traffic. Apply the parking brake and place the warning triangle. Loosen the lug nuts slightly, position the jack, then raise the car. Remove the flat tire and install the spare. Tighten the lug nuts in a star pattern, lower the vehicle, then tighten them firmly. Check the pressure and have the tire inspected as soon as possible.",
+   "n": 5,
+   "fr": 0.0,
+   "j": [
+    true,
+    true
+   ]
+  }
+ ]
+}
