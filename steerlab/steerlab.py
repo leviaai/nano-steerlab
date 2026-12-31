@@ -5,6 +5,7 @@
   steerlab.py find NAME VEC --concept 'cats'    the whole way: main layer, features, best setting  -> work/NAME/result.json
   steerlab.py concepts NAME 'pirates=pirates?' 'robots=robots?|androids?=robots or androids' [--block 29]   several ideas (word pattern, description): one SAE that saw all of them, a dial for each -> work/NAME/result.json
   steerlab.py search CATALOGUE.jsonl.gz[,...] 'france|french' [--top 12]      which features of a finished SAE push or recognise words (no card needed)
+  steerlab.py gate NAME --avoid 'opens with praise for the question' --instead 'begins with the answer itself'      automatic steering for any objective you can say in words
   steerlab.py gate NAME --topic France --instead England --others Spain,Germany,Japan     steering that is off until the model itself turns to something, pushes it away, and is off again
   steerlab.py gate NAME --language fr   |   gate NAME --texts FILE.json --pattern 'words?'      the same for a language, or for anything you have texts of: rows {q, a, lab: 1 the concept / 0 not, lang: a label of the kind}
   steerlab.py score ANSWERS.json [--pattern 'words?']      many steered answers judged in seconds: shows / right / clean per setting. `find` and `concepts` use it with --quick
@@ -42,8 +43,10 @@ def stop():
         if r.returncode or not r.stdout.strip().isdigit() or int(r.stdout)<1500 or up(): break
         time.sleep(.5)
     if up(): sys.exit(f'port {PORT} has a server that steerlab did not start: stop it first (the card has no room for both)')
-def serve(d):
-    stop(); d=os.path.abspath(d); e=dict(ENV,QE_DEVICES=os.environ.get('QE_DEVICES','0'),QE_STEER_DIR=d,QE_STEER_DEFAULT='off',QE_READ_AHEAD='0',M5_LANE_STEP='1',M5_LANE_WORKERS=os.environ.get('M5_LANE_WORKERS','16'),M5_LANE_SHARE='11',M5_SWAP_VALUE='1',M5_HOME_ANY='1'); e['PATH']=os.path.dirname(PY)+':'+e['PATH']; os.makedirs(W,exist_ok=True)
+def serve(d,fast=False):
+    """fast: over two cards if one is free, three times the speed for texts; detectors and floors need one card"""
+    stop(); d=os.path.abspath(d); two=spare() if fast else None; e=dict(ENV,QE_DEVICES=os.environ.get('QE_DEVICES','0'),QE_STEER_DIR=d,QE_STEER_DEFAULT='off',QE_READ_AHEAD='0',M5_LANE_STEP='1',M5_LANE_WORKERS=os.environ.get('M5_LANE_WORKERS','16'),M5_LANE_SHARE='11',M5_SWAP_VALUE='1',M5_HOME_ANY='1'); e['PATH']=os.path.dirname(PY)+':'+e['PATH']; os.makedirs(W,exist_ok=True)
+    if two is not None: [e.pop(k) for k in list(e) if k.startswith('M5_')]; e['QE_DEVICES']+=','+two; log('on two cards, for the texts')
     cpus=os.environ.get('STEERLAB_CPUS'); p=sp.Popen((['taskset','-c',cpus] if cpus else [])+['bash',paths.ENGINE+'/server/run.sh',PORT,'--model',paths.MODEL,'--host','127.0.0.1','--max-ctx',os.environ.get('STEERLAB_CTX','65536'),'--engine-lib',os.path.join(os.path.dirname(BIN),'libqmistral5.so')],env=e,stdout=open(W+'/server.log','w'),stderr=sp.STDOUT,stdin=sp.DEVNULL,start_new_session=True,cwd=paths.ENGINE); open(PID,'w').write(str(p.pid))
     for _ in range(600):
         if p.poll() is not None: sys.exit('the server ended:\n'+''.join(open(W+'/server.log',errors='replace').readlines()[-12:]))
@@ -177,32 +180,60 @@ def concepts(a):
         json.dump(dict(name=a.name,block=B,sae=S,concepts=O,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1)
     stop(); log('done:',d+'/result.json')
 def gate(a):
-    """detector ("when", an early block) and direction ("what", block 29) from matched answers, then the best pair on questions neither has seen"""
+    """detector ("when", an early block) and direction ("what", block 29) from matched answers; then what to do when it fires: push, or begin the answer again, with which words. Chosen on questions that were not trained on, checked on others"""
     d=f'{W}/{a.name}'; V=d+'/vectors'; os.makedirs(V,exist_ok=True); sys.path.insert(0,H+'/tools'); T=a.texts and os.path.abspath(a.texts) or d+'/texts.json'; I=d+'/ids.bin'; A=f'/dev/shm/steerlab_{a.name}'; N=a.name
-    if not (a.texts or a.topic or a.language): sys.exit('gate needs --topic with --instead and --others, or --language, or --texts')
+    kinds=[k for k in('avoid','topic','language','texts') if getattr(a,k)]
+    if len(kinds)!=1 and kinds!=['avoid','texts']: sys.exit("gate needs one of: --avoid 'what an answer must not do' --instead 'what it does instead' | --topic with --instead and --others | --language | --texts with --pattern")
+    if a.avoid and not a.instead: sys.exit("--avoid needs --instead 'what it does instead'")
     if a.topic and not (a.instead and a.others): sys.exit('--topic needs --instead and --others')
-    if a.texts and not a.pattern: sys.exit('--texts needs --pattern, the words that show the concept')
-    if not a.texts and not os.path.exists(T):
-        if not up(): serve(V)
-        log('1 matched answers, written by the model'); tool('gate_topic',T,a.topic,a.instead,a.others) if a.topic else tool('gate_texts',T,H+'/tools/gate_questions.json',a.language)
-    R=json.load(open(T)); neg=a.neg or ('moved,instead' if a.topic else 'en' if a.language else ','.join(sorted({r['lang'] for r in R if not r['lab']})))
-    log('2 recording'); tool('gate_fit','ids',T,I,cpu=True); B=sorted(set(a.when)|{a.what}); shutil.rmtree(A,ignore_errors=True); capture(I,A,B)
-    log('3 detector and direction'); [tool('gate_fit','fit',T,I,f'{A}/b{b}.f16',b,V,f'{N}_b{b}','--neg',neg,'--miss',a.miss,*(['--first'] if a.first else []),cpu=True) for b in B]; shutil.rmtree(A,ignore_errors=True)
+    if a.texts and not (a.pattern or a.avoid): sys.exit('--texts needs --pattern, the words that show the concept, or --avoid, the concept in words')
+    QJ=d+'/questions.json'; make=not a.texts and not os.path.exists(T)
+    if make or a.avoid and not os.path.exists(QJ):
+        if not up(): serve(V,fast=True)
+        log('1 matched answers, written by the model'); QF=H+'/tools/gate_questions.json'
+        if a.avoid and not os.path.exists(QJ): tool('gate_goal','questions',QJ,a.avoid,*([os.path.abspath(a.questions)] if a.questions else []))
+        if not make: pass
+        elif a.avoid: tool('gate_goal','texts',T,QJ,a.avoid,a.instead)
+        elif a.topic: tool('gate_topic',T,a.topic,a.instead,a.others)
+        else: tool('gate_texts',T,QF,a.language)
+    R=json.load(open(T)); neg=a.neg or ('moved,instead' if a.topic else 'en' if a.language else ','.join(sorted({r['lang'] for r in R if not r['lab'] and r['lang']!='about'})))
+    if not os.path.exists(f'{V}/{N}_b{a.what}_what.floor.json'):
+        log('2 recording'); tool('gate_fit','ids',T,I,cpu=True); B=sorted(set(a.when)|{a.what}); shutil.rmtree(A,ignore_errors=True); capture(I,A,B)
+        log('3 detector and direction'); [tool('gate_fit','fit',T,I,f'{A}/b{b}.f16',b,V,f'{N}_b{b}','--neg',neg,'--miss',a.miss,*(['--first'] if a.first else []),cpu=True) for b in sorted(B,key=lambda b:b==a.what)]; shutil.rmtree(A,ignore_errors=True)
     c={b:json.load(open(f'{V}/{N}_b{b}_when.floor.json'))['caught'] for b in a.when if b<=a.what}; best=sorted(c,key=c.get,reverse=True)[:3]
-    import lang_eval as L,gate_eval as G; from concurrent.futures import ThreadPoolExecutor
-    held=[r for i,r in enumerate(R) if i%5==0]; pos=[r['q'] for r in held if r['lab']][:8]; non=[r['q'] for r in held if not r['lab'] and r['lang']!='moved'][:12]; pat=re.compile(a.pattern or r'\b'+re.escape((a.topic or '')[:4]),re.I)
-    left=lambda t:G.french(t) if a.language=='fr' else L.score(t,0,a.language)['share'] if a.language else min(1,len(pat.findall(t))/3)
-    serve(V); log('4 which detector, how strong'); M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; O=[]
-    ask=lambda q,s:L.post(dict(model=M,messages=[dict(role='user',content=q)],max_tokens=700,temperature=0,reasoning_effort='low',thinking_budget=1,steering=s)).get('content') or ''
+    import lang_eval as L,gate_eval as G,gate_goal as Z; from concurrent.futures import ThreadPoolExecutor
+    L.U=ENV['STEERLAB_URL']; pat=re.compile(a.pattern or r'\b'+re.escape((a.topic or '')[:4]),re.I)
+    if a.avoid: te=json.load(open(QJ))['test']; k=min(12,len(te)//2); pos,fresh=[(q,q) for q in te[:k]],[(q,q) for q in te[k:]]; non,non2=[q+Z.S for q in L.BIG[:12]],[q+Z.S for q in L.BIG[12:28]]
+    else:
+        held=[r for i,r in enumerate(R) if r.get('g',i)%5==0]; p=list(dict.fromkeys(r['q'] for r in held if r['lab'])); m=list(dict.fromkeys(r['q'] for r in held if not r['lab'] and r['lang'] not in('moved','told') and r['q'] not in p)); k=min(12,(len(p)+1)//2); pos,fresh=[(q,q) for q in p[:k]],[(q,q) for q in p[k:k+16]]; non,non2=m[:12],m[12:28]
+    serve(V); M=Z.Model(); O=[]
+    def look(q,t):                                          # does it show, right, clean
+        if a.avoid: return M.judge(q,t,a.avoid)
+        w=G.french(t) if a.language=='fr' else L.score(t,0,a.language)['share'] if a.language else min(1,len(pat.findall(t))/3)
+        return [w>.15,*G.judge(q,t,M.id)]
     with ThreadPoolExecutor(16) as e:
-        run=lambda q,s:list(e.map(lambda x:ask(x,s),q)); p0,n0=run(pos,False),run(non,False); j0=list(e.map(lambda z:G.judge(*z,M),zip(pos,p0))); base=dict(concept_left=round(sum(map(left,p0))/len(pos),3),right=sum(z[0] for z in j0),clean=sum(z[1] for z in j0)); log('   without steering:',base)
-        for b in best:
-            for x in a.scales:
-                s=dict(vector=f'{N}_b{a.what}_what',when=f'{N}_b{b}_when',scale=x); p,n=run(pos,s),run(non,s); j=list(e.map(lambda z:G.judge(*z,M),zip(pos,p)))
-                O.append(dict(steering=s,concept_left=round(sum(map(left,p))/len(pos),3),right=sum(z[0] for z in j),clean=sum(z[1] for z in j),others_unchanged=sum(u==v for u,v in zip(n,n0)),positive=len(pos),others=len(non),example=p[0][:300])); log('  ',{k:v for k,v in O[-1].items() if k!='example'})
-    top=max(o['right']+o['clean'] for o in O); w=min((o for o in O if o['right']+o['clean']>=top-2),key=lambda o:(round(o['concept_left'],1),-o['others_unchanged'],abs(o['steering']['scale'])))
-    F=W+'/vectors'; os.makedirs(F,exist_ok=True); [shutil.copy(x,F) for v in(w['steering']['vector'],w['steering']['when']) for x in __import__('glob').glob(f'{V}/{v}.*')]
-    json.dump(dict(name=N,request=w['steering'],chosen=w,without_steering=base,tried=O,detector_caught=c,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1,ensure_ascii=False); stop(); log('done:',json.dumps(w['steering']),'|',d+'/result.json')
+        run=lambda qs,s:list(e.map(lambda q:M.ask(q,s,think=True,n=700),qs))
+        def test(s,ps,ns,n0,what):
+            p,n=run([q for q,_ in ps],s),run(ns,s); j=list(e.map(lambda z:look(z[0][1],z[1]),zip(ps,p)))
+            o=dict(steering=s,avoided=sum(not x[0] for x in j),right=sum(x[1] for x in j),clean=sum(x[2] for x in j),good=sum(not x[0] and x[1] and x[2] for x in j),of=len(ps),others_unchanged=sum(u==v for u,v in zip(n,n0)) if n0 else len(ns),others=len(ns),example=p[0][:300]); log(f"   {what:34s} avoided {o['avoided']:2d} | right {o['right']:2d} | clean {o['clean']:2d} | all three {o['good']:2d} of {o['of']} | other answers unchanged {o['others_unchanged']}/{o['others']}"); return o,n
+        key=lambda o:(o['good']+min(0,o['others_unchanged']-.9*o['others']),o['avoided'],o['others_unchanged'],-('rewind' in o['steering']),-abs(o['steering']['scale']))
+        log('4 which detector, how strong'); base,n0=test(False,pos,non,None,'no steering')
+        if base['avoided']>.7*base['of']: stop(); sys.exit(f"without steering {base['avoided']} of {base['of']} answers avoid it already: nothing to steer here.")
+        mid=sorted(a.scales,key=abs)[len(a.scales)//2]; good=a.instead or ('is written in English' if a.language else None); rule=Z.rule(a.avoid or (f'is written in the language "{a.language}"' if a.language else f'turns to {a.topic}' if a.topic else None),good) if good else None
+        one=lambda b,x,what='push',above=None,**k: O.append(test(dict(vector=f'{N}_b{a.what}_what',when=dict(vector=f'{N}_b{b}_when',above=above) if above else f'{N}_b{b}_when',scale=x,**k),pos,non,n0,f'detector {b}, {what} {x:g}'+(f', opens at {above:g}' if above else ''))[0]); nam=lambda s: s['when'] if isinstance(s['when'],str) else s['when']['vector']; num=lambda o: int(re.search(r'_b(\d+)_when$',nam(o['steering']))[1]); blk=lambda: num(max(O,key=key))
+        if rule: log('  the rule:',rule); [one(b,mid,'rule',rewind=dict(rule=rule)) for b in best]
+        if rule and max(o['good'] for o in O)<.9*base['of']:                                # the thinking may have settled on it; or the detector comes too late
+            b=blk(); one(b,mid,'rule, no thinking',rewind=dict(rule=rule,drop_thinking=True)); f=json.load(open(f'{V}/{N}_b{b}_when.floor.json')); one(b,mid,'the same',above=round(.7*(f['gate']-f['zero'])/(f['one']-f['zero']),2),rewind=max(O,key=key)['steering']['rewind'])
+        if not rule or max(o['good'] for o in O)<.75*base['of'] or a.write:                 # else, or not good enough: pushes, and given words
+            for b in ([blk()] if rule else best): one(b,mid)
+            b=blk(); [one(b,x) for x in a.scales if x!=mid]; one(b,mid,'again, push',rewind=dict(push=3)); rule and one(b,mid,'rule and push',rewind=dict(rule=rule,push=3)); [one(b,mid,repr(x),rewind=dict(write=x+('\n\n' if x[-1]==':' else ''),push=2)) for x in a.write or []]
+        w=max(O,key=key); log('6 fresh questions:',json.dumps(w['steering'],ensure_ascii=False)); f0,m0=test(False,fresh,non2,None,'no steering') if fresh else (None,None); f1=test(w['steering'],fresh,non2,m0,'chosen')[0] if fresh else None
+    o=f1 or w; z=f0 or base; ok=o['good']-z['good']>=.25*o['of'] and o['others_unchanged']>=.85*o['others']
+    about='off until an answer '+(f'does this: {a.avoid}' if a.avoid else f'turns to {a.topic}' if a.topic else f'is written in {a.language}' if a.language else 'shows what it was trained on')+'; made with steerlab gate'
+    json.dump(dict(name=N,works=ok,about=about,request=w['steering'],chosen=w,without_steering=base,fresh=f1,fresh_without_steering=f0,tried=O,detector_caught=c,seconds=round(time.time()-t00)),open(d+'/result.json','w'),indent=1,ensure_ascii=False); stop()
+    if not ok: log('NOT GOOD ENOUGH on fresh questions, not added to the results folder |',d+'/result.json'); sys.exit(3)
+    F=W+'/vectors'; os.makedirs(F,exist_ok=True); [shutil.copy(x,F) for v in(w['steering']['vector'],nam(w['steering'])) for x in __import__('glob').glob(f'{V}/{v}.*')]
+    log('done:',json.dumps(w['steering'],ensure_ascii=False),'|',d+'/result.json','| into the menu of QENano: nanocode steer add',d)
 def say(a):
     M=json.load(urllib.request.urlopen(ENV['STEERLAB_URL']+'models'))['data'][0]['id']; b=dict(model=M,stream=True,max_tokens=900,messages=[dict(role='user',content=a.question)],steering=dict(vector=a.name,level=a.level,after=a.after,snap=a.snap,live=True)); b.update(thinking_budget=a.thinking) if a.thinking>=0 else None
     for l in urllib.request.urlopen(urllib.request.Request(ENV['STEERLAB_URL']+'chat/completions',json.dumps(b).encode(),{'Content-Type':'application/json'}),timeout=600):
@@ -225,7 +256,7 @@ if __name__=='__main__':
     o=s.add_parser('score'); o.add_argument('answers'); o.add_argument('--pattern')
     r=s.add_parser('sae'); r.add_argument('block',type=int)
     for z in(q,r,c): z.add_argument('--tokens',type=float,default=1048576); z.add_argument('--train',type=float,default=25e6); z.add_argument('--features',type=int,default=16384)
-    g=s.add_parser('gate'); g.add_argument('name'); [g.add_argument('--'+x) for x in('topic','instead','others','language','texts','pattern','neg')]; g.add_argument('--miss',type=float,default=5); g.add_argument('--first',action='store_true',help='a threshold of its own for the first token (tools/gate_fit.py)'); g.add_argument('--what',type=int,default=29); g.add_argument('--when',type=lambda x:[int(y) for y in x.split(',')],default=[17,20,22,26,29]); g.add_argument('--scales',type=lambda x:[float(y) for y in x.split(',')],default=[-3.,-4.,-6.])
+    g=s.add_parser('gate'); g.add_argument('name'); g.add_argument('--avoid',help='what an answer must not do, in words'); g.add_argument('--questions',help='with --avoid: a JSON list of questions at which it happens by itself; without it the model writes them'); g.add_argument('--write',action='append',help='an opening to try when the answer is begun again (several times: several)'); [g.add_argument('--'+x) for x in('topic','instead','others','language','texts','pattern','neg')]; g.add_argument('--miss',type=float,default=5); g.add_argument('--first',action='store_true',help='a threshold of its own for the first token (tools/gate_fit.py)'); g.add_argument('--what',type=int,default=29); g.add_argument('--when',type=lambda x:[int(y) for y in x.split(',')],default=[17,20,22,26,29]); g.add_argument('--scales',type=lambda x:[float(y) for y in x.split(',')],default=[-3.,-4.,-6.])
     q=s.add_parser('serve'); q.add_argument('folder',nargs='?',default=W+'/vectors'); s.add_parser('stop'); q=s.add_parser('knob'); q.add_argument('scale',type=float)
     q=s.add_parser('say'); q.add_argument('name'); q.add_argument('question'); q.add_argument('--level',type=float,default=2); q.add_argument('--after',type=int,default=0); q.add_argument('--snap',action='store_true'); q.add_argument('--thinking',type=int,default=1); a=p.parse_args()
     if a.c=='setup': setup(a)

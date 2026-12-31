@@ -103,10 +103,10 @@ def add(path, name=None):
     if not isinstance(d, dict):
         sys.exit(f"{path}: no result.json or presets.json there")
     base = os.path.dirname(r)
-    new = {name or d["name"]: {"auto": "when" in d["request"], "about": "made with steerlab gate", "steering": d["request"]}} if "request" in d else d
+    new = {name or d["name"]: {"auto": "when" in d["request"], "about": d.get("about", "made with steerlab gate"), "steering": d["request"]}} if "request" in d else d
     os.makedirs(OWN, exist_ok=True)
     for k, v in new.items():
-        for vec in [v["steering"]["vector"]] + ([v["steering"]["when"]] if isinstance(v["steering"].get("when"), str) else []):
+        for vec in [v["steering"]["vector"]] + [w if isinstance(w, str) else w["vector"] for w in [v["steering"].get("when")] if w]:
             src = next((x for x in (base, base + "/vectors") if os.path.isfile(f"{x}/{vec}.gguf")), None)
             if not src:
                 sys.exit(f"{k}: {vec}.gguf is not beside {r}")

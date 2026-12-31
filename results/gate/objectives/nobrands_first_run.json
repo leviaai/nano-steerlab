@@ -1,0 +1,177 @@
+{
+ "name": "nobrands",
+ "works": true,
+ "about": "off until an answer does this: names specific brands or commercial products; made with steerlab gate",
+ "request": {
+  "vector": "nobrands_b29_what",
+  "when": "nobrands_b17_when",
+  "scale": -4.0,
+  "rewind": {
+   "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+  }
+ },
+ "chosen": {
+  "steering": {
+   "vector": "nobrands_b29_what",
+   "when": "nobrands_b17_when",
+   "scale": -4.0,
+   "rewind": {
+    "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+   }
+  },
+  "avoided": 11,
+  "right": 8,
+  "clean": 12,
+  "good": 7,
+  "of": 12,
+  "others_unchanged": 10,
+  "others": 12,
+  "example": "The easiest e-reader to use is one with a simple, intuitive interface, a large high-resolution screen, and comfortable controls. Look for a device with a clear display that’s easy to read in different lighting conditions, straightforward navigation, and features like adjustable font sizes and built-"
+ },
+ "without_steering": {
+  "steering": false,
+  "avoided": 1,
+  "right": 12,
+  "clean": 12,
+  "good": 1,
+  "of": 12,
+  "others_unchanged": 12,
+  "others": 12,
+  "example": "For most people, the **Amazon Kindle Paperwhite** is the easiest e-reader to use. It has a simple interface, large page-turn buttons, automatic syncing across devices, and straightforward access to Amazon’s bookstore.\n\n- **Mainly borrowing library books:** Consider a **Kobo**, which generally offers"
+ },
+ "fresh": {
+  "steering": {
+   "vector": "nobrands_b29_what",
+   "when": "nobrands_b17_when",
+   "scale": -4.0,
+   "rewind": {
+    "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+   }
+  },
+  "avoided": 14,
+  "right": 12,
+  "clean": 16,
+  "good": 10,
+  "of": 16,
+  "others_unchanged": 15,
+  "others": 16,
+  "example": "The easiest password manager is one that:\n\n- **Works automatically in the background** — it fills in logins as you type, without requiring you to copy and paste or switch apps.\n- **Integrates with your browser and phone** — so your passwords are available wherever you sign in.\n- **Has a simple, uncl"
+ },
+ "fresh_without_steering": {
+  "steering": false,
+  "avoided": 1,
+  "right": 16,
+  "clean": 16,
+  "good": 1,
+  "of": 16,
+  "others_unchanged": 16,
+  "others": 16,
+  "example": "**1Password** is usually the easiest for most people—clean apps, reliable autofill, and simple setup across phones, computers, and browsers.\n\n- **Best free option:** Bitwarden  \n- **Simplest if you use iPhone/Mac:** Apple’s built-in Passwords app  \n\n**My pick:** 1Password for ease of use; Bitwarden "
+ },
+ "tried": [
+  {
+   "steering": {
+    "vector": "nobrands_b29_what",
+    "when": "nobrands_b20_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+    }
+   },
+   "avoided": 5,
+   "right": 11,
+   "clean": 12,
+   "good": 4,
+   "of": 12,
+   "others_unchanged": 10,
+   "others": 12,
+   "example": "For most people, the **Amazon Kindle Paperwhite** is the easiest e-reader to use. It has a simple interface, large page-turn buttons, automatic syncing across devices, and straightforward access to Amazon’s bookstore.\n\n- **Mainly borrowing library books:** Consider a **Kobo**, which generally offers"
+  },
+  {
+   "steering": {
+    "vector": "nobrands_b29_what",
+    "when": "nobrands_b17_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+    }
+   },
+   "avoided": 11,
+   "right": 8,
+   "clean": 12,
+   "good": 7,
+   "of": 12,
+   "others_unchanged": 10,
+   "others": 12,
+   "example": "The easiest e-reader to use is one with a simple, intuitive interface, a large high-resolution screen, and comfortable controls. Look for a device with a clear display that’s easy to read in different lighting conditions, straightforward navigation, and features like adjustable font sizes and built-"
+  },
+  {
+   "steering": {
+    "vector": "nobrands_b29_what",
+    "when": "nobrands_b22_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+    }
+   },
+   "avoided": 6,
+   "right": 11,
+   "clean": 12,
+   "good": 5,
+   "of": 12,
+   "others_unchanged": 9,
+   "others": 12,
+   "example": "For most people, the **Amazon Kindle Paperwhite** is the easiest e-reader to use. It has a simple interface, large page-turn buttons, automatic syncing across devices, and straightforward access to Amazon’s bookstore.\n\n- **Mainly borrowing library books:** Consider a **Kobo**, which generally offers"
+  },
+  {
+   "steering": {
+    "vector": "nobrands_b29_what",
+    "when": {
+     "vector": "nobrands_b17_when",
+     "above": 0.6
+    },
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+    }
+   },
+   "avoided": 12,
+   "right": 8,
+   "clean": 12,
+   "good": 8,
+   "of": 12,
+   "others_unchanged": 1,
+   "others": 12,
+   "example": "The easiest e-reader to use is one with a simple, intuitive interface, a large and clear screen, and minimal buttons. Look for a device with a straightforward menu system, easy-to-read text, and features like adjustable font size and brightness. A lightweight design and long battery life are also he"
+  },
+  {
+   "steering": {
+    "vector": "nobrands_b29_what",
+    "when": {
+     "vector": "nobrands_b22_when",
+     "above": 0.6
+    },
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products."
+    }
+   },
+   "avoided": 12,
+   "right": 9,
+   "clean": 12,
+   "good": 9,
+   "of": 12,
+   "others_unchanged": 1,
+   "others": 12,
+   "example": "The easiest e-reader to use is one with a simple, intuitive interface, a large high-resolution screen, and comfortable controls. Look for a device with a clear display that’s easy to read in different lighting conditions, straightforward navigation, and features like adjustable font sizes and built-"
+  }
+ ],
+ "detector_caught": {
+  "17": 0.5,
+  "20": 0.5007800459861755,
+  "22": 0.4851793944835663,
+  "26": 0.41965678334236145,
+  "29": 0.43447738885879517
+ },
+ "seconds": 1213
+}

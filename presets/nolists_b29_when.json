@@ -1,0 +1,19 @@
+{
+ "name": "nolists_b29_when",
+ "mode": "add",
+ "scale": 1.0,
+ "layer_range": [
+  29,
+  29
+ ],
+ "hidden_size": 3072,
+ "direction": "detector",
+ "effects": {
+  "intended": "more of the concept"
+ },
+ "compatibility": {
+  "model": [
+   "Mistral-5-Nano"
+  ]
+ }
+}

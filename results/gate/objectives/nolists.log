@@ -1,0 +1,27 @@
+[    0 s] 2 recording
+    114688 tokens, 9230 positive, 14967 negative
+[    2 s] recording blocks [17, 20, 22, 26, 29] 
+[   58 s] 3 detector and direction
+    block 17: detector on answers it was not trained on: at the gate 45.6% of positive tokens, 0.094% of negative ones | at the very first token of a positive answer 2% (with the threshold of the other tokens 0%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.75, ordinary -7.2, concept -2.1, one unit of strength 5.6
+    block 20: detector on answers it was not trained on: at the gate 50.7% of positive tokens, 0.247% of negative ones | at the very first token of a positive answer 41% (with the threshold of the other tokens 9%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.78, ordinary -5.4, concept -0.1, one unit of strength 6.8
+    block 22: detector on answers it was not trained on: at the gate 52.7% of positive tokens, 0.321% of negative ones | at the very first token of a positive answer 42% (with the threshold of the other tokens 26%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.78, ordinary -9.7, concept -3.7, one unit of strength 7.1
+    block 26: detector on answers it was not trained on: at the gate 68.9% of positive tokens, 0.114% of negative ones | at the very first token of a positive answer 37% (with the threshold of the other tokens 28%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.81, ordinary -6.0, concept 6.2, one unit of strength 9.6
+    block 29: detector on answers it was not trained on: at the gate 74.3% of positive tokens, 0.174% of negative ones | at the very first token of a positive answer 34% (with the threshold of the other tokens 11%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.86, ordinary -31.5, concept -7.2, one unit of strength 22.3
+[  150 s] server up, 10 vectors 
+[  150 s] 4 which detector, how strong
+[  289 s]    no steering                        avoided  0 | right 12 | clean 12 | all three  0 of 12 | other answers unchanged 12/12
+[  289 s]   the rule: Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists.
+[  420 s]    detector 29, rule -4               avoided 10 | right 12 | clean 12 | all three 10 of 12 | other answers unchanged 12/12
+[  554 s]    detector 26, rule -4               avoided  6 | right 12 | clean 12 | all three  6 of 12 | other answers unchanged 12/12
+[  696 s]    detector 22, rule -4               avoided  9 | right 12 | clean 12 | all three  9 of 12 | other answers unchanged 11/12
+[  820 s]    detector 29, rule, no thinking -4  avoided 10 | right 12 | clean 12 | all three 10 of 12 | other answers unchanged 12/12
+[  971 s]    detector 29, the same -4, opens at 0.55 avoided  9 | right 11 | clean 12 | all three  8 of 12 | other answers unchanged 12/12
+[  971 s] 6 fresh questions: {"vector": "nolists_b29_what", "when": "nolists_b29_when", "scale": -4.0, "rewind": {"rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."}}
+[ 1113 s]    no steering                        avoided  0 | right 16 | clean 16 | all three  0 of 16 | other answers unchanged 16/16
+[ 1299 s]    chosen                             avoided 13 | right 16 | clean 16 | all three 13 of 16 | other answers unchanged 16/16
+[ 1308 s] done: {"vector": "nolists_b29_what", "when": "nolists_b29_when", "scale": -4.0, "rewind": {"rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."}} | nolists/result.json | into the menu of QENano: nanocode steer add nolists

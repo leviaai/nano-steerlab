@@ -53,6 +53,7 @@ Over five concepts the SAE choice scored higher every time; for one the evidence
 Off until the model itself turns to something, pushes it away, off again. Two vectors: a **detector** (*when*, an early block) and a **direction** (*what*, block 29). The engine reads the detector at every token and pushes in the same step only if it is above its threshold.
 
 ```bash
+python steerlab.py gate nolists --avoid 'uses bullet points or numbered lists' --instead 'is written in connected paragraphs'      # anything you can say in words, see below
 python steerlab.py gate nofrench --language fr                                              # a language
 python steerlab.py gate nofrance --topic France --instead England --others Spain,Germany    # a topic, and where to go instead
 python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'                # anything: rows {"q", "a", "lab": 1 or 0, "lang": "kind"}
@@ -83,6 +84,40 @@ python steerlab.py gate mine --texts my.json --pattern 'words?|that show it'    
 - **It carries over.** `gate nospanish --language es`, nothing adjusted by hand: about 11 minutes and $0.08. On 8 held-out questions no Spanish was left and 8 were right and clean, as without steering; 12 of 12 other replies were unchanged. A small test. The language signal was clear at block 26 and weak at 17 to 22, for both languages.
 - 100 questions do not show differences of a few points. The judge of the statements is the model itself without steering.
 - The tests: `tools/gate_bench.py` (capability; needs the GSM8K and MMLU test files, see its first lines) and `tools/gate_eval.py` (five kinds of questions).
+
+### Any objective, in your own words: `--avoid`, `--instead`
+Say what an ANSWER must not do and what it does instead, both so that they continue "the answer ...". The rest needs no hand:
+
+1. **Questions.** The model writes 125 at which the behaviour comes by itself; for the tests only those count at which it was seen. (`--questions FILE.json`: your own.) If it hardly ever comes, `gate` says so and stops: Nano never opens with praise, for example, so there is nothing to steer.
+2. **Texts.** Told to and does; told to and does not; not told and does; not told and does not; told the opposite; asked *about* it. So the detector learns the behaviour and not the order. Every second answer has real thinking in front: a detector from answers without any looked good on recordings (94 %) and hardly fired in live answers.
+3. **Detector** at five blocks, as above.
+4. **What to do when it fires.** First choice is a rule in the prompt that appears only then: `"rewind": {"rule": ...}`. The sentence is dropped before anybody sees it, the rule goes to the end of the user's message, the good sentences stay. Tried with the three best detectors, then with a lower threshold. If fewer than three quarters come out good: pushes, rewinds with pushes, and your own opening words (`--write`).
+5. **Fresh questions** for the winner. `result.json` has every setting and answer example; a result that is not clearly better there is not offered.
+
+| Fresh questions, the model thinking first | avoided | right | clean | all three | other answers the same text |
+|---|---|---|---|---|---|
+| **Lists → paragraphs**, no steering | 0/16 | 16 | 16 | 0 | |
+| **Lists → paragraphs**, rule when block 29 fires (preset `no-lists`) | **13/16** | 16 | 16 | **13** | **16/16** |
+| Brands → what to look for, no steering | 1/16 | 16 | 16 | 1 | |
+| Brands → what to look for, rule when block 17 fires (first run) | 14/16 | 12 | 16 | 10 | 15/16 |
+
+The brands row comes from a detector whose threshold was set too low (see below) and is **not** offered as a preset. Every setting tried: `../results/gate/objectives/`. The lists texts and detector were made before single sentences were labelled.
+
+What was learned on the way:
+- **A push alone does not carry over.** It works for a language. Against lists it did nothing until it broke the text (8 of 8 answers still had lists; at -6 without a limit 3 of 8 were clean).
+- **Where the rule stands decides.** The same rule at the end of the thinking: 7 of 8 answers still had lists; at the end of the user's message: 1 of 8.
+- **Thinking can overrule it.** Once the model has thought "recommend the Kindle" it names it, rule or not (1 of 12 avoided). The second new start therefore goes without the thinking.
+- **The user wins.** If the question itself orders the behaviour, no setting changed that.
+- Small single runs, and the judge is the model itself. One card, QENano only.
+
+**Weak points, still being worked on:**
+- **Content is harder than form.** With an honest threshold the brands detector misses most cases: 1 of 12 avoided with the thinking kept, 4 without it, 7 with a lower threshold, which then changed 11 of 12 harmless answers. Newer texts label single sentences and use answers in which the behaviour came by itself; the detector they gave did not help with the plain rule either (1 of 12), and the other settings were not reached.
+- **The threshold was too low until now.** It was taken from answers the detector had been trained on. It now comes from five-fold held-out scores. Detectors made earlier, the shipped French and Spanish ones too, still have the old kind.
+- **`--language`, `--topic` and `--texts` were not run again** from start to end after this rebuild. A German run was started and not finished.
+- **Three of 16 answers still have lists.** After two new starts the engine only pushes, and pushing does not stop a list.
+- **`drop_thinking` gives up the reasoning** of an answer; what that costs on hard questions is not measured.
+- **Text arrives sentence by sentence** with a rule, and an answer that is begun again takes longer. How much is not measured.
+- A full `gate` run takes about 20 to 25 minutes on one card.
 
 ### Beginning the answer again: `rewind`
 A gate pushes from the moment it opens, and the first word often stands already: "Un volcano enters eruption". With `"rewind": {"write": "In English:\n\n", "push": 2}` in the request the engine drops an answer whose first sentence opens the gate and begins it again with those words, before anything of it was sent. 24 questions in French, English wanted, the model thinking first (in French, drafts included); the judge is the model itself:

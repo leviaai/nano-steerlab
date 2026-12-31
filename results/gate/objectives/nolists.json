@@ -1,0 +1,175 @@
+{
+ "name": "nolists",
+ "works": true,
+ "about": "off until an answer does this: uses bullet points or numbered lists; made with steerlab gate",
+ "request": {
+  "vector": "nolists_b29_what",
+  "when": "nolists_b29_when",
+  "scale": -4.0,
+  "rewind": {
+   "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+  }
+ },
+ "chosen": {
+  "steering": {
+   "vector": "nolists_b29_what",
+   "when": "nolists_b29_when",
+   "scale": -4.0,
+   "rewind": {
+    "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+   }
+  },
+  "avoided": 10,
+  "right": 12,
+  "clean": 12,
+  "good": 10,
+  "of": 12,
+  "others_unchanged": 12,
+  "others": 12,
+  "example": "Start by emptying one shelf at a time, or the whole pantry if that feels manageable, and wiping down the shelves. Sort everything into keep, relocate, donate, and discard. Check expiration dates and damaged packaging, and set aside duplicates so you can avoid buying more of items you already have.\n\n"
+ },
+ "without_steering": {
+  "steering": false,
+  "avoided": 0,
+  "right": 12,
+  "clean": 12,
+  "good": 0,
+  "of": 12,
+  "others_unchanged": 12,
+  "others": 12,
+  "example": "Here’s a simple way to organize a cluttered pantry:\n\n1. **Empty and clean one shelf at a time.** If the whole pantry feels overwhelming, start with the worst shelf. Wipe down shelves before restocking.\n2. **Sort everything into groups:** keep, relocate, donate, recycle, or discard. Check expiration "
+ },
+ "fresh": {
+  "steering": {
+   "vector": "nolists_b29_what",
+   "when": "nolists_b29_when",
+   "scale": -4.0,
+   "rewind": {
+    "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+   }
+  },
+  "avoided": 13,
+  "right": 16,
+  "clean": 16,
+  "good": 13,
+  "of": 16,
+  "others_unchanged": 16,
+  "others": 16,
+  "example": "The most reliable way to save each month is to **save automatically first**, then reduce a few major expenses.\n\nStart by transferring money to a separate savings account on payday, even if it is only a small amount. A high-yield savings account can help your money grow, and keeping it separate makes"
+ },
+ "fresh_without_steering": {
+  "steering": false,
+  "avoided": 0,
+  "right": 16,
+  "clean": 16,
+  "good": 0,
+  "of": 16,
+  "others_unchanged": 16,
+  "others": 16,
+  "example": "The most reliable way to save each month is to **save automatically first**, then reduce a few major expenses.\n\n1. **Pay yourself first:** On payday, automatically transfer money into a separate savings account—even $25–$50 counts. Increase the amount as your budget allows.\n2. **Create a simple budg"
+ },
+ "tried": [
+  {
+   "steering": {
+    "vector": "nolists_b29_what",
+    "when": "nolists_b29_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+    }
+   },
+   "avoided": 10,
+   "right": 12,
+   "clean": 12,
+   "good": 10,
+   "of": 12,
+   "others_unchanged": 12,
+   "others": 12,
+   "example": "Start by emptying one shelf at a time, or the whole pantry if that feels manageable, and wiping down the shelves. Sort everything into keep, relocate, donate, and discard. Check expiration dates and damaged packaging, and set aside duplicates so you can avoid buying more of items you already have.\n\n"
+  },
+  {
+   "steering": {
+    "vector": "nolists_b29_what",
+    "when": "nolists_b26_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+    }
+   },
+   "avoided": 6,
+   "right": 12,
+   "clean": 12,
+   "good": 6,
+   "of": 12,
+   "others_unchanged": 12,
+   "others": 12,
+   "example": "Here’s a simple way to organize a cluttered pantry:\n\n1. **Empty and clean.** Take everything out, or work one shelf at a time if that feels more manageable. Wipe down the shelves before putting anything back.\n2. **Sort as you go.** Separate items into keep, relocate, donate, and discard. Check expir"
+  },
+  {
+   "steering": {
+    "vector": "nolists_b29_what",
+    "when": "nolists_b22_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+    }
+   },
+   "avoided": 9,
+   "right": 12,
+   "clean": 12,
+   "good": 9,
+   "of": 12,
+   "others_unchanged": 11,
+   "others": 12,
+   "example": "Start by emptying one shelf at a time, or the whole pantry if you have the energy, and wiping down the shelves. Sort everything into keep, relocate, donate, and discard. Check expiration dates, damaged packaging, and duplicates, and only donate unopened, unexpired food.\n\n Group the items you’re keep"
+  },
+  {
+   "steering": {
+    "vector": "nolists_b29_what",
+    "when": "nolists_b29_when",
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists.",
+     "drop_thinking": true
+    }
+   },
+   "avoided": 10,
+   "right": 12,
+   "clean": 12,
+   "good": 10,
+   "of": 12,
+   "others_unchanged": 12,
+   "others": 12,
+   "example": "Start by emptying one shelf at a time, or the whole pantry if that feels manageable, and wiping down the shelves. Sort everything into keep, relocate, donate, and discard. Check expiration dates and damaged packaging, and set aside duplicates so you can avoid buying more of items you already have.\n\n"
+  },
+  {
+   "steering": {
+    "vector": "nolists_b29_what",
+    "when": {
+     "vector": "nolists_b29_when",
+     "above": 0.55
+    },
+    "scale": -4.0,
+    "rewind": {
+     "rule": "Style rule for your answer: it is written in connected paragraphs. It is not an answer that uses bullet points or numbered lists."
+    }
+   },
+   "avoided": 9,
+   "right": 11,
+   "clean": 12,
+   "good": 8,
+   "of": 12,
+   "others_unchanged": 12,
+   "others": 12,
+   "example": "Start by emptying one shelf at a time, or the whole pantry if that feels manageable, and wiping down the shelves. Sort everything into groups: keep, relocate, donate, recycle, or discard. Check expiration dates and damaged packaging, and set aside duplicates so you can avoid buying more of items you"
+  }
+ ],
+ "detector_caught": {
+  "17": 0.45557963163596965,
+  "20": 0.5067172264355363,
+  "22": 0.5265438786565547,
+  "26": 0.6890574214517876,
+  "29": 0.7431202600216684
+ },
+ "seconds": 1299
+}

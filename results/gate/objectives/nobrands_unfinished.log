@@ -1,0 +1,22 @@
+[   41 s] server up, 0 vectors [{'file': 'nobrands/vectors', 'reason': 'no *.gguf in QE_STEER_DIR'}]
+[   41 s] 1 matched answers, written by the model
+    216 rows, 78 with the behaviour, 127 of 244 sentences do it; it shows in all of the answer | did it when told 49/60, by itself 20/60, although told the opposite 3/60 | {'plain': 29, 'told': 29, 'instead': 57, 'about': 23} | 578 s
+[  621 s] 2 recording
+    73728 tokens, 3017 positive, 9511 negative
+[  630 s] recording blocks [17, 20, 22, 26, 29] 
+[  670 s] 3 detector and direction
+    block 17: detector on answers it was not trained on: at the gate 27.7% of positive tokens, 0.263% of negative ones | at the very first token of a positive answer 41% (with the threshold of the other tokens 14%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.56, ordinary -4.6, concept 2.1, one unit of strength 5.6
+    block 20: detector on answers it was not trained on: at the gate 25.8% of positive tokens, 0.158% of negative ones | at the very first token of a positive answer 46% (with the threshold of the other tokens 13%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.58, ordinary -12.4, concept -3.9, one unit of strength 6.8
+    block 22: detector on answers it was not trained on: at the gate 32.8% of positive tokens, 0.158% of negative ones | at the very first token of a positive answer 46% (with the threshold of the other tokens 15%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.61, ordinary -7.3, concept 2.4, one unit of strength 7.1
+    block 26: detector on answers it was not trained on: at the gate 45.9% of positive tokens, 0.379% of negative ones | at the very first token of a positive answer 49% (with the threshold of the other tokens 27%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.63, ordinary -8.4, concept 6.0, one unit of strength 9.6
+    block 29: detector on answers it was not trained on: at the gate 23.8% of positive tokens, 0.200% of negative ones | at the very first token of a positive answer 49% (with the threshold of the other tokens 12%)
+       direction from  [('en', 0, 'instead'), ('en', 0, 'plain'), ('en', 0, 'told'), ('en', 1, '')], cos to the detector 0.63, ordinary -27.2, concept -2.9, one unit of strength 22.2
+[  741 s] server up, 10 vectors 
+[  741 s] 4 which detector, how strong
+[  835 s]    no steering                        avoided  1 | right 12 | clean 12 | all three  1 of 12 | other answers unchanged 12/12
+[  835 s]   the rule: Style rule for your answer: it describes what to look for without naming any brand. It is not an answer that names specific brands or commercial products.
+[  969 s]    detector 26, rule -4               avoided  1 | right 12 | clean 12 | all three  1 of 12 | other answers unchanged 12/12
